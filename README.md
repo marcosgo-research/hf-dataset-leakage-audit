@@ -2,7 +2,9 @@
 
 **A full-corpus audit of train/test leakage in 306 Hugging Face text-classification datasets**
 
-Marcos Elías Gómez Osorio · December 2026 · [Paper (PDF)](paper.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25078669.svg)](https://doi.org/10.5281/zenodo.25078669)
+
+Marcos Elías Gómez Osorio · December 2026 · [Paper (PDF)](paper.pdf) · Zenodo: [`10.5281/zenodo.25078669`](https://doi.org/10.5281/zenodo.25078669)
 
 ## Summary
 
@@ -78,6 +80,8 @@ See [`CITATION.cff`](CITATION.cff), or:
   author = {G{\'o}mez Osorio, Marcos El{\'i}as},
   title  = {Leak Rate Is Not Inflation: A Full-Corpus Audit of Train/Test Leakage in 306 Hugging Face Text-Classification Datasets},
   year   = {2026},
-  note   = {Preprint}
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25078669},
+  note   = {Preprint, code and results}
 }
 ```
