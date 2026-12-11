@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "title": "Leak Rate Is Not Inflation: A Full-Corpus Audit of Train/Test Leakage in 306 Hugging Face Text-Classification Datasets (paper, code and results)",
+  "creators": [
+    {
+      "name": "Gómez Osorio, Marcos Elías",
+      "affiliation": "Investigador independiente",
+      "orcid": "0009-0004-7032-290X"
+    }
+  ],
+  "description": "<p>Paper, LaTeX source, audit and probe code, dataset catalog and per-dataset result files for the preprint \"Leak Rate Is Not Inflation\". README.md gives the exact commands.</p><p><strong>Abstract of the paper:</strong></p><p>In one copy of 20 Newsgroups on the Hugging Face Hub, every non-empty test text also appears in the training split. We audit 306 text-classification datasets from the Hub (1.6 million test texts against 11.8 million training texts) with exact hashing and MinHash near-duplicate search. 240 datasets leak at least one test item into training, 49 leak more than 10% of their test split, and 36 of the 90 MTEB classification configurations leak more than 1%, and 17 of those belong to MTEB's current default benchmarks, which do not use the corrected versions that exist for some tasks. The leak rate is a poor guide to how much a score changes. On 99 leaking datasets, with a classifier on sentence embeddings, the leak rate explains 11% of the variance of Δ, the gap between full-test and clean-part accuracy, while a rule that types each leak by label agreement, Δ ≈ m [f_es(1-a_clean) - f_ec a_clean], explains 78 to 79% for 1-nearest-neighbour and logistic regression. Here f_es and f_ec are the shares of test items with an exact training copy of the same or of another label, and m depends on the classifier: 1.05 [0.97, 1.29] for 1-nearest-neighbour, 0.75 [0.36, 0.93] for logistic regression on up to 5,000 training items, and 0.51 [0.05, 0.82] for MTEB's few-shot protocol, the last two falling to 0.48 and 0.16 without the most influential dataset. Near-duplicates count almost as much as exact copies for 1-nearest-neighbour (factor 0.94) and with a smaller factor for logistic regression (0.24 [0.16, 0.45]). Retraining without the copies shows that part of Δ is not caused by them: leaked items stay easier than clean ones. On the 29 MTEB datasets we probed, removing the copies changes the few-shot score (16 examples per label) by at most 2.2 points. We recommend reporting f_es, f_ec and the clean-part accuracy alongside any score.</p>",
+  "license": "cc-by-4.0",
+  "notes": "Code (*.py) is under the MIT licence (LICENSE-CODE); paper, figures and results under CC BY 4.0 (LICENSE-TEXT). Text snippets quoted from the audited Hugging Face datasets keep their original licences.",
+  "keywords": [
+    "train-test leakage",
+    "data contamination",
+    "Hugging Face",
+    "MTEB",
+    "text classification",
+    "near-duplicate detection",
+    "MinHash",
+    "benchmark evaluation",
+    "reproducibility"
+  ],
+  "language": "eng",
+  "version": "v1.0",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/marcosgo-research/hf-dataset-leakage-audit",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}
