@@ -24,3 +24,8 @@ orx_run.py
 # Hugging Face cache / local encoder
 .cache/
 encoder_local/
+
+# Secrets
+.env
+.env.*
+!.env.example
