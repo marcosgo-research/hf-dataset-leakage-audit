@@ -1,0 +1,66 @@
+{
+ "dataset": "indic_glue__iitp-pr.hi",
+ "hub_id": "ai4bharat/indic_glue",
+ "config": "iitp-pr.hi",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 4182,
+ "n_test": 523,
+ "n_train_raw": 4182,
+ "n_test_raw": 523,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0038240917782026767,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0038240917782026767,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 6,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0038240917782026767,
+ "exact_leak_same_label": 2,
+ "near_leak": 2,
+ "near_leak_frac": 0.0038240917782026767,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.0076481835564053535,
+ "test_internal_dups": 0,
+ "control_recall": 0.74,
+ "leaked_test_idx": [
+  51,
+  230,
+  380,
+  502
+ ],
+ "leak_type": {
+  "51": "ns",
+  "230": "ns",
+  "380": "es",
+  "502": "es"
+ },
+ "pairs": {
+  "51": [
+   2521,
+   0.885
+  ],
+  "230": [
+   294,
+   0.946
+  ]
+ },
+ "examples": [
+  {
+   "test": "\u0913\u0932\u0908\u0921\u0940 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 , \u090f\u0902\u0921\u094d\u0930\u093e\u092f\u0921 \u0935\u0940\u092f\u0930 \u0939\u0948 \u0964",
+   "train": "\u0913\u090f\u0932\u0908\u0921\u0940 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 , \u090f\u0902\u0921\u094d\u0930\u093e\u092f\u0921 \u0935\u0940\u092f\u0930 \u0939\u0948 \u0964",
+   "jaccard": 0.885,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "16 \u091c\u0940\u092c\u0940 \u0938\u094d\u091f\u094b\u0930\u0947\u091c \u091c\u093f\u0938\u0947 \u092e\u093e\u0907\u0915\u094d\u0930\u094b \u090f\u0938\u0921\u0940 \u0915\u093e\u0930\u094d\u0921 \u0938\u0947 32 \u091c\u0940\u092c\u0940 \u0924\u0915 \u092c\u0922\u093c\u093e\u092f\u093e \u091c\u093e \u0938\u0915\u0924\u093e \u0939\u0948 \u0964",
+   "train": "8 \u091c\u0940\u092c\u0940 \u0938\u094d\u091f\u094b\u0930\u0947\u091c \u091c\u093f\u0938\u0947 \u092e\u093e\u0907\u0915\u094d\u0930\u094b \u090f\u0938\u0921\u0940 \u0915\u093e\u0930\u094d\u0921 \u0938\u0947 32 \u091c\u0940\u092c\u0940 \u0924\u0915 \u092c\u095d\u093e\u092f\u093e \u091c\u093e \u0938\u0915\u0924\u093e \u0939\u0948 \u0964",
+   "jaccard": 0.946,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 8.4
+}

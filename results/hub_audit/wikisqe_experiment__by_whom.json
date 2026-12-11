@@ -1,0 +1,777 @@
+{
+ "dataset": "wikisqe_experiment__by_whom",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "by whom",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 81176,
+ "n_test": 1000,
+ "n_train_raw": 81176,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.033,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.095,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1370,
+ "exact_leak": 33,
+ "exact_leak_frac": 0.033,
+ "exact_leak_same_label": 33,
+ "near_leak": 95,
+ "near_leak_frac": 0.095,
+ "near_leak_same_label": 95,
+ "any_leak_frac": 0.128,
+ "test_internal_dups": 0,
+ "control_recall": 0.88,
+ "leaked_test_idx": [
+  11,
+  13,
+  25,
+  28,
+  36,
+  58,
+  61,
+  86,
+  92,
+  95,
+  96,
+  100,
+  102,
+  125,
+  127,
+  141,
+  145,
+  150,
+  153,
+  155,
+  161,
+  162,
+  167,
+  169,
+  185,
+  187,
+  205,
+  210,
+  217,
+  218,
+  219,
+  221,
+  226,
+  230,
+  232,
+  244,
+  248,
+  252,
+  254,
+  266,
+  290,
+  298,
+  303,
+  306,
+  312,
+  329,
+  337,
+  349,
+  352,
+  354,
+  357,
+  360,
+  369,
+  374,
+  382,
+  388,
+  408,
+  415,
+  419,
+  437,
+  439,
+  440,
+  443,
+  454,
+  459,
+  462,
+  463,
+  476,
+  500,
+  501,
+  506,
+  509,
+  520,
+  532,
+  534,
+  537,
+  538,
+  546,
+  560,
+  582,
+  585,
+  601,
+  604,
+  616,
+  630,
+  631,
+  646,
+  650,
+  672,
+  682,
+  684,
+  692,
+  718,
+  723,
+  725,
+  740,
+  741,
+  749,
+  776,
+  783,
+  784,
+  807,
+  809,
+  820,
+  833,
+  839,
+  841,
+  855,
+  857,
+  870,
+  874,
+  881,
+  883,
+  884,
+  891,
+  896,
+  913,
+  920,
+  921,
+  932,
+  933,
+  935,
+  944,
+  950,
+  968,
+  970,
+  982,
+  993
+ ],
+ "leak_type": {
+  "11": "ns",
+  "13": "es",
+  "25": "ns",
+  "28": "es",
+  "36": "es",
+  "58": "ns",
+  "61": "ns",
+  "86": "es",
+  "92": "ns",
+  "95": "ns",
+  "96": "es",
+  "100": "ns",
+  "102": "ns",
+  "125": "ns",
+  "127": "ns",
+  "141": "ns",
+  "145": "ns",
+  "150": "ns",
+  "153": "es",
+  "155": "ns",
+  "161": "ns",
+  "162": "ns",
+  "167": "ns",
+  "169": "ns",
+  "185": "ns",
+  "187": "es",
+  "205": "ns",
+  "210": "ns",
+  "217": "ns",
+  "218": "ns",
+  "219": "es",
+  "221": "ns",
+  "226": "ns",
+  "230": "es",
+  "232": "es",
+  "244": "ns",
+  "248": "ns",
+  "252": "ns",
+  "254": "es",
+  "266": "ns",
+  "290": "es",
+  "298": "ns",
+  "303": "ns",
+  "306": "ns",
+  "312": "ns",
+  "329": "es",
+  "337": "ns",
+  "349": "ns",
+  "352": "ns",
+  "354": "ns",
+  "357": "ns",
+  "360": "es",
+  "369": "ns",
+  "374": "es",
+  "382": "ns",
+  "388": "es",
+  "408": "es",
+  "415": "ns",
+  "419": "ns",
+  "437": "ns",
+  "439": "ns",
+  "440": "ns",
+  "443": "ns",
+  "454": "ns",
+  "459": "ns",
+  "462": "ns",
+  "463": "ns",
+  "476": "ns",
+  "500": "es",
+  "501": "ns",
+  "506": "ns",
+  "509": "ns",
+  "520": "es",
+  "532": "es",
+  "534": "ns",
+  "537": "ns",
+  "538": "es",
+  "546": "es",
+  "560": "es",
+  "582": "ns",
+  "585": "ns",
+  "601": "es",
+  "604": "ns",
+  "616": "ns",
+  "630": "es",
+  "631": "ns",
+  "646": "ns",
+  "650": "ns",
+  "672": "ns",
+  "682": "ns",
+  "684": "ns",
+  "692": "es",
+  "718": "es",
+  "723": "es",
+  "725": "ns",
+  "740": "es",
+  "741": "ns",
+  "749": "ns",
+  "776": "ns",
+  "783": "es",
+  "784": "ns",
+  "807": "ns",
+  "809": "ns",
+  "820": "ns",
+  "833": "ns",
+  "839": "ns",
+  "841": "ns",
+  "855": "es",
+  "857": "es",
+  "870": "ns",
+  "874": "ns",
+  "881": "ns",
+  "883": "ns",
+  "884": "es",
+  "891": "ns",
+  "896": "ns",
+  "913": "ns",
+  "920": "ns",
+  "921": "ns",
+  "932": "ns",
+  "933": "ns",
+  "935": "ns",
+  "944": "ns",
+  "950": "ns",
+  "968": "ns",
+  "970": "ns",
+  "982": "ns",
+  "993": "ns"
+ },
+ "pairs": {
+  "11": [
+   27704,
+   0.846
+  ],
+  "25": [
+   1247,
+   0.924
+  ],
+  "58": [
+   70083,
+   0.887
+  ],
+  "61": [
+   76260,
+   0.882
+  ],
+  "92": [
+   2657,
+   0.993
+  ],
+  "95": [
+   32358,
+   0.914
+  ],
+  "100": [
+   63752,
+   0.965
+  ],
+  "102": [
+   50234,
+   0.871
+  ],
+  "125": [
+   11058,
+   0.887
+  ],
+  "127": [
+   54926,
+   0.918
+  ],
+  "141": [
+   58111,
+   0.946
+  ],
+  "145": [
+   33125,
+   0.921
+  ],
+  "150": [
+   78349,
+   0.984
+  ],
+  "155": [
+   53733,
+   0.934
+  ],
+  "161": [
+   16628,
+   0.822
+  ],
+  "162": [
+   46426,
+   0.897
+  ],
+  "167": [
+   12229,
+   0.962
+  ],
+  "169": [
+   56710,
+   0.906
+  ],
+  "185": [
+   70603,
+   0.904
+  ],
+  "205": [
+   54520,
+   0.941
+  ],
+  "210": [
+   39808,
+   0.952
+  ],
+  "217": [
+   45643,
+   0.856
+  ],
+  "218": [
+   60944,
+   0.847
+  ],
+  "221": [
+   48330,
+   0.968
+  ],
+  "226": [
+   62553,
+   0.82
+  ],
+  "244": [
+   53730,
+   0.885
+  ],
+  "248": [
+   18096,
+   0.818
+  ],
+  "252": [
+   75148,
+   0.888
+  ],
+  "266": [
+   43090,
+   0.876
+  ],
+  "298": [
+   42698,
+   0.923
+  ],
+  "303": [
+   2209,
+   0.982
+  ],
+  "306": [
+   13810,
+   0.816
+  ],
+  "312": [
+   11862,
+   0.92
+  ],
+  "337": [
+   62346,
+   0.941
+  ],
+  "349": [
+   76963,
+   0.932
+  ],
+  "352": [
+   12095,
+   0.951
+  ],
+  "354": [
+   36841,
+   0.877
+  ],
+  "357": [
+   66037,
+   0.879
+  ],
+  "369": [
+   58818,
+   0.872
+  ],
+  "382": [
+   22748,
+   0.828
+  ],
+  "415": [
+   42504,
+   0.923
+  ],
+  "419": [
+   31977,
+   0.888
+  ],
+  "437": [
+   61298,
+   0.908
+  ],
+  "439": [
+   2054,
+   0.954
+  ],
+  "440": [
+   39639,
+   0.856
+  ],
+  "443": [
+   74999,
+   0.966
+  ],
+  "454": [
+   67233,
+   0.901
+  ],
+  "459": [
+   51645,
+   0.864
+  ],
+  "462": [
+   46891,
+   0.936
+  ],
+  "463": [
+   6571,
+   0.899
+  ],
+  "476": [
+   24639,
+   0.969
+  ],
+  "501": [
+   53031,
+   0.953
+  ],
+  "506": [
+   74749,
+   0.981
+  ],
+  "509": [
+   19178,
+   0.87
+  ],
+  "534": [
+   63232,
+   0.981
+  ],
+  "537": [
+   55276,
+   0.964
+  ],
+  "582": [
+   46478,
+   0.913
+  ],
+  "585": [
+   38224,
+   0.906
+  ],
+  "604": [
+   5198,
+   0.888
+  ],
+  "616": [
+   13364,
+   0.974
+  ],
+  "631": [
+   40562,
+   0.962
+  ],
+  "646": [
+   75929,
+   0.91
+  ],
+  "650": [
+   7506,
+   0.935
+  ],
+  "672": [
+   26545,
+   0.934
+  ],
+  "682": [
+   12618,
+   0.921
+  ],
+  "684": [
+   23362,
+   0.91
+  ],
+  "725": [
+   34513,
+   0.833
+  ],
+  "741": [
+   39156,
+   0.914
+  ],
+  "749": [
+   7869,
+   0.971
+  ],
+  "776": [
+   41086,
+   0.861
+  ],
+  "784": [
+   7153,
+   0.937
+  ],
+  "807": [
+   6334,
+   0.806
+  ],
+  "809": [
+   2467,
+   0.893
+  ],
+  "820": [
+   3725,
+   0.955
+  ],
+  "833": [
+   34512,
+   0.98
+  ],
+  "839": [
+   76586,
+   0.897
+  ],
+  "841": [
+   68383,
+   0.905
+  ],
+  "870": [
+   51316,
+   0.886
+  ],
+  "874": [
+   1347,
+   0.89
+  ],
+  "881": [
+   29529,
+   0.867
+  ],
+  "883": [
+   47064,
+   0.893
+  ],
+  "891": [
+   2034,
+   0.88
+  ],
+  "896": [
+   46181,
+   0.814
+  ],
+  "913": [
+   56541,
+   0.872
+  ],
+  "920": [
+   43232,
+   0.954
+  ],
+  "921": [
+   5051,
+   0.887
+  ],
+  "932": [
+   20471,
+   0.861
+  ],
+  "933": [
+   65744,
+   0.852
+  ],
+  "935": [
+   62994,
+   0.885
+  ],
+  "944": [
+   79293,
+   0.893
+  ],
+  "950": [
+   21513,
+   0.845
+  ],
+  "968": [
+   47206,
+   0.918
+  ],
+  "970": [
+   36347,
+   0.952
+  ],
+  "982": [
+   71056,
+   0.915
+  ],
+  "993": [
+   19938,
+   0.836
+  ]
+ },
+ "examples": [
+  {
+   "test": "After being linked to a loan move to Fulham but on 10 August 2012, Lukaku joined West Brom on a season long loan deal.",
+   "train": "After being linked to a loan move to Fulham , Lukaku joined West Brom on a season long loan deal on 10 August 2012.",
+   "jaccard": 0.846,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Their release \"Le Crime Paie\", produced by DJ Mars, is considered as a classic in the French rap.",
+   "train": "Their release \"Le Crime Paie\", produced by DJ Mars, is a considered as a classic in the French rap.",
+   "jaccard": 0.924,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The late 19th and early 20th centuries are widely considered the Golden Age of secular Yiddish literature.",
+   "train": "The late 19th and early 20th century are widely considered the Golden Age of secular Yiddish literature.",
+   "jaccard": 0.887,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "At the World Rowing Championships of 2005, in Kaizu, Gifu, Japan, New Zealand won 4 gold medals in 4 consecutive races \u2013 now known as the \"Magic 45 minutes\".",
+   "train": "At the Rowing World Championships of 2005, in Kaizu, Gifu, Japan, New Zealand won 4 gold medals in 4 consecutive races \u2013 now known as the \"Magic 45 minutes\".",
+   "jaccard": 0.882,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Deficits in the capacity to organize thought are sometimes referred to as blocking or loose associations (Bleuler), and are characteristic of the schizophrenia.",
+   "train": "Deficits in the capacity to organize thought are sometimes referred to as blocking or loose associations (Bleuler), and are characteristic of the schizophrenias.",
+   "jaccard": 0.993,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Especially strong resemblances link M\u0101ori to the languages and cultures of the Cook and Society Islands, which are regarded as the most likely places of origin.amber is cool",
+   "train": "Especially strong resemblances link M\u0101ori to the languages and cultures of the Cook and Society Islands, which are regarded as the most likely places of origin.",
+   "jaccard": 0.914,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "REDIRECT He was considered quite innovative in this regard, as he was one of the earliest scholars to see that the insights provided by common language, philosophy and literary analysis could have major explanatory force in the social sciences.",
+   "train": "He was considered quite innovative in this regard, as he was one of the earliest scholars to see that the insights provided by common language, philosophy and literary analysis could have major explanatory force in the social sciences.",
+   "jaccard": 0.965,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In 1290, the latter obtained the right of installing the vice-dominus of the diocese, the title of \"Vidame of Geneva\" was granted to the counts of the House of Candia under count Fran\u00e7ois de Candie of Chamb\u00e9ry-Le-Vieux a Chatellaine of the Savoy, this official exercised minor jurisdiction in the tow",
+   "train": "In 1290, the latter obtained the right of installing the vice-dominus of the diocese, the title of \"Vidame of Geneva\" was granted by Amadeus V, Count of Savoy in the name of the Holy See to the counts of the House of Candia under count Fran\u00e7ois de Candie of Chamb\u00e9ry-Le-Vieux a Chatellaine of the Sav",
+   "jaccard": 0.871,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The theory of distributions is considered now as the calculus of the modern epoch.",
+   "train": "The theory of distribution is considered now as the calculus of the modern epoch.",
+   "jaccard": 0.887,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "At the age of 11 he could play Liszt's Transcendental Etudes, considered to be one of the most difficult sets of works ever written for the piano, and also Brahms's Paganini Variations.",
+   "train": "At the age of 11 Arrau could play Liszt's Transcendental Etudes, considered to be one of the most difficult sets of works ever written for the piano, and also Brahms's Paganini Variations.",
+   "jaccard": 0.918,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In addition, it was stated that street hawking discouraged market development, since hawkers paid lower licence fees (HK$1,000-HK$3,000) than shop and stall tenants who also had to pay rents.",
+   "train": "In addition, it was stated that street hawking discouraged market development, since hawkers paid lower license fees (HK$1,000-HK$3,000) than shop and stall tenants who also had to pay rents.",
+   "jaccard": 0.946,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The particular level of effort required to fix COBOL code has been attributed to the large amount of business-oriented COBOL, as business applications use dates heavily, and to fixed-length data fields.",
+   "train": "The particular level of effort required to correct COBOL code has been attributed to the large amount of business-oriented COBOL, as business applications use dates heavily, and to fixed-length data fields.",
+   "jaccard": 0.921,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Arguments in favor of amending the law have been made on the grounds that it imposes racial preferences & segregation not traditionally found amongst Native American societies, and additionally that the race requirement of tribal enrollment to possess eagles undermines tribal sovereignty rights to f",
+   "train": "Arguments in favor of amending the law have been made on the grounds that it imposes racial preferences and segregation not traditionally found amongst Native American societies, and additionally that the race requirement of tribal enrollment to possess eagles undermines tribal sovereignty rights to",
+   "jaccard": 0.984,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The book revived and reinforced claims that Shepard's murder was at least partly drug-related and that, contrary to the generally accepted version of events, his sexual orientation was not a major motive for the crime.",
+   "train": "The work revived and reinforced claims that Shepard's murder was at least partly drug related and that contrary to the generally accepted version of events, his sexual orientation was not a major motive for the crime.",
+   "jaccard": 0.934,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Hume was immediately criticized for these comments by mostly liberal media members, but he stood firm with his remarks and reiterated them the following day on The O'Reilly Factor with Bill O'Reilly.",
+   "train": "Hume was immediately criticized for these comments,but he stood firm with his remarks and reiterated them the following day on The O'Reilly Factor with Bill O'Reilly.",
+   "jaccard": 0.822,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 51.5
+}

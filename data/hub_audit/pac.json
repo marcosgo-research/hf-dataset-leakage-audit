@@ -1,0 +1,1317 @@
+{
+ "dataset": "pac",
+ "hub_id": "mteb/PAC",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 4281,
+ "n_test": 3449,
+ "n_train_raw": 4281,
+ "n_test_raw": 3449,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0214554943461873,
+ "f_exact_conflict": 0.00028993911278631486,
+ "f_near_same": 0.04957958828645984,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 101,
+ "exact_leak": 75,
+ "exact_leak_frac": 0.021745433458973614,
+ "exact_leak_same_label": 74,
+ "near_leak": 171,
+ "near_leak_frac": 0.04957958828645984,
+ "near_leak_same_label": 171,
+ "any_leak_frac": 0.07132502174543345,
+ "test_internal_dups": 61,
+ "control_recall": 0.915,
+ "leaked_test_idx": [
+  8,
+  27,
+  39,
+  59,
+  81,
+  83,
+  144,
+  155,
+  167,
+  172,
+  179,
+  181,
+  245,
+  246,
+  252,
+  280,
+  318,
+  331,
+  406,
+  433,
+  434,
+  448,
+  453,
+  489,
+  531,
+  543,
+  555,
+  571,
+  578,
+  587,
+  588,
+  598,
+  606,
+  636,
+  655,
+  665,
+  680,
+  700,
+  715,
+  753,
+  756,
+  765,
+  863,
+  889,
+  923,
+  962,
+  1070,
+  1074,
+  1086,
+  1096,
+  1108,
+  1157,
+  1412,
+  1432,
+  1554,
+  1573,
+  1589,
+  1592,
+  1609,
+  1618,
+  1624,
+  1641,
+  1648,
+  1656,
+  1658,
+  1664,
+  1665,
+  1670,
+  1685,
+  1689,
+  1691,
+  1706,
+  1711,
+  1720,
+  1727,
+  1742,
+  1748,
+  1752,
+  1753,
+  1808,
+  1820,
+  1821,
+  1823,
+  1826,
+  1860,
+  1867,
+  1886,
+  1889,
+  1893,
+  1916,
+  1917,
+  1936,
+  1937,
+  1950,
+  1958,
+  1969,
+  1977,
+  1996,
+  2001,
+  2020,
+  2023,
+  2026,
+  2029,
+  2040,
+  2075,
+  2088,
+  2096,
+  2123,
+  2146,
+  2172,
+  2197,
+  2202,
+  2203,
+  2210,
+  2211,
+  2217,
+  2226,
+  2246,
+  2253,
+  2255,
+  2286,
+  2302,
+  2324,
+  2355,
+  2362,
+  2370,
+  2371,
+  2373,
+  2377,
+  2390,
+  2397,
+  2412,
+  2439,
+  2443,
+  2448,
+  2450,
+  2469,
+  2485,
+  2492,
+  2499,
+  2519,
+  2524,
+  2535,
+  2539,
+  2540,
+  2543,
+  2596,
+  2597,
+  2598,
+  2602,
+  2612,
+  2615,
+  2638,
+  2648,
+  2669,
+  2676,
+  2684,
+  2691,
+  2694,
+  2703,
+  2705,
+  2713,
+  2715,
+  2752,
+  2763,
+  2765,
+  2767,
+  2821,
+  2822,
+  2826,
+  2827,
+  2842,
+  2849,
+  2855,
+  2856,
+  2862,
+  2863,
+  2868,
+  2869,
+  2872,
+  2879,
+  2895,
+  2906,
+  2910,
+  2916,
+  2917,
+  2923,
+  2924,
+  2945,
+  2953,
+  2956,
+  2970,
+  2977,
+  2985,
+  2988,
+  2991,
+  2993,
+  2996,
+  3009,
+  3024,
+  3027,
+  3033,
+  3036,
+  3047,
+  3076,
+  3082,
+  3089,
+  3109,
+  3113,
+  3115,
+  3136,
+  3139,
+  3149,
+  3156,
+  3166,
+  3174,
+  3179,
+  3183,
+  3189,
+  3192,
+  3194,
+  3204,
+  3210,
+  3217,
+  3220,
+  3259,
+  3264,
+  3274,
+  3277,
+  3302,
+  3331,
+  3350,
+  3353,
+  3354,
+  3360,
+  3366,
+  3392,
+  3402,
+  3403,
+  3411,
+  3422,
+  3423,
+  3425,
+  3426,
+  3431,
+  3434
+ ],
+ "leak_type": {
+  "8": "es",
+  "27": "ns",
+  "39": "ns",
+  "59": "ns",
+  "81": "es",
+  "83": "es",
+  "144": "es",
+  "155": "es",
+  "167": "ns",
+  "172": "ns",
+  "179": "ns",
+  "181": "ec",
+  "245": "ns",
+  "246": "ns",
+  "252": "ns",
+  "280": "es",
+  "318": "ns",
+  "331": "ns",
+  "406": "ns",
+  "433": "ns",
+  "434": "ns",
+  "448": "es",
+  "453": "es",
+  "489": "ns",
+  "531": "ns",
+  "543": "es",
+  "555": "es",
+  "571": "es",
+  "578": "es",
+  "587": "ns",
+  "588": "ns",
+  "598": "ns",
+  "606": "ns",
+  "636": "es",
+  "655": "ns",
+  "665": "ns",
+  "680": "ns",
+  "700": "es",
+  "715": "es",
+  "753": "ns",
+  "756": "es",
+  "765": "ns",
+  "863": "es",
+  "889": "ns",
+  "923": "ns",
+  "962": "ns",
+  "1070": "ns",
+  "1074": "ns",
+  "1086": "ns",
+  "1096": "ns",
+  "1108": "ns",
+  "1157": "ns",
+  "1412": "es",
+  "1432": "ns",
+  "1554": "ns",
+  "1573": "es",
+  "1589": "ns",
+  "1592": "es",
+  "1609": "ns",
+  "1618": "ns",
+  "1624": "ns",
+  "1641": "ns",
+  "1648": "ns",
+  "1656": "es",
+  "1658": "es",
+  "1664": "ns",
+  "1665": "ns",
+  "1670": "ns",
+  "1685": "es",
+  "1689": "ns",
+  "1691": "ns",
+  "1706": "ns",
+  "1711": "ns",
+  "1720": "ns",
+  "1727": "es",
+  "1742": "ns",
+  "1748": "ns",
+  "1752": "es",
+  "1753": "es",
+  "1808": "ns",
+  "1820": "ns",
+  "1821": "ns",
+  "1823": "ns",
+  "1826": "ns",
+  "1860": "es",
+  "1867": "ns",
+  "1886": "es",
+  "1889": "ns",
+  "1893": "ns",
+  "1916": "ns",
+  "1917": "es",
+  "1936": "es",
+  "1937": "ns",
+  "1950": "ns",
+  "1958": "ns",
+  "1969": "es",
+  "1977": "ns",
+  "1996": "es",
+  "2001": "ns",
+  "2020": "ns",
+  "2023": "ns",
+  "2026": "es",
+  "2029": "ns",
+  "2040": "es",
+  "2075": "ns",
+  "2088": "ns",
+  "2096": "ns",
+  "2123": "ns",
+  "2146": "ns",
+  "2172": "ns",
+  "2197": "ns",
+  "2202": "ns",
+  "2203": "ns",
+  "2210": "es",
+  "2211": "es",
+  "2217": "ns",
+  "2226": "ns",
+  "2246": "ns",
+  "2253": "es",
+  "2255": "es",
+  "2286": "ns",
+  "2302": "ns",
+  "2324": "ns",
+  "2355": "ns",
+  "2362": "ns",
+  "2370": "es",
+  "2371": "ns",
+  "2373": "ns",
+  "2377": "ns",
+  "2390": "ns",
+  "2397": "ns",
+  "2412": "es",
+  "2439": "ns",
+  "2443": "es",
+  "2448": "es",
+  "2450": "ns",
+  "2469": "ns",
+  "2485": "ns",
+  "2492": "ns",
+  "2499": "es",
+  "2519": "ns",
+  "2524": "es",
+  "2535": "ns",
+  "2539": "es",
+  "2540": "es",
+  "2543": "ns",
+  "2596": "ns",
+  "2597": "es",
+  "2598": "ns",
+  "2602": "es",
+  "2612": "ns",
+  "2615": "ns",
+  "2638": "ns",
+  "2648": "ns",
+  "2669": "ns",
+  "2676": "es",
+  "2684": "ns",
+  "2691": "ns",
+  "2694": "ns",
+  "2703": "ns",
+  "2705": "ns",
+  "2713": "ns",
+  "2715": "ns",
+  "2752": "ns",
+  "2763": "ns",
+  "2765": "es",
+  "2767": "ns",
+  "2821": "es",
+  "2822": "es",
+  "2826": "ns",
+  "2827": "ns",
+  "2842": "ns",
+  "2849": "ns",
+  "2855": "ns",
+  "2856": "ns",
+  "2862": "ns",
+  "2863": "es",
+  "2868": "es",
+  "2869": "ns",
+  "2872": "ns",
+  "2879": "es",
+  "2895": "es",
+  "2906": "es",
+  "2910": "ns",
+  "2916": "es",
+  "2917": "es",
+  "2923": "es",
+  "2924": "ns",
+  "2945": "es",
+  "2953": "ns",
+  "2956": "ns",
+  "2970": "es",
+  "2977": "ns",
+  "2985": "ns",
+  "2988": "ns",
+  "2991": "es",
+  "2993": "es",
+  "2996": "ns",
+  "3009": "es",
+  "3024": "ns",
+  "3027": "es",
+  "3033": "ns",
+  "3036": "ns",
+  "3047": "ns",
+  "3076": "ns",
+  "3082": "ns",
+  "3089": "es",
+  "3109": "ns",
+  "3113": "ns",
+  "3115": "ns",
+  "3136": "ns",
+  "3139": "ns",
+  "3149": "ns",
+  "3156": "es",
+  "3166": "ns",
+  "3174": "ns",
+  "3179": "ns",
+  "3183": "ns",
+  "3189": "es",
+  "3192": "es",
+  "3194": "ns",
+  "3204": "ns",
+  "3210": "ns",
+  "3217": "ns",
+  "3220": "es",
+  "3259": "ns",
+  "3264": "ns",
+  "3274": "ns",
+  "3277": "ns",
+  "3302": "ns",
+  "3331": "ns",
+  "3350": "es",
+  "3353": "ns",
+  "3354": "ns",
+  "3360": "es",
+  "3366": "ns",
+  "3392": "es",
+  "3402": "ns",
+  "3403": "ns",
+  "3411": "ns",
+  "3422": "ns",
+  "3423": "ns",
+  "3425": "ns",
+  "3426": "ns",
+  "3431": "ns",
+  "3434": "ns"
+ },
+ "pairs": {
+  "27": [
+   1108,
+   0.846
+  ],
+  "39": [
+   1234,
+   0.969
+  ],
+  "59": [
+   1256,
+   0.87
+  ],
+  "167": [
+   1327,
+   0.839
+  ],
+  "172": [
+   1639,
+   0.927
+  ],
+  "179": [
+   841,
+   0.942
+  ],
+  "245": [
+   1256,
+   0.945
+  ],
+  "246": [
+   889,
+   0.948
+  ],
+  "252": [
+   1495,
+   0.859
+  ],
+  "318": [
+   835,
+   0.909
+  ],
+  "331": [
+   1342,
+   0.834
+  ],
+  "406": [
+   1370,
+   0.882
+  ],
+  "433": [
+   1560,
+   0.939
+  ],
+  "434": [
+   1399,
+   0.895
+  ],
+  "489": [
+   1089,
+   0.819
+  ],
+  "531": [
+   1071,
+   0.808
+  ],
+  "587": [
+   1148,
+   0.85
+  ],
+  "588": [
+   1005,
+   0.821
+  ],
+  "598": [
+   938,
+   0.842
+  ],
+  "606": [
+   1504,
+   0.914
+  ],
+  "655": [
+   1108,
+   0.846
+  ],
+  "665": [
+   1234,
+   0.969
+  ],
+  "680": [
+   1791,
+   0.857
+  ],
+  "753": [
+   1795,
+   0.819
+  ],
+  "765": [
+   1838,
+   0.831
+  ],
+  "889": [
+   1847,
+   0.817
+  ],
+  "923": [
+   1927,
+   0.887
+  ],
+  "962": [
+   1507,
+   0.921
+  ],
+  "1070": [
+   1882,
+   0.897
+  ],
+  "1074": [
+   1507,
+   0.921
+  ],
+  "1086": [
+   837,
+   0.924
+  ],
+  "1096": [
+   1504,
+   0.953
+  ],
+  "1108": [
+   1713,
+   0.85
+  ],
+  "1157": [
+   1998,
+   0.919
+  ],
+  "1432": [
+   2349,
+   0.953
+  ],
+  "1554": [
+   1948,
+   0.892
+  ],
+  "1589": [
+   3393,
+   0.826
+  ],
+  "1609": [
+   2871,
+   0.916
+  ],
+  "1618": [
+   3624,
+   0.905
+  ],
+  "1624": [
+   3567,
+   0.874
+  ],
+  "1641": [
+   2560,
+   0.979
+  ],
+  "1648": [
+   3451,
+   0.916
+  ],
+  "1664": [
+   3057,
+   0.935
+  ],
+  "1665": [
+   2747,
+   0.907
+  ],
+  "1670": [
+   3177,
+   0.94
+  ],
+  "1689": [
+   3464,
+   0.987
+  ],
+  "1691": [
+   3358,
+   0.923
+  ],
+  "1706": [
+   2659,
+   0.929
+  ],
+  "1711": [
+   3510,
+   0.95
+  ],
+  "1720": [
+   2547,
+   0.908
+  ],
+  "1742": [
+   2592,
+   0.855
+  ],
+  "1748": [
+   3022,
+   0.952
+  ],
+  "1808": [
+   3339,
+   0.943
+  ],
+  "1820": [
+   3201,
+   0.985
+  ],
+  "1821": [
+   3394,
+   0.935
+  ],
+  "1823": [
+   4207,
+   0.909
+  ],
+  "1826": [
+   3092,
+   0.946
+  ],
+  "1867": [
+   3687,
+   0.937
+  ],
+  "1889": [
+   3797,
+   0.911
+  ],
+  "1893": [
+   3620,
+   0.947
+  ],
+  "1916": [
+   3377,
+   0.988
+  ],
+  "1937": [
+   3451,
+   0.916
+  ],
+  "1950": [
+   2830,
+   0.928
+  ],
+  "1958": [
+   3358,
+   0.917
+  ],
+  "1977": [
+   2747,
+   0.979
+  ],
+  "2001": [
+   3229,
+   0.931
+  ],
+  "2020": [
+   3708,
+   0.946
+  ],
+  "2023": [
+   3676,
+   0.846
+  ],
+  "2029": [
+   3867,
+   0.865
+  ],
+  "2075": [
+   3653,
+   0.948
+  ],
+  "2088": [
+   3323,
+   0.963
+  ],
+  "2096": [
+   3620,
+   0.947
+  ],
+  "2123": [
+   3634,
+   0.929
+  ],
+  "2146": [
+   3489,
+   0.946
+  ],
+  "2172": [
+   2974,
+   0.976
+  ],
+  "2197": [
+   2720,
+   0.902
+  ],
+  "2202": [
+   2978,
+   0.941
+  ],
+  "2203": [
+   3567,
+   0.987
+  ],
+  "2217": [
+   3245,
+   0.926
+  ],
+  "2226": [
+   2526,
+   0.901
+  ],
+  "2246": [
+   4141,
+   0.943
+  ],
+  "2286": [
+   3523,
+   0.977
+  ],
+  "2302": [
+   3409,
+   0.898
+  ],
+  "2324": [
+   4201,
+   0.851
+  ],
+  "2355": [
+   3382,
+   0.916
+  ],
+  "2362": [
+   3549,
+   0.929
+  ],
+  "2371": [
+   3092,
+   0.951
+  ],
+  "2373": [
+   3524,
+   0.918
+  ],
+  "2377": [
+   4046,
+   0.814
+  ],
+  "2390": [
+   3713,
+   0.967
+  ],
+  "2397": [
+   3708,
+   0.946
+  ],
+  "2439": [
+   2933,
+   0.954
+  ],
+  "2450": [
+   3941,
+   0.845
+  ],
+  "2469": [
+   2675,
+   0.846
+  ],
+  "2485": [
+   2547,
+   0.899
+  ],
+  "2492": [
+   3508,
+   0.9
+  ],
+  "2519": [
+   3464,
+   0.987
+  ],
+  "2535": [
+   3245,
+   0.911
+  ],
+  "2543": [
+   2419,
+   0.978
+  ],
+  "2596": [
+   3111,
+   0.967
+  ],
+  "2598": [
+   3419,
+   0.939
+  ],
+  "2612": [
+   3328,
+   0.919
+  ],
+  "2615": [
+   3371,
+   0.942
+  ],
+  "2638": [
+   3310,
+   0.93
+  ],
+  "2648": [
+   3542,
+   0.931
+  ],
+  "2669": [
+   2459,
+   0.803
+  ],
+  "2684": [
+   3394,
+   0.989
+  ],
+  "2691": [
+   3488,
+   0.876
+  ],
+  "2694": [
+   2961,
+   0.811
+  ],
+  "2703": [
+   3102,
+   0.903
+  ],
+  "2705": [
+   2884,
+   0.935
+  ],
+  "2713": [
+   3710,
+   0.98
+  ],
+  "2715": [
+   2580,
+   0.916
+  ],
+  "2752": [
+   3675,
+   0.91
+  ],
+  "2763": [
+   3408,
+   0.876
+  ],
+  "2767": [
+   3394,
+   0.935
+  ],
+  "2826": [
+   3558,
+   0.855
+  ],
+  "2827": [
+   2824,
+   0.921
+  ],
+  "2842": [
+   3250,
+   0.977
+  ],
+  "2849": [
+   3090,
+   0.962
+  ],
+  "2855": [
+   3471,
+   0.821
+  ],
+  "2856": [
+   3483,
+   0.943
+  ],
+  "2862": [
+   3567,
+   0.874
+  ],
+  "2869": [
+   3054,
+   0.884
+  ],
+  "2872": [
+   3015,
+   0.896
+  ],
+  "2910": [
+   3746,
+   0.939
+  ],
+  "2924": [
+   3571,
+   0.942
+  ],
+  "2953": [
+   2697,
+   0.938
+  ],
+  "2956": [
+   3524,
+   0.832
+  ],
+  "2977": [
+   4135,
+   0.905
+  ],
+  "2985": [
+   4228,
+   1.0
+  ],
+  "2988": [
+   3866,
+   0.905
+  ],
+  "2996": [
+   2946,
+   0.881
+  ],
+  "3024": [
+   3429,
+   0.874
+  ],
+  "3033": [
+   4220,
+   0.833
+  ],
+  "3036": [
+   3542,
+   0.85
+  ],
+  "3047": [
+   4142,
+   0.941
+  ],
+  "3076": [
+   3450,
+   0.969
+  ],
+  "3082": [
+   3847,
+   0.873
+  ],
+  "3109": [
+   3580,
+   0.821
+  ],
+  "3113": [
+   4154,
+   0.913
+  ],
+  "3115": [
+   4017,
+   0.8
+  ],
+  "3136": [
+   4200,
+   0.975
+  ],
+  "3139": [
+   4253,
+   0.804
+  ],
+  "3149": [
+   4204,
+   0.857
+  ],
+  "3166": [
+   3969,
+   0.889
+  ],
+  "3174": [
+   3967,
+   0.935
+  ],
+  "3179": [
+   4142,
+   0.941
+  ],
+  "3183": [
+   4072,
+   0.936
+  ],
+  "3194": [
+   2573,
+   0.903
+  ],
+  "3204": [
+   4222,
+   0.932
+  ],
+  "3210": [
+   3888,
+   0.897
+  ],
+  "3217": [
+   4064,
+   0.885
+  ],
+  "3259": [
+   3958,
+   0.8
+  ],
+  "3264": [
+   4142,
+   0.941
+  ],
+  "3274": [
+   3542,
+   0.85
+  ],
+  "3277": [
+   4120,
+   0.944
+  ],
+  "3302": [
+   2946,
+   0.881
+  ],
+  "3331": [
+   4241,
+   0.85
+  ],
+  "3353": [
+   4120,
+   0.875
+  ],
+  "3354": [
+   3979,
+   0.909
+  ],
+  "3366": [
+   4122,
+   0.905
+  ],
+  "3402": [
+   3853,
+   0.888
+  ],
+  "3403": [
+   4208,
+   0.939
+  ],
+  "3411": [
+   3815,
+   0.984
+  ],
+  "3422": [
+   3853,
+   0.888
+  ],
+  "3423": [
+   4264,
+   0.907
+  ],
+  "3425": [
+   3911,
+   0.95
+  ],
+  "3426": [
+   3821,
+   0.935
+  ],
+  "3431": [
+   3991,
+   0.897
+  ],
+  "3434": [
+   3055,
+   0.933
+  ]
+ },
+ "examples": [
+  {
+   "test": "W razie wypadku spowodowanego nieprzestrzeganiem regulaminu p\u0142ywalni wszelk\u0105 odpowiedzialno\u015b\u0107 ponosi u\u017cytkownik.",
+   "train": "W razie wypadku spowodowanego nieprzestrzeganiem regulaminu zje\u017cd\u017calni wszelk\u0105 odpowiedzialno\u015b\u0107 ponosi u\u017cytkownik",
+   "jaccard": 0.846,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Personel Parku Linowego nie odpowiada za rzeczy pozostawione w Parku Linowym .",
+   "train": "Personel Parku Linowego nie odpowiada za rzeczy pozostawione w Parku.",
+   "jaccard": 0.969,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Za wypadki i zdarzenia wynikaj\u0105ce z nieprzestrzegania powy\u017cszego regulaminu si\u0142owni oraz zalece\u0144 dotycz\u0105cych bezpiecze\u0144stwa zawartych w instrukcjach obs\u0142ugi poszczeg\u00f3lnych przyrz\u0105d\u00f3w treningowych \u2013 Kierownictwo CSR UP nie ponosi odpowiedzialno\u015bci",
+   "train": "Za wypadki i zdarzenia wynikaj\u0105ce z nieprzestrzegania niniejszego regulaminu oraz zalece\u0144 dotycz\u0105cych bezpiecze\u0144stwa zawartych w instrukcjach obs\u0142ugi poszczeg\u00f3lnych przyrz\u0105d\u00f3w treningowych Kierownictwo CSR UP nie ponosi odpowiedzialno\u015bci",
+   "jaccard": 0.87,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Za przedmioty warto\u015bciowe pozostawione na terenie sali aerobowej oraz w szatniach Kierownictwo CSR UP nie ponosi odpowiedzialno\u015bci",
+   "train": "Za przedmioty warto\u015bciowe pozostawione na terenie Sali tanecznej oraz w szatniach Kierownictwo CSR UP nie ponosi odpowiedzialno\u015bci",
+   "jaccard": 0.839,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "P\u0142ywalnia nie ponosi odpowiedzialno\u015bci za jakiekolwiek zdarzenia wynik\u0142e z nieprzestrzegania niniejszego regulaminu",
+   "train": ". nie ponosi odpowiedzialno\u015bci za jakiekolwiek zdarzenia wynik\u0142e z nieprzestrzegania niniejszego regulaminu",
+   "jaccard": 0.927,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Zakupienie biletu jest r\u00f3wnoznaczne z akceptacj\u0105 niniejszego Regulaminu",
+   "train": "Wykupienie biletu jest r\u00f3wnoznaczne z akceptacj\u0105 niniejszego regulaminu.",
+   "jaccard": 0.942,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Za wypadki i zdarzenia wynikaj\u0105ce z nieprzestrzegania niniejszego regulaminu oraz zalece\u0144 dotycz\u0105cych bezpiecze\u0144stwa zawartych w instrukcjach obs\u0142ugi poszczeg\u00f3lnych przyrz\u0105d\u00f3w treningowych \u2013 Kierownictwo nie ponosi odpowiedzialno\u015bci",
+   "train": "Za wypadki i zdarzenia wynikaj\u0105ce z nieprzestrzegania niniejszego regulaminu oraz zalece\u0144 dotycz\u0105cych bezpiecze\u0144stwa zawartych w instrukcjach obs\u0142ugi poszczeg\u00f3lnych przyrz\u0105d\u00f3w treningowych Kierownictwo CSR UP nie ponosi odpowiedzialno\u015bci",
+   "jaccard": 0.945,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Ubezpieczaj\u0105cy ma obowi\u0105zek niezw\u0142ocznie, nie p\u00f3\u017aniej jednak ni\u017c w ci\u0105gu 3 dni od powstania szkody lub powzi\u0119cia informacji o jej powstaniu, powiadomi\u0107 o niej TWG pod nr telefonu wskazanym w dokumencie",
+   "train": "Ubezpieczaj\u0105cy ma obowi\u0105zek niezw\u0142ocznie, nie p\u00f3\u017aniej jednak ni\u017c w ci\u0105gu 5 dni od powstania szkody lub powzi\u0119cia informacji o jej powstaniu, powiadomi\u0107 o niej TWG pod nr telefonu wskazanym w dokumencie",
+   "jaccard": 0.948,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Wszelkie roszczenia zg\u0142oszone po wizycie lub zabawie uznane zostan\u0105 za niepowsta\u0142e na Placu Zabaw.",
+   "train": "Wszelkie roszczenia, zg\u0142oszone po wizycie lub zabawie, uznane zostan\u0105 za niepowsta\u0142e w",
+   "jaccard": 0.859,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Kredytobiorca o\u015bwiadcza, \u017ce przed zawarciem Umowy kredytu: 1) otrzyma\u0142 od Banku wszelkie informacje niezb\u0119dne do podj\u0119cia decyzji w zakresie zaci\u0105gni\u0119cia kredytu mieszkaniowego; 2) uzyska\u0142 od pracownika Banku wszystkie wyja\u015bnienia do zg\u0142aszanych w\u0105tpliwo\u015bci; 3) zosta\u0142 poinformowany o podwy\u017cszonym ry",
+   "train": "Kredytobiorca o\u015bwiadcza, \u017ce przed zawarciem umowy Kredytu: 1) otrzyma\u0142 od Banku wszelkie informacje niezb\u0119dne do podj\u0119cia decyzji w zakresie zaci\u0105gni\u0119cia kredytu mieszkaniowego; 2) otrzyma\u0142 od pracownika Banku wszystkie wyja\u015bnienia do zg\u0142aszanych w\u0105tpliwo\u015bci; 3) zosta\u0142 poinformowany o podwy\u017cszonym r",
+   "jaccard": 0.909,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Za ewentualne wypadki i kontuzje, jakie mog\u0105 si\u0119 zdarzy\u0107 podczas korzystania ze Skateparku, niespowodowane z winy Organizatora, wy\u0142\u0105czn\u0105 odpowiedzialno\u015b\u0107 ponosi U\u017cytkownik. Osoby korzystaj\u0105ce ze Skateparku czyni\u0105 to na w\u0142asn\u0105 odpowiedzialno\u015b\u0107 (w przypadku os\u00f3b niepe\u0142noletnich- na odpowiedzialno\u015b\u0107 pr",
+   "train": "Za ewentualne wypadki i kontuzje, jakie mog\u0105 si\u0119 zdarzy\u0107 podczas korzystania z Toru Bumper Cars, niespowodowane z winy Organizatora, wy\u0142\u0105czn\u0105 odpowiedzialno\u015b\u0107 ponosi U\u017cytkownik. Osoby korzystaj\u0105ce z Toru Bumper Cars czyni\u0105 to na w\u0142asn\u0105 odpowiedzialno\u015b\u0107 (w przypadku os\u00f3b niepe\u0142noletnich- na odpowiedz",
+   "jaccard": 0.834,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Obowi\u0105zkiem ka\u017cdego u\u017cytkownika Lodowej G\u00f3rki jest odpowiednie zabezpieczenie rzeczy osobistych- Organizator nie ponosi odpowiedzialno\u015bci za straty powsta\u0142e w tym zakresie.",
+   "train": "Obowi\u0105zkiem ka\u017cdego u\u017cytkownika Lodowiska jest odpowiednie zabezpieczenie rzeczy osobistych- Organizator nie ponosi odpowiedzialno\u015bci za straty powsta\u0142e w tym zakresie.",
+   "jaccard": 0.882,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Park nie ponosi odpowiedzialno\u015bci za wypadki spowodowane nieprzestrzeganiem Regulaminu.",
+   "train": ". nie ponosi odpowiedzialno\u015bci za wypadki spowodowane nieprzestrzeganiem regulaminu.",
+   "jaccard": 0.939,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Wpisowe jest op\u0142at\u0105 jednorazow\u0105 i bezzwrotn\u0105 na ca\u0142y okres nauki dziecka w Szkole i wynosi",
+   "train": "Wpisowe jest op\u0142at\u0105 jednorazow\u0105 i bezzwrotn\u0105 na ca\u0142y okres nauki dziecka w Szkole.",
+   "jaccard": 0.895,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Za nieprzestrzeganie jakiegokolwiek punktu Regulaminu grozi bezwzgl\u0119dne wydalenie z terenu parku, bez zwrot\u00f3w koszt\u00f3w.",
+   "train": "Za nieprzestrzeganie jakiegokolwiek punktu Regulaminu Parku grozi bezwzgl\u0119dne wydalenie z terenu Parku, bez zwrotu koszt\u00f3w biletu",
+   "jaccard": 0.819,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 11.2
+}

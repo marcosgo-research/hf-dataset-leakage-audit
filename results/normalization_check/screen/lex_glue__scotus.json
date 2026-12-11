@@ -1,0 +1,23 @@
+{
+ "dataset": "lex_glue__scotus",
+ "hub_id": "coastalcph/lex_glue",
+ "mode": "streaming",
+ "n_test": 1400,
+ "n_test_audit": 1400,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999963030218504,
+ "scripts": {
+  "LATIN": 1.0,
+  "THAI": 0.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 35.3
+}

@@ -1,0 +1,497 @@
+{
+ "dataset": "wikisqe_experiment__neutrality_disputed",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "neutrality disputed",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 14930,
+ "n_test": 1000,
+ "n_train_raw": 14930,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.028,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.05,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 160,
+ "exact_leak": 28,
+ "exact_leak_frac": 0.028,
+ "exact_leak_same_label": 28,
+ "near_leak": 50,
+ "near_leak_frac": 0.05,
+ "near_leak_same_label": 50,
+ "any_leak_frac": 0.078,
+ "test_internal_dups": 3,
+ "control_recall": 0.895,
+ "leaked_test_idx": [
+  6,
+  18,
+  36,
+  38,
+  100,
+  123,
+  135,
+  136,
+  138,
+  166,
+  174,
+  183,
+  205,
+  207,
+  217,
+  218,
+  228,
+  229,
+  246,
+  264,
+  271,
+  275,
+  277,
+  289,
+  292,
+  305,
+  307,
+  313,
+  330,
+  337,
+  350,
+  374,
+  417,
+  435,
+  438,
+  445,
+  446,
+  477,
+  489,
+  495,
+  502,
+  503,
+  508,
+  525,
+  528,
+  533,
+  540,
+  541,
+  571,
+  573,
+  575,
+  599,
+  608,
+  614,
+  621,
+  622,
+  637,
+  659,
+  681,
+  717,
+  735,
+  762,
+  779,
+  784,
+  804,
+  839,
+  853,
+  876,
+  891,
+  905,
+  908,
+  918,
+  946,
+  955,
+  967,
+  980,
+  993,
+  997
+ ],
+ "leak_type": {
+  "6": "ns",
+  "18": "es",
+  "36": "ns",
+  "38": "ns",
+  "100": "es",
+  "123": "ns",
+  "135": "ns",
+  "136": "ns",
+  "138": "es",
+  "166": "ns",
+  "174": "ns",
+  "183": "es",
+  "205": "ns",
+  "207": "ns",
+  "217": "es",
+  "218": "ns",
+  "228": "ns",
+  "229": "ns",
+  "246": "es",
+  "264": "es",
+  "271": "ns",
+  "275": "es",
+  "277": "ns",
+  "289": "ns",
+  "292": "ns",
+  "305": "ns",
+  "307": "ns",
+  "313": "es",
+  "330": "ns",
+  "337": "ns",
+  "350": "ns",
+  "374": "ns",
+  "417": "es",
+  "435": "es",
+  "438": "ns",
+  "445": "ns",
+  "446": "es",
+  "477": "ns",
+  "489": "ns",
+  "495": "es",
+  "502": "es",
+  "503": "es",
+  "508": "ns",
+  "525": "ns",
+  "528": "ns",
+  "533": "ns",
+  "540": "ns",
+  "541": "ns",
+  "571": "es",
+  "573": "ns",
+  "575": "ns",
+  "599": "es",
+  "608": "es",
+  "614": "es",
+  "621": "ns",
+  "622": "es",
+  "637": "es",
+  "659": "ns",
+  "681": "es",
+  "717": "es",
+  "735": "es",
+  "762": "ns",
+  "779": "ns",
+  "784": "ns",
+  "804": "ns",
+  "839": "ns",
+  "853": "es",
+  "876": "ns",
+  "891": "ns",
+  "905": "ns",
+  "908": "ns",
+  "918": "ns",
+  "946": "ns",
+  "955": "es",
+  "967": "es",
+  "980": "es",
+  "993": "ns",
+  "997": "ns"
+ },
+ "pairs": {
+  "6": [
+   5434,
+   0.907
+  ],
+  "36": [
+   495,
+   0.919
+  ],
+  "38": [
+   11324,
+   0.871
+  ],
+  "123": [
+   2999,
+   0.852
+  ],
+  "135": [
+   3198,
+   0.883
+  ],
+  "136": [
+   13168,
+   0.971
+  ],
+  "166": [
+   12222,
+   0.922
+  ],
+  "174": [
+   1379,
+   0.975
+  ],
+  "205": [
+   916,
+   0.936
+  ],
+  "207": [
+   13701,
+   0.845
+  ],
+  "218": [
+   14533,
+   0.932
+  ],
+  "228": [
+   5740,
+   0.903
+  ],
+  "229": [
+   3369,
+   0.846
+  ],
+  "271": [
+   13884,
+   0.958
+  ],
+  "277": [
+   12363,
+   0.874
+  ],
+  "289": [
+   3568,
+   0.876
+  ],
+  "292": [
+   11793,
+   0.858
+  ],
+  "305": [
+   6151,
+   0.935
+  ],
+  "307": [
+   7906,
+   0.871
+  ],
+  "330": [
+   9470,
+   0.851
+  ],
+  "337": [
+   2217,
+   0.916
+  ],
+  "350": [
+   10706,
+   0.971
+  ],
+  "374": [
+   14550,
+   0.933
+  ],
+  "438": [
+   5492,
+   0.972
+  ],
+  "445": [
+   10991,
+   0.896
+  ],
+  "477": [
+   11326,
+   0.817
+  ],
+  "489": [
+   2683,
+   0.951
+  ],
+  "508": [
+   9913,
+   0.973
+  ],
+  "525": [
+   1579,
+   0.959
+  ],
+  "528": [
+   5443,
+   0.915
+  ],
+  "533": [
+   12443,
+   0.949
+  ],
+  "540": [
+   7508,
+   0.889
+  ],
+  "541": [
+   8184,
+   0.955
+  ],
+  "573": [
+   7788,
+   0.857
+  ],
+  "575": [
+   3537,
+   0.961
+  ],
+  "621": [
+   1292,
+   0.97
+  ],
+  "659": [
+   10196,
+   0.807
+  ],
+  "762": [
+   8105,
+   0.954
+  ],
+  "779": [
+   10896,
+   0.93
+  ],
+  "784": [
+   2290,
+   0.826
+  ],
+  "804": [
+   14258,
+   0.939
+  ],
+  "839": [
+   6971,
+   0.826
+  ],
+  "876": [
+   654,
+   0.908
+  ],
+  "891": [
+   6852,
+   0.938
+  ],
+  "905": [
+   1052,
+   0.913
+  ],
+  "908": [
+   7012,
+   0.931
+  ],
+  "918": [
+   10656,
+   0.862
+  ],
+  "946": [
+   14708,
+   0.935
+  ],
+  "993": [
+   8862,
+   0.904
+  ],
+  "997": [
+   9797,
+   0.824
+  ]
+ },
+ "examples": [
+  {
+   "test": "As of June 2014, the state has fallen far short of projected tax collections, receiving $369 million instead of the planned-for $651 million.",
+   "train": "Additionally, as of June 2014, the state has fallen far short of projected tax collections, receiving $369 million instead of the planned-for $651 million.",
+   "jaccard": 0.907,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The Opposition Agreement led to public demonstrations, particularly against the attempt to make Czech Television more subservient to the main parties.",
+   "train": "The Opposition Agreement led to massive public demonstrations, particularly against the attempt to make Czech Television more subservient to the main parties.",
+   "jaccard": 0.919,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "As in most industrialized countries, but unlike the United States, children born in France to tourists or short-term visitors do not acquire French citizenship by virtue of birth in France: residency must be proven.",
+   "train": "As in most other countries, but unlike the United States, children born in France to tourists or short-term visitors do not acquire French citizenship by virtue of birth in France: residency must be proven.",
+   "jaccard": 0.871,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Throughout his comic book appearances, the Joker is portrayed as a master criminal whose characterization has varied from a violent sociopath who kills people and commits crimes for his own amusement, to a goofy trickster-thief.",
+   "train": "Often depicted as the archenemy of Batman throughout his comic book appearances, the Joker is portrayed as a master criminal whose characterization has varied from a violent sociopath who kills people and commits crimes for his own amusement, to a goofy trickster-thief.",
+   "jaccard": 0.852,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Their music has a solid base in the powerful drums and bass which are arranged in a very dynamic and progressive way and supported by powerful rhythm guitars, dressed with atmospheric keyboards and spiced with melancholic violins and 12-string guitars.",
+   "train": "Their sounds have a solid base in the powerful drums and bass which are arranged in a very dynamic and progressive way and supported by powerful rhythm guitars, dressed with atmospheric keyboards and spiced with melancholic violins and 12-string guitars.",
+   "jaccard": 0.883,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The term was originally generally associated with black males, but it is now used by and about persons of either gender, and any ethnicity, requesting sexual favors by calling an acquaintance that may or may not be romantically linked to the caller.",
+   "train": "As such, the term was originally generally associated with black males, but it is now used by and about persons of either gender, and any ethnicity, requesting sexual favors by calling an acquaintance that may or may not be romantically linked to the caller.",
+   "jaccard": 0.971,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "This threshold is currently set at \u00a3325,000 (tax year 2015-16) and has recently failed to keep up with house price inflation with the result that some 6 million households currently fall within the scope of inheritance tax.",
+   "train": "This threshold is currently set at \u00a3325,000 (tax year 2012/13) and has recently failed to keep up with house price inflation with the result that some 6 million households currently fall within the scope of inheritance tax.",
+   "jaccard": 0.922,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Honoratus's reputation for sanctity throughout the south-eastern portion of Gaul was such that in 426 after the assassination of Patroclus of Arles, Archbishop of Arles, he was summoned from his solitude to succeed to the government of the diocese, which the Arian and Manichaean heresies had greatly",
+   "train": "Honoratus's reputation for sanctity throughout the south-eastern portion of Gaul was such that in 426 after the assassination of Patroclus, Archbishop of Arles, he was summoned from his solitude to succeed to the government of the diocese, which the Arian and Manichaean heresies had greatly disturbe",
+   "jaccard": 0.975,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "For instance, Charles Bowlus emphasizes that Nitra was only conquered by Svatopluk I of Moravia in the 870s, according to a letter written by Theotmar, Archbishop of Salzburg and his suffragan bishops in about 900.",
+   "train": "Charles Bowlus emphasizes that Nitra was only conquered by Svatopluk I of Moravia in the 870s, according to a letter written by Theotmar, Archbishop of Salzburg and his suffragan bishops in about 900.",
+   "jaccard": 0.936,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In an unpublished critique of the paper by Brian Ferguson, notes that all of the basic assumptions of Cochran et al.'s theory are unsupported.",
+   "train": "Another critique of the paper by Brian Ferguson, in an unpublished paper, notes that all of the basic assumptions of Cochran et al.'s theory are unsupported.",
+   "jaccard": 0.845,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "She has been a regular panellist on a number of sports panel shows such as The Fat, where her gently self-deprecating humour has been popular.",
+   "train": "She has been a regular panellist on a number of sports panel shows such as The Fat, where her gently self-deprecating humor has been popular.",
+   "jaccard": 0.932,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The district is expected to revive Downtown Los Angeles and help it compete with San Diego and San Francisco for convention center business.",
+   "train": "The district is expected to revive Downtown Los Angeles and help it compete with Anaheim, San Diego and San Francisco for convention center business.",
+   "jaccard": 0.903,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The Latvian government has been criticized for its treatment of illegals",
+   "train": "The Latvian government has been criticized for its treatment of illegal immigrants.",
+   "jaccard": 0.846,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In order to minimise any adverse effects, Harris decided that every Group would have its own pathfinders, but again a bitter argument ensued, and eventually Harris lost and a separate group was formed: 8 Group, commanded by an Australian officer, Don Bennett, who was very highly-regardedeally within",
+   "train": "In order to minimise any adverse effects, Harris decided that every Group would have its own pathfinders, but again a bitter argument ensued, and eventually Harris lost and a separate group was formed: 8 Group, commanded by an Australian officer, Don Bennett, who was very highly-regarded within the ",
+   "jaccard": 0.958,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The See Clearly Method is an eye-based exercise program based in part on the fringe Bates method and marketed as an alternative to the use of glasses, contact lenses, and eye surgery to improve vision.",
+   "train": "The See Clearly Method is an eye-based exercise program based in part on the discredited Bates method and marketed as an alternative to the use of glasses, contact lenses, and eye surgery to improve vision.",
+   "jaccard": 0.874,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 14.7
+}

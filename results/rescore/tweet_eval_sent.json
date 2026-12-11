@@ -1,0 +1,64 @@
+[
+ {
+  "dataset": "tweet_eval_sent",
+  "model": "cardiffnlp/twitter-roberta-base-2021-124m-sentiment",
+  "max_len": 256,
+  "label_map": {
+   "0": 0,
+   "1": 1,
+   "2": 2
+  },
+  "reported_acc": 0.71337,
+  "n_test": 12284,
+  "n_leaked": 0,
+  "n_clean_eval": 3000,
+  "clean_sampled": true,
+  "acc_full_est": 0.7143333333333334,
+  "acc_clean": 0.7143333333333334,
+  "acc_leaked": NaN,
+  "acc_clean_ci": [
+   0.6979022388440164,
+   0.7302162078810042
+  ],
+  "acc_leaked_ci": [
+   NaN,
+   NaN
+  ],
+  "inflation_pp": 0.0,
+  "n_conflict": 0,
+  "conflict_pred_train_label": 0,
+  "conflict_pred_test_label": 0,
+  "seconds": 287.3
+ },
+ {
+  "dataset": "tweet_eval_sent",
+  "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "max_len": 256,
+  "label_map": {
+   "0": 0,
+   "1": 1,
+   "2": 2
+  },
+  "reported_acc": null,
+  "n_test": 12284,
+  "n_leaked": 0,
+  "n_clean_eval": 3000,
+  "clean_sampled": true,
+  "acc_full_est": 0.725,
+  "acc_clean": 0.725,
+  "acc_leaked": NaN,
+  "acc_clean_ci": [
+   0.7087415683361658,
+   0.7406829286146721
+  ],
+  "acc_leaked_ci": [
+   NaN,
+   NaN
+  ],
+  "inflation_pp": 0.0,
+  "n_conflict": 0,
+  "conflict_pred_train_label": 0,
+  "conflict_pred_test_label": 0,
+  "seconds": 252.6
+ }
+]

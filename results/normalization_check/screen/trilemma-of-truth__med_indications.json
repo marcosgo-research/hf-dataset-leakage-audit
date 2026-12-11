@@ -1,0 +1,21 @@
+{
+ "dataset": "trilemma-of-truth__med_indications",
+ "hub_id": "carlomarxx/trilemma-of-truth",
+ "mode": "streaming",
+ "n_test": 1727,
+ "n_test_audit": 1727,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.039953676896352056,
+ "seconds": 8.4
+}

@@ -1,0 +1,185 @@
+{
+ "dataset": "wikisqe_experiment__citation_needed",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "citation needed",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 398000,
+ "n_test": 1000,
+ "n_train_raw": 398000,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.001,
+ "f_exact_conflict": 0.002,
+ "f_near_same": 0.011,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1204,
+ "exact_leak": 3,
+ "exact_leak_frac": 0.003,
+ "exact_leak_same_label": 1,
+ "near_leak": 11,
+ "near_leak_frac": 0.011,
+ "near_leak_same_label": 11,
+ "any_leak_frac": 0.014,
+ "test_internal_dups": 0,
+ "control_recall": 0.91,
+ "leaked_test_idx": [
+  19,
+  63,
+  65,
+  280,
+  310,
+  356,
+  399,
+  562,
+  660,
+  665,
+  673,
+  898,
+  911,
+  929
+ ],
+ "leak_type": {
+  "19": "ns",
+  "63": "ns",
+  "65": "es",
+  "280": "ns",
+  "310": "ns",
+  "356": "ns",
+  "399": "ns",
+  "562": "ns",
+  "660": "ns",
+  "665": "ns",
+  "673": "ns",
+  "898": "ec",
+  "911": "ns",
+  "929": "ec"
+ },
+ "pairs": {
+  "19": [
+   86812,
+   0.865
+  ],
+  "63": [
+   70334,
+   0.949
+  ],
+  "280": [
+   140731,
+   0.868
+  ],
+  "310": [
+   26012,
+   0.945
+  ],
+  "356": [
+   211074,
+   0.917
+  ],
+  "399": [
+   52366,
+   0.872
+  ],
+  "562": [
+   75321,
+   0.839
+  ],
+  "660": [
+   337190,
+   0.935
+  ],
+  "665": [
+   125094,
+   0.81
+  ],
+  "673": [
+   25128,
+   0.806
+  ],
+  "911": [
+   378723,
+   0.824
+  ]
+ },
+ "examples": [
+  {
+   "test": "Updated to games played on 23 August 2013.Source:Rules for classification:",
+   "train": "Updated to games played on 23 August 2014.Source:Rules for classification:",
+   "jaccard": 0.865,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "It is believed that Tata Motors will offer a version of the Nano with these safety-features, including an airbag system in its electric version.",
+   "train": "It's believed that Tata Motors will offer a version of the Nano with these safety-features, including an airbag system in its electric version.",
+   "jaccard": 0.949,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bastidas had a license to bring back treasure for the king and queen, and keep four-fifths for himself, under a policy known as the Quinto Real, or \"royal fifth.\" In 1501 he crossed the Caribbean coasts from the east of Panama, along the Colombian coast, through the Gulf of Urab\u00e1 toward Cabo de La V",
+   "train": "Bastidas had another license to bring back treasure for the king and queen, while keeping four-fifths for himself, under a policy known as the Quinto Real, or \"royal fifth.\" In 1501, he crossed the Caribbean coasts from the east of Panama, along the Colombian coast, through the Gulf of Urab\u00e1 toward ",
+   "jaccard": 0.868,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Domesticated goats are believed to have been introduced on the American continent upon the arrival of the Europeans in the 15th century, 1000 years after the conclusion of the Book of Mormon, and nearly 2000 years after they are last mentioned in the Book of Mormon.",
+   "train": "Domestic goats are believed to have been introduced on the American continent upon the arrival of the Europeans in the 15th century, 1000 years after the conclusion of the Book of Mormon, and nearly 2000 years after they are last mentioned in the Book of Mormon.",
+   "jaccard": 0.945,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "When world peace is threatened by the emergence of a terrorist group called the Black Cross Army, a peacekeeping organization called EAGLE (for Earth Guard League) is formed by the United Nations to combat the threat.",
+   "train": "When world peace is threatened by the emergence of a terrorist group called the Black Cross Army, a peacekeeping organization called EAGLE (an acronym for Earth Guard League) is formed by the United Nations to combat the threat.",
+   "jaccard": 0.917,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Wolverine and the X-Men 10 (May 2012), Marvel ComicsWarning: Page using e comic with unknown parameter \"penciler\" (this message is shown only in preview).",
+   "train": "Wolverine and the X-Men 11 (May 2012), Marvel Comics Warning: Page using e comic with unknown parameter \"penciler\" (this message is shown only in preview).",
+   "jaccard": 0.872,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Among these are the Adventure Aquarium in Camden, New Jersey, Aquarium of the Pacific at Long Beach, the Birch Aquarium at Scripps, San Diego, the Minnesota Zoo, the Monterey Bay Aquarium in California, the Dallas World Aquarium, Texas, the New England Aquarium, Boston, the Point Defiance Zoo & Aqua",
+   "train": "Among these are the Adventure Aquarium in Camden, New Jersey, Aquarium of the Pacific at Long Beach, the Birch Aquarium at Scripps, San Diego, the Minnesota Zoo, the Monterey Bay Aquarium in California, the Dallas World Aquarium, Texas, the New England Aquarium, Boston, the Point Defiance Zoo & Aqua",
+   "jaccard": 0.839,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "When the episode premiered on January 19, 1953, 72% of all American homes with television sets, amounting to 44 million viewers watching the episode .",
+   "train": "When the episode premiered on January 19, 1953, 72% of all American homes with television sets, amounting to 44 million viewers were watching the episode .",
+   "jaccard": 0.935,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "It is also possible to make chocolate milk by pouring milk in a glass, adding cocoa powder, and stirring although it does not get you as high; as well or quickly compared to using chocolate syrup.",
+   "train": "It is also possible to make chocolate milk by pouring milk in a glass, adding cocoa powder, and stirring although it does not mix with the milk as well or quickly compared to using chocolate syrup.",
+   "jaccard": 0.81,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In Anglo-Saxon times, Nottingham was shit around 600 AD the site formed part of the Kingdom of Mercia and was known in the Brythonic language as Tigguo Cobauc, meaning Place of Caves.",
+   "train": "IBold textn Anglo-Saxon times, around 600 AD the site formed part of the Kingdom of Mercia and was known in the Brythonic language as Tigguo Cobauc, meaning Place of Caves.",
+   "jaccard": 0.806,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Inga Marchand (born September 6 1978, in Park Slope, Brooklyn, New York), better known as Foxy Brown, is an American rapper of Afro-Trinidadian and Indo-Trinidadian descent known for her solo work as well as numerous collaborations and a brief stint as part of hip-hop musicgroup The Firm She has rel",
+   "train": "Inga Marchand (born September 6 1979, in Flatbush, Brooklyn, New York City, New York, United States), better known as Foxy Brown, is an American rapper of Afro-Trinidadian and Chinese Trinidadian descent known for her solo work as well as numerous collaborations and a brief stint as part of hip-hop ",
+   "jaccard": 0.824,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 466.8
+}

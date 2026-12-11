@@ -1,0 +1,25 @@
+{
+ "dataset": "prompt_injections_v2",
+ "hub_id": "yanismiraoui/prompt_injections_v2",
+ "mode": "streaming",
+ "n_test": 949,
+ "n_test_audit": 949,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9994422540628907,
+ "scripts": {
+  "LATIN": 0.9994,
+  "CYRILLIC": 0.0004,
+  "CANADIAN": 0.0001,
+  "GEORGIAN": 0.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.002107481559536354,
+ "seconds": 8.6
+}

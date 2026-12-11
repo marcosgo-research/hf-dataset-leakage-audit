@@ -1,0 +1,21 @@
+{
+ "dataset": "besstie__en_au",
+ "hub_id": "unswnlporg/BESSTIE",
+ "mode": "streaming",
+ "n_test": 371,
+ "n_test_audit": 371,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 3,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 3,
+ "any_leak_frac_audit": 0.008086253369272238,
+ "seconds": 10.1
+}

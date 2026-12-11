@@ -1,0 +1,49 @@
+{
+ "dataset": "turkishhatemap__politics",
+ "hub_id": "turkish-nlp-suite/TurkishHateMap",
+ "config": "politics",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 10249,
+ "n_test": 1182,
+ "n_train_raw": 10249,
+ "n_test_raw": 1182,
+ "n_empty_test": 0,
+ "n_labels": 4,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0008460236886632825,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.0008460236886632825,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.0008460236886632825,
+ "test_internal_dups": 0,
+ "control_recall": 0.925,
+ "leaked_test_idx": [
+  969
+ ],
+ "leak_type": {
+  "969": "ns"
+ },
+ "pairs": {
+  "969": [
+   5002,
+   0.913
+  ]
+ },
+ "examples": [
+  {
+   "test": "cehalet \"cahil bir toplum, \u00f6zg\u00fcr b\u0131rak\u0131l\u0131p kendine se\u00e7im hakk\u0131 verilse dahi, hi\u00e7bir zaman \u00f6zg\u00fcr bir se\u00e7im yapamaz. sadece se\u00e7im yapt\u0131\u011f\u0131n\u0131 zanneder. cahil toplumla se\u00e7im yapmak, okuma yazma bilmeyen adama hangi kitab\u0131 okuyaca\u011f\u0131n\u0131 sormak kadar ahmakl\u0131kt\u0131r! b\u00f6yle bir se\u00e7imle iktidara gelenler, d\u00fczenled",
+   "train": "\"cahil bir toplum, \u00f6zg\u00fcr b\u0131rak\u0131l\u0131p kendine se\u00e7im hakk\u0131 verilse dahi hi\u00e7bir zaman \u00f6zg\u00fcr bir se\u00e7im yapamaz. sadece se\u00e7im yapt\u0131\u011f\u0131n\u0131 zanneder. cahil toplumla se\u00e7im yapmak, okuma yazma bilmeyen adama hangi kitab\u0131 okuyaca\u011f\u0131n\u0131 sormak kadar ahmakl\u0131kt\u0131r. b\u00f6yle bir se\u00e7imle iktidara gelenler, d\u00fczenledikleri ti",
+   "jaccard": 0.913,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 14.5
+}

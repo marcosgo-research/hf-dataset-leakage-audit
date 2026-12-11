@@ -1,0 +1,40 @@
+{
+ "dataset": "super_tweeteval__tweet_emoji",
+ "hub_id": "cardiffnlp/super_tweeteval",
+ "mode": "streaming",
+ "n_test": 50000,
+ "n_test_audit": 50000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9998658927767111,
+ "scripts": {
+  "LATIN": 0.9999,
+  "ARABIC": 0.0001,
+  "DEVANAGARI": 0.0,
+  "KANNADA": 0.0,
+  "BAMUM": 0.0,
+  "HANGUL": 0.0
+ },
+ "mark_share": 3.6608185381061575e-05,
+ "mark_scripts": {
+  "DEVANAGARI": 46,
+  "KANNADA": 21,
+  "ARABIC": 14,
+  "GURMUKHI": 7
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 12,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 8,
+  "U+0CCD KANNADA SIGN VIRAMA": 7,
+  "U+064E ARABIC FATHA": 6,
+  "U+0650 ARABIC KASRA": 6,
+  "U+094B DEVANAGARI VOWEL SIGN O": 6,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 5,
+  "U+094D DEVANAGARI SIGN VIRAMA": 5
+ },
+ "text_changed_share": 0.00038,
+ "n_exact_old": 3,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 3,
+ "any_leak_frac_audit": 0.00038,
+ "seconds": 10.2
+}

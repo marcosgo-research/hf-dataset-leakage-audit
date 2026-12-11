@@ -1,0 +1,513 @@
+{
+ "dataset": "vietnamese_sms_dataset",
+ "hub_id": "trannguyenthaituan/vietnamese_sms_dataset",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 2394,
+ "n_test": 597,
+ "n_train_raw": 2394,
+ "n_test_raw": 597,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.08542713567839195,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.07537688442211055,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 363,
+ "exact_leak": 51,
+ "exact_leak_frac": 0.08542713567839195,
+ "exact_leak_same_label": 51,
+ "near_leak": 45,
+ "near_leak_frac": 0.07537688442211055,
+ "near_leak_same_label": 45,
+ "any_leak_frac": 0.16080402010050251,
+ "test_internal_dups": 34,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  3,
+  6,
+  7,
+  18,
+  21,
+  53,
+  55,
+  140,
+  271,
+  312,
+  402,
+  404,
+  405,
+  406,
+  408,
+  412,
+  413,
+  414,
+  418,
+  419,
+  421,
+  422,
+  423,
+  440,
+  443,
+  444,
+  445,
+  446,
+  447,
+  448,
+  449,
+  450,
+  451,
+  452,
+  453,
+  455,
+  458,
+  459,
+  461,
+  463,
+  466,
+  467,
+  468,
+  469,
+  470,
+  471,
+  472,
+  474,
+  478,
+  480,
+  482,
+  484,
+  486,
+  487,
+  488,
+  489,
+  490,
+  491,
+  492,
+  493,
+  495,
+  497,
+  498,
+  499,
+  501,
+  502,
+  503,
+  504,
+  505,
+  506,
+  508,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  518,
+  520,
+  521,
+  522,
+  524,
+  525,
+  526,
+  528,
+  530,
+  531,
+  532,
+  533,
+  534,
+  535,
+  554,
+  555,
+  561,
+  568,
+  583
+ ],
+ "leak_type": {
+  "3": "es",
+  "6": "ns",
+  "7": "ns",
+  "18": "ns",
+  "21": "ns",
+  "53": "es",
+  "55": "es",
+  "140": "es",
+  "271": "ns",
+  "312": "ns",
+  "402": "ns",
+  "404": "ns",
+  "405": "es",
+  "406": "ns",
+  "408": "es",
+  "412": "es",
+  "413": "ns",
+  "414": "ns",
+  "418": "ns",
+  "419": "es",
+  "421": "es",
+  "422": "es",
+  "423": "es",
+  "440": "es",
+  "443": "es",
+  "444": "ns",
+  "445": "es",
+  "446": "es",
+  "447": "ns",
+  "448": "ns",
+  "449": "ns",
+  "450": "ns",
+  "451": "ns",
+  "452": "es",
+  "453": "es",
+  "455": "es",
+  "458": "es",
+  "459": "ns",
+  "461": "ns",
+  "463": "ns",
+  "466": "ns",
+  "467": "es",
+  "468": "es",
+  "469": "ns",
+  "470": "es",
+  "471": "es",
+  "472": "ns",
+  "474": "es",
+  "478": "es",
+  "480": "ns",
+  "482": "es",
+  "484": "ns",
+  "486": "ns",
+  "487": "ns",
+  "488": "es",
+  "489": "es",
+  "490": "es",
+  "491": "ns",
+  "492": "ns",
+  "493": "es",
+  "495": "es",
+  "497": "es",
+  "498": "ns",
+  "499": "ns",
+  "501": "es",
+  "502": "ns",
+  "503": "ns",
+  "504": "ns",
+  "505": "es",
+  "506": "es",
+  "508": "ns",
+  "510": "es",
+  "511": "ns",
+  "512": "ns",
+  "513": "es",
+  "514": "es",
+  "515": "es",
+  "518": "es",
+  "520": "es",
+  "521": "es",
+  "522": "es",
+  "524": "es",
+  "525": "ns",
+  "526": "es",
+  "528": "es",
+  "530": "es",
+  "531": "es",
+  "532": "ns",
+  "533": "ns",
+  "534": "es",
+  "535": "es",
+  "554": "ns",
+  "555": "ns",
+  "561": "es",
+  "568": "ns",
+  "583": "ns"
+ },
+ "pairs": {
+  "6": [
+   16,
+   0.925
+  ],
+  "7": [
+   306,
+   0.819
+  ],
+  "18": [
+   17,
+   0.98
+  ],
+  "21": [
+   872,
+   0.941
+  ],
+  "271": [
+   48,
+   0.989
+  ],
+  "312": [
+   48,
+   0.989
+  ],
+  "402": [
+   1511,
+   0.937
+  ],
+  "404": [
+   1006,
+   0.812
+  ],
+  "406": [
+   1498,
+   0.846
+  ],
+  "413": [
+   1079,
+   0.97
+  ],
+  "414": [
+   1081,
+   0.972
+  ],
+  "418": [
+   872,
+   0.933
+  ],
+  "444": [
+   2366,
+   0.804
+  ],
+  "447": [
+   2334,
+   0.856
+  ],
+  "448": [
+   2393,
+   0.875
+  ],
+  "449": [
+   2350,
+   0.88
+  ],
+  "450": [
+   2350,
+   0.905
+  ],
+  "451": [
+   2308,
+   0.827
+  ],
+  "459": [
+   2292,
+   0.88
+  ],
+  "461": [
+   2356,
+   0.844
+  ],
+  "463": [
+   1977,
+   0.881
+  ],
+  "466": [
+   2308,
+   0.827
+  ],
+  "469": [
+   2370,
+   0.876
+  ],
+  "472": [
+   2268,
+   0.957
+  ],
+  "480": [
+   2292,
+   0.873
+  ],
+  "484": [
+   1972,
+   0.872
+  ],
+  "486": [
+   2376,
+   0.867
+  ],
+  "487": [
+   2312,
+   0.957
+  ],
+  "491": [
+   2269,
+   0.933
+  ],
+  "492": [
+   2292,
+   0.853
+  ],
+  "498": [
+   1975,
+   0.875
+  ],
+  "499": [
+   2313,
+   0.824
+  ],
+  "502": [
+   2335,
+   0.94
+  ],
+  "503": [
+   2360,
+   0.887
+  ],
+  "504": [
+   2356,
+   0.887
+  ],
+  "508": [
+   2308,
+   0.854
+  ],
+  "511": [
+   2363,
+   0.887
+  ],
+  "512": [
+   2380,
+   0.946
+  ],
+  "525": [
+   2373,
+   0.891
+  ],
+  "532": [
+   1975,
+   0.89
+  ],
+  "533": [
+   2268,
+   0.933
+  ],
+  "554": [
+   1830,
+   0.815
+  ],
+  "555": [
+   1827,
+   0.903
+  ],
+  "568": [
+   1787,
+   0.881
+  ],
+  "583": [
+   1805,
+   0.895
+  ]
+ },
+ "examples": [
+  {
+   "test": "(TB) \u0110\u1ec3 b\u1ea3o \u0111\u1ea3m an to\u00e0n khi tham gia giao th\u00f4ng d\u1ecbp Qu\u1ed1c kh\u00e1nh [DATE], \u0111\u1ec1 ngh\u1ecb ng\u01b0\u1eddi d\u00e2n ch\u1ea5p h\u00e0nh ph\u00e1p lu\u1eadt v\u1ec1 tr\u1eadt t\u1ef1, an to\u00e0n giao th\u00f4ng, \u0111i\u1ec1u khi\u1ec3n ph\u01b0\u01a1ng ti\u1ec7n \u0111\u00fang t\u1ed1c \u0111\u1ed9, gi\u1eef kho\u1ea3ng c\u00e1ch an to\u00e0n, kh\u00f4ng tr\u00e1nh v\u01b0\u1ee3t sai quy \u0111\u1ecbnh, tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng \u0111i\u1ec1u khi\u1ec3n ph\u01b0\u01a1ng ti\u1ec7n khi \u0111\u00e3 s\u1eed d\u1ee5ng r\u01b0\u1ee3u, bia.",
+   "train": "[TB] \u0110\u1ec3 \u0111\u1ea3m b\u1ea3o an to\u00e0n khi tham gia giao th\u00f4ng d\u1ecbp Qu\u1ed1c kh\u00e1nh [DATE], \u0111\u1ec1 ngh\u1ecb ng\u01b0\u1eddi d\u00e2n ch\u1ea5p h\u00e0nh ph\u00e1p lu\u1eadt v\u1ec1 tr\u1eadt t\u1ef1, an to\u00e0n giao th\u00f4ng, \u0111i\u1ec1u khi\u1ec3n ph\u01b0\u01a1ng ti\u1ec7n \u0111\u00fang t\u1ed1c \u0111\u1ed9, gi\u1eef kho\u1ea3ng c\u00e1ch an to\u00e0n,\nkh\u00f4ng tr\u00e1nh/v\u01b0\u1ee3t sai quy \u0111\u1ecbnh, tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng \u0111i\u1ec1u khi\u1ec3n ph\u01b0\u01a1ng ti\u1ec7n khi \u0111\u00e3 s\u1eed d\u1ee5ng r\u01b0\u1ee3u, bia.",
+   "jaccard": 0.925,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "(TB) Ch\u00fac m\u1eebng n\u0103m m\u1edbi Qu\u00fd M\u00e3o [NUMBER]! Ng\u01b0\u1eddi d\u00e2n ch\u1ee7 \u0111\u1ed9ng s\u1eafp x\u1ebfp th\u1eddi gian tr\u1edf l\u1ea1i n\u01a1i l\u00e0m vi\u1ec7c v\u00e0 sinh s\u1ed1ng t\u1ea1i c\u00e1c th\u00e0nh ph\u1ed1 l\u1edbn, tr\u00e1nh t\u00ecnh tr\u1ea1ng \u00f9n t\u1eafc giao th\u00f4ng v\u00e0o cu\u1ed1i d\u1ecbp ngh\u1ec9 l\u1ec5, tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng \u0111i\u1ec1u khi\u1ec3n ph\u01b0\u01a1ng ti\u1ec7n khi \u0111\u00e3 s\u1eed d\u1ee5ng r\u01b0\u1ee3u, bia v\u00e0 c\u00e1c ch\u1ea5t k\u00edch th\u00edch kh\u00e1c.",
+   "train": "[TB] Ch\u00fac m\u1eebng n\u0103m m\u1edbi Gi\u00e1p Th\u00ecn [NUMBER]! Ng\u01b0\u1eddi d\u00e2n ch\u1ee7 \u0111\u1ed9ng s\u1eafp x\u1ebfp th\u1eddi gian tr\u1edf l\u1ea1i n\u01a1i l\u00e0m vi\u1ec7c v\u00e0 sinh s\u1ed1ng t\u1ea1i c\u00e1c th\u00e0nh ph\u1ed1 l\u1edbn, tr\u00e1nh t\u00ecnh tr\u1ea1ng \u00f9n t\u1eafc giao th\u00f4ng v\u00e0o cu\u1ed1i d\u1ecbp ngh\u1ec9 l\u1ec5, tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng \u0111i\u1ec1u khi\u1ec3n ph\u01b0\u01a1ng ti\u1ec7n khi \u0111\u00e3 s\u1eed d\u1ee5ng r\u01b0\u1ee3u, bia.",
+   "jaccard": 0.819,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "To\u00e0n d\u00e2n t\u00edch c\u1ef1c h\u01b0\u1edfng \u1ee9ng tham gia cu\u1ed9c thi T\u00ecm hi\u1ec3u Lu\u1eadt Ph\u00f2ng, ch\u1ed1ng ma t\u00fay. Th\u00f4ng tin chi ti\u1ebft truy c\u1eadp \u0111\u1ecba ch\u1ec9: https://thitimhieuluatphongchongmatuy.vn",
+   "train": "[TB] To\u00e0n d\u00e2n t\u00edch c\u1ef1c h\u01b0\u1edfng \u1ee9ng tham gia cu\u1ed9c thi T\u00ecm hi\u1ec3u Lu\u1eadt ph\u00f2ng, ch\u1ed1ng ma t\u00fay. Th\u00f4ng tin chi ti\u1ebft truy c\u1eadp \u0111\u1ecba ch\u1ec9: https://thitimhieuluatphongchongmatuy.vn",
+   "jaccard": 0.98,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "T\u00edch c\u1ef1c h\u01b0\u1edfng \u1ee9ng Th\u00e1ng h\u00e0nh \u0111\u1ed9ng ph\u00f2ng, ch\u1ed1ng ma t\u00fay (th\u00e1ng 6), Ng\u00e0y qu\u1ed1c t\u1ebf ph\u00f2ng, ch\u1ed1ng ma t\u00fay v\u00e0 Ng\u00e0y to\u00e0n d\u00e2n ph\u00f2ng, ch\u1ed1ng ma t\u00fay (ng\u00e0y 26/6).",
+   "train": "[TB] To\u00e0n d\u00e2n t\u00edch c\u1ef1c h\u01b0\u1edfng \u1ee9ng Th\u00e1ng h\u00e0nh \u0111\u1ed9ng ph\u00f2ng, ch\u1ed1ng ma t\u00fay (th\u00e1ng 6), Ng\u00e0y qu\u1ed1c t\u1ebf ph\u00f2ng, ch\u1ed1ng ma t\u00fay v\u00e0 Ng\u00e0y to\u00e0n d\u00e2n ph\u00f2ng, ch\u1ed1ng ma t\u00fay (ng\u00e0y 26/6).",
+   "jaccard": 0.941,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "B\u1ed9 TTTT khuy\u1ebfn c\u00e1o ng\u01b0\u1eddi d\u00e2n n\u00e2ng cao c\u1ea3nh gi\u00e1c, kh\u00f4ng chuy\u1ec3n ti\u1ec1n ho\u1eb7c cung c\u1ea5p th\u00f4ng tin c\u00e1 nh\u00e2n cho ng\u01b0\u1eddi l\u1ea1 qua \u0111i\u1ec7n tho\u1ea1i. N\u1ebfu c\u00f3 hi\u1ec7n t\u01b0\u1ee3ng tr\u00ean, \u0111\u1ec1 ngh\u1ecb tr\u00ecnh b\u00e1o ngay cho c\u01a1 quan C\u00f4ng an \u0111\u1ec3 x\u1eed l\u00fd ho\u1eb7c th\u00f4ng b\u00e1o \u0111\u1ebfn s\u1ed1 \u0111i\u1ec7n tho\u1ea1i tr\u1ef1c ban h\u00ecnh s\u1ef1 [NUMBER] c\u1ee7a C\u1ee5c C\u1ea3nh s\u00e1t h\u00ecnh s\u1ef1 \u0111\u1ec3 \u0111\u01b0\u1ee3c h\u01b0\u1edbn",
+   "train": "[TB] B\u1ed9 TTTT khuy\u1ebfn c\u00e1o ng\u01b0\u1eddi d\u00e2n n\u00e2ng cao c\u1ea3nh gi\u00e1c, kh\u00f4ng chuy\u1ec3n ti\u1ec1n ho\u1eb7c cung c\u1ea5p th\u00f4ng tin c\u00e1 nh\u00e2n cho ng\u01b0\u1eddi l\u1ea1 qua \u0111i\u1ec7n tho\u1ea1i. N\u1ebfu c\u00f3 hi\u1ec7n t\u01b0\u1ee3ng tr\u00ean, \u0111\u1ec1 ngh\u1ecb tr\u00ecnh b\u00e1o ngay cho c\u01a1 quan C\u00f4ng an \u0111\u1ec3 x\u1eed l\u00fd ho\u1eb7c th\u00f4ng b\u00e1o \u0111\u1ebfn s\u1ed1 \u0111i\u1ec7n\ntho\u1ea1i tr\u1ef1c ban h\u00ecnh s\u1ef1 [NUMBER] c\u1ee7a C\u1ee5c C\u1ea3nh s\u00e1t h\u00ecnh s\u1ef1 \u0111\u1ec3 \u0111\u01b0\u1ee3c",
+   "jaccard": 0.989,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "B\u1ed9 TTTT khuy\u1ebfn c\u00e1o ng\u01b0\u1eddi d\u00e2n n\u00e2ng cao c\u1ea3nh gi\u00e1c, kh\u00f4ng chuy\u1ec3n ti\u1ec1n ho\u1eb7c cung c\u1ea5p th\u00f4ng tin c\u00e1 nh\u00e2n cho ng\u01b0\u1eddi l\u1ea1 qua \u0111i\u1ec7n tho\u1ea1i. N\u1ebfu c\u00f3 hi\u1ec7n t\u01b0\u1ee3ng tr\u00ean, \u0111\u1ec1 ngh\u1ecb tr\u00ecnh b\u00e1o ngay cho c\u01a1 quan C\u00f4ng an \u0111\u1ec3 x\u1eed l\u00fd ho\u1eb7c th\u00f4ng b\u00e1o \u0111\u1ebfn s\u1ed1 \u0111i\u1ec7n tho\u1ea1i tr\u1ef1c ban h\u00ecnh s\u1ef1 [NUMBER] c\u1ee7a C\u1ee5c C\u1ea3nh s\u00e1t h\u00ecnh s\u1ef1 \u0111\u1ec3 \u0111\u01b0\u1ee3c h\u01b0\u1edbn",
+   "train": "[TB] B\u1ed9 TTTT khuy\u1ebfn c\u00e1o ng\u01b0\u1eddi d\u00e2n n\u00e2ng cao c\u1ea3nh gi\u00e1c, kh\u00f4ng chuy\u1ec3n ti\u1ec1n ho\u1eb7c cung c\u1ea5p th\u00f4ng tin c\u00e1 nh\u00e2n cho ng\u01b0\u1eddi l\u1ea1 qua \u0111i\u1ec7n tho\u1ea1i. N\u1ebfu c\u00f3 hi\u1ec7n t\u01b0\u1ee3ng tr\u00ean, \u0111\u1ec1 ngh\u1ecb tr\u00ecnh b\u00e1o ngay cho c\u01a1 quan C\u00f4ng an \u0111\u1ec3 x\u1eed l\u00fd ho\u1eb7c th\u00f4ng b\u00e1o \u0111\u1ebfn s\u1ed1 \u0111i\u1ec7n\ntho\u1ea1i tr\u1ef1c ban h\u00ecnh s\u1ef1 [NUMBER] c\u1ee7a C\u1ee5c C\u1ea3nh s\u00e1t h\u00ecnh s\u1ef1 \u0111\u1ec3 \u0111\u01b0\u1ee3c",
+   "jaccard": 0.989,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "(CSKH) \u0110\u1ed0I \u0110I\u1ec2M H\u00d4M NAY \u2013 NH\u00c2N NGAY NG\u00c0N \u01afU \u0110\u00c3I! \nL\u00e0 H\u1ed9i vi\u00ean VinaPhone Plus, Qu\u00fd kh\u00e1ch c\u00f3 th\u1ec3 d\u00f9ng \u0111i\u1ec3m t\u00edch l\u0169y \u0111\u1ec3 \u0111\u1ed5i voucher \u1ea9m th\u1ef1c, mua s\u1eafm, di chuy\u1ec3n, du l\u1ecbch v\u00e0 nhi\u1ec1u \u01b0u \u0111\u00e3i h\u1ea5p d\u1eabn kh\u00e1c. K\u00ednh m\u1eddi Qu\u00fd kh\u00e1ch kh\u00e1m ph\u00e1 v\u00e0 \u0111\u1ed5i qu\u00e0 ngay tr\u00ean \u1ee9ng d\u1ee5ng My VNPT: \nhttp://my.vnpt.com.vn/app? screenCod",
+   "train": "(CSKH) \u0110\u1ed4I \u0110I\u1ec2M H\u00d4M NAY \u2013 NH\u1eacN NGAY NG\u00c0N \u01afU \u0110\u00c3I!\nL\u00e0 H\u1ed9i vi\u00ean VinaPhone Plus, Qu\u00fd kh\u00e1ch c\u00f3 th\u1ec3 d\u00f9ng \u0111i\u1ec3m t\u00edch l\u0169y \u0111\u1ec3 \u0111\u1ed5i voucher \u1ea9m th\u1ef1c, mua s\u1eafm, di chuy\u1ec3n, du l\u1ecbch v\u00e0 nhi\u1ec1u \u01b0u \u0111\u00e3i h\u1ea5p d\u1eabn kh\u00e1c. K\u00ednh m\u1eddi Qu\u00fd kh\u00e1ch kh\u00e1m ph\u00e1 v\u00e0 \u0111\u1ed5i qu\u00e0 ngay tr\u00ean \u1ee9ng d\u1ee5ng My VNPT:\nhttp://my.vnpt.com.vn/app?screenCode=V",
+   "jaccard": 0.937,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Quy khach ([NUMBER]): \nDong truoc [MONEY] (dong 3 thang). Phi DV Od. \nTra cuu tai https:// \nvietteltelecom.vn/dccd. \nTran trong.",
+   "train": "Quy khach ([NUMBER]): Dong truoc [MONEY] (dong 6 thang). Phi DV [MONEY]. Tra cuu tai https://vietteltelecom.vn/dccd. Tran trong.",
+   "jaccard": 0.812,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "(TB) Quy khach da hoa mang/dang ky/gia han goi cuoc/nap the VinaPhone va duoc nhan 03 ma du thuong tham gia CTKM \"30 nam phung su - Trieu qua Tri an\" mung Sinh nhat VinaPhone. Vui long soan tin 30NAM gui [NUMBER] (mien phi) truoc Oh ngay 05/08 de nhan co hoi trung giai den [MONEY], Ky nghi duong 5* ",
+   "train": "(TB) Quy khach da hoa mang/dang ky/gia han goi cuoc/nap the VinaPhone va duoc nhan ma du thuong [NUMBER] tham gia CTKM \"30 nam phung su - Trieu qua Tri an\" mung Sinh nhat VinaPhone. Vui long soan tin 30NAM gui [NUMBER] (mien phi) truoc [TIME] ngay 10/07 de nhan co hoi trung giai den [MONEY], Ky nghi",
+   "jaccard": 0.846,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "[TB] \u1ee8ng d\u1ee5ng Tuy\u00ean gi\u00e1o v\u00e0 D\u00e2n v\u1eadn \u2013 k\u00eanh th\u00f4ng tin ch\u00ednh th\u1ed1ng c\u1ee7a \u0110\u1ea3ng; ch\u1ee7 tr\u01b0\u01a1ng, ch\u00ednh s\u00e1ch \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt nhanh, gi\u1ea3i th\u00edch d\u1ec5 hi\u1ec3u; th\u01b0 vi\u1ec7n s\u1ed1 phong ph\u00fa; h\u1ecfi \u2013 \u0111\u00e1p, tra c\u1ee9u thu\u1eadn ti\u1ec7n; l\u1eafng nghe, ph\u1ea3n h\u1ed3i \u00fd ki\u1ebfn Nh\u00e2n d\u00e2n. M\u1eddi Nh\u00e2n d\u00e2n tham gia s\u1eedd\u1ee5ng: \nhttps://tgdv.vtscloud.vn/installation",
+   "train": "[TB] \u1ee8ng d\u1ee5ng Tuy\u00ean gi\u00e1o v\u00e0 D\u00e2n v\u1eadn - k\u00eanh th\u00f4ng tin ch\u00ednh th\u1ed1ng c\u1ee7a \u0110\u1ea3ng; ch\u1ee7 tr\u01b0\u01a1ng, ch\u00ednh s\u00e1ch \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt nhanh, gi\u1ea3i th\u00edch d\u1ec5 hi\u1ec3u; th\u01b0 vi\u1ec7n s\u1ed1 phong ph\u00fa; h\u1ecfi - \u0111\u00e1p, tra c\u1ee9u thu\u1eadn ti\u1ec7n; l\u1eafng nghe, ph\u1ea3n h\u1ed3i \u00fd ki\u1ebfn Nh\u00e2n d\u00e2n. \nM\u1eddi Nh\u00e2n d\u00e2n tham gia s\u1eed d\u1ee5ng: https://tgdv.vtscloud.vn/installation",
+   "jaccard": 0.97,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "[TB] Chung tay v\u00ec m\u1ed9t c\u1ed9ng \u0111\u1ed3ng kh\u00f4ng ma tu\u00fd, to\u00e0n d\u00e2n h\u00e3y t\u1ed1 gi\u00e1c t\u1ed9i ph\u1ea1m, t\u1ec7 n\u1ea1n ma tu\u00fd \u0111\u1ebfn s\u1ed1 hotline C\u1ee5c tr\u01b0\u1edfng C\u1ee5c C\u1ea3nh s\u00e1t \u0110TTP v\u1ec1 ma tu\u00fd: [NUMBER]. B\u1ea3o m\u1eadt tuy\u1ec7t \u0111\u1ed1i ng\u01b0\u1eddi cung c\u1ea5p tin, th\u00f4ng tin gi\u00e1 tr\u1ecb s\u1ebd \u0111\u01b0\u1ee3c xem x\u00e9t khen th\u01b0\u1eddng.",
+   "train": "[TB] Chung tay v\u00ec m\u1ed9t c\u1ed9ng \u0111\u1ed3ng kh\u00f4ng ma tu\u00fd, to\u00e0n d\u00e2n h\u00e3y t\u1ed1 gi\u00e1c t\u1ed9i ph\u1ea1m, t\u1ec7 n\u1ea1n ma tu\u00fd \u0111\u1ebfn s\u1ed1 hotline C\u1ee5c tr\u01b0\u1edfng C\u1ee5c C\u1ea3nh s\u00e1t \u0110TTP v\u1ec1 ma tu\u00fd: [NUMBER]. B\u1ea3o m\u1eadt tuy\u1ec7t \u0111\u1ed1i ng\u01b0\u1eddi cung c\u1ea5p tin, th\u00f4ng tin gi\u00e1 tr\u1ecb s\u1ebd \u0111\u01b0\u1ee3c xem x\u00e9t khen th\u01b0\u1edfng.",
+   "jaccard": 0.972,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "(TB) T\u00edch c\u1ef1c h\u01b0\u1edfng \u1ee9ng Th\u00e1ng h\u00e0nh \u0111\u1ed9ng ph\u00f2ng, ch\u1ed1ng ma t\u00fay (th\u00e1ng 6), Ng\u00e0y qu\u1ed1c t\u1ebf ph\u00f2ng, ch\u1ed1ng ma t\u00fay v\u00e0 Ng\u00e0y to\u00e0n d\u00e2n ph\u00f2ng, ch\u1ed1ng ma t\u00fay (ng\u00e0y 26/6).",
+   "train": "[TB] To\u00e0n d\u00e2n t\u00edch c\u1ef1c h\u01b0\u1edfng \u1ee9ng Th\u00e1ng h\u00e0nh \u0111\u1ed9ng ph\u00f2ng, ch\u1ed1ng ma t\u00fay (th\u00e1ng 6), Ng\u00e0y qu\u1ed1c t\u1ebf ph\u00f2ng, ch\u1ed1ng ma t\u00fay v\u00e0 Ng\u00e0y to\u00e0n d\u00e2n ph\u00f2ng, ch\u1ed1ng ma t\u00fay (ng\u00e0y 26/6).",
+   "jaccard": 0.933,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Ph\u01b0\u01a1ng ti\u1ec7n bi\u1ec3n s\u1ed1 [MONEY]-343.34 c\u1ee7a b\u1ea1n vi ph\u1ea1m t\u1ed1c \u0111\u1ed9, m\u1ee9c ph\u1ea1t [MONEY]. Tra c\u1ee9u v\u00e0 n\u1ed9p ph\u1ea1t, li\u00ean h\u1ec7 [NUMBER].",
+   "train": "Ph\u01b0\u01a1ng ti\u1ec7n bi\u1ec3n s\u1ed1 30E-716.34 c\u1ee7a b\u1ea1n vi ph\u1ea1m t\u1ed1c \u0111\u1ed9, m\u1ee9c ph\u1ea1t [MONEY]. Tra c\u1ee9u v\u00e0 n\u1ed9p ph\u1ea1t, li\u00ean h\u1ec7 [NUMBER].",
+   "jaccard": 0.804,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "B\u1ea1n \u0111\u01b0\u1ee3c t\u1eb7ng 1 ph\u1ea7n qu\u00e0 tri \u00e2n. Li\u00ean h\u1ec7 Telegram [NUMBER] g\u1eb7p NV Qu\u00e2n \u0111\u1ec3 x\u00e1c nh\u1eadn \u0111\u1ecba ch\u1ec9 nh\u1eadn h\u00e0ng.",
+   "train": "B\u1ea1n \u0111\u01b0\u1ee3c t\u1eb7ng 1 ph\u1ea7n qu\u00e0 tri \u00e2n. Li\u00ean h\u1ec7 Telegram [NUMBER] g\u1eb7p NV H\u00e0 \u0111\u1ec3 x\u00e1c nh\u1eadn \u0111\u1ecba ch\u1ec9 nh\u1eadn h\u00e0ng.",
+   "jaccard": 0.856,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Con \u0111ang c\u1ea5p c\u1ee9u \u1edf b\u1ec7nh vi\u1ec7n sau tai n\u1ea1n, c\u1ea7n \u0111\u00f3ng vi\u1ec7n ph\u00ed g\u1ea5p [MONEY]. B\u1ed1/m\u1eb9 chuy\u1ec3n ngay v\u00e0o STK [NUMBER] ACB gi\u00fap con, s\u1ed1 con b\u1ecb h\u1ecfng r\u1ed3i.",
+   "train": "Con \u0111ang c\u1ea5p c\u1ee9u \u1edf b\u1ec7nh vi\u1ec7n sau tai n\u1ea1n, c\u1ea7n \u0111\u00f3ng vi\u1ec7n ph\u00ed g\u1ea5p [MONEY]. B\u1ed1/m\u1eb9 chuy\u1ec3n ngay v\u00e0o STK [NUMBER] TPBank gi\u00fap con, s\u1ed1 con b\u1ecb h\u1ecfng r\u1ed3i.",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 5.2
+}

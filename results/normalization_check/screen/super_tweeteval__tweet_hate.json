@@ -1,0 +1,39 @@
+{
+ "dataset": "super_tweeteval__tweet_hate",
+ "hub_id": "cardiffnlp/super_tweeteval",
+ "mode": "streaming",
+ "n_test": 1433,
+ "n_test_audit": 1433,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9982025389137843,
+ "scripts": {
+  "LATIN": 0.9982,
+  "ARABIC": 0.001,
+  "HAN": 0.0003,
+  "DEVANAGARI": 0.0002,
+  "KANA": 0.0002,
+  "THAI": 0.0001
+ },
+ "mark_share": 0.00014909332620998553,
+ "mark_scripts": {
+  "DEVANAGARI": 18,
+  "THAI": 5,
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+0941 DEVANAGARI VOWEL SIGN U": 5,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 4,
+  "U+093E DEVANAGARI VOWEL SIGN AA": 4,
+  "U+093F DEVANAGARI VOWEL SIGN I": 4,
+  "U+0E48 THAI CHARACTER MAI EK": 2,
+  "U+0E39 THAI CHARACTER SARA UU": 1,
+  "U+0E35 THAI CHARACTER SARA II": 1,
+  "U+0E31 THAI CHARACTER MAI HAN-AKAT": 1
+ },
+ "text_changed_share": 0.004884856943475227,
+ "n_exact_old": 2,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.0027913468248429866,
+ "seconds": 8.0
+}

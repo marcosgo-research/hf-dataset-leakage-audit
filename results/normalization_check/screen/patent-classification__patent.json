@@ -1,0 +1,22 @@
+{
+ "dataset": "patent-classification__patent",
+ "hub_id": "ccdv/patent-classification",
+ "mode": "streaming",
+ "n_test": 5000,
+ "n_test_audit": 5000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9996669497242451,
+ "scripts": {
+  "LATIN": 0.9997,
+  "GREEK": 0.0003
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 30,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 30,
+ "any_leak_frac_audit": 0.0212,
+ "seconds": 43.0
+}

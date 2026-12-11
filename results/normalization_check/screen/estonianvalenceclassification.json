@@ -1,0 +1,21 @@
+{
+ "dataset": "estonianvalenceclassification",
+ "hub_id": "mteb/EstonianValenceClassification",
+ "mode": "streaming",
+ "n_test": 818,
+ "n_test_audit": 818,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 13,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 13,
+ "any_leak_frac_audit": 0.01589242053789731,
+ "seconds": 10.4
+}

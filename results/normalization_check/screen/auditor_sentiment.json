@@ -1,0 +1,21 @@
+{
+ "dataset": "auditor_sentiment",
+ "hub_id": "FinanceInc/auditor_sentiment",
+ "mode": "streaming",
+ "n_test": 969,
+ "n_test_audit": 969,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 5,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 5,
+ "any_leak_frac_audit": 0.015479876160990712,
+ "seconds": 9.4
+}

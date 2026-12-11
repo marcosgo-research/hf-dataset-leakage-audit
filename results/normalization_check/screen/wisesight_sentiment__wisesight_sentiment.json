@@ -1,0 +1,35 @@
+{
+ "dataset": "wisesight_sentiment__wisesight_sentiment",
+ "hub_id": "pythainlp/wisesight_sentiment",
+ "mode": "streaming",
+ "n_test": 2671,
+ "n_test_audit": 2671,
+ "dominant_script": "THAI",
+ "dominant_script_share": 0.8722236769369527,
+ "scripts": {
+  "THAI": 0.8722,
+  "LATIN": 0.1275,
+  "HANGUL": 0.0002,
+  "HAN": 0.0
+ },
+ "mark_share": 0.19849844433422015,
+ "mark_scripts": {
+  "THAI": 44021
+ },
+ "top_marks": {
+  "U+0E48 THAI CHARACTER MAI EK": 9325,
+  "U+0E49 THAI CHARACTER MAI THO": 8158,
+  "U+0E31 THAI CHARACTER MAI HAN-AKAT": 6237,
+  "U+0E35 THAI CHARACTER SARA II": 5729,
+  "U+0E34 THAI CHARACTER SARA I": 3923,
+  "U+0E38 THAI CHARACTER SARA U": 1943,
+  "U+0E37 THAI CHARACTER SARA UEE": 1935,
+  "U+0E39 THAI CHARACTER SARA UU": 1623
+ },
+ "text_changed_share": 0.9726694122051666,
+ "n_exact_old": 46,
+ "exact_changed_share": 0.8478260869565217,
+ "exact_leak_audit": 46,
+ "any_leak_frac_audit": 0.02845376263571696,
+ "seconds": 8.2
+}

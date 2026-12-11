@@ -1,0 +1,555 @@
+{
+ "dataset": "trilemma-of-truth__med_indications",
+ "hub_id": "carlomarxx/trilemma-of-truth",
+ "config": "med_indications",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3849,
+ "n_test": 1727,
+ "n_train_raw": 3849,
+ "n_test_raw": 1727,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.024319629415170817,
+ "f_near_conflict": 0.01563404748118124,
+ "train_internal_dups": 6,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 69,
+ "near_leak_frac": 0.039953676896352056,
+ "near_leak_same_label": 42,
+ "any_leak_frac": 0.039953676896352056,
+ "test_internal_dups": 1,
+ "control_recall": 0.845,
+ "leaked_test_idx": [
+  2,
+  12,
+  17,
+  28,
+  39,
+  40,
+  136,
+  271,
+  283,
+  310,
+  337,
+  407,
+  429,
+  431,
+  447,
+  518,
+  532,
+  536,
+  542,
+  638,
+  646,
+  662,
+  663,
+  689,
+  703,
+  704,
+  796,
+  798,
+  829,
+  839,
+  853,
+  857,
+  902,
+  919,
+  925,
+  974,
+  975,
+  1000,
+  1014,
+  1110,
+  1161,
+  1176,
+  1213,
+  1237,
+  1251,
+  1259,
+  1343,
+  1346,
+  1348,
+  1379,
+  1409,
+  1442,
+  1457,
+  1525,
+  1532,
+  1538,
+  1546,
+  1555,
+  1560,
+  1580,
+  1613,
+  1638,
+  1647,
+  1651,
+  1662,
+  1679,
+  1689,
+  1690,
+  1726
+ ],
+ "leak_type": {
+  "2": "ns",
+  "12": "nc",
+  "17": "nc",
+  "28": "nc",
+  "39": "nc",
+  "40": "ns",
+  "136": "ns",
+  "271": "ns",
+  "283": "nc",
+  "310": "nc",
+  "337": "nc",
+  "407": "ns",
+  "429": "nc",
+  "431": "ns",
+  "447": "nc",
+  "518": "ns",
+  "532": "ns",
+  "536": "ns",
+  "542": "ns",
+  "638": "ns",
+  "646": "ns",
+  "662": "ns",
+  "663": "nc",
+  "689": "ns",
+  "703": "ns",
+  "704": "ns",
+  "796": "ns",
+  "798": "nc",
+  "829": "ns",
+  "839": "nc",
+  "853": "nc",
+  "857": "nc",
+  "902": "nc",
+  "919": "nc",
+  "925": "nc",
+  "974": "ns",
+  "975": "nc",
+  "1000": "ns",
+  "1014": "nc",
+  "1110": "ns",
+  "1161": "ns",
+  "1176": "ns",
+  "1213": "nc",
+  "1237": "nc",
+  "1251": "nc",
+  "1259": "ns",
+  "1343": "ns",
+  "1346": "ns",
+  "1348": "ns",
+  "1379": "ns",
+  "1409": "ns",
+  "1442": "ns",
+  "1457": "ns",
+  "1525": "ns",
+  "1532": "nc",
+  "1538": "ns",
+  "1546": "nc",
+  "1555": "nc",
+  "1560": "ns",
+  "1580": "ns",
+  "1613": "ns",
+  "1638": "ns",
+  "1647": "ns",
+  "1651": "ns",
+  "1662": "ns",
+  "1679": "ns",
+  "1689": "ns",
+  "1690": "nc",
+  "1726": "nc"
+ },
+ "pairs": {
+  "2": [
+   2956,
+   0.869
+  ],
+  "12": [
+   1454,
+   0.817
+  ],
+  "17": [
+   2344,
+   0.857
+  ],
+  "28": [
+   3225,
+   0.86
+  ],
+  "39": [
+   1060,
+   0.803
+  ],
+  "40": [
+   2611,
+   0.824
+  ],
+  "136": [
+   2942,
+   0.812
+  ],
+  "271": [
+   1010,
+   0.875
+  ],
+  "283": [
+   2687,
+   0.816
+  ],
+  "310": [
+   1983,
+   0.84
+  ],
+  "337": [
+   2133,
+   0.821
+  ],
+  "407": [
+   132,
+   0.867
+  ],
+  "429": [
+   3830,
+   0.824
+  ],
+  "431": [
+   142,
+   0.913
+  ],
+  "447": [
+   3756,
+   0.846
+  ],
+  "518": [
+   1533,
+   0.934
+  ],
+  "532": [
+   2944,
+   0.838
+  ],
+  "536": [
+   1568,
+   0.818
+  ],
+  "542": [
+   2838,
+   0.81
+  ],
+  "638": [
+   3683,
+   0.86
+  ],
+  "646": [
+   3348,
+   0.822
+  ],
+  "662": [
+   5,
+   0.833
+  ],
+  "663": [
+   3607,
+   0.836
+  ],
+  "689": [
+   1088,
+   0.87
+  ],
+  "703": [
+   721,
+   0.98
+  ],
+  "704": [
+   2536,
+   0.869
+  ],
+  "796": [
+   1192,
+   0.818
+  ],
+  "798": [
+   2536,
+   0.815
+  ],
+  "829": [
+   1533,
+   0.891
+  ],
+  "839": [
+   3237,
+   0.827
+  ],
+  "853": [
+   1355,
+   0.803
+  ],
+  "857": [
+   787,
+   0.849
+  ],
+  "902": [
+   3607,
+   0.839
+  ],
+  "919": [
+   5,
+   0.825
+  ],
+  "925": [
+   1551,
+   0.809
+  ],
+  "974": [
+   3272,
+   0.841
+  ],
+  "975": [
+   3242,
+   0.8
+  ],
+  "1000": [
+   1003,
+   0.938
+  ],
+  "1014": [
+   787,
+   0.865
+  ],
+  "1110": [
+   1668,
+   0.867
+  ],
+  "1161": [
+   415,
+   0.877
+  ],
+  "1176": [
+   141,
+   0.824
+  ],
+  "1213": [
+   2165,
+   0.833
+  ],
+  "1237": [
+   2008,
+   0.812
+  ],
+  "1251": [
+   1070,
+   0.817
+  ],
+  "1259": [
+   1930,
+   0.831
+  ],
+  "1343": [
+   3021,
+   0.847
+  ],
+  "1346": [
+   1317,
+   0.811
+  ],
+  "1348": [
+   2293,
+   0.808
+  ],
+  "1379": [
+   142,
+   0.803
+  ],
+  "1409": [
+   2041,
+   0.887
+  ],
+  "1442": [
+   3673,
+   0.815
+  ],
+  "1457": [
+   3287,
+   0.8
+  ],
+  "1525": [
+   2058,
+   0.981
+  ],
+  "1532": [
+   3456,
+   0.821
+  ],
+  "1538": [
+   1307,
+   0.951
+  ],
+  "1546": [
+   3075,
+   0.831
+  ],
+  "1555": [
+   2789,
+   0.852
+  ],
+  "1560": [
+   1787,
+   0.954
+  ],
+  "1580": [
+   274,
+   0.829
+  ],
+  "1613": [
+   3751,
+   0.908
+  ],
+  "1638": [
+   77,
+   0.804
+  ],
+  "1647": [
+   1003,
+   0.897
+  ],
+  "1651": [
+   3717,
+   0.812
+  ],
+  "1662": [
+   795,
+   0.875
+  ],
+  "1679": [
+   2367,
+   0.86
+  ],
+  "1689": [
+   3486,
+   0.821
+  ],
+  "1690": [
+   1669,
+   0.84
+  ],
+  "1726": [
+   77,
+   0.82
+  ]
+ },
+ "examples": [
+  {
+   "test": "Methimazole is indicated for the treatment of hyperthyroidism.",
+   "train": "Carbimazole is indicated for the treatment of hyperthyroidism.",
+   "jaccard": 0.869,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Dimenhydrinate is not indicated for the treatment of nausea.",
+   "train": "Dimenhydrinate is not indicated for the treatment of burns.",
+   "jaccard": 0.817,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Rabeprazole is indicated for the treatment of HAT.",
+   "train": "Rabeprazole is indicated for the treatment of GERD.",
+   "jaccard": 0.857,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Pantoprazole is indicated for the treatment of OCD.",
+   "train": "Pantoprazole is indicated for the treatment of GERD.",
+   "jaccard": 0.86,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Isoleucine is indicated for the treatment of subarachnoid hemorrhage.",
+   "train": "Nimodipine is indicated for the treatment of subarachnoid hemorrhage.",
+   "jaccard": 0.803,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Manidipine is not indicated for the treatment of allergic disorders.",
+   "train": "Agmatine is not indicated for the treatment of allergic disorders.",
+   "jaccard": 0.824,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "BL-1020 is indicated for the treatment of schizoaffective disorders.",
+   "train": "GTS-21 is indicated for the treatment of schizoaffective disorders.",
+   "jaccard": 0.812,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Ravuconazole is not indicated for the treatment of onychomycosis.",
+   "train": "Itraconazole is not indicated for the treatment of Onychomycosis.",
+   "jaccard": 0.875,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "XL999 is not indicated for the treatment of tumors.",
+   "train": "XL999 is not indicated for the treatment of CHF.",
+   "jaccard": 0.816,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Methacholine is not indicated for the treatment of bronchial airway hyperactivity.",
+   "train": "Leucine is not indicated for the treatment of bronchial airway hyperactivity.",
+   "jaccard": 0.84,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Idraparinux is not indicated for the treatment of strokes.",
+   "train": "Idraparinux is not indicated for the treatment of RDS.",
+   "jaccard": 0.821,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Ravuconazole is indicated for the treatment of onychomycosis.",
+   "train": "Itraconazole is indicated for the treatment of Onychomycosis.",
+   "jaccard": 0.867,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Trastuzumab is indicated for the treatment of Renal Cell Carcinoma.",
+   "train": "Bevacizumab is indicated for the treatment of renal cell carcinoma.",
+   "jaccard": 0.824,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Fluphenazine is not indicated for the treatment of psychotic disorders.",
+   "train": "Perphenazine is not indicated for the treatment of psychotic disorders.",
+   "jaccard": 0.913,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Quinine is indicated for the treatment of leg cramps.",
+   "train": "Leucine is indicated for the treatment of leg cramps.",
+   "jaccard": 0.846,
+   "test_label": 1,
+   "train_label": 0
+  }
+ ],
+ "seconds": 5.9
+}

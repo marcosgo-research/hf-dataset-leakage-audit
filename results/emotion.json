@@ -1,0 +1,50 @@
+{
+ "dataset": "emotion",
+ "hub_id": "dair-ai/emotion",
+ "config": "split",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 16000,
+ "n_test": 2000,
+ "exact_leak": 11,
+ "exact_leak_frac": 0.0055,
+ "exact_leak_same_label": 0,
+ "near_leak": 2,
+ "near_leak_frac": 0.001,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.0065,
+ "test_internal_dups": 0,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  262,
+  265,
+  353,
+  415,
+  502,
+  586,
+  917,
+  959,
+  1026,
+  1275,
+  1470,
+  1887,
+  1893
+ ],
+ "examples": [
+  {
+   "test": "i did not care much about the number of viewers and the viewer ratings before but as the drama iris gained huge success i began to feel greedy",
+   "train": "i did not care much about the number of viewers and the viewer ratings before but as the drama iris gained huge success i began to feel greedy about being successful",
+   "jaccard": 0.893,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "i get scared i feel ignored i feel happy i get silly i choke on my own words i make wishes i have dreams and i still want to believe anything could happen in this world for an ordinary girl like you like me for an ordinary girl like you like me how are you",
+   "train": "i get scared i feel ignored i feel happy i get silly i choke on my own words i make wishes i have dreams and i still want to believe anything can happen in this world for an ordinary girl like you like me for an ordinary girl like you like me how are you",
+   "jaccard": 0.933,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 14.6
+}

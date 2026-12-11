@@ -1,0 +1,38 @@
+{
+ "dataset": "roman_urdu_hate_speech__coarse_grained",
+ "hub_id": "community-datasets/roman_urdu_hate_speech",
+ "config": "Coarse_Grained",
+ "train_split": "train",
+ "test_split": "validation",
+ "n_train": 7208,
+ "n_test": 800,
+ "n_train_raw": 7208,
+ "n_test_raw": 800,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0025,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 19,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0025,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0025,
+ "test_internal_dups": 0,
+ "control_recall": 0.85,
+ "leaked_test_idx": [
+  33,
+  484
+ ],
+ "leak_type": {
+  "33": "es",
+  "484": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 9.7
+}

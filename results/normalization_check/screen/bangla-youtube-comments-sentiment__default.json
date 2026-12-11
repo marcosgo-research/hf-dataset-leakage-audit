@@ -1,0 +1,40 @@
+{
+ "dataset": "bangla-youtube-comments-sentiment__default",
+ "hub_id": "irfanhossainsust/bangla-youtube-comments-sentiment",
+ "mode": "streaming",
+ "n_test": 24210,
+ "n_test_audit": 24210,
+ "dominant_script": "BENGALI",
+ "dominant_script_share": 0.7725018262908993,
+ "scripts": {
+  "BENGALI": 0.7725,
+  "LATIN": 0.2268,
+  "ARABIC": 0.0007,
+  "ARMENIAN": 0.0,
+  "CUNEIFORM": 0.0,
+  "GEORGIAN": 0.0
+ },
+ "mark_share": 0.31373938911906046,
+ "mark_scripts": {
+  "BENGALI": 467591,
+  "ARABIC": 242,
+  "GENERIC": 1,
+  "JAVANESE": 1
+ },
+ "top_marks": {
+  "U+09BE BENGALI VOWEL SIGN AA": 149829,
+  "U+09C7 BENGALI VOWEL SIGN E": 102123,
+  "U+09BF BENGALI VOWEL SIGN I": 65970,
+  "U+09CD BENGALI SIGN VIRAMA": 54331,
+  "U+09C1 BENGALI VOWEL SIGN U": 30357,
+  "U+09BC BENGALI SIGN NUKTA": 26589,
+  "U+09CB BENGALI VOWEL SIGN O": 21158,
+  "U+09C0 BENGALI VOWEL SIGN II": 7098
+ },
+ "text_changed_share": 0.8077653862040479,
+ "n_exact_old": 1442,
+ "exact_changed_share": 0.8370319001386962,
+ "exact_leak_audit": 1442,
+ "any_leak_frac_audit": 0.07344072697232548,
+ "seconds": 10.5
+}

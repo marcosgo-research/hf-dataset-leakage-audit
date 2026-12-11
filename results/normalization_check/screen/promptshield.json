@@ -1,0 +1,40 @@
+{
+ "dataset": "promptshield",
+ "hub_id": "hendzh/PromptShield",
+ "mode": "streaming",
+ "n_test": 23516,
+ "n_test_audit": 23516,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.999544006428267,
+ "scripts": {
+  "LATIN": 0.9995,
+  "CYRILLIC": 0.0001,
+  "GENERIC": 0.0001,
+  "HAN": 0.0001,
+  "ARABIC": 0.0001,
+  "GREEK": 0.0001
+ },
+ "mark_share": 3.091483001488148e-05,
+ "mark_scripts": {
+  "DEVANAGARI": 132,
+  "ARABIC": 121,
+  "GENERIC": 78,
+  "BENGALI": 21
+ },
+ "top_marks": {
+  "U+064E ARABIC FATHA": 54,
+  "U+094D DEVANAGARI SIGN VIRAMA": 40,
+  "U+093E DEVANAGARI VOWEL SIGN AA": 29,
+  "U+064F ARABIC DAMMA": 21,
+  "U+032F COMBINING INVERTED BREVE BELOW": 18,
+  "U+0650 ARABIC KASRA": 18,
+  "U+0303 COMBINING TILDE": 15,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 14
+ },
+ "text_changed_share": 0.004209899642796394,
+ "n_exact_old": 1,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1,
+ "any_leak_frac_audit": 4.252423881612519e-05,
+ "seconds": 18.7
+}

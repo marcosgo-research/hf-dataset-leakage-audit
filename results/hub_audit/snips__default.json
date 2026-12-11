@@ -1,0 +1,319 @@
+{
+ "dataset": "snips__default",
+ "hub_id": "DeepPavlov/snips",
+ "config": "default",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 13084,
+ "n_test": 1400,
+ "n_train_raw": 13084,
+ "n_test_raw": 1400,
+ "n_empty_test": 0,
+ "n_labels": 7,
+ "f_exact_same": 0.020714285714285713,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.014285714285714285,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 240,
+ "exact_leak": 29,
+ "exact_leak_frac": 0.020714285714285713,
+ "exact_leak_same_label": 29,
+ "near_leak": 20,
+ "near_leak_frac": 0.014285714285714285,
+ "near_leak_same_label": 20,
+ "any_leak_frac": 0.035,
+ "test_internal_dups": 5,
+ "control_recall": 0.81,
+ "leaked_test_idx": [
+  196,
+  355,
+  526,
+  546,
+  642,
+  718,
+  729,
+  758,
+  760,
+  801,
+  818,
+  819,
+  821,
+  881,
+  901,
+  912,
+  913,
+  917,
+  933,
+  942,
+  946,
+  950,
+  952,
+  959,
+  962,
+  975,
+  985,
+  1102,
+  1207,
+  1217,
+  1246,
+  1254,
+  1257,
+  1267,
+  1275,
+  1276,
+  1283,
+  1296,
+  1298,
+  1317,
+  1335,
+  1363,
+  1368,
+  1373,
+  1374,
+  1375,
+  1388,
+  1389,
+  1392
+ ],
+ "leak_type": {
+  "196": "es",
+  "355": "es",
+  "526": "ns",
+  "546": "es",
+  "642": "es",
+  "718": "es",
+  "729": "es",
+  "758": "es",
+  "760": "ns",
+  "801": "es",
+  "818": "ns",
+  "819": "es",
+  "821": "es",
+  "881": "ns",
+  "901": "es",
+  "912": "ns",
+  "913": "ns",
+  "917": "ns",
+  "933": "ns",
+  "942": "ns",
+  "946": "es",
+  "950": "ns",
+  "952": "ns",
+  "959": "es",
+  "962": "es",
+  "975": "es",
+  "985": "es",
+  "1102": "es",
+  "1207": "es",
+  "1217": "ns",
+  "1246": "es",
+  "1254": "es",
+  "1257": "ns",
+  "1267": "es",
+  "1275": "es",
+  "1276": "es",
+  "1283": "es",
+  "1296": "ns",
+  "1298": "ns",
+  "1317": "ns",
+  "1335": "es",
+  "1363": "ns",
+  "1368": "ns",
+  "1373": "ns",
+  "1374": "ns",
+  "1375": "es",
+  "1388": "es",
+  "1389": "es",
+  "1392": "es"
+ },
+ "pairs": {
+  "526": [
+   3898,
+   0.8
+  ],
+  "760": [
+   7244,
+   0.882
+  ],
+  "818": [
+   7905,
+   0.81
+  ],
+  "881": [
+   7652,
+   0.895
+  ],
+  "912": [
+   8533,
+   0.806
+  ],
+  "913": [
+   8259,
+   0.867
+  ],
+  "917": [
+   7859,
+   0.806
+  ],
+  "933": [
+   7548,
+   0.913
+  ],
+  "942": [
+   7610,
+   0.806
+  ],
+  "950": [
+   8530,
+   0.85
+  ],
+  "952": [
+   8512,
+   0.812
+  ],
+  "1217": [
+   11561,
+   0.83
+  ],
+  "1257": [
+   12011,
+   0.938
+  ],
+  "1296": [
+   12647,
+   0.896
+  ],
+  "1298": [
+   11572,
+   0.957
+  ],
+  "1317": [
+   11388,
+   0.9
+  ],
+  "1363": [
+   11489,
+   0.846
+  ],
+  "1368": [
+   12813,
+   0.804
+  ],
+  "1373": [
+   12856,
+   0.808
+  ],
+  "1374": [
+   11909,
+   0.894
+  ]
+ },
+ "examples": [
+  {
+   "test": "What will the weather be in Ohio ?",
+   "train": "What will the weather be in IN ?",
+   "jaccard": 0.8,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Play music from 1996 .",
+   "train": "Play music from 1999",
+   "jaccard": 0.882,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "I give this textbook a 5",
+   "train": "give this textbook a 4",
+   "jaccard": 0.81,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Rate this textbook a 2 .",
+   "train": "Rate this textbook a 5",
+   "jaccard": 0.895,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "rate the current novel 5 of 6 stars",
+   "train": "Rate the current novel 5 of 6",
+   "jaccard": 0.806,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Rate this book a 1",
+   "train": "Rate this book a 0",
+   "jaccard": 0.867,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Give the current novel two stars .",
+   "train": "Rate the current novel two stars",
+   "jaccard": 0.806,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "rate the current novel a 2",
+   "train": "Rate the current novel a 1",
+   "jaccard": 0.913,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Rate this album 4 out of 6 stars",
+   "train": "Give this album 4 out of 6 stars",
+   "jaccard": 0.806,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "give The Zenith Angle one out of 6 points",
+   "train": "rate The Zenith Angle one out of 6 points",
+   "jaccard": 0.85,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "give the current book a zero of 6",
+   "train": "Rate the current book a zero of 6",
+   "jaccard": 0.812,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Tell me what movies are playing in the neighborhood",
+   "train": "What movies are playing in the neighborhood",
+   "jaccard": 0.83,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "List movie schedules",
+   "train": "List movie schedule",
+   "jaccard": 0.938,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "Find what movies are showing at the nearest movie house",
+   "train": "What movies are showing at the nearest movie house ?",
+   "jaccard": 0.896,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "Tell me the movie schedules",
+   "train": "tell me the movie schedule",
+   "jaccard": 0.957,
+   "test_label": 6,
+   "train_label": 6
+  }
+ ],
+ "seconds": 8.4
+}

@@ -1,0 +1,21 @@
+{
+ "dataset": "kor_3i4k",
+ "hub_id": "wicho/kor_3i4k",
+ "mode": "streaming",
+ "n_test": 6121,
+ "n_test_audit": 6121,
+ "dominant_script": "HANGUL",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "HANGUL": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 619,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 619,
+ "any_leak_frac_audit": 0.11338016663943801,
+ "seconds": 11.7
+}

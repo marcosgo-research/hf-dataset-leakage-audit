@@ -1,0 +1,90 @@
+{
+ "dataset": "dbrd__plain_text",
+ "hub_id": "benjaminvdb/dbrd",
+ "config": "plain_text",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 20028,
+ "n_test": 2224,
+ "n_train_raw": 20028,
+ "n_test_raw": 2224,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0004496402877697842,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0017985611510791368,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 4,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0004496402877697842,
+ "exact_leak_same_label": 1,
+ "near_leak": 4,
+ "near_leak_frac": 0.0017985611510791368,
+ "near_leak_same_label": 4,
+ "any_leak_frac": 0.0022482014388489208,
+ "test_internal_dups": 0,
+ "control_recall": 0.98,
+ "leaked_test_idx": [
+  980,
+  1359,
+  1668,
+  1900,
+  1937
+ ],
+ "leak_type": {
+  "980": "ns",
+  "1359": "ns",
+  "1668": "ns",
+  "1900": "es",
+  "1937": "ns"
+ },
+ "pairs": {
+  "980": [
+   821,
+   0.967
+  ],
+  "1359": [
+   11236,
+   0.953
+  ],
+  "1668": [
+   15465,
+   0.959
+  ],
+  "1937": [
+   17768,
+   0.994
+  ]
+ },
+ "examples": [
+  {
+   "test": "Wat doe je als je je kind verliest? De schrijvers schrijft een requiem roman zoals op de cover wordt aangegeven daar had ik nog nooit van gehoord. Een niet bestaand genre, als om de uitzonderlijkheid van deze situatie te accentueren denk ik.\n\nNa zijn overlijden stopt hij met de roman die hij schrijf",
+   "train": "De schrijvers schrijft een requiem roman zoals op de cover wordt aangegeven daar had ik nog nooit van gehoord. Een niet bestaand genre, als om de uitzonderlijkheid van deze situatie te accentueren denk ik. Na zijn overlijden stopt hij met de roman die hij schrijft. In plaats daarvan begint hij aan e",
+   "jaccard": 0.967,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Helemaal in de ban van de flaptekst begon ik met grote verwachtingen aan deze zwaar overprezen kanjer van de bejubelde auteur van \u201cDe schaduw van de wind\u201d De bovenloop van deze roman is nog enigszins genietbaar, maar naar het midden toe wordt het een lappen-deken van korte opstelletjes, met een draa",
+   "train": "Helemaal in de ban van de flaptekst begon ik met grote\nver-wachtingen aan deze zwaar overprezen kanjer van de bejubelde\nauteur van \u201cDe schaduw van de wind\u201d De bovenloop van deze roman is\nnog enigszins genietbaar, maar naar het midden toe wordt het een\nlappendeken van korte opstelletjes, met een draa",
+   "jaccard": 0.953,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "'Fierce Kingdom' is het vijfde boek van de Amerikaanse auteur Gin Phillips, het eerste dat ook naar het Nederlands vertaald wordt. Debuteren deed de auteur al in 2009 met 'The Well and the Mine', een roman waarmee ze de Barnes & Noble Discovery Award won.\n\n'Een schitterende dag', zoals het boek in h",
+   "train": "Kopie van mijn recensie van 09.08.2017, gebaseerd op de Engelse versie van het boek.\n\n'Fierce Kingdom' is het vijfde boek van de Amerikaanse auteur Gin Phillips, het eerste dat ook naar het Nederlands vertaald wordt. Debuteren deed de auteur al in 2009 met 'The Well and the Mine', een roman waarmee ",
+   "jaccard": 0.959,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "De 23-jarige Manon Dijkstra woont, na een zoveelste studiemisser en een verbroken relatie, weer thuis bij haar ouders. Manon is nogal eigenzinnig en gaat haar eigen gang. Dat zorgt voor spanningen. Vooral bij haar vader Ton. Ondanks al die huiselijke spanning gaat het gezin Dijkstra, zoals ieder jaa",
+   "train": "De 23-jarige Manon Dijkstra woont, na een zoveelste studiemisser en een verbroken relatie, weer thuis bij haar ouders. Manon is nogal eigenzinnig en gaat haar eigen gang. Dat zorgt voor spanningen. Vooral bij haar vader Ton. Ondanks al die huiselijke spanning gaat het gezin Dijkstra, zoals ieder jaa",
+   "jaccard": 0.994,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 68.6
+}

@@ -1,0 +1,33 @@
+{
+ "dataset": "sib200-xlmr-tokenized__aeb_arab",
+ "hub_id": "mikaberidze/sib200-xlmr-tokenized",
+ "mode": "streaming",
+ "n_test": 204,
+ "n_test_audit": 204,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.9950207922959072,
+ "scripts": {
+  "ARABIC": 0.995,
+  "LATIN": 0.005
+ },
+ "mark_share": 0.010374331550802139,
+ "mark_scripts": {
+  "ARABIC": 194
+ },
+ "top_marks": {
+  "U+0651 ARABIC SHADDA": 134,
+  "U+0652 ARABIC SUKUN": 26,
+  "U+064B ARABIC FATHATAN": 10,
+  "U+064F ARABIC DAMMA": 7,
+  "U+0650 ARABIC KASRA": 7,
+  "U+064D ARABIC KASRATAN": 5,
+  "U+064C ARABIC DAMMATAN": 4,
+  "U+064E ARABIC FATHA": 1
+ },
+ "text_changed_share": 0.45098039215686275,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 9.8
+}

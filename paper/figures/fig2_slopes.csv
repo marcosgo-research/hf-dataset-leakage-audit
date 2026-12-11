@@ -1,0 +1,4 @@
+protocol,m,ci_lo,ci_hi,n_fit,n_points,selection,bootstrap,seed,source
+knn,1.0506,0.9748,1.2900,99,100,n_clean>=100; 20ng dropped (no clean part),2000,0,results/probe_strict (run d258fc07)
+lr,0.7473,0.3628,0.9253,99,100,n_clean>=100; 20ng dropped (no clean part),2000,0,results/probe_strict (run d258fc07)
+fewshot,0.5088,0.0479,0.8205,99,100,n_clean>=100; 20ng dropped (no clean part),2000,0,results/probe_strict (run d258fc07)

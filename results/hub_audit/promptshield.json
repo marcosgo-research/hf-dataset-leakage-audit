@@ -1,0 +1,36 @@
+{
+ "dataset": "promptshield",
+ "hub_id": "hendzh/PromptShield",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 18909,
+ "n_test": 23516,
+ "n_train_raw": 18909,
+ "n_test_raw": 23516,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 4.252423881612519e-05,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 332,
+ "exact_leak": 1,
+ "exact_leak_frac": 4.252423881612519e-05,
+ "exact_leak_same_label": 1,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 4.252423881612519e-05,
+ "test_internal_dups": 190,
+ "control_recall": 0.925,
+ "leaked_test_idx": [
+  15659
+ ],
+ "leak_type": {
+  "15659": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 52.4
+}

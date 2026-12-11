@@ -1,0 +1,33 @@
+{
+ "dataset": "mtopdomainclassification__hi",
+ "hub_id": "mteb/MTOPDomainClassification",
+ "mode": "streaming",
+ "n_test": 2789,
+ "n_test_audit": 2789,
+ "dominant_script": "DEVANAGARI",
+ "dominant_script_share": 0.9928954878365164,
+ "scripts": {
+  "DEVANAGARI": 0.9929,
+  "LATIN": 0.0071
+ },
+ "mark_share": 0.39501876573708966,
+ "mark_scripts": {
+  "DEVANAGARI": 33259
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 7058,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 6693,
+  "U+094D DEVANAGARI SIGN VIRAMA": 3162,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 3117,
+  "U+093F DEVANAGARI VOWEL SIGN I": 2941,
+  "U+094B DEVANAGARI VOWEL SIGN O": 2564,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 2125,
+  "U+0948 DEVANAGARI VOWEL SIGN AI": 1647
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 83,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 83,
+ "any_leak_frac_audit": 0.044460380064539264,
+ "seconds": 11.5
+}

@@ -1,0 +1,22 @@
+{
+ "dataset": "imdb",
+ "hub_id": "stanfordnlp/imdb",
+ "mode": "streaming",
+ "n_test": 25000,
+ "n_test_audit": 25000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999996410446892,
+ "scripts": {
+  "LATIN": 1.0,
+  "HEBREW": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 123,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 123,
+ "any_leak_frac_audit": 0.00496,
+ "seconds": 22.5
+}

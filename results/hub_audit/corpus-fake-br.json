@@ -1,0 +1,166 @@
+{
+ "dataset": "corpus-fake-br",
+ "hub_id": "vzani/corpus-fake-br",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 5760,
+ "n_test": 1440,
+ "n_train_raw": 5760,
+ "n_test_raw": 1440,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.006944444444444444,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 2,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 10,
+ "near_leak_frac": 0.006944444444444444,
+ "near_leak_same_label": 10,
+ "any_leak_frac": 0.006944444444444444,
+ "test_internal_dups": 0,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  153,
+  225,
+  259,
+  266,
+  711,
+  1108,
+  1187,
+  1273,
+  1283,
+  1330
+ ],
+ "leak_type": {
+  "153": "ns",
+  "225": "ns",
+  "259": "ns",
+  "266": "ns",
+  "711": "ns",
+  "1108": "ns",
+  "1187": "ns",
+  "1273": "ns",
+  "1283": "ns",
+  "1330": "ns"
+ },
+ "pairs": {
+  "153": [
+   4528,
+   0.849
+  ],
+  "225": [
+   3735,
+   0.978
+  ],
+  "259": [
+   4074,
+   0.888
+  ],
+  "266": [
+   3178,
+   0.998
+  ],
+  "711": [
+   4010,
+   0.936
+  ],
+  "1108": [
+   1927,
+   0.893
+  ],
+  "1187": [
+   4984,
+   0.963
+  ],
+  "1273": [
+   5326,
+   0.96
+  ],
+  "1283": [
+   4694,
+   0.983
+  ],
+  "1330": [
+   5672,
+   0.977
+  ]
+ },
+ "examples": [
+  {
+   "test": "A\u00e9cio chora muito e tem medo de ir para a cadeia. Ricardo Noblat, em sua coluna no Globo, informou que A\u00e9cio Neves chorou muito ao saber que a 1a turma do STF decidiu manter sua irm\u00e3, Andrea Neves, presa.\n\nPessoas pr\u00f3ximas do senador disseram que ele est\u00e1 inconformado e tamb\u00e9m com muito medo de ser ",
+   "train": "Noblat: \"A\u00e9cio chora muito e tem medo de ir para a cadeia\".  Ang\u00fastia e u\u00edsque.  Ricardo Noblat, em sua coluna no Globo, informou que A\u00e9cio Neves chorou muito ao saber que a 1a turma do STF decidiu manter sua irm\u00e3, Andrea Neves, presa. Pessoas pr\u00f3ximas do senador disseram que ele est\u00e1 inconformado e",
+   "jaccard": 0.849,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "O para\u00edso dos infratores\n\nPara conseguir um ter\u00e7o dos votos dos deputados, Temer decreta perd\u00e3o de multas\n\nOs projetos de privatiza\u00e7\u00e3o para melhorar o desempenho das contas p\u00fablicas est\u00e3o sendo golpeados no processo de conquista de um ter\u00e7o dos votos da C\u00e2mara para livrar o presidente Temer de respo",
+   "train": " Os projetos de privatiza\u00e7\u00e3o para melhorar o desempenho das contas p\u00fablicas est\u00e3o sendo golpeados no processo de conquista de um ter\u00e7o dos votos da C\u00e2mara para livrar o presidente Temer de responder a investiga\u00e7\u00e3o por crimes de organiza\u00e7\u00e3o criminosa e obstru\u00e7\u00e3o da Justi\u00e7a. Mais agora, depois que foi",
+   "jaccard": 0.978,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "Facebook faz parceria com instituto de George Soros e vira rede social comunista.  Ap\u00f3s a vit\u00f3ria do bilion\u00e1rio Donald Trump nas elei\u00e7\u00f5es americanas, a rede social do Tio Mark decidiu combater as chamadas \"fake news\".  Setores pol\u00edticos e empresariais dos EUA acusam Trump de ter jogado sujo durante ",
+   "train": "Rede Social far\u00e1 parceria com instituto financiado por George Soros para apontar \"not\u00edcias falsas\".  Ap\u00f3s a vit\u00f3ria do bilion\u00e1rio Donald Trump nas elei\u00e7\u00f5es americanas, a rede social do Tio Mark decidiu combater as denominadas \"not\u00edcias falsas\".  Setores pol\u00edticos e empresariais dos EUA acusam Trump ",
+   "jaccard": 0.888,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "As \u2018lul\u00e9culas\u2019 de voc\u00eas\n\nLula se acha a encarna\u00e7\u00e3o de um peda\u00e7o de c\u00e9lulas de cada brasileiro\n\nLula nunca foi modesto. J\u00e1 se comparou a Jesus Cristo, Tiradentes, Nelson Mandela e tantos outros quantos lhe convenham \u00e0 hora e ao tempo. O ex-presidente mais popular do Brasil tem muitos defeitos, mas nu",
+   "train": " Lula nunca foi modesto. J\u00e1 se comparou a Jesus Cristo, Tiradentes, Nelson Mandela e tantos outros quantos lhe convenham \u00e0 hora e ao tempo. O ex-presidente mais popular do Brasil tem muitos defeitos, mas nunca fez ou disse algo que n\u00e3o seja para se exaltar e engrandecer. Apequenar-se, nunca! Dia des",
+   "jaccard": 0.998,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "TRF-4 encerra 2017 mantendo hist\u00f3rico de aumentar senten\u00e7as de S\u00e9rgio Moro. Desde 2015, 35 penas foram aumentadas, 20 foram mantidas e 16, reduzidas. Tribunal ainda condenou 6 absolvidos em 1a inst\u00e2ncia e absolveu outros 6 condenados. Dezessete absolvi\u00e7\u00f5es foram mantidas..  O Tribunal Regional Feder",
+   "train": "TRF4 encerra 2017 mantendo hist\u00f3rico de aumentar senten\u00e7as de S\u00e9rgio Moro\n\nDesde 2015, 35 penas foram aumentadas, 20 foram mantidas e 16, reduzidas. Tribunal ainda condenou 6 absolvidos em 1a inst\u00e2ncia e absolveu outros 6 l\u00e1 condenados. Dezessete absolvi\u00e7\u00f5es foram mantidas.\n\nTribunal Regional Federa",
+   "jaccard": 0.936,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "Corpo do jornalista Toninho Drummond \u00e9 cremado, em Valpara\u00edso de Goi\u00e1s. Ex-diretor da Globo em Bras\u00edlia morreu aos 82 anos, na sexta (23), por fal\u00eancia de m\u00faltiplos \u00f3rg\u00e3os..  O corpo do jornalista Ant\u00f4nio Carlos Drummond, ex-diretor da TV Globo em Bras\u00edlia, conhecido como Toninho Drummond, foi crema",
+   "train": "Corpo do jornalista Toninho Drummond \u00e9 velado em Bras\u00edlia. Diretor da Globo em Bras\u00edlia por 25 anos, ele morreu aos 82, na sexta (23), por fal\u00eancia de m\u00faltiplos \u00f3rg\u00e3os. Corpo ser\u00e1 cremado nesta segunda-feira (26)..  O corpo do jornalista Antonio Carlos Drummond, ex-diretor da TV Globo em Bras\u00edlia, c",
+   "jaccard": 0.893,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "Por 2018, Temer quer agenda social\n\nPlanalto e PMDB tentam viabilizar a candidatura do presidente \u00e0 reelei\u00e7\u00e3o com aumento no Bolsa Fam\u00edlia e financiamento de casa pr\u00f3pria\n\nBRAS\u00cdLIA - O Pal\u00e1cio do Planalto e a c\u00fapula do PMDB t\u00eam uma estrat\u00e9gia pronta para tentar viabilizar a candidatura do presidente",
+   "train": "Por 2018, Temer quer agenda social. Planalto e PMDB tentam viabilizar a candidatura do presidente \u00e0 reelei\u00e7\u00e3o com aumento no Bolsa Fam\u00edlia e financiamento de casa pr\u00f3pria.  BRAS\u00cdLIA -\u00a0O Pal\u00e1cio do Planalto e a c\u00fapula do PMDB t\u00eam uma estrat\u00e9gia pronta para tentar viabilizar a candidatura do president",
+   "jaccard": 0.963,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "DEM tra\u00e7a estrat\u00e9gia para lan\u00e7ar Rodrigo Maia como candidato \u00e0 Presid\u00eancia\n\nEm busca de apoio para se viabilizar como candidato, Maia tenta se firmar como l\u00edder do Centr\u00e3o, grupo do qual fazem parte partidos grandes e m\u00e9dios, entre eles PP, PR, PSD, PRB e PTB\n\nBRAS\u00cdLIA - O DEM trabalha para lan\u00e7ar o",
+   "train": "DEM tra\u00e7a estrat\u00e9gia para lan\u00e7ar Rodrigo Maia como candidato \u00e0 Presid\u00eancia. Em busca de apoio para se viabilizar como candidato, Maia tenta se firmar como l\u00edder do Centr\u00e3o, grupo do qual fazem parte partidos grandes e m\u00e9dios, entre eles PP, PR, PSD, PRB e PTB.  BRAS\u00cdLIA - O DEM trabalha para lan\u00e7ar ",
+   "jaccard": 0.96,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "Juiz determina \u00e1rea para manifestantes e pro\u00edbe acampamento do MST durante julgamento de Lula em Porto Alegre. Recurso do ex-presidente ser\u00e1 julgado em segunda inst\u00e2ncia em 24 de janeiro de 2018. Pedido do MPF para evitar protestos no dia foi atendido parcialmente pelo juiz. .  O juiz federal Os\u00f3rio",
+   "train": "Juiz determina \u00e1rea para manifestantes e pro\u00edbe acampamento do MST durante julgamento de Lula em Porto Alegre\n\nRecurso do ex-presidente ser\u00e1 julgado em segunda inst\u00e2ncia em 24 de janeiro de 2018. Pedido do MPF para evitar protestos no dia foi atendido parcialmente pelo juiz.\n\njuiz federal Os\u00f3rio \u00c1vi",
+   "jaccard": 0.983,
+   "test_label": true,
+   "train_label": true
+  },
+  {
+   "test": "Ex-agente da CIA diz que atentado \u00e0s torres g\u00eameas foi planejado pelo governo dos EUA. .  John conta que era \"fisicamente imposs\u00edvel\" que aeronaves Boeing 767 tivessem atingido as Torres g\u00eameas em no 11 de setembro. \"Eram pilotos amadores\" disse John. \"Nenhum Boeing 767 atingiu as torres g\u00eameas. Foi",
+   "train": "Dono da Learjet diz que atentado \u00e0s torres g\u00eameas foi planejado pelo governo dos EUA. .  John conta que era \"fisicamente imposs\u00edvel\" que aeronaves Boeing 767 tivessem atingido as Torres g\u00eameas em no 11 de setembro. \"Eram pilotos amadores\" disse John. \"Nenhum Boeing 767 atingiu as torres g\u00eameas. Foi ",
+   "jaccard": 0.977,
+   "test_label": false,
+   "train_label": false
+  }
+ ],
+ "seconds": 46.4
+}

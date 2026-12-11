@@ -1,0 +1,33 @@
+{
+ "dataset": "urdu_fake_news",
+ "hub_id": "community-datasets/urdu_fake_news",
+ "mode": "streaming",
+ "n_test": 262,
+ "n_test_audit": 262,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.9913854362033013,
+ "scripts": {
+  "ARABIC": 0.9914,
+  "LATIN": 0.0086
+ },
+ "mark_share": 0.0012430923291685415,
+ "mark_scripts": {
+  "ARABIC": 431
+ },
+ "top_marks": {
+  "U+0650 ARABIC KASRA": 199,
+  "U+064F ARABIC DAMMA": 104,
+  "U+064B ARABIC FATHATAN": 64,
+  "U+0670 ARABIC LETTER SUPERSCRIPT ALEF": 54,
+  "U+0651 ARABIC SHADDA": 4,
+  "U+064E ARABIC FATHA": 3,
+  "U+0652 ARABIC SUKUN": 2,
+  "U+0653 ARABIC MADDAH ABOVE": 1
+ },
+ "text_changed_share": 0.4732824427480916,
+ "n_exact_old": 1,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1,
+ "any_leak_frac_audit": 0.011450381679389313,
+ "seconds": 9.6
+}

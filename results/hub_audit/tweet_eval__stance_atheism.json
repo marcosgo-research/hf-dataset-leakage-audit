@@ -1,0 +1,49 @@
+{
+ "dataset": "tweet_eval__stance_atheism",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "config": "stance_atheism",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 461,
+ "n_test": 220,
+ "n_train_raw": 461,
+ "n_test_raw": 220,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.004545454545454545,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.004545454545454545,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.004545454545454545,
+ "test_internal_dups": 0,
+ "control_recall": 0.875,
+ "leaked_test_idx": [
+  210
+ ],
+ "leak_type": {
+  "210": "ns"
+ },
+ "pairs": {
+  "210": [
+   136,
+   0.981
+  ]
+ },
+ "examples": [
+  {
+   "test": "8 Holy Mary Mother of God, pray for us sinners now and at the hour of our death. Amen. #rosary #teamjesus #God #SemST",
+   "train": "9 Holy Mary Mother of God, pray for us sinners now and at the hour of our death. Amen. #rosary #teamjesus #God #SemST",
+   "jaccard": 0.981,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 6.4
+}

@@ -1,0 +1,651 @@
+{
+ "dataset": "capstone-datasets__customer_support",
+ "hub_id": "Similoluwa/capstone-datasets",
+ "config": "customer_support",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 8951,
+ "n_test": 3075,
+ "n_train_raw": 8951,
+ "n_test_raw": 3075,
+ "n_empty_test": 0,
+ "n_labels": 77,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.026016260162601626,
+ "f_near_conflict": 0.0016260162601626016,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 85,
+ "near_leak_frac": 0.027642276422764227,
+ "near_leak_same_label": 80,
+ "any_leak_frac": 0.027642276422764227,
+ "test_internal_dups": 0,
+ "control_recall": 0.825,
+ "leaked_test_idx": [
+  2,
+  4,
+  56,
+  84,
+  89,
+  90,
+  115,
+  190,
+  224,
+  332,
+  374,
+  466,
+  575,
+  626,
+  632,
+  698,
+  774,
+  797,
+  801,
+  973,
+  977,
+  1011,
+  1032,
+  1090,
+  1111,
+  1113,
+  1179,
+  1193,
+  1199,
+  1200,
+  1260,
+  1300,
+  1321,
+  1324,
+  1412,
+  1442,
+  1443,
+  1475,
+  1479,
+  1507,
+  1508,
+  1529,
+  1631,
+  1709,
+  1725,
+  1728,
+  1748,
+  1780,
+  1844,
+  1857,
+  1915,
+  1917,
+  1918,
+  1925,
+  1928,
+  2013,
+  2083,
+  2135,
+  2136,
+  2152,
+  2159,
+  2213,
+  2280,
+  2320,
+  2322,
+  2327,
+  2412,
+  2416,
+  2464,
+  2483,
+  2540,
+  2682,
+  2718,
+  2722,
+  2727,
+  2740,
+  2773,
+  2862,
+  2947,
+  2955,
+  2956,
+  2958,
+  2959,
+  2994,
+  3068
+ ],
+ "leak_type": {
+  "2": "ns",
+  "4": "ns",
+  "56": "ns",
+  "84": "ns",
+  "89": "ns",
+  "90": "ns",
+  "115": "ns",
+  "190": "ns",
+  "224": "nc",
+  "332": "ns",
+  "374": "ns",
+  "466": "ns",
+  "575": "ns",
+  "626": "ns",
+  "632": "ns",
+  "698": "ns",
+  "774": "ns",
+  "797": "ns",
+  "801": "ns",
+  "973": "ns",
+  "977": "ns",
+  "1011": "ns",
+  "1032": "ns",
+  "1090": "ns",
+  "1111": "ns",
+  "1113": "ns",
+  "1179": "ns",
+  "1193": "ns",
+  "1199": "ns",
+  "1200": "ns",
+  "1260": "ns",
+  "1300": "ns",
+  "1321": "ns",
+  "1324": "ns",
+  "1412": "ns",
+  "1442": "nc",
+  "1443": "ns",
+  "1475": "ns",
+  "1479": "ns",
+  "1507": "ns",
+  "1508": "ns",
+  "1529": "ns",
+  "1631": "ns",
+  "1709": "nc",
+  "1725": "ns",
+  "1728": "ns",
+  "1748": "nc",
+  "1780": "ns",
+  "1844": "ns",
+  "1857": "ns",
+  "1915": "ns",
+  "1917": "ns",
+  "1918": "ns",
+  "1925": "ns",
+  "1928": "ns",
+  "2013": "ns",
+  "2083": "ns",
+  "2135": "ns",
+  "2136": "ns",
+  "2152": "ns",
+  "2159": "ns",
+  "2213": "ns",
+  "2280": "ns",
+  "2320": "ns",
+  "2322": "ns",
+  "2327": "ns",
+  "2412": "ns",
+  "2416": "ns",
+  "2464": "ns",
+  "2483": "ns",
+  "2540": "ns",
+  "2682": "nc",
+  "2718": "ns",
+  "2722": "ns",
+  "2727": "ns",
+  "2740": "ns",
+  "2773": "ns",
+  "2862": "ns",
+  "2947": "ns",
+  "2955": "ns",
+  "2956": "ns",
+  "2958": "ns",
+  "2959": "ns",
+  "2994": "ns",
+  "3068": "ns"
+ },
+ "pairs": {
+  "2": [
+   22,
+   0.848
+  ],
+  "4": [
+   2,
+   0.818
+  ],
+  "56": [
+   184,
+   0.848
+  ],
+  "84": [
+   259,
+   0.968
+  ],
+  "89": [
+   252,
+   0.846
+  ],
+  "90": [
+   251,
+   0.857
+  ],
+  "115": [
+   284,
+   0.852
+  ],
+  "190": [
+   527,
+   0.816
+  ],
+  "224": [
+   5590,
+   0.842
+  ],
+  "332": [
+   1052,
+   0.812
+  ],
+  "374": [
+   1202,
+   0.875
+  ],
+  "466": [
+   1395,
+   0.818
+  ],
+  "575": [
+   1703,
+   0.952
+  ],
+  "626": [
+   1902,
+   0.833
+  ],
+  "632": [
+   1919,
+   0.833
+  ],
+  "698": [
+   2207,
+   0.829
+  ],
+  "774": [
+   2350,
+   0.886
+  ],
+  "797": [
+   2429,
+   0.8
+  ],
+  "801": [
+   2534,
+   0.853
+  ],
+  "973": [
+   2873,
+   0.932
+  ],
+  "977": [
+   2857,
+   0.848
+  ],
+  "1011": [
+   2973,
+   0.857
+  ],
+  "1032": [
+   3039,
+   0.917
+  ],
+  "1090": [
+   3266,
+   0.906
+  ],
+  "1111": [
+   3320,
+   0.903
+  ],
+  "1113": [
+   3324,
+   0.949
+  ],
+  "1179": [
+   3606,
+   0.821
+  ],
+  "1193": [
+   3611,
+   0.833
+  ],
+  "1199": [
+   3626,
+   0.852
+  ],
+  "1200": [
+   3617,
+   0.867
+  ],
+  "1260": [
+   3778,
+   0.892
+  ],
+  "1300": [
+   3884,
+   0.842
+  ],
+  "1321": [
+   3962,
+   0.875
+  ],
+  "1324": [
+   3968,
+   0.897
+  ],
+  "1412": [
+   4260,
+   0.815
+  ],
+  "1442": [
+   4033,
+   0.84
+  ],
+  "1443": [
+   4341,
+   0.81
+  ],
+  "1475": [
+   4316,
+   0.818
+  ],
+  "1479": [
+   4438,
+   0.895
+  ],
+  "1507": [
+   4423,
+   0.868
+  ],
+  "1508": [
+   4422,
+   0.838
+  ],
+  "1529": [
+   4534,
+   0.8
+  ],
+  "1631": [
+   4782,
+   0.844
+  ],
+  "1709": [
+   4863,
+   0.944
+  ],
+  "1725": [
+   4992,
+   0.84
+  ],
+  "1728": [
+   5007,
+   0.826
+  ],
+  "1748": [
+   4571,
+   0.8
+  ],
+  "1780": [
+   5170,
+   0.882
+  ],
+  "1844": [
+   5379,
+   0.934
+  ],
+  "1857": [
+   5441,
+   0.862
+  ],
+  "1915": [
+   5529,
+   0.864
+  ],
+  "1917": [
+   5575,
+   0.879
+  ],
+  "1918": [
+   5626,
+   0.889
+  ],
+  "1925": [
+   5616,
+   0.939
+  ],
+  "1928": [
+   5660,
+   0.889
+  ],
+  "2013": [
+   5845,
+   0.852
+  ],
+  "2083": [
+   6081,
+   0.901
+  ],
+  "2135": [
+   6294,
+   0.862
+  ],
+  "2136": [
+   6295,
+   0.857
+  ],
+  "2152": [
+   6340,
+   0.806
+  ],
+  "2159": [
+   6381,
+   0.8
+  ],
+  "2213": [
+   6514,
+   0.846
+  ],
+  "2280": [
+   6672,
+   0.836
+  ],
+  "2320": [
+   6800,
+   0.892
+  ],
+  "2322": [
+   6801,
+   0.846
+  ],
+  "2327": [
+   6781,
+   0.818
+  ],
+  "2412": [
+   7069,
+   0.958
+  ],
+  "2416": [
+   7070,
+   0.957
+  ],
+  "2464": [
+   7166,
+   0.8
+  ],
+  "2483": [
+   7211,
+   0.8
+  ],
+  "2540": [
+   7392,
+   0.929
+  ],
+  "2682": [
+   583,
+   0.8
+  ],
+  "2718": [
+   8014,
+   0.833
+  ],
+  "2722": [
+   8014,
+   0.861
+  ],
+  "2727": [
+   8001,
+   0.8
+  ],
+  "2740": [
+   8040,
+   0.812
+  ],
+  "2773": [
+   8119,
+   0.816
+  ],
+  "2862": [
+   8285,
+   0.814
+  ],
+  "2947": [
+   8415,
+   0.846
+  ],
+  "2955": [
+   8537,
+   0.824
+  ],
+  "2956": [
+   8543,
+   0.854
+  ],
+  "2958": [
+   8545,
+   0.816
+  ],
+  "2959": [
+   8546,
+   0.8
+  ],
+  "2994": [
+   8595,
+   0.846
+  ],
+  "3068": [
+   8933,
+   0.809
+  ]
+ },
+ "examples": [
+  {
+   "test": "Could you please activate my card",
+   "train": "Hi, would you please activate my card?",
+   "jaccard": 0.848,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "How can I activate my card>",
+   "train": "Can I activate my card?",
+   "jaccard": 0.818,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "How old do you have to be to be able to open an account?",
+   "train": "How old do you have to be to open an account?",
+   "jaccard": 0.848,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Can I use my Apple Watch to to top up?",
+   "train": "Can I use my apple watch to top-up?",
+   "jaccard": 0.968,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "How can I top up my Google Pay?",
+   "train": "Can I top-up my google pay?",
+   "jaccard": 0.846,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "How can I top up with Google Pay?",
+   "train": "Can I top up with Google Pay?",
+   "jaccard": 0.857,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "can i top up with apple pay",
+   "train": "How can I top up with Apple Pay?",
+   "jaccard": 0.852,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Where can I find the \"auto-top\" feature?",
+   "train": "Where can I find the auto-top up feature?",
+   "jaccard": 0.816,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "My transfer is pending.",
+   "train": "A transfer is pending.",
+   "jaccard": 0.842,
+   "test_label": 5,
+   "train_label": 48
+  },
+  {
+   "test": "I made a mistake and need to cancel a transaction",
+   "train": "I made a mistake and need to cancel a transfer.",
+   "jaccard": 0.812,
+   "test_label": 8,
+   "train_label": 8
+  },
+  {
+   "test": "My card is about to expire. How do I get a new one?",
+   "train": "My card is about to expire.  How do I get a new card?",
+   "jaccard": 0.875,
+   "test_label": 9,
+   "train_label": 9
+  },
+  {
+   "test": "My card hasn't arrived yet.",
+   "train": "My card hasn't arrived.",
+   "jaccard": 0.818,
+   "test_label": 11,
+   "train_label": 11
+  },
+  {
+   "test": "I think my card is broken",
+   "train": "I think my card is broke?",
+   "jaccard": 0.952,
+   "test_label": 14,
+   "train_label": 14
+  },
+  {
+   "test": "Why did I have to pay extra because I paid with card?",
+   "train": "Why did I have to pay extra because I paid with my card?",
+   "jaccard": 0.833,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "Why was I charged an extra fee when paying with my card?",
+   "train": "Why was I charged an extra fee when paying with card?",
+   "jaccard": 0.833,
+   "test_label": 15,
+   "train_label": 15
+  }
+ ],
+ "seconds": 10.2
+}

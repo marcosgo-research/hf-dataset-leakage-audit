@@ -1,0 +1,27 @@
+{
+ "dataset": "kurdishsentimentclassification",
+ "hub_id": "mteb/KurdishSentimentClassification",
+ "mode": "streaming",
+ "n_test": 1987,
+ "n_test_audit": 1987,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.9963094475813493,
+ "scripts": {
+  "ARABIC": 0.9963,
+  "LATIN": 0.0037
+ },
+ "mark_share": 0.000534380409149522,
+ "mark_scripts": {
+  "ARABIC": 46
+ },
+ "top_marks": {
+  "U+0650 ARABIC KASRA": 37,
+  "U+064E ARABIC FATHA": 9
+ },
+ "text_changed_share": 0.019627579265223957,
+ "n_exact_old": 16,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 16,
+ "any_leak_frac_audit": 0.07750377453447409,
+ "seconds": 9.1
+}

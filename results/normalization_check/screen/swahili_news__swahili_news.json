@@ -1,0 +1,30 @@
+{
+ "dataset": "swahili_news__swahili_news",
+ "hub_id": "community-datasets/swahili_news",
+ "mode": "streaming",
+ "n_test": 7338,
+ "n_test_audit": 7338,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999942576381834,
+ "scripts": {
+  "LATIN": 1.0,
+  "THAI": 0.0,
+  "HAN": 0.0,
+  "ARABIC": 0.0
+ },
+ "mark_share": 6.825336011291836e-07,
+ "mark_scripts": {
+  "THAI": 7,
+  "GENERIC": 2
+ },
+ "top_marks": {
+  "U+0E34 THAI CHARACTER SARA I": 7,
+  "U+FE0F VARIATION SELECTOR-16": 2
+ },
+ "text_changed_share": 0.0002725538293813028,
+ "n_exact_old": 47,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 47,
+ "any_leak_frac_audit": 0.017034614336331425,
+ "seconds": 13.8
+}

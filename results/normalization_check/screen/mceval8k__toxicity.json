@@ -1,0 +1,25 @@
+{
+ "dataset": "mceval8k__toxicity",
+ "hub_id": "iszhaoxin/MCEval8K",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.999377658511519,
+ "scripts": {
+  "LATIN": 0.9994,
+  "ARABIC": 0.0006,
+  "GREEK": 0.0,
+  "HAN": 0.0,
+  "HEBREW": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.01,
+ "seconds": 9.9
+}

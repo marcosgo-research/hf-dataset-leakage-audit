@@ -1,0 +1,23 @@
+{
+ "dataset": "twitter-financial-news-topic",
+ "hub_id": "zeroshot/twitter-financial-news-topic",
+ "mode": "streaming",
+ "n_test": 4117,
+ "n_test_audit": 4117,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999929966594066,
+ "scripts": {
+  "LATIN": 1.0,
+  "CYRILLIC": 0.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 1,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1,
+ "any_leak_frac_audit": 0.10905999514209376,
+ "seconds": 8.7
+}

@@ -1,0 +1,21 @@
+{
+ "dataset": "multilingual-sentiment-classification__hrv",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 437,
+ "n_test_audit": 437,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 5,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 5,
+ "any_leak_frac_audit": 0.011441647597254004,
+ "seconds": 13.3
+}

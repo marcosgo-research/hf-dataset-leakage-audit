@@ -1,0 +1,128 @@
+{
+ "dataset": "fomc_communication",
+ "hub_id": "gtfintechlab/fomc_communication",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1984,
+ "n_test": 496,
+ "n_train_raw": 1984,
+ "n_test_raw": 496,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.038306451612903226,
+ "f_exact_conflict": 0.0020161290322580645,
+ "f_near_same": 0.008064516129032258,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 49,
+ "exact_leak": 20,
+ "exact_leak_frac": 0.04032258064516129,
+ "exact_leak_same_label": 19,
+ "near_leak": 4,
+ "near_leak_frac": 0.008064516129032258,
+ "near_leak_same_label": 4,
+ "any_leak_frac": 0.04838709677419355,
+ "test_internal_dups": 4,
+ "control_recall": 0.925,
+ "leaked_test_idx": [
+  20,
+  31,
+  59,
+  80,
+  83,
+  91,
+  105,
+  106,
+  134,
+  156,
+  168,
+  174,
+  175,
+  187,
+  188,
+  208,
+  216,
+  219,
+  236,
+  246,
+  258,
+  302,
+  379,
+  466
+ ],
+ "leak_type": {
+  "20": "es",
+  "31": "es",
+  "59": "es",
+  "80": "ec",
+  "83": "es",
+  "91": "es",
+  "105": "es",
+  "106": "es",
+  "134": "es",
+  "156": "es",
+  "168": "es",
+  "174": "es",
+  "175": "ns",
+  "187": "es",
+  "188": "ns",
+  "208": "es",
+  "216": "es",
+  "219": "es",
+  "236": "ns",
+  "246": "es",
+  "258": "ns",
+  "302": "es",
+  "379": "es",
+  "466": "es"
+ },
+ "pairs": {
+  "175": [
+   265,
+   0.854
+  ],
+  "188": [
+   875,
+   0.878
+  ],
+  "236": [
+   1291,
+   0.876
+  ],
+  "258": [
+   670,
+   0.995
+  ]
+ },
+ "examples": [
+  {
+   "test": "In furtherance of these objectives, the Committee at this meeting established ranges for growth of M2 and M3 of 1 to 5 percent and 2 to 6 percent respectively, measured from the fourth quarter of 1998 to the fourth quarter of 1999.",
+   "train": "In furtherance of these objectives, the Committee at its meeting in February established ranges for growth of M2 and M3 of 1 to 5 percent and 2 to 6 percent respectively, measured from the fourth quarter of 1998 to the fourth quarter of 1999.",
+   "jaccard": 0.854,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Although in a number of sectors of the economy the imbalances between demand and supply\u00e2\u20ac\u201dincluding labor supply\u00e2\u20ac\u201dare substantial, I do continue to judge that these imbalances are likely to dissipate over time as the labor market and global supply chains eventually adjust and, importantly, do so wi",
+   "train": "Although in a number of sectors of the economy the imbalances between demand and supply\u00e2\u20ac\u201dincluding labor supply\u00e2\u20ac\u201dare substantial, I do continue to judge that these imbalances are likely to dissipate over time as the labor market and global supply chains eventually adjust and, importantly, do so wi",
+   "jaccard": 0.878,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "I look forward, as always, to my conversation with Ellen Zentner, but first, please allow me to offer a few remarks on the economic outlook, Federal Reserve monetary policy, and our new monetary policy framework.",
+   "train": "I look forward, as always, to my conversation with Tim, but first, please allow me to offer a few remarks on the economic outlook, Federal Reserve monetary policy, and our new monetary policy framework.",
+   "jaccard": 0.876,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "1 The longer-run projections represent each participant's assessment of the rate to which each variable would be expected to converge, over time, under appropriate monetary policy and in the absence of further shocks to the economy.",
+   "train": "The longer-run projections represent each participant's assessment of the rate to which each variable would be expected to converge, over time, under appropriate monetary policy and in the absence of further shocks to the economy.",
+   "jaccard": 0.995,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 5.2
+}

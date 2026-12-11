@@ -1,0 +1,62 @@
+[
+ {
+  "dataset": "imdb",
+  "model": "lvwerra/distilbert-imdb",
+  "max_len": 512,
+  "label_map": {
+   "0": 0,
+   "1": 1
+  },
+  "reported_acc": 0.928,
+  "n_test": 25000,
+  "n_leaked": 124,
+  "n_clean_eval": 3000,
+  "clean_sampled": true,
+  "acc_full_est": 0.9293121600000002,
+  "acc_clean": 0.929,
+  "acc_leaked": 0.9919354838709677,
+  "acc_clean_ci": [
+   0.919250500981293,
+   0.9376522065383048
+  ],
+  "acc_leaked_ci": [
+   0.9557309233977271,
+   0.9985750302198744
+  ],
+  "inflation_pp": 0.03121600000001168,
+  "n_conflict": 0,
+  "conflict_pred_train_label": 0,
+  "conflict_pred_test_label": 0,
+  "seconds": 26109.0
+ },
+ {
+  "dataset": "imdb",
+  "model": "textattack/bert-base-uncased-imdb",
+  "max_len": 128,
+  "label_map": {
+   "0": 0,
+   "1": 1
+  },
+  "reported_acc": 0.89088,
+  "n_test": 25000,
+  "n_leaked": 124,
+  "n_clean_eval": 3000,
+  "clean_sampled": true,
+  "acc_full_est": 0.8981742399999999,
+  "acc_clean": 0.8976666666666666,
+  "acc_leaked": 1.0,
+  "acc_clean_ci": [
+   0.8863073060418878,
+   0.9080088789393708
+  ],
+  "acc_leaked_ci": [
+   0.9699503135129722,
+   0.9999999999999999
+  ],
+  "inflation_pp": 0.05075733333332888,
+  "n_conflict": 0,
+  "conflict_pred_train_label": 0,
+  "conflict_pred_test_label": 0,
+  "seconds": 1009.6
+ }
+]

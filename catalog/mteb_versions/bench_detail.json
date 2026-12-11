@@ -1,0 +1,1288 @@
+{
+ "MTEB(Multilingual, v1)": {
+  "tasks": {
+   "CzechProductReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DBpediaClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "EstonianValenceClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "FilipinoShopeeReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "KorSarcasmClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "KurdishSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "MacedonianTweetSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AfriSentiClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "amh",
+     "arq",
+     "ary",
+     "hau",
+     "ibo",
+     "kin",
+     "por",
+     "pcm",
+     "swa",
+     "twi",
+     "tso",
+     "yor"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "en-ext",
+     "en",
+     "de",
+     "ja"
+    ]
+   },
+   "CataloniaTweetClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "spanish",
+     "catalan"
+    ]
+   },
+   "CyrillicTurkicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "IndicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NordicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NusaParagraphEmotionClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "btk",
+     "bew",
+     "bug",
+     "jav",
+     "mad",
+     "mak",
+     "min",
+     "mui",
+     "rej",
+     "sun"
+    ]
+   },
+   "NusaX-senti": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "ace",
+     "ban",
+     "bjn",
+     "bug",
+     "eng",
+     "ind",
+     "jav",
+     "mad",
+     "min",
+     "nij",
+     "sun",
+     "bbc"
+    ]
+   },
+   "SwissJudgementClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "de",
+     "fr",
+     "it"
+    ]
+   },
+   "NepaliNewsClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "OdiaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PolEmo2.0-OUT": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PAC": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "SlovakMovieReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DalajClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "TswanaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Multilingual text embedding quality across 250+ languages spanning bitext mining, classification, clustering, retrieval, reranking, and semantic similarity. Superseded by MTEB(Multilingual, v2) after SNLHierarchicalClustering was removed from Hugging Face Hub.",
+  "reference": "https://arxiv.org/abs/2502.13595"
+ },
+ "MTEB(Multilingual, v2)": {
+  "tasks": {
+   "CzechProductReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DBpediaClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "EstonianValenceClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "FilipinoShopeeReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "KorSarcasmClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "KurdishSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "MacedonianTweetSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AfriSentiClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "amh",
+     "arq",
+     "ary",
+     "hau",
+     "ibo",
+     "kin",
+     "por",
+     "pcm",
+     "swa",
+     "twi",
+     "tso",
+     "yor"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "en-ext",
+     "en",
+     "de",
+     "ja"
+    ]
+   },
+   "CataloniaTweetClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "spanish",
+     "catalan"
+    ]
+   },
+   "CyrillicTurkicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "IndicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NordicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NusaParagraphEmotionClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "btk",
+     "bew",
+     "bug",
+     "jav",
+     "mad",
+     "mak",
+     "min",
+     "mui",
+     "rej",
+     "sun"
+    ]
+   },
+   "NusaX-senti": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "ace",
+     "ban",
+     "bjn",
+     "bug",
+     "eng",
+     "ind",
+     "jav",
+     "mad",
+     "min",
+     "nij",
+     "sun",
+     "bbc"
+    ]
+   },
+   "SwissJudgementClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "de",
+     "fr",
+     "it"
+    ]
+   },
+   "NepaliNewsClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "OdiaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PolEmo2.0-OUT": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PAC": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "SlovakMovieReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DalajClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "TswanaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "MMTEB measures multilingual text embedding quality across 250+ languages spanning classification, clustering, retrieval semantic similarity and more, driven by curated community contributions.",
+  "reference": "https://arxiv.org/abs/2502.13595"
+ },
+ "MTEB(Multilingual, v2.1)": {
+  "tasks": {
+   "CzechProductReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DBpediaClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "EstonianValenceClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "FilipinoShopeeReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "KurdishSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "MacedonianTweetSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AfriSentiClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "amh",
+     "arq",
+     "ary",
+     "hau",
+     "ibo",
+     "kin",
+     "por",
+     "pcm",
+     "swa",
+     "twi",
+     "tso",
+     "yor"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "en-ext",
+     "en",
+     "de",
+     "ja"
+    ]
+   },
+   "CataloniaTweetClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "spanish",
+     "catalan"
+    ]
+   },
+   "CyrillicTurkicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "IndicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NordicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NusaParagraphEmotionClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "btk",
+     "bew",
+     "bug",
+     "jav",
+     "mad",
+     "mak",
+     "min",
+     "mui",
+     "rej",
+     "sun"
+    ]
+   },
+   "NusaX-senti": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "ace",
+     "ban",
+     "bjn",
+     "bug",
+     "eng",
+     "ind",
+     "jav",
+     "mad",
+     "min",
+     "nij",
+     "sun",
+     "bbc"
+    ]
+   },
+   "SwissJudgementClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "de",
+     "fr",
+     "it"
+    ]
+   },
+   "NepaliNewsClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "OdiaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PolEmo2.0-OUT": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PAC": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "SlovakMovieReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "TswanaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "MMTEB measures multilingual text embedding quality across 250+ languages spanning classification, clustering, retrieval semantic similarity and more, driven by curated community contributions. Compared to v2, v2.1 removes 10 tasks due to concerns about relevance and quality.",
+  "reference": "https://arxiv.org/abs/2502.13595"
+ },
+ "MTEB(eng, v1)": {
+  "tasks": {
+   "AmazonReviewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "en"
+    ]
+   },
+   "MTOPDomainClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "en"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "TweetSentimentExtractionClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "en"
+    ]
+   }
+  },
+  "description": "English text embedding quality across classification, clustering, retrieval, reranking, pair classification, and semantic similarity. We recommend using [MTEB(eng, v2)](http://mteb-leaderboard.hf.space/?benchmark_name=MTEB%28eng%2C+v2%29) instead, which resolves [a known scoring bug](https://github.com/embeddings-benchmark/mteb/issues/1156), uses updated task versions, and removes common fine-tuning datasets such as MSMARCO for more comparable scores.",
+  "reference": null
+ },
+ "MTEB(eng, v2)": {
+  "tasks": {
+   "MTOPDomainClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "en"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "TweetSentimentExtractionClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "en"
+    ]
+   }
+  },
+  "description": "English text embedding quality across classification, clustering, retrieval, reranking, pair classification, and semantic similarity, prioritizing tasks not commonly used for fine-tuning to give a more realistic estimate of generalization performance. The original v1 leaderboard is available under [MTEB(eng, v1)](http://mteb-leaderboard.hf.space/?benchmark_name=MTEB%28eng%2C+v1%29).",
+  "reference": null
+ },
+ "MTEB(Europe, v1)": {
+  "tasks": {
+   "CzechProductReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DBpediaClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "EstonianValenceClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "en-ext",
+     "en",
+     "de"
+    ]
+   },
+   "SwissJudgementClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "de",
+     "fr",
+     "it"
+    ]
+   },
+   "PolEmo2.0-OUT": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DalajClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Text embedding quality across European languages spanning bitext mining, classification, clustering, pair classification, retrieval, reranking, and semantic similarity.",
+  "reference": null
+ },
+ "MTEB(Europe, v1.1)": {
+  "tasks": {
+   "CzechProductReviewSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DBpediaClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "ToxicConversationsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "EstonianValenceClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "en-ext",
+     "en",
+     "de"
+    ]
+   },
+   "SwissJudgementClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "de",
+     "fr",
+     "it"
+    ]
+   },
+   "PolEmo2.0-OUT": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Text embedding quality across European languages spanning bitext mining, classification, clustering, pair classification, retrieval, reranking, and semantic similarity. Compared to v1, v1.1 removes TempReasonL1, SpartQA, and WinoGrande (reasoning rather than retrieval), WebLINXCandidatesReranking (specialized web-agent reranking), the instruction-retrieval (FollowIR) tasks Core17InstructionRetrieval, News21InstructionRetrieval, and Robust04InstructionRetrieval, and the linguistic acceptability tasks ScalaClassification and DalajClassification.",
+  "reference": null
+ },
+ "MTEB(Scandinavian, v1)": {
+  "tasks": {
+   "DanishPoliticalCommentsClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DalajClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "DKHateClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NordicLangClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "NorwegianParliamentClassification": {
+    "eval_splits": [
+     "test",
+     "validation"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "SwedishSentimentClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Scandinavian text embedding quality covering Danish, Swedish, Norwegian Bokm\u00e5l, and Nynorsk and spanning classification, clustering, retrieval as well as bitext  tasks across dialects or written forms.",
+  "reference": "https://kennethenevoldsen.github.io/scandinavian-embedding-benchmark/"
+ },
+ "MTEB(Africa, v1)": {
+  "tasks": {
+   "AfriSentiClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "amh",
+     "arq",
+     "ary",
+     "hau",
+     "ibo",
+     "kin",
+     "por",
+     "pcm",
+     "swa",
+     "twi",
+     "tso",
+     "yor"
+    ]
+   },
+   "MultilingualSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "eng",
+     "bam"
+    ]
+   },
+   "TswanaNewsClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Text embedding quality across African languages spanning bitext mining, classification, clustering, pair classification, retrieval, reranking, and semantic similarity.",
+  "reference": "https://arxiv.org/abs/2510.23896"
+ },
+ "MTEB(slk, v1)": {
+  "tasks": {
+   "SlovakMovieReviewSentimentClassification.v2": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "MultilingualSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "slk"
+    ]
+   }
+  },
+  "description": "Slovak Massive Text Embedding Benchmark (SkMTEB), the first comprehensive benchmark for text embeddings in Slovak, a low-resource West Slavic language. SkMTEB consists of 31 tasks across 7 task types, with tasks adapted from both existing and novel resources.",
+  "reference": "https://aclanthology.org/2026.acl-long.2114/"
+ },
+ "MTEB(pol, v1)": {
+  "tasks": {
+   "PolEmo2.0-OUT": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   },
+   "PAC": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Polish text embedding quality across classification, clustering, pair classification, retrieval, and semantic similarity, combining adapted community datasets with a novel Polish scientific literature corpus (PLSC).",
+  "reference": "https://aclanthology.org/2026.findings-acl.1773/"
+ },
+ "MTEB(rus, v1)": {
+  "tasks": {
+   "GeoreviewClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Russian text embedding quality across classification, clustering, reranking, pair classification, retrieval, and semantic similarity, including novel Russian-specific tasks in each category.",
+  "reference": "https://aclanthology.org/2023.eacl-main.148/"
+ },
+ "MTEB(rus, v1.1)": {
+  "tasks": {
+   "GeoreviewClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Russian text embedding quality across classification, clustering, reranking, pair classification, retrieval, and semantic similarity. In v1.1, MIRACLRetrieval and RiaNewsRetrieval were replaced with their HardNegatives variants (v2), which include improved default prompts.",
+  "reference": "https://aclanthology.org/2023.eacl-main.148/"
+ },
+ "MTEB(Indic, v1)": {
+  "tasks": {
+   "NepaliNewsClassification": {
+    "eval_splits": [
+     "train"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Text embedding quality across Indic languages spanning bitext mining, classification, clustering, pair classification, retrieval, reranking, and semantic similarity.",
+  "reference": null
+ },
+ "MTEB(deu, v1)": {
+  "tasks": {
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "de"
+    ]
+   },
+   "AmazonReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "de"
+    ]
+   },
+   "MTOPDomainClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "de"
+    ]
+   }
+  },
+  "description": "German text embedding quality across classification, clustering, pair classification, reranking, retrieval, and semantic similarity.",
+  "reference": "https://aclanthology.org/2023.konvens-main.20/"
+ },
+ "MTEB(fra, v1)": {
+  "tasks": {
+   "AmazonReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "fr"
+    ]
+   },
+   "MTOPDomainClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "fr"
+    ]
+   }
+  },
+  "description": "French text embedding quality across classification, clustering, pair classification, reranking, retrieval, and semantic similarity, using high-quality native French datasets.",
+  "reference": "https://arxiv.org/abs/2405.20468"
+ },
+ "MTEB(jpn, v1)": {
+  "tasks": {
+   "AmazonReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "ja"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "ja"
+    ]
+   }
+  },
+  "description": "Japanese text embedding quality across clustering, classification, semantic similarity, pair classification, retrieval, and reranking.",
+  "reference": "https://github.com/sbintuitions/JMTEB"
+ },
+ "MTEB(tha, v1)": {
+  "tasks": {
+   "MTOPDomainClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "th"
+    ]
+   }
+  },
+  "description": "Thai text embedding quality across classification, clustering, pair classification, reranking, and retrieval. Tasks are native Thai or high-quality human translations; machine-translated and cross-lingual tasks are excluded.",
+  "reference": null
+ },
+ "JMTEB(v2)": {
+  "tasks": {
+   "AmazonReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "ja"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "ja"
+    ]
+   },
+   "JapaneseSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Japanese text embedding quality across clustering, classification, semantic similarity, retrieval, and reranking. v2 extends the benchmark to 28 datasets for more comprehensive evaluation compared with MTEB(jpn, v1).",
+  "reference": "https://github.com/sbintuitions/JMTEB"
+ },
+ "JMTEB-lite(v1)": {
+  "tasks": {
+   "AmazonReviewsClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "ja"
+    ]
+   },
+   "AmazonCounterfactualClassification": {
+    "eval_splits": [
+     "validation",
+     "test"
+    ],
+    "hf_subsets": [
+     "ja"
+    ]
+   },
+   "JapaneseSentimentClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "default"
+    ]
+   }
+  },
+  "description": "Japanese text embedding quality across clustering, classification, semantic similarity, retrieval, and reranking, with heavy datasets optimized via hard negative pooling to enable faster evaluation while maintaining rankings consistent with JMTEB.",
+  "reference": "https://huggingface.co/datasets/sbintuitions/JMTEB-lite"
+ },
+ "MTEB(Africa, v1, lite)": {
+  "tasks": {
+   "AfriSentiClassification": {
+    "eval_splits": [
+     "test"
+    ],
+    "hf_subsets": [
+     "amh",
+     "hau",
+     "ibo",
+     "kin",
+     "yor"
+    ]
+   }
+  },
+  "description": "Text embedding quality across 9 geographically diverse African languages, covering bitext mining, classification, clustering, pair classification, and retrieval. A computationally lighter subset of MTEB(Africa, v1) designed for faster evaluation.",
+  "reference": "https://arxiv.org/abs/2510.23896"
+ }
+}

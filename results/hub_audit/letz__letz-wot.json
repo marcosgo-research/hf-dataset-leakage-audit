@@ -1,0 +1,869 @@
+{
+ "dataset": "letz__letz-wot",
+ "hub_id": "fredxlpy/LETZ",
+ "config": "LETZ-WoT",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 160542,
+ "n_test": 20140,
+ "n_train_raw": 160542,
+ "n_test_raw": 20140,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0004965243296921549,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.002929493545183714,
+ "f_near_conflict": 0.002929493545183714,
+ "train_internal_dups": 143471,
+ "exact_leak": 10,
+ "exact_leak_frac": 0.0004965243296921549,
+ "exact_leak_same_label": 10,
+ "near_leak": 118,
+ "near_leak_frac": 0.005858987090367428,
+ "near_leak_same_label": 59,
+ "any_leak_frac": 0.006355511420059583,
+ "test_internal_dups": 17247,
+ "control_recall": 0.83,
+ "leaked_test_idx": [
+  119,
+  401,
+  464,
+  466,
+  489,
+  746,
+  875,
+  905,
+  1282,
+  1723,
+  1724,
+  1725,
+  1735,
+  1844,
+  1857,
+  1934,
+  1950,
+  1970,
+  2329,
+  2461,
+  2535,
+  2790,
+  3124,
+  3136,
+  3208,
+  3245,
+  3287,
+  3334,
+  3622,
+  3693,
+  3746,
+  4041,
+  4119,
+  4134,
+  4230,
+  4387,
+  4496,
+  4661,
+  4703,
+  4954,
+  5133,
+  5198,
+  5531,
+  5993,
+  6746,
+  6756,
+  6798,
+  6841,
+  6842,
+  6986,
+  6988,
+  7082,
+  7472,
+  7919,
+  7927,
+  8005,
+  8201,
+  8689,
+  9106,
+  9138,
+  9155,
+  9206,
+  9230,
+  9334,
+  9685,
+  9739,
+  9813,
+  9998,
+  10216,
+  10423,
+  10828,
+  10914,
+  11043,
+  11121,
+  11219,
+  11502,
+  11719,
+  11768,
+  11926,
+  12031,
+  12039,
+  12388,
+  12517,
+  12702,
+  13083,
+  13164,
+  13323,
+  13447,
+  13483,
+  13657,
+  13796,
+  13836,
+  13854,
+  14096,
+  14125,
+  14547,
+  14811,
+  14924,
+  15422,
+  15500,
+  15518,
+  15649,
+  16588,
+  16695,
+  16768,
+  16814,
+  16861,
+  17290,
+  17320,
+  17360,
+  17422,
+  17504,
+  17642,
+  17916,
+  18037,
+  18071,
+  18177,
+  18248,
+  18685,
+  18868,
+  18948,
+  19106,
+  19157,
+  19368,
+  19436,
+  19518,
+  19923,
+  20101
+ ],
+ "leak_type": {
+  "119": "ns",
+  "401": "nc",
+  "464": "nc",
+  "466": "ns",
+  "489": "es",
+  "746": "ns",
+  "875": "ns",
+  "905": "nc",
+  "1282": "ns",
+  "1723": "es",
+  "1724": "ns",
+  "1725": "ns",
+  "1735": "ns",
+  "1844": "es",
+  "1857": "ns",
+  "1934": "ns",
+  "1950": "nc",
+  "1970": "nc",
+  "2329": "nc",
+  "2461": "nc",
+  "2535": "nc",
+  "2790": "ns",
+  "3124": "nc",
+  "3136": "ns",
+  "3208": "ns",
+  "3245": "ns",
+  "3287": "nc",
+  "3334": "es",
+  "3622": "ns",
+  "3693": "nc",
+  "3746": "nc",
+  "4041": "nc",
+  "4119": "ns",
+  "4134": "ns",
+  "4230": "ns",
+  "4387": "nc",
+  "4496": "nc",
+  "4661": "nc",
+  "4703": "nc",
+  "4954": "nc",
+  "5133": "nc",
+  "5198": "es",
+  "5531": "nc",
+  "5993": "ns",
+  "6746": "nc",
+  "6756": "ns",
+  "6798": "ns",
+  "6841": "ns",
+  "6842": "nc",
+  "6986": "nc",
+  "6988": "ns",
+  "7082": "nc",
+  "7472": "nc",
+  "7919": "nc",
+  "7927": "nc",
+  "8005": "ns",
+  "8201": "nc",
+  "8689": "ns",
+  "9106": "ns",
+  "9138": "nc",
+  "9155": "nc",
+  "9206": "nc",
+  "9230": "ns",
+  "9334": "ns",
+  "9685": "ns",
+  "9739": "nc",
+  "9813": "nc",
+  "9998": "es",
+  "10216": "ns",
+  "10423": "ns",
+  "10828": "ns",
+  "10914": "nc",
+  "11043": "ns",
+  "11121": "nc",
+  "11219": "ns",
+  "11502": "ns",
+  "11719": "ns",
+  "11768": "nc",
+  "11926": "ns",
+  "12031": "nc",
+  "12039": "ns",
+  "12388": "ns",
+  "12517": "ns",
+  "12702": "nc",
+  "13083": "ns",
+  "13164": "nc",
+  "13323": "nc",
+  "13447": "ns",
+  "13483": "nc",
+  "13657": "ns",
+  "13796": "nc",
+  "13836": "nc",
+  "13854": "es",
+  "14096": "es",
+  "14125": "ns",
+  "14547": "ns",
+  "14811": "ns",
+  "14924": "nc",
+  "15422": "ns",
+  "15500": "nc",
+  "15518": "nc",
+  "15649": "ns",
+  "16588": "ns",
+  "16695": "nc",
+  "16768": "nc",
+  "16814": "ns",
+  "16861": "ns",
+  "17290": "nc",
+  "17320": "nc",
+  "17360": "ns",
+  "17422": "es",
+  "17504": "ns",
+  "17642": "ns",
+  "17916": "nc",
+  "18037": "ns",
+  "18071": "ns",
+  "18177": "nc",
+  "18248": "nc",
+  "18685": "ns",
+  "18868": "ns",
+  "18948": "es",
+  "19106": "nc",
+  "19157": "nc",
+  "19368": "nc",
+  "19436": "nc",
+  "19518": "nc",
+  "19923": "nc",
+  "20101": "ns"
+ },
+ "pairs": {
+  "119": [
+   27572,
+   0.808
+  ],
+  "401": [
+   700,
+   0.822
+  ],
+  "464": [
+   33903,
+   0.904
+  ],
+  "466": [
+   39048,
+   0.831
+  ],
+  "746": [
+   11570,
+   0.829
+  ],
+  "875": [
+   121993,
+   0.88
+  ],
+  "905": [
+   15892,
+   0.859
+  ],
+  "1282": [
+   13393,
+   0.853
+  ],
+  "1724": [
+   13393,
+   0.853
+  ],
+  "1725": [
+   121993,
+   0.88
+  ],
+  "1735": [
+   27572,
+   0.808
+  ],
+  "1857": [
+   5121,
+   0.833
+  ],
+  "1934": [
+   27628,
+   0.97
+  ],
+  "1950": [
+   13393,
+   0.853
+  ],
+  "1970": [
+   700,
+   0.822
+  ],
+  "2329": [
+   31987,
+   0.842
+  ],
+  "2461": [
+   7296,
+   0.89
+  ],
+  "2535": [
+   27628,
+   0.97
+  ],
+  "2790": [
+   121993,
+   0.88
+  ],
+  "3124": [
+   7296,
+   0.89
+  ],
+  "3136": [
+   53600,
+   0.945
+  ],
+  "3208": [
+   7099,
+   0.92
+  ],
+  "3245": [
+   15892,
+   0.859
+  ],
+  "3287": [
+   5437,
+   0.889
+  ],
+  "3622": [
+   5437,
+   0.889
+  ],
+  "3693": [
+   5437,
+   0.889
+  ],
+  "3746": [
+   7296,
+   0.89
+  ],
+  "4041": [
+   700,
+   0.822
+  ],
+  "4119": [
+   31987,
+   0.842
+  ],
+  "4134": [
+   53600,
+   0.945
+  ],
+  "4230": [
+   33903,
+   0.904
+  ],
+  "4387": [
+   15892,
+   0.859
+  ],
+  "4496": [
+   53600,
+   0.945
+  ],
+  "4661": [
+   27572,
+   0.808
+  ],
+  "4703": [
+   27572,
+   0.808
+  ],
+  "4954": [
+   628,
+   0.851
+  ],
+  "5133": [
+   121993,
+   0.88
+  ],
+  "5531": [
+   121993,
+   0.88
+  ],
+  "5993": [
+   5437,
+   0.889
+  ],
+  "6746": [
+   15892,
+   0.859
+  ],
+  "6756": [
+   7296,
+   0.89
+  ],
+  "6798": [
+   700,
+   0.822
+  ],
+  "6841": [
+   39048,
+   0.831
+  ],
+  "6842": [
+   5121,
+   0.833
+  ],
+  "6986": [
+   7099,
+   0.92
+  ],
+  "6988": [
+   13393,
+   0.853
+  ],
+  "7082": [
+   7296,
+   0.89
+  ],
+  "7472": [
+   628,
+   0.851
+  ],
+  "7919": [
+   121993,
+   0.88
+  ],
+  "7927": [
+   121993,
+   0.88
+  ],
+  "8005": [
+   15892,
+   0.859
+  ],
+  "8201": [
+   13393,
+   0.853
+  ],
+  "8689": [
+   700,
+   0.822
+  ],
+  "9106": [
+   628,
+   0.851
+  ],
+  "9138": [
+   121993,
+   0.88
+  ],
+  "9155": [
+   121993,
+   0.88
+  ],
+  "9206": [
+   5121,
+   0.833
+  ],
+  "9230": [
+   39048,
+   0.831
+  ],
+  "9334": [
+   7296,
+   0.89
+  ],
+  "9685": [
+   33903,
+   0.904
+  ],
+  "9739": [
+   27628,
+   0.97
+  ],
+  "9813": [
+   39048,
+   0.831
+  ],
+  "10216": [
+   700,
+   0.822
+  ],
+  "10423": [
+   15892,
+   0.859
+  ],
+  "10828": [
+   7296,
+   0.89
+  ],
+  "10914": [
+   628,
+   0.851
+  ],
+  "11043": [
+   121993,
+   0.88
+  ],
+  "11121": [
+   53600,
+   0.945
+  ],
+  "11219": [
+   628,
+   0.851
+  ],
+  "11502": [
+   31987,
+   0.842
+  ],
+  "11719": [
+   53600,
+   0.945
+  ],
+  "11768": [
+   11570,
+   0.829
+  ],
+  "11926": [
+   121993,
+   0.88
+  ],
+  "12031": [
+   39048,
+   0.831
+  ],
+  "12039": [
+   628,
+   0.851
+  ],
+  "12388": [
+   5437,
+   0.889
+  ],
+  "12517": [
+   7296,
+   0.89
+  ],
+  "12702": [
+   700,
+   0.822
+  ],
+  "13083": [
+   121993,
+   0.88
+  ],
+  "13164": [
+   5437,
+   0.889
+  ],
+  "13323": [
+   31987,
+   0.842
+  ],
+  "13447": [
+   5437,
+   0.889
+  ],
+  "13483": [
+   39048,
+   0.831
+  ],
+  "13657": [
+   700,
+   0.822
+  ],
+  "13796": [
+   700,
+   0.822
+  ],
+  "13836": [
+   5437,
+   0.889
+  ],
+  "14125": [
+   11570,
+   0.829
+  ],
+  "14547": [
+   5437,
+   0.889
+  ],
+  "14811": [
+   121993,
+   0.88
+  ],
+  "14924": [
+   31987,
+   0.842
+  ],
+  "15422": [
+   27572,
+   0.808
+  ],
+  "15500": [
+   7296,
+   0.89
+  ],
+  "15518": [
+   27572,
+   0.808
+  ],
+  "15649": [
+   27628,
+   0.97
+  ],
+  "16588": [
+   7296,
+   0.89
+  ],
+  "16695": [
+   13393,
+   0.853
+  ],
+  "16768": [
+   13393,
+   0.853
+  ],
+  "16814": [
+   27572,
+   0.808
+  ],
+  "16861": [
+   7296,
+   0.89
+  ],
+  "17290": [
+   11570,
+   0.829
+  ],
+  "17320": [
+   27572,
+   0.808
+  ],
+  "17360": [
+   33903,
+   0.904
+  ],
+  "17504": [
+   39048,
+   0.831
+  ],
+  "17642": [
+   700,
+   0.822
+  ],
+  "17916": [
+   33903,
+   0.904
+  ],
+  "18037": [
+   31987,
+   0.842
+  ],
+  "18071": [
+   33903,
+   0.904
+  ],
+  "18177": [
+   8298,
+   0.846
+  ],
+  "18248": [
+   121993,
+   0.88
+  ],
+  "18685": [
+   5121,
+   0.833
+  ],
+  "18868": [
+   8298,
+   0.846
+  ],
+  "19106": [
+   7296,
+   0.89
+  ],
+  "19157": [
+   33903,
+   0.904
+  ],
+  "19368": [
+   53600,
+   0.945
+  ],
+  "19436": [
+   33903,
+   0.904
+  ],
+  "19518": [
+   5437,
+   0.889
+  ],
+  "19923": [
+   39048,
+   0.831
+  ],
+  "20101": [
+   13393,
+   0.853
+  ]
+ },
+ "examples": [
+  {
+   "test": "D'\u00cbmweltsch\u00fctzer sammelen \u00cbnnerschr\u00ebfte g\u00e9int de Bau vum geplangte Staudamm.",
+   "train": "D'\u00cbmweltsch\u00fctzer sammelen \u00cbnnerschr\u00ebfte g\u00e9int de Bau vum geplangte Barrage.",
+   "jaccard": 0.808,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Nom Schlittschongfuere kruten d'Kanner eng Taass waarme Schocki ze dr\u00e9nken.",
+   "train": "Nom Schlittschongfuere kruten d'Kanner eng Taass Schocki ze dr\u00e9nken.",
+   "jaccard": 0.822,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "Op d\u00ebser Kierchefresk ges\u00e4it een d'Engelen am Parad\u00e4is.",
+   "train": "Op d\u00ebser Kierchefresk ges\u00e4it een d'Engelen am Paradis.",
+   "jaccard": 0.904,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "W\u00e9i all Joer riichte mir d'Kr\u00ebpp \u00ebnner dem Chr\u00ebschtbeemchen op.",
+   "train": "W\u00e9i all Joer riichte mir d'Kr\u00ebppchen \u00ebnner dem Chr\u00ebschtbeemchen op.",
+   "jaccard": 0.831,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Am Wanter ass de Risk, eng Gripp opzerafen, m\u00e9i grouss ew\u00e9i am Summer.",
+   "train": "Am Wanter ass de Risiko, eng Gripp opzerafen, m\u00e9i grouss ew\u00e9i am Summer.",
+   "jaccard": 0.829,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Fir d'Himmelsrichtungen ze best\u00ebmmen, kann een sech un der Sonn orient\u00e9ieren.",
+   "train": "Fir d'Himmelsrichtungen ze best\u00ebmmen, kann ee sech un der Sonn orient\u00e9ieren.",
+   "jaccard": 0.88,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "E Promoteur huet dat ganzt Areal opkaaft, fir do eng Cit\u00e9 ze bauen.",
+   "train": "E Promoteur huet dat ganzt Areal opkaaft, fir eng Cit\u00e9 ze bauen.",
+   "jaccard": 0.859,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "No menger Entloossung hunn ech mech als Ch\u00f4meur beim Aarbechtsamt gemellt.",
+   "train": "No menger Entloossung hunn ech mech als Ch\u00f4meuse beim Aarbechtsamt gemellt.",
+   "jaccard": 0.853,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "No menger Entloossung hunn ech mech als Ch\u00f4meur beim Aarbechtsamt gemellt.",
+   "train": "No menger Entloossung hunn ech mech als Ch\u00f4meuse beim Aarbechtsamt gemellt.",
+   "jaccard": 0.853,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Fir d'Himmelsrichtungen ze best\u00ebmmen, kann een sech un der Sonn orient\u00e9ieren.",
+   "train": "Fir d'Himmelsrichtungen ze best\u00ebmmen, kann ee sech un der Sonn orient\u00e9ieren.",
+   "jaccard": 0.88,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "D'\u00cbmweltsch\u00fctzer sammelen \u00cbnnerschr\u00ebfte g\u00e9int de Bau vum geplangte Staudamm.",
+   "train": "D'\u00cbmweltsch\u00fctzer sammelen \u00cbnnerschr\u00ebfte g\u00e9int de Bau vum geplangte Barrage.",
+   "jaccard": 0.808,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "M\u00e4i beschte Fr\u00ebnd ass Iraner.",
+   "train": "M\u00e4i beschte Fr\u00ebnd ass Ir.",
+   "jaccard": 0.833,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "train": "D'Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "jaccard": 0.97,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "No menger Entloossung hunn ech mech als Ch\u00f4meur beim Aarbechtsamt gemellt.",
+   "train": "No menger Entloossung hunn ech mech als Ch\u00f4meuse beim Aarbechtsamt gemellt.",
+   "jaccard": 0.853,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "Nom Schlittschongfuere kruten d'Kanner eng Taass waarme Schocki ze dr\u00e9nken.",
+   "train": "Nom Schlittschongfuere kruten d'Kanner eng Taass Schocki ze dr\u00e9nken.",
+   "jaccard": 0.822,
+   "test_label": 1,
+   "train_label": 0
+  }
+ ],
+ "seconds": 40.5
+}

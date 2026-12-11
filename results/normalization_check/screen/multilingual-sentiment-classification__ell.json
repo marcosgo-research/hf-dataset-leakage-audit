@@ -1,0 +1,22 @@
+{
+ "dataset": "multilingual-sentiment-classification__ell",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 767,
+ "n_test_audit": 767,
+ "dominant_script": "GREEK",
+ "dominant_script_share": 0.909874887938626,
+ "scripts": {
+  "GREEK": 0.9099,
+  "LATIN": 0.0901
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 215,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 215,
+ "any_leak_frac_audit": 0.2816166883963494,
+ "seconds": 11.9
+}

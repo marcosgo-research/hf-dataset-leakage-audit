@@ -1,0 +1,30 @@
+{
+ "dataset": "rus_news_classifier",
+ "hub_id": "data-silence/rus_news_classifier",
+ "mode": "streaming",
+ "n_test": 14383,
+ "n_test_audit": 14383,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 0.9802972545765442,
+ "scripts": {
+  "CYRILLIC": 0.9803,
+  "LATIN": 0.0197,
+  "GREEK": 0.0,
+  "ARABIC": 0.0,
+  "DEVANAGARI": 0.0
+ },
+ "mark_share": 6.587475548937631e-07,
+ "mark_scripts": {
+  "GENERIC": 10
+ },
+ "top_marks": {
+  "U+0336 COMBINING LONG STROKE OVERLAY": 9,
+  "U+0307 COMBINING DOT ABOVE": 1
+ },
+ "text_changed_share": 0.00013905304873809357,
+ "n_exact_old": 123,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 123,
+ "any_leak_frac_audit": 0.008690815546130848,
+ "seconds": 19.0
+}

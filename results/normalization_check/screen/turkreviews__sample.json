@@ -1,0 +1,25 @@
+{
+ "dataset": "turkreviews__sample",
+ "hub_id": "kulliyat/TurkReviews",
+ "mode": "streaming",
+ "n_test": 5000,
+ "n_test_audit": 5000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0010835622107678994,
+ "mark_scripts": {
+  "GENERIC": 432
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 432
+ },
+ "text_changed_share": 0.0516,
+ "n_exact_old": 377,
+ "exact_changed_share": 0.04774535809018567,
+ "exact_leak_audit": 377,
+ "any_leak_frac_audit": 0.079,
+ "seconds": 10.6
+}

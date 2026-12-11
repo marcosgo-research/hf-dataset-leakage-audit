@@ -1,0 +1,29 @@
+{
+ "dataset": "cyrillicturkiclangclassification",
+ "hub_id": "mteb/CyrillicTurkicLangClassification",
+ "mode": "streaming",
+ "n_test": 2048,
+ "n_test_audit": 2048,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 0.9820924189357135,
+ "scripts": {
+  "CYRILLIC": 0.9821,
+  "LATIN": 0.0174,
+  "GREEK": 0.0005,
+  "HANGUL": 0.0,
+  "HAN": 0.0
+ },
+ "mark_share": 3.0883833548490704e-05,
+ "mark_scripts": {
+  "GENERIC": 5
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 5
+ },
+ "text_changed_share": 0.001953125,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0166015625,
+ "seconds": 9.1
+}

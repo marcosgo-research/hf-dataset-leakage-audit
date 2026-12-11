@@ -1,0 +1,21 @@
+{
+ "dataset": "linguisticprobing__coordination_inversion",
+ "hub_id": "tasksource/linguisticprobing",
+ "mode": "streaming",
+ "n_test": 10002,
+ "n_test_audit": 10002,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 38,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 38,
+ "any_leak_frac_audit": 0.0046990601879624075,
+ "seconds": 10.6
+}

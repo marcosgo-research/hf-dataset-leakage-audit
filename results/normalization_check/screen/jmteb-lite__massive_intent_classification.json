@@ -1,0 +1,24 @@
+{
+ "dataset": "jmteb-lite__massive_intent_classification",
+ "hub_id": "sbintuitions/JMTEB-lite",
+ "mode": "streaming",
+ "n_test": 2974,
+ "n_test_audit": 2974,
+ "dominant_script": "KANA",
+ "dominant_script_share": 0.6692516137560309,
+ "scripts": {
+  "KANA": 0.6693,
+  "HAN": 0.296,
+  "LATIN": 0.0347,
+  "IDEOGRAPHIC": 0.0001
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 207,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 207,
+ "any_leak_frac_audit": 0.07700067249495629,
+ "seconds": 9.6
+}

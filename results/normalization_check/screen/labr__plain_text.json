@@ -1,0 +1,32 @@
+{
+ "dataset": "labr__plain_text",
+ "hub_id": "mohamedadaly/labr",
+ "mode": "streaming",
+ "n_test": 2935,
+ "n_test_audit": 2935,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "ARABIC": 1.0
+ },
+ "mark_share": 0.006054545256910552,
+ "mark_scripts": {
+  "ARABIC": 4456
+ },
+ "top_marks": {
+  "U+064B ARABIC FATHATAN": 1989,
+  "U+0651 ARABIC SHADDA": 846,
+  "U+064F ARABIC DAMMA": 727,
+  "U+0650 ARABIC KASRA": 307,
+  "U+064E ARABIC FATHA": 306,
+  "U+064D ARABIC KASRATAN": 103,
+  "U+0652 ARABIC SUKUN": 100,
+  "U+064C ARABIC DAMMATAN": 78
+ },
+ "text_changed_share": 0.2875638841567291,
+ "n_exact_old": 84,
+ "exact_changed_share": 0.13095238095238096,
+ "exact_leak_audit": 84,
+ "any_leak_frac_audit": 0.029982964224872233,
+ "seconds": 11.0
+}

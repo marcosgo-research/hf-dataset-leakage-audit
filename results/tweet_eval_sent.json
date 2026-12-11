@@ -1,0 +1,21 @@
+{
+ "dataset": "tweet_eval_sent",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "config": "sentiment",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 45615,
+ "n_test": 12284,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0,
+ "test_internal_dups": 13,
+ "control_recall": 0.875,
+ "leaked_test_idx": [],
+ "examples": [],
+ "seconds": 33.2
+}

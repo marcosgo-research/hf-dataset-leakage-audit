@@ -1,0 +1,26 @@
+{
+ "dataset": "mceval8k__amazon-review-multi",
+ "hub_id": "iszhaoxin/MCEval8K",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.846983116983893,
+ "scripts": {
+  "LATIN": 0.847,
+  "HAN": 0.153
+ },
+ "mark_share": 1.6542597187758478e-05,
+ "mark_scripts": {
+  "GENERIC": 3
+ },
+ "top_marks": {
+  "U+FE0F VARIATION SELECTOR-16": 3
+ },
+ "text_changed_share": 0.001,
+ "n_exact_old": 200,
+ "exact_changed_share": 0.005,
+ "exact_leak_audit": 200,
+ "any_leak_frac_audit": 0.2,
+ "seconds": 8.5
+}

@@ -1,0 +1,36 @@
+{
+ "dataset": "tweet_eval__emotion",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "config": "emotion",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3257,
+ "n_test": 1421,
+ "n_train_raw": 3257,
+ "n_test_raw": 1421,
+ "n_empty_test": 0,
+ "n_labels": 4,
+ "f_exact_same": 0.0007037297677691766,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 28,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0007037297677691766,
+ "exact_leak_same_label": 1,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0007037297677691766,
+ "test_internal_dups": 0,
+ "control_recall": 0.86,
+ "leaked_test_idx": [
+  969
+ ],
+ "leak_type": {
+  "969": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 8.2
+}

@@ -1,0 +1,24 @@
+{
+ "dataset": "klue__ynat",
+ "hub_id": "klue/klue",
+ "mode": "streaming",
+ "n_test": 9107,
+ "n_test_audit": 9107,
+ "dominant_script": "HANGUL",
+ "dominant_script_share": 0.9730836361241314,
+ "scripts": {
+  "HANGUL": 0.9731,
+  "LATIN": 0.0219,
+  "HAN": 0.005,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0004392225760404085,
+ "seconds": 10.8
+}

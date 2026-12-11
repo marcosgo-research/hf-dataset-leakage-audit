@@ -1,0 +1,2402 @@
+{
+ "glue__cola": [
+  "nyu-mll/glue",
+  "cola",
+  "train",
+  "validation",
+  "sentence",
+  "label"
+ ],
+ "banking77": [
+  "PolyAI/banking77",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "lex_glue__ledgar": [
+  "coastalcph/lex_glue",
+  "ledgar",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "lex_glue__scotus": [
+  "coastalcph/lex_glue",
+  "scotus",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__emoji": [
+  "cardiffnlp/tweet_eval",
+  "emoji",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__emotion": [
+  "cardiffnlp/tweet_eval",
+  "emotion",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__hate": [
+  "cardiffnlp/tweet_eval",
+  "hate",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__irony": [
+  "cardiffnlp/tweet_eval",
+  "irony",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__offensive": [
+  "cardiffnlp/tweet_eval",
+  "offensive",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__stance_abortion": [
+  "cardiffnlp/tweet_eval",
+  "stance_abortion",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__stance_atheism": [
+  "cardiffnlp/tweet_eval",
+  "stance_atheism",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__stance_feminist": [
+  "cardiffnlp/tweet_eval",
+  "stance_feminist",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tweet_eval__stance_hillary": [
+  "cardiffnlp/tweet_eval",
+  "stance_hillary",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "clinc_oos__imbalanced": [
+  "clinc/clinc_oos",
+  "imbalanced",
+  "train",
+  "test",
+  "text",
+  "intent"
+ ],
+ "clinc_oos__plus": [
+  "clinc/clinc_oos",
+  "plus",
+  "train",
+  "test",
+  "text",
+  "intent"
+ ],
+ "clinc_oos__small": [
+  "clinc/clinc_oos",
+  "small",
+  "train",
+  "test",
+  "text",
+  "intent"
+ ],
+ "sst5": [
+  "SetFit/sst5",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "twitter-financial-news-sentiment": [
+  "zeroshot/twitter-financial-news-sentiment",
+  null,
+  "train",
+  "validation",
+  "text",
+  "label"
+ ],
+ "agentic-prompt-injection-boundary-pairs": [
+  "3nesdeniz/agentic-prompt-injection-boundary-pairs",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "womens-clothing-ecommerce-reviews": [
+  "saattrupdan/womens-clothing-ecommerce-reviews",
+  null,
+  "train",
+  "test",
+  "review_text",
+  "rating"
+ ],
+ "turkreviews__balanced": [
+  "kulliyat/TurkReviews",
+  "balanced",
+  "train",
+  "test",
+  "review_text",
+  "rating"
+ ],
+ "turkreviews__sample": [
+  "kulliyat/TurkReviews",
+  "sample",
+  "train",
+  "test",
+  "review_text",
+  "rating"
+ ],
+ "clue__iflytek": [
+  "clue/clue",
+  "iflytek",
+  "train",
+  "validation",
+  "sentence",
+  "label"
+ ],
+ "clue__tnews": [
+  "clue/clue",
+  "tnews",
+  "train",
+  "validation",
+  "sentence",
+  "label"
+ ],
+ "twitter-financial-news-topic": [
+  "zeroshot/twitter-financial-news-topic",
+  null,
+  "train",
+  "validation",
+  "text",
+  "label"
+ ],
+ "multimodal-llms-see-sentiment": [
+  "neemiasbsilva/multimodal-LLMs-See-Sentiment",
+  null,
+  "train",
+  "test",
+  "text",
+  "sentiment"
+ ],
+ "klue__ynat": [
+  "klue/klue",
+  "ynat",
+  "train",
+  "validation",
+  "title",
+  "label"
+ ],
+ "tweet_sentiment_extraction": [
+  "mteb/tweet_sentiment_extraction",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "bbc-news": [
+  "SetFit/bbc-news",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazon_counterfactual__de": [
+  "mteb/amazon_counterfactual",
+  "de",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazon_counterfactual__en": [
+  "mteb/amazon_counterfactual",
+  "en",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazon_counterfactual__en-ext": [
+  "mteb/amazon_counterfactual",
+  "en-ext",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "medical_abstracts__default": [
+  "TimSchopf/medical_abstracts",
+  "default",
+  "train",
+  "test",
+  "medical_abstract",
+  "condition_label"
+ ],
+ "arxiv-classification__default": [
+  "ccdv/arxiv-classification",
+  "default",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__actsa-sc.te": [
+  "ai4bharat/indic_glue",
+  "actsa-sc.te",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__iitp-mr.hi": [
+  "ai4bharat/indic_glue",
+  "iitp-mr.hi",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__iitp-pr.hi": [
+  "ai4bharat/indic_glue",
+  "iitp-pr.hi",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__inltkh.gu": [
+  "ai4bharat/indic_glue",
+  "inltkh.gu",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__inltkh.ml": [
+  "ai4bharat/indic_glue",
+  "inltkh.ml",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__inltkh.mr": [
+  "ai4bharat/indic_glue",
+  "inltkh.mr",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__inltkh.ta": [
+  "ai4bharat/indic_glue",
+  "inltkh.ta",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__inltkh.te": [
+  "ai4bharat/indic_glue",
+  "inltkh.te",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indic_glue__sna.bn": [
+  "ai4bharat/indic_glue",
+  "sna.bn",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "subj": [
+  "SetFit/subj",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "toxic_conversations_50k": [
+  "mteb/toxic_conversations_50k",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mtopdomainclassification__de": [
+  "mteb/MTOPDomainClassification",
+  "de",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mtopdomainclassification__en": [
+  "mteb/MTOPDomainClassification",
+  "en",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mtopdomainclassification__es": [
+  "mteb/MTOPDomainClassification",
+  "es",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mtopdomainclassification__fr": [
+  "mteb/MTOPDomainClassification",
+  "fr",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mtopdomainclassification__hi": [
+  "mteb/MTOPDomainClassification",
+  "hi",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mtopdomainclassification__th": [
+  "mteb/MTOPDomainClassification",
+  "th",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "trilemma-of-truth__city_locations_disjoint": [
+  "carlomarxx/trilemma-of-truth",
+  "city_locations_disjoint",
+  "train",
+  "test",
+  "statement",
+  "multiclass_label"
+ ],
+ "trilemma-of-truth__city_locations": [
+  "carlomarxx/trilemma-of-truth",
+  "city_locations",
+  "train",
+  "test",
+  "statement",
+  "multiclass_label"
+ ],
+ "trilemma-of-truth__med_indications": [
+  "carlomarxx/trilemma-of-truth",
+  "med_indications",
+  "train",
+  "test",
+  "statement",
+  "multiclass_label"
+ ],
+ "trilemma-of-truth__med_indications_disjoint": [
+  "carlomarxx/trilemma-of-truth",
+  "med_indications_disjoint",
+  "train",
+  "test",
+  "statement",
+  "multiclass_label"
+ ],
+ "trilemma-of-truth__word_definitions": [
+  "carlomarxx/trilemma-of-truth",
+  "word_definitions",
+  "train",
+  "test",
+  "statement",
+  "multiclass_label"
+ ],
+ "trilemma-of-truth__word_definitions_disjoint": [
+  "carlomarxx/trilemma-of-truth",
+  "word_definitions_disjoint",
+  "train",
+  "test",
+  "statement",
+  "multiclass_label"
+ ],
+ "semeval2024-task8__subtaska_monolingual": [
+  "d0rj/SemEval2024-task8",
+  "subtaskA_monolingual",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "semeval2024-task8__subtaskc": [
+  "d0rj/SemEval2024-task8",
+  "subtaskC",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "patent-classification__patent": [
+  "ccdv/patent-classification",
+  "patent",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mceval8k__amazon-review-multi": [
+  "iszhaoxin/MCEval8K",
+  "amazon-review-multi",
+  "train",
+  "test",
+  "review",
+  "label"
+ ],
+ "mceval8k__amazon-reviews": [
+  "iszhaoxin/MCEval8K",
+  "amazon-reviews",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "mceval8k__fever": [
+  "iszhaoxin/MCEval8K",
+  "fever",
+  "train",
+  "test",
+  "claim",
+  "label"
+ ],
+ "mceval8k__toxicity": [
+  "iszhaoxin/MCEval8K",
+  "toxicity",
+  "train",
+  "test",
+  "text",
+  "toxic"
+ ],
+ "super_tweeteval__tweet_emoji": [
+  "cardiffnlp/super_tweeteval",
+  "tweet_emoji",
+  "train",
+  "test",
+  "text",
+  "gold_label"
+ ],
+ "super_tweeteval__tweet_hate": [
+  "cardiffnlp/super_tweeteval",
+  "tweet_hate",
+  "train",
+  "test",
+  "text",
+  "gold_label"
+ ],
+ "acm": [
+  "waashk/acm",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "allocine__allocine": [
+  "tblard/allocine",
+  "allocine",
+  "train",
+  "test",
+  "review",
+  "label"
+ ],
+ "dbrd__plain_text": [
+  "benjaminvdb/dbrd",
+  "plain_text",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "superlim-2__argumentation-sentences": [
+  "sprakbanken-se/superlim-2",
+  "argumentation-sentences",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "osdg__2024-01-01": [
+  "albertmartinez/OSDG",
+  "2024-01-01",
+  "train",
+  "test",
+  "text",
+  "labels"
+ ],
+ "it-support-tickets": [
+  "tasksource/it-support-tickets",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "fomc_communication": [
+  "gtfintechlab/fomc_communication",
+  null,
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "ukrainian-court-decisions__default": [
+  "JoTalbot/ukrainian-court-decisions",
+  "default",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "prompt-injection-dataset": [
+  "S-Labs/prompt-injection-dataset",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "guardrail-hard-negatives": [
+  "3nesdeniz/guardrail-hard-negatives",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "hwu64__default": [
+  "DeepPavlov/hwu64",
+  "default",
+  "train",
+  "test",
+  "utterance",
+  "label"
+ ],
+ "climate_sentiment": [
+  "climatebert/climate_sentiment",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__ara": [
+  "mteb/multilingual-sentiment-classification",
+  "ara",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__bam": [
+  "mteb/multilingual-sentiment-classification",
+  "bam",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__bul": [
+  "mteb/multilingual-sentiment-classification",
+  "bul",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__cmn": [
+  "mteb/multilingual-sentiment-classification",
+  "cmn",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__deu": [
+  "mteb/multilingual-sentiment-classification",
+  "deu",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__ell": [
+  "mteb/multilingual-sentiment-classification",
+  "ell",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__eng": [
+  "mteb/multilingual-sentiment-classification",
+  "eng",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__eus": [
+  "mteb/multilingual-sentiment-classification",
+  "eus",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__fas": [
+  "mteb/multilingual-sentiment-classification",
+  "fas",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__fin": [
+  "mteb/multilingual-sentiment-classification",
+  "fin",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__heb": [
+  "mteb/multilingual-sentiment-classification",
+  "heb",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multilingual-sentiment-classification__hrv": [
+  "mteb/multilingual-sentiment-classification",
+  "hrv",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "promptshield": [
+  "hendzh/PromptShield",
+  null,
+  "train",
+  "test",
+  "prompt",
+  "label"
+ ],
+ "environmental_claims": [
+  "climatebert/environmental_claims",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "reut90": [
+  "waashk/reut90",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nordiclangclassification": [
+  "mteb/NordicLangClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "sib200-xlmr-tokenized__ace_arab": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "ace_Arab",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__ace_latn": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "ace_Latn",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__acm_arab": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "acm_Arab",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__acq_arab": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "acq_Arab",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__aeb_arab": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "aeb_Arab",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__afr_latn": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "afr_Latn",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__ajp_arab": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "ajp_Arab",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__aka_latn": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "aka_Latn",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__als_latn": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "als_Latn",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__amh_ethi": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "amh_Ethi",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__apc_arab": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "apc_Arab",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "sib200-xlmr-tokenized__arb_latn": [
+  "mikaberidze/sib200-xlmr-tokenized",
+  "arb_Latn",
+  "train",
+  "test",
+  "inputs",
+  "labels"
+ ],
+ "nepalinewsclassification": [
+  "mteb/NepaliNewsClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__amh": [
+  "mteb/AfriSentiClassification",
+  "amh",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__arq": [
+  "mteb/AfriSentiClassification",
+  "arq",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__ary": [
+  "mteb/AfriSentiClassification",
+  "ary",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__hau": [
+  "mteb/AfriSentiClassification",
+  "hau",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__ibo": [
+  "mteb/AfriSentiClassification",
+  "ibo",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__kin": [
+  "mteb/AfriSentiClassification",
+  "kin",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__pcm": [
+  "mteb/AfriSentiClassification",
+  "pcm",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__por": [
+  "mteb/AfriSentiClassification",
+  "por",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__swa": [
+  "mteb/AfriSentiClassification",
+  "swa",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__tso": [
+  "mteb/AfriSentiClassification",
+  "tso",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__twi": [
+  "mteb/AfriSentiClassification",
+  "twi",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "afrisenticlassification__yor": [
+  "mteb/AfriSentiClassification",
+  "yor",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "vn_msa_sar_v3": [
+  "phamluan/vn_msa_sar_v3",
+  null,
+  "train",
+  "test",
+  "sentence",
+  "sentiment"
+ ],
+ "reuters-21578": [
+  "yangwang825/reuters-21578",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "snips__default": [
+  "DeepPavlov/snips",
+  "default",
+  "train",
+  "test",
+  "utterance",
+  "label"
+ ],
+ "dalajclassification": [
+  "mteb/DalajClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazonreviewsclassification__de": [
+  "mteb/AmazonReviewsClassification",
+  "de",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazonreviewsclassification__en": [
+  "mteb/AmazonReviewsClassification",
+  "en",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazonreviewsclassification__es": [
+  "mteb/AmazonReviewsClassification",
+  "es",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazonreviewsclassification__fr": [
+  "mteb/AmazonReviewsClassification",
+  "fr",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazonreviewsclassification__ja": [
+  "mteb/AmazonReviewsClassification",
+  "ja",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "amazonreviewsclassification__zh": [
+  "mteb/AmazonReviewsClassification",
+  "zh",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "babe": [
+  "mediabiasgroup/BABE",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "agentic-prompt-injection-5k": [
+  "3nesdeniz/agentic-prompt-injection-5k",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "paratrace-open-data__v7-generations": [
+  "empirischtech/paratrace-open-data",
+  "v7-generations",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "multiclass-sentiment-analysis-dataset": [
+  "Sp1786/multiclass-sentiment-analysis-dataset",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "linguisticprobing__bigram_shift": [
+  "tasksource/linguisticprobing",
+  "bigram_shift",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__coordination_inversion": [
+  "tasksource/linguisticprobing",
+  "coordination_inversion",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__obj_number": [
+  "tasksource/linguisticprobing",
+  "obj_number",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__odd_man_out": [
+  "tasksource/linguisticprobing",
+  "odd_man_out",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__past_present": [
+  "tasksource/linguisticprobing",
+  "past_present",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__sentence_length": [
+  "tasksource/linguisticprobing",
+  "sentence_length",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__subj_number": [
+  "tasksource/linguisticprobing",
+  "subj_number",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__top_constituents": [
+  "tasksource/linguisticprobing",
+  "top_constituents",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__tree_depth": [
+  "tasksource/linguisticprobing",
+  "tree_depth",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "linguisticprobing__word_content": [
+  "tasksource/linguisticprobing",
+  "word_content",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "sentiment-dksf": [
+  "hezarai/sentiment-dksf",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "swedishsentimentclassification": [
+  "mteb/SwedishSentimentClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__ace": [
+  "mteb/NusaX-senti",
+  "ace",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__ban": [
+  "mteb/NusaX-senti",
+  "ban",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__bbc": [
+  "mteb/NusaX-senti",
+  "bbc",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__bjn": [
+  "mteb/NusaX-senti",
+  "bjn",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__bug": [
+  "mteb/NusaX-senti",
+  "bug",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__eng": [
+  "mteb/NusaX-senti",
+  "eng",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__ind": [
+  "mteb/NusaX-senti",
+  "ind",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__jav": [
+  "mteb/NusaX-senti",
+  "jav",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__mad": [
+  "mteb/NusaX-senti",
+  "mad",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__min": [
+  "mteb/NusaX-senti",
+  "min",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__nij": [
+  "mteb/NusaX-senti",
+  "nij",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusax-senti__sun": [
+  "mteb/NusaX-senti",
+  "sun",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "sklep__hate-speech": [
+  "slovak-nlp/sklep",
+  "hate-speech",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "sklep__sentiment-analysis": [
+  "slovak-nlp/sklep",
+  "sentiment-analysis",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "greek_legal_code__volume": [
+  "AI-team-UoA/greek_legal_code",
+  "volume",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "webkb": [
+  "waashk/webkb",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "swissjudgementclassification__de": [
+  "mteb/SwissJudgementClassification",
+  "de",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "swissjudgementclassification__fr": [
+  "mteb/SwissJudgementClassification",
+  "fr",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "swissjudgementclassification__it": [
+  "mteb/SwissJudgementClassification",
+  "it",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "polemo2.0-out": [
+  "mteb/PolEmo2.0-OUT",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__bew": [
+  "mteb/NusaParagraphEmotionClassification",
+  "bew",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__btk": [
+  "mteb/NusaParagraphEmotionClassification",
+  "btk",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__bug": [
+  "mteb/NusaParagraphEmotionClassification",
+  "bug",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__jav": [
+  "mteb/NusaParagraphEmotionClassification",
+  "jav",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__mad": [
+  "mteb/NusaParagraphEmotionClassification",
+  "mad",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__mak": [
+  "mteb/NusaParagraphEmotionClassification",
+  "mak",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__min": [
+  "mteb/NusaParagraphEmotionClassification",
+  "min",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__mui": [
+  "mteb/NusaParagraphEmotionClassification",
+  "mui",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__rej": [
+  "mteb/NusaParagraphEmotionClassification",
+  "rej",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "nusaparagraphemotionclassification__sun": [
+  "mteb/NusaParagraphEmotionClassification",
+  "sun",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "estonianvalenceclassification": [
+  "mteb/EstonianValenceClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "jmteb-lite__amazon_counterfactual_classification": [
+  "sbintuitions/JMTEB-lite",
+  "amazon_counterfactual_classification",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "jmteb-lite__japanese_sentiment_classification": [
+  "sbintuitions/JMTEB-lite",
+  "japanese_sentiment_classification",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "jmteb-lite__livedoor_news": [
+  "sbintuitions/JMTEB-lite",
+  "livedoor_news",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "jmteb-lite__massive_intent_classification": [
+  "sbintuitions/JMTEB-lite",
+  "massive_intent_classification",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "jmteb-lite__wrime_classification": [
+  "sbintuitions/JMTEB-lite",
+  "wrime_classification",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "ru-reviews-classification": [
+  "ai-forever/ru-reviews-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "apeach": [
+  "jason9693/APEACH",
+  null,
+  "train",
+  "test",
+  "text",
+  "class"
+ ],
+ "seven-phishing-email-datasets": [
+  "puyang2025/seven-phishing-email-datasets",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "yelp_reviews_2l": [
+  "waashk/yelp_reviews_2L",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "dbpediaclassification": [
+  "mteb/DBpediaClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wisesight_sentiment__wisesight_sentiment": [
+  "pythainlp/wisesight_sentiment",
+  "wisesight_sentiment",
+  "train",
+  "test",
+  "texts",
+  "category"
+ ],
+ "kurdishsentimentclassification": [
+  "mteb/KurdishSentimentClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "tswananewsclassification": [
+  "mteb/TswanaNewsClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "coat__binary": [
+  "RussianNLP/coat",
+  "binary",
+  "train",
+  "validation",
+  "text",
+  "label"
+ ],
+ "korsarcasmclassification": [
+  "mteb/KorSarcasmClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "indiclangclassification": [
+  "mteb/IndicLangClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "pac": [
+  "mteb/PAC",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "offenseval_dravidian__kannada": [
+  "community-datasets/offenseval_dravidian",
+  "kannada",
+  "train",
+  "validation",
+  "text",
+  "label"
+ ],
+ "offenseval_dravidian__malayalam": [
+  "community-datasets/offenseval_dravidian",
+  "malayalam",
+  "train",
+  "validation",
+  "text",
+  "label"
+ ],
+ "offenseval_dravidian__tamil": [
+  "community-datasets/offenseval_dravidian",
+  "tamil",
+  "train",
+  "validation",
+  "text",
+  "label"
+ ],
+ "dblp": [
+  "waashk/dblp",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "gnad10": [
+  "community-datasets/gnad10",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "dkhateclassification": [
+  "mteb/DKHateClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "cyrillicturkiclangclassification": [
+  "mteb/CyrillicTurkicLangClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "cataloniatweetclassification__catalan": [
+  "mteb/CataloniaTweetClassification",
+  "catalan",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "cataloniatweetclassification__spanish": [
+  "mteb/CataloniaTweetClassification",
+  "spanish",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "trglue__cola": [
+  "turkish-nlp-suite/TrGLUE",
+  "cola",
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "filipinoshopeereviewsclassification": [
+  "mteb/FilipinoShopeeReviewsClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "macedoniantweetsentimentclassification": [
+  "mteb/MacedonianTweetSentimentClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "slovakmoviereviewsentimentclassification": [
+  "mteb/SlovakMovieReviewSentimentClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "czechproductreviewsentimentclassification": [
+  "mteb/CzechProductReviewSentimentClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "odianewsclassification": [
+  "mteb/OdiaNewsClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "capstone-datasets__customer_support": [
+  "Similoluwa/capstone-datasets",
+  "customer_support",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "capstone-datasets__african_language_synthetic_data": [
+  "Similoluwa/capstone-datasets",
+  "african_language_synthetic_data",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "kinopoisk-sentiment-classification": [
+  "ai-forever/kinopoisk-sentiment-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "prompt-injection-multilingual": [
+  "rikka-snow/prompt-injection-multilingual",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "20ng": [
+  "waashk/20ng",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "kor_3i4k": [
+  "wicho/kor_3i4k",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "ar_sarcasm": [
+  "iabufarha/ar_sarcasm",
+  null,
+  "train",
+  "test",
+  "tweet",
+  "sentiment"
+ ],
+ "financial-classification": [
+  "nickmuchi/financial-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "labels"
+ ],
+ "tamilmixsentiment": [
+  "community-datasets/tamilmixsentiment",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "defactify_text_dataset": [
+  "Rajarshi-Roy-research/Defactify_Text_Dataset",
+  null,
+  "train",
+  "test",
+  "Text",
+  "Label_A"
+ ],
+ "headline-classification": [
+  "ai-forever/headline-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "dianping-classification": [
+  "zm-hf/dianping-classification",
+  null,
+  "train",
+  "validation",
+  "sentence",
+  "label"
+ ],
+ "danishpoliticalcommentsclassification": [
+  "mteb/DanishPoliticalCommentsClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "political_ideologies": [
+  "JyotiNayak/political_ideologies",
+  null,
+  "train",
+  "test",
+  "statement",
+  "label"
+ ],
+ "vietnamese_sms_dataset": [
+  "trannguyenthaituan/vietnamese_sms_dataset",
+  null,
+  "train",
+  "test",
+  "message",
+  "label"
+ ],
+ "extraglue__sst2_pt-br": [
+  "PORTULAN/extraglue",
+  "sst2_pt-BR",
+  "train",
+  "validation",
+  "sentence",
+  "label"
+ ],
+ "extraglue__sst2_pt-pt": [
+  "PORTULAN/extraglue",
+  "sst2_pt-PT",
+  "train",
+  "validation",
+  "sentence",
+  "label"
+ ],
+ "wongnai_reviews": [
+  "Wongnai/wongnai_reviews",
+  null,
+  "train",
+  "test",
+  "review_body",
+  "star_rating"
+ ],
+ "8tags": [
+  "sdadas/8tags",
+  null,
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "ru-scibench-grnti-classification": [
+  "ai-forever/ru-scibench-grnti-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "swahili_news__swahili_news": [
+  "community-datasets/swahili_news",
+  "swahili_news",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "qr-an__qran_full": [
+  "cassandra-themis/QR-AN",
+  "qran_full",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__according_to_whom": [
+  "ando55/WikiSQE_experiment",
+  "according to whom",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__attribution_needed": [
+  "ando55/WikiSQE_experiment",
+  "attribution needed",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__by_whom": [
+  "ando55/WikiSQE_experiment",
+  "by whom",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__citation_needed": [
+  "ando55/WikiSQE_experiment",
+  "citation needed",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__clarification_needed": [
+  "ando55/WikiSQE_experiment",
+  "clarification needed",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__dead_link": [
+  "ando55/WikiSQE_experiment",
+  "dead link",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__disambiguation_needed": [
+  "ando55/WikiSQE_experiment",
+  "disambiguation needed",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__dubious": [
+  "ando55/WikiSQE_experiment",
+  "dubious",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__needs_update": [
+  "ando55/WikiSQE_experiment",
+  "needs update",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__neutrality_disputed": [
+  "ando55/WikiSQE_experiment",
+  "neutrality disputed",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__not_in_citation_given": [
+  "ando55/WikiSQE_experiment",
+  "not in citation given",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "wikisqe_experiment__original_research": [
+  "ando55/WikiSQE_experiment",
+  "original research",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "hatebr": [
+  "MTEB-BR/HateBR",
+  null,
+  "train",
+  "test",
+  "comentario",
+  "label_final"
+ ],
+ "fake-news-detection-dataset-english": [
+  "ErfanMoosaviMonazzah/fake-news-detection-dataset-English",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "labr__plain_text": [
+  "mohamedadaly/labr",
+  "plain_text",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "vihatephobert-tdtu__default": [
+  "BonTori/ViHatePhoBERT-TDTU",
+  "default",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "roman_urdu_hate_speech__coarse_grained": [
+  "community-datasets/roman_urdu_hate_speech",
+  "Coarse_Grained",
+  "train",
+  "validation",
+  "tweet",
+  "label"
+ ],
+ "georeviewclassification": [
+  "mteb/GeoreviewClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "prompt_injections_v2": [
+  "yanismiraoui/prompt_injections_v2",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "ru-scibench-oecd-classification": [
+  "ai-forever/ru-scibench-oecd-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "hatespeechmix": [
+  "villacu/hatespeechmix",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "ai-and-human-generated-text": [
+  "Ateeqq/AI-and-Human-Generated-Text",
+  null,
+  "train",
+  "test",
+  "abstract",
+  "label"
+ ],
+ "letz__letz-top": [
+  "fredxlpy/LETZ",
+  "LETZ-TOP",
+  "train",
+  "test",
+  "text",
+  "class"
+ ],
+ "letz__letz-syn": [
+  "fredxlpy/LETZ",
+  "LETZ-SYN",
+  "train",
+  "test",
+  "text",
+  "class"
+ ],
+ "letz__letz-syn-v1.0": [
+  "fredxlpy/LETZ",
+  "LETZ-SYN-v1.0",
+  "train",
+  "test",
+  "text",
+  "class"
+ ],
+ "letz__letz-wot": [
+  "fredxlpy/LETZ",
+  "LETZ-WoT",
+  "train",
+  "test",
+  "text",
+  "class"
+ ],
+ "letz__letz-wot-v1.0": [
+  "fredxlpy/LETZ",
+  "LETZ-WoT-v1.0",
+  "train",
+  "test",
+  "text",
+  "class"
+ ],
+ "norec_sentence__binary": [
+  "ltg/norec_sentence",
+  "binary",
+  "train",
+  "test",
+  "review",
+  "sentiment"
+ ],
+ "norec_sentence__ternary": [
+  "ltg/norec_sentence",
+  "ternary",
+  "train",
+  "test",
+  "review",
+  "sentiment"
+ ],
+ "cryptonews-articles-with-price-momentum-labels": [
+  "SahandNZ/cryptonews-articles-with-price-momentum-labels",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "jailbreak-detection-dataset": [
+  "vllm-sr/jailbreak-detection-dataset",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "this-is-not-a-dataset": [
+  "HiTZ/This-is-not-a-dataset",
+  null,
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "rus_news_classifier": [
+  "data-silence/rus_news_classifier",
+  null,
+  "train",
+  "test",
+  "news",
+  "labels"
+ ],
+ "metrec__plain_text": [
+  "Zaid/metrec",
+  "plain_text",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "turkishhatemap__ethnicity": [
+  "turkish-nlp-suite/TurkishHateMap",
+  "ethnicity",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "turkishhatemap__misogyny": [
+  "turkish-nlp-suite/TurkishHateMap",
+  "misogyny",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "turkishhatemap__political-orientation": [
+  "turkish-nlp-suite/TurkishHateMap",
+  "political-orientation",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "turkishhatemap__politics": [
+  "turkish-nlp-suite/TurkishHateMap",
+  "politics",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "turkishhatemap__refugees": [
+  "turkish-nlp-suite/TurkishHateMap",
+  "refugees",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "dactyl": [
+  "ShantanuT01/DACTYL",
+  null,
+  "train",
+  "test",
+  "text",
+  "target"
+ ],
+ "uit-vihsd": [
+  "ura-hcmut/UIT-ViHSD",
+  null,
+  "train",
+  "test",
+  "free_text",
+  "label_id"
+ ],
+ "turkish-offensive-language-detection": [
+  "Toygar/turkish-offensive-language-detection",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "urdu_fake_news": [
+  "community-datasets/urdu_fake_news",
+  null,
+  "train",
+  "test",
+  "news",
+  "label"
+ ],
+ "sentiturca__e-commerce": [
+  "turkish-nlp-suite/SentiTurca",
+  "e-commerce",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "sentiturca__hate": [
+  "turkish-nlp-suite/SentiTurca",
+  "hate",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "sentiturca__movies": [
+  "turkish-nlp-suite/SentiTurca",
+  "movies",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "bangla-youtube-comments-sentiment__default": [
+  "irfanhossainsust/bangla-youtube-comments-sentiment",
+  "default",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "hate_speech_twitter": [
+  "thefrankhsu/hate_speech_twitter",
+  null,
+  "train",
+  "test",
+  "tweet",
+  "label"
+ ],
+ "data-preprocessing-automl-benchmarks__massive": [
+  "MothMalone/data-preprocessing-automl-benchmarks",
+  "MASSIVE",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "data-preprocessing-automl-benchmarks__financial_phrasebank": [
+  "MothMalone/data-preprocessing-automl-benchmarks",
+  "financial_phrasebank",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "data-preprocessing-automl-benchmarks__trec": [
+  "MothMalone/data-preprocessing-automl-benchmarks",
+  "trec",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "data-preprocessing-automl-benchmarks__twenty_newsgroups": [
+  "MothMalone/data-preprocessing-automl-benchmarks",
+  "twenty_newsgroups",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "auditor_sentiment": [
+  "FinanceInc/auditor_sentiment",
+  null,
+  "train",
+  "test",
+  "sentence",
+  "label"
+ ],
+ "ilist": [
+  "kmi-linguistics/ilist",
+  null,
+  "train",
+  "test",
+  "text",
+  "language_id"
+ ],
+ "toxic_russian_comments": [
+  "AlexSham/Toxic_Russian_Comments",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "fakenews-ptbr-urna-benchmark__default": [
+  "brennercruvinel/fakenews-ptbr-urna-benchmark",
+  "default",
+  "train",
+  "test",
+  "text",
+  "label_conflict"
+ ],
+ "uz-text-classification": [
+  "murodbek/uz-text-classification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "norec_document__binary": [
+  "ltg/norec_document",
+  "binary",
+  "train",
+  "test",
+  "review",
+  "sentiment"
+ ],
+ "symptom-disease-dataset": [
+  "dux-tecblic/symptom-disease-dataset",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "hate_speech_slovak": [
+  "TUKE-KEMT/hate_speech_slovak",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "norwegianparliamentclassification": [
+  "mteb/NorwegianParliamentClassification",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "besstie__en_au": [
+  "unswnlporg/BESSTIE",
+  "en_AU",
+  "train",
+  "validation",
+  "text",
+  "sentiment"
+ ],
+ "besstie__en_in": [
+  "unswnlporg/BESSTIE",
+  "en_IN",
+  "train",
+  "validation",
+  "text",
+  "sentiment"
+ ],
+ "besstie__en_uk": [
+  "unswnlporg/BESSTIE",
+  "en_UK",
+  "train",
+  "validation",
+  "text",
+  "sentiment"
+ ],
+ "books": [
+  "waashk/books",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "kor_sarcasm": [
+  "SpellOnYou/kor_sarcasm",
+  null,
+  "train",
+  "test",
+  "tokens",
+  "label"
+ ],
+ "prism-hinglish-hate-speech": [
+  "pankajbiswas6/prism-hinglish-hate-speech",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "english-prompt-injection-3k": [
+  "3nesdeniz/english-prompt-injection-3k",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "unslop-pairs__classifier": [
+  "cowWhySo/unslop-pairs",
+  "classifier",
+  "train",
+  "test",
+  "text",
+  "label"
+ ],
+ "corpus-fake-br": [
+  "vzani/corpus-fake-br",
+  null,
+  "train",
+  "test",
+  "text",
+  "label"
+ ]
+}

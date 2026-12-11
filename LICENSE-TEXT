@@ -1,0 +1,9 @@
+Paper, figures and result tables (paper.tex, paper.pdf, paper/figures/, results/, catalog/, docs/ and README.md)
+
+Copyright (c) 2026 Marcos Elías Gómez Osorio
+
+Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Text snippets from the audited Hugging Face datasets that appear in the per-dataset result files keep the
+licences of those datasets. Source code is covered by LICENSE-CODE.

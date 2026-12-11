@@ -1,0 +1,21 @@
+{
+ "dataset": "danishpoliticalcommentsclassification",
+ "hub_id": "mteb/DanishPoliticalCommentsClassification",
+ "mode": "streaming",
+ "n_test": 1802,
+ "n_test_audit": 1802,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 70,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 70,
+ "any_leak_frac_audit": 0.042175360710321866,
+ "seconds": 11.1
+}

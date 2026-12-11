@@ -1,0 +1,40 @@
+{
+ "dataset": "hatespeechmix",
+ "hub_id": "villacu/hatespeechmix",
+ "mode": "streaming",
+ "n_test": 21033,
+ "n_test_audit": 21033,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.8180762379703144,
+ "scripts": {
+  "LATIN": 0.8181,
+  "HAN": 0.0986,
+  "DEVANAGARI": 0.0441,
+  "ETHIOPIC": 0.0391,
+  "ARABIC": 0.0001,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 0.028266131309741746,
+ "mark_scripts": {
+  "DEVANAGARI": 65492,
+  "GENERIC": 2563,
+  "BENGALI": 4,
+  "ARABIC": 2
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 15767,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 10685,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 7940,
+  "U+094D DEVANAGARI SIGN VIRAMA": 5927,
+  "U+094B DEVANAGARI VOWEL SIGN O": 5719,
+  "U+093F DEVANAGARI VOWEL SIGN I": 5405,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 5196,
+  "U+0941 DEVANAGARI VOWEL SIGN U": 2804
+ },
+ "text_changed_share": 0.1219987638472876,
+ "n_exact_old": 22,
+ "exact_changed_share": 0.8181818181818182,
+ "exact_leak_audit": 22,
+ "any_leak_frac_audit": 0.002472305424808634,
+ "seconds": 13.8
+}

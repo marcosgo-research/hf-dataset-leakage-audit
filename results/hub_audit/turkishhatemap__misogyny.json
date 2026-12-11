@@ -1,0 +1,55 @@
+{
+ "dataset": "turkishhatemap__misogyny",
+ "hub_id": "turkish-nlp-suite/TurkishHateMap",
+ "config": "misogyny",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 16136,
+ "n_test": 1960,
+ "n_train_raw": 16136,
+ "n_test_raw": 1960,
+ "n_empty_test": 0,
+ "n_labels": 4,
+ "f_exact_same": 0.001530612244897959,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0005102040816326531,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 6,
+ "exact_leak": 3,
+ "exact_leak_frac": 0.001530612244897959,
+ "exact_leak_same_label": 3,
+ "near_leak": 1,
+ "near_leak_frac": 0.0005102040816326531,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.0020408163265306124,
+ "test_internal_dups": 0,
+ "control_recall": 0.93,
+ "leaked_test_idx": [
+  160,
+  833,
+  952,
+  1577
+ ],
+ "leak_type": {
+  "160": "ns",
+  "833": "es",
+  "952": "es",
+  "1577": "es"
+ },
+ "pairs": {
+  "160": [
+   8902,
+   0.832
+  ]
+ },
+ "examples": [
+  {
+   "test": "s\u00f6zleri p\u0131nar ba\u015f\u0131na geldi bir elinde g\u00fc\u011f\u00fcm\u00fc; \u00e7att\u0131 yay ka\u015flar\u0131n\u0131 g\u00f6r\u00fcnce g\u00fcld\u00fc\u011f\u00fcm\u00fc, ba\u011flam\u0131\u015ft\u0131 g\u00f6nl\u00fcm\u00fc sa\u00e7lar\u0131n\u0131n d\u00fc\u011f\u00fcm\u00fc. bilmiyordum bu \u00f6rg\u00fc acaba bir b\u00fcy\u00fc m\u00fc? sordum: nerdedir yerin? nedir senin de\u011ferin? yedi kral vurulmu\u015f, ne bu ceylan g\u00f6zlerin? hangisine var\u0131rs\u0131n bu yedi \u00fcnl\u00fc erin? \u015f\u00f6yle dedi b",
+   "train": "p\u0131nar ba\u015f\u0131na geldi bir elinde g\u00fc\u011f\u00fcm\u00fc; \u00e7att\u0131 yay ka\u015flar\u0131n\u0131 g\u00f6r\u00fcnce g\u00fcld\u00fc\u011f\u00fcm\u00fc, ba\u011flam\u0131\u015ft\u0131 g\u00f6nl\u00fcm\u00fc sa\u00e7lar\u0131n\u0131 d\u00fc\u011f\u00fcm\u00fc. bilmiyordum bu \u00f6rg\u00fc acaba bir b\u00fc\u011f\u00fcm\u00fc? sordum: nerdedir yerin? nedir senin de\u011ferin? yedi kral vurulmu\u015f, ne bu ceylan g\u00f6zlerin? hangisine var\u0131rs\u0131n bu yedi \u00fcnl\u00fc erin? \u015f\u00f6yle dedi bakarak g\u00f6k",
+   "jaccard": 0.832,
+   "test_label": 3,
+   "train_label": 3
+  }
+ ],
+ "seconds": 16.7
+}

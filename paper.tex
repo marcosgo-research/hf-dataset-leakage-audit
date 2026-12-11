@@ -1,0 +1,241 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{natbib}
+\usepackage[section]{placeins}
+\usepackage[hidelinks]{hyperref}
+
+\title{Leak Rate Is Not Inflation: A Full-Corpus Audit of Train/Test Leakage in 306 Hugging Face Text-Classification Datasets}
+\author{Marcos El\'ias G\'omez Osorio\\
+\small \texttt{marcoseliasgom@gmail.com}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In one copy of 20 Newsgroups on the Hugging Face Hub, every non-empty test text also appears in the training split. We audit 306 text-classification datasets from the Hub (1.6 million test texts against 11.8 million training texts) with exact hashing and MinHash near-duplicate search. 240 datasets leak at least one test item into training, 49 leak more than 10\% of their test split, and 36 of the 90 MTEB classification configurations leak more than 1\%, and 17 of those belong to MTEB's current default benchmarks, which do not use the corrected versions that exist for some tasks. The leak rate is a poor guide to how much a score changes. On 99 leaking datasets, with a classifier on sentence embeddings, the leak rate explains 11\% of the variance of $\Delta$, the gap between full-test and clean-part accuracy, while a rule that types each leak by label agreement, $\Delta \approx m\,[f_{\mathrm{es}}(1-a_{\mathrm{clean}}) - f_{\mathrm{ec}}\,a_{\mathrm{clean}}]$, explains 78 to 79\% for 1-nearest-neighbour and logistic regression. Here $f_{\mathrm{es}}$ and $f_{\mathrm{ec}}$ are the shares of test items with an exact training copy of the same or of another label, and $m$ depends on the classifier: $1.05$ [0.97, 1.29] for 1-nearest-neighbour, $0.75$ [0.36, 0.93] for logistic regression on up to 5,000 training items, and $0.51$ [0.05, 0.82] for MTEB's few-shot protocol, the last two falling to $0.48$ and $0.16$ without the most influential dataset. Near-duplicates count almost as much as exact copies for 1-nearest-neighbour (factor 0.94) and with a smaller factor for logistic regression (0.24 [0.16, 0.45]). Retraining without the copies shows that part of $\Delta$ is not caused by them: leaked items stay easier than clean ones. On the 29 MTEB datasets we probed, removing the copies changes the few-shot score (16 examples per label) by at most 2.2 points. We recommend reporting $f_{\mathrm{es}}$, $f_{\mathrm{ec}}$ and the clean-part accuracy alongside any score.
+\end{abstract}
+
+\section{Introduction}
+
+In the copy of 20 Newsgroups at \texttt{waashk/20ng} on the Hugging Face Hub, all 18,807 non-empty test texts also appear in the training split. A linear probe trained on the training copies of a 2,000-item sample of that test split scores 19 points higher on the sample than the same probe trained on other documents of the split. Most text-classification datasets on the Hub are not like this one, but many leak a little, and a reader cannot tell from a leak rate what it does to a score.
+
+Train/test overlap is an old concern. It has been counted on CIFAR \citep{barz2020}, on open-domain QA \citep{lewis2021}, on code corpora \citep{allamanis2019}, on RVL-CDIP \citep{larson2026} and, by n-gram similarity, on a handful of NLP datasets \citep{elangovan2021}. Each of these studies examines one benchmark or a few, and most report how much of the test set overlaps. A practitioner who finds that 5\% of a test split leaks still cannot tell whether the score they read is inflated by 5 points, by 0.5 points, or deflated.
+
+This paper makes four contributions.
+\begin{enumerate}
+\item A full-corpus audit of 306 text-classification datasets from the Hub, with every test item compared against every training item, and each leak typed by whether the training copy carries the same label (Section~\ref{sec:inventory}).
+\item A rule that predicts the score change from the audit and the clean-part accuracy (Section~\ref{sec:rule}). Its sign depends on label agreement: an exact copy with the same label raises the score, one with another label lowers it.
+\item A test of the rule on 99 leaking datasets under three classifiers (Section~\ref{sec:validation}). The rule explains most of the variance of the score change for 1-nearest-neighbour and logistic regression, while the leak rate explains about a tenth. The factor $m$ that scales the rule is close to 1 for a memorizing classifier and smaller for a linear probe and for MTEB's few-shot protocol.
+\item A copy-free retraining of every probe, which measures what the copies themselves add and shows that the clean part is not a copy-free score (Section~\ref{sec:strict}).
+\end{enumerate}
+
+\section{Related work}
+
+\paragraph{Overlap counts on single benchmarks.}
+\citet{barz2020} found near-duplicates of 3.3\% of the CIFAR-10 and 10\% of the CIFAR-100 test images in the training sets. A ResNet-110 misclassifies 0\% and 2.9\% of those duplicates, against 5.3\% and 26.1\% overall. Replacing them raised the error of six architectures by 2.73 points on average on CIFAR-100, while their ranking stayed the same. \citet{lewis2021} found that 28 to 34\% of the questions in three open-domain QA test sets have a paraphrase in training, and that a nearest-neighbour model beats a closed-book BART. \citet{allamanis2019} measured cross-set duplicates in ten code corpora and found that duplication inflates reported metrics by up to 100\% relative to deduplicated test sets, with higher-capacity models affected more. \citet{larson2026} found a (near-)duplicate in train for 35\% of the RVL-CDIP test set. \citet{lee2022} found approximate duplicates in train for 4.6\% of the C4 validation set and 14.4\% of RealNews, using MinHash on 5-grams followed by a Jaccard check, the same family of tools we use.
+
+\paragraph{Overlap and model scores in NLP.}
+\citet{elangovan2021} scored test items of SST2, BioCreative and ChEMU by their n-gram similarity to the closest training item. Accuracy rises in the most similar bins, and a document-disjoint split of AIMed lowers F1 by more than 10 points. Their similarity score does not separate exact copies from shared vocabulary, nor copies with the same label from copies with another. \citet{northcutt2021} estimated that at least 3.3\% of the test labels in ten common benchmarks are wrong; a training copy with another label, which we count separately, is one place where such errors become visible.
+
+\paragraph{Contamination of pretraining data.}
+For pretrained language models the leak sits in the pretraining corpus rather than in a fine-tuning split. \citet{magar2022} pretrained BERT with labeled test items inserted and found that a model can memorize contaminated labels without exploiting them, which is the distinction between leak rate and score change that we draw for fine-tuning splits. \citet{opoku2026} audit benchmark scores of models whose training data are unknown by comparing public items with fresh rewrites. Our setting is simpler, because both splits are public and the overlap can be counted exactly.
+
+\paragraph{Controlled leakage.}
+\citet{sharma2026} injected copies of 20\% of the test rows into training on six public and two synthetic tabular datasets. The resulting inflation was 1.52 AUC points on average, and it depended on the learner: 2.55 for random forests, 1.35 for $k$-NN and 0.65 for logistic regression. Our factor $m$ measures the same dependence on real leaks, with conflicting labels included. \citet{kapoor2023} catalogue leakage across 17 scientific fields.
+
+\paragraph{What is new here.}
+We know of no audit that compares every test item with every training item across hundreds of Hub datasets, types each leak by label agreement, and tests a prediction of the size and sign of the score change against retraining without the copies.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Datasets}
+We built a catalog of 300 single-label text-classification datasets (configurations) from 156 Hub repositories, chosen by download count among datasets that the \texttt{datasets} library loads without a loading script, with at most 12 configurations per repository and no language filter. Their downloads range from 249 to 512,820 (median 763), and 104 are tagged as English. We added six common benchmarks (AG News, IMDB, SST-2, Rotten Tomatoes, Emotion and TweetEval sentiment), for 306 datasets from 161 repositories. We used the labeled test split when one existed and the validation split otherwise (18 datasets). Datasets with more than 500k training rows were left out for compute reasons. Rows with a missing or negative label were dropped. Empty texts were kept and can never match; 515 test texts are empty. The audit covers 1,625,782 test texts and 11,761,087 training texts, downloaded in December 2026 at the latest Hub revision. Appendix~\ref{app:repro} lists the files that reproduce the catalog and every number.
+
+\subsection{Leak detection}
+Texts are normalized (Unicode NFKC, lowercase, HTML line breaks removed, punctuation stripped, whitespace collapsed). An exact leak is a test text whose normalized form hashes (xxHash64) to that of a training text. Near-duplicates are found with MinHash LSH (128 permutations, threshold 0.8) on character 5-grams of the normalized text, truncated to 20,000 characters, and every candidate pair is confirmed with the exact Jaccard similarity ($\geq 0.8$). Each leaked test item receives one of four types:
+\begin{itemize}
+\item \textbf{es}: an exact training copy exists with the same label;
+\item \textbf{ec}: exact copies exist, and all of them carry another label;
+\item \textbf{ns} / \textbf{nc}: only a near-duplicate exists, with the same or another label.
+\end{itemize}
+We write $f_{\mathrm{es}}$, $f_{\mathrm{ec}}$, $f_{\mathrm{ns}}$, $f_{\mathrm{nc}}$ for the shares of the test split of each type. The punctuation step removes every character outside Python's \verb|\w| class, which includes the combining vowel signs of Indic and Southeast Asian scripts and Arabic and Hebrew diacritics, so in those scripts texts that differ only in such marks normalize to the same string. We re-ran the exact match with combining marks kept on the 41 datasets whose texts use these scripts and on every other leaking dataset whose texts contain such marks. This removes 297 of the 88,379 exact matches in the 85 re-run datasets (291 of 5,634 in the 41). No exact leak rate changes by more than 0.86 points (MTOP Hindi, from 2.98\% to 2.12\%); with the near-duplicate search re-run on the 41, the total leak rate changes by at most 1.04 points (Bangla YouTube comments, from 7.34\% to 6.30\%). Of the counts reported below only the median leak rate moves, from 0.72\% to 0.71\%. We report the audited figures, and the probe of Section~\ref{sec:validation} uses them; the largest change of $f_{\mathrm{es}}$ among its datasets is 0.86 points.
+
+\paragraph{Detection check.}
+For each dataset we take 200 training texts, delete 3\% of their words at random, query them against the index, and count how many are found. This measures how well the index finds lightly edited copies, not the recall for every pair above the Jaccard threshold. The median detection rate over the 306 datasets is 0.895 (minimum 0.72; 21 datasets below 0.8). Misses concentrate on short texts, where deleting one word changes most 5-grams, so the near-duplicate rates are lower bounds.
+
+\subsection{A rule for the score change}
+\label{sec:rule}
+Let $a_{\mathrm{clean}}$ be the accuracy on test items with no training copy, and assume for now that leaked items would be exactly as hard as clean ones if their copies were absent. A classifier that reproduces the label of an exact training copy with probability $m$, and otherwise behaves as on clean items, has accuracy
+$a_{\mathrm{es}} = a_{\mathrm{clean}} + m(1-a_{\mathrm{clean}})$ on es items and $a_{\mathrm{ec}} = (1-m)\,a_{\mathrm{clean}}$ on ec items. Near-duplicates enter the same way with their own factor $m_{\mathrm{n}}$. The change of the full-test accuracy relative to the clean part is then
+\begin{equation}
+\Delta \;=\; a_{\mathrm{full}} - a_{\mathrm{clean}} \;\approx\; m\,\bigl[f_{\mathrm{es}}\,(1-a_{\mathrm{clean}}) - f_{\mathrm{ec}}\,a_{\mathrm{clean}}\bigr] \;+\; m_{\mathrm{n}}\bigl[f_{\mathrm{ns}}\,(1-a_{\mathrm{clean}}) - f_{\mathrm{nc}}\,a_{\mathrm{clean}}\bigr] \;+\; s,
+\label{eq:rule}
+\end{equation}
+where $s$ collects any remaining difference in difficulty between leaked and clean items (a selection term). We call the first bracket, multiplied by 100, the \emph{rule} in percentage points, and the second the \emph{near rule}. Two features follow. The sign is set by label agreement. The size shrinks as the clean accuracy rises, because a copy cannot help an item that would be classified correctly anyway. The rule needs the audit and one clean-part accuracy; $m$ and $m_{\mathrm{n}}$ have to be estimated for each kind of classifier, which Section~\ref{sec:validation} does for three.
+
+\section{The inventory}
+\label{sec:inventory}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=3.25in]{paper/figures/fig1_inventory.pdf}
+\caption{Share of the 306 audited datasets whose test split leaks at a rate of at least $x$. The solid blue line counts any leak (exact or near-duplicate with character 5-gram Jaccard $\geq 0.8$); the orange, red and green lines count only exact same-label (es), exact conflicting (ec) and near-duplicate leaks; the dashed blue line is the 90 MTEB configurations. 240 datasets leak at all, 69 at 5\% or more, 49 at 10\% or more and 12 at 50\% or more. Eighteen datasets with a leak rate above zero but below 0.1\% fall left of the axis.}
+\label{fig:inventory}
+\end{figure}
+
+Of the 306 datasets, 240 leak at least one test item (Figure~\ref{fig:inventory}). The median leak rate is 0.72\% over all datasets and 1.6\% over the leaking ones; 69 datasets leak at least 5\%, 49 at least 10\% and 12 at least 50\%. Pooled over all test items, 77\% of leaked items are exact same-label copies (es), 13\% same-label near-duplicates (ns), 8\% conflicting near-duplicates (nc) and 2\% conflicting exact copies (ec).
+
+\paragraph{Datasets that are almost entirely leaked.}
+Seven datasets have every test text in training. In LETZ-WoT 99.9\% of the test texts leak, and in 20 Newsgroups every non-empty one does (18,807 of 18,846; the other 39 are empty). Seven of these nine come from one Hub account (waashk), each in its own repository: DBLP, Books, ACM, Reuters-90, WebKB, Yelp-2L and 20 Newsgroups. In all seven the training split is about nine times the test split, which suggests (an inference we did not confirm with the uploader) that a ten-fold cross-validation release was flattened so that the training split holds every fold. These are not the most used copies: \texttt{waashk/20ng} has 465 downloads, and another copy of 20 Newsgroups in our catalog, with the standard 7,532-item test split, leaks 0.57\%. The nine datasets have 259 to 2,286 downloads. The other two are an Amazon-reviews subset of MCEval8K (100\%) and LETZ-WoT.
+
+\paragraph{MTEB.}
+Of the 90 MTEB classification configurations (33 repositories under \texttt{mteb/}, most of them added with MMTEB \citep{enevoldsen2025}), 36 leak more than 1\% and 14 more than 5\%. The largest are the Hebrew (47.7\%), Greek (28.2\%) and Czech (27.3\%) sentiment sets and the Swedish (25.7\%), Bulgarian (21.6\%) and Twi (20.7\%) sets. We audited the latest revision on the Hub, which for 84 of the 90 configurations holds the same files as the revision mteb 2.28.2 pins; the exceptions are listed in Appendix~\ref{app:repro}. In mteb 2.28.2, corrected \texttt{.v2} versions exist for 20 of the audited tasks, with exact train/test duplicates removed by string comparison. The default benchmarks MTEB(Multilingual, v2.1), MTEB(Multilingual, v2) and MTEB(eng, v2) still evaluate the original versions; 17 of the 36 configurations above 1\% belong to one of them (8 of the 14 above 5\%). On the data mteb loads, four audited test sets in MTEB(Multilingual, v2.1) have an exact training copy for more than 15\% of their items: Czech product reviews (27.2\%), AfriSenti Twi (20.6\%), AfriSenti Nigerian Pidgin (18.1\%) and NordicLang (15.8\%). The Hebrew, Greek and Bulgarian sets have no corrected version and belong to no MTEB benchmark.
+
+\paragraph{Where conflicting copies come from.}
+Sixteen datasets have at least 1\% of ec items. The largest is LETZ-SYN, where 55\% of the test items have an exact training copy only under another label; we did not establish how it was built. In medical\_abstracts, 35\% of the test abstracts appear in training under another condition label, and the swaps are symmetric (label 4 to 5 as often as 5 to 4): a multi-label corpus was flattened into one row per label and the rows were split at random. The other label is then as correct as the test label. Conflicting copies also arise from label noise. In Emotion, below the 1\% mark at 0.55\%, all 11 exact copies carry another label. A third pattern produces conflicting near-duplicates on purpose: the Turkish CoLA (40\% nc) and this-is-not-a-dataset (17.6\% nc) are built from minimal pairs.
+
+\section{Does the audit predict the score change?}
+\label{sec:validation}
+
+\subsection{Published models}
+We first re-scored 13 published fine-tuned models on six common datasets, splitting each test set into its leaked and clean parts (for IMDB and TweetEval, the clean part is a random sample of 3,000 items). The full-test score differs from the clean-part score by at most 0.46 points in every case. This check has little power: six of the 13 models are scored on datasets with 0 or 2 leaked test items. On IMDB (0.5\% leaked) the distilBERT model is correct on 99.2\% of the leaked items and 92.9\% of the clean ones, but there are too few leaked items to move the total (+0.03 points). On Emotion, where every exact copy has another label, the two models predict the training label on 10 and 8 of the 11 conflicting items, and the full score drops by 0.46 and 0.36 points, the sign the rule predicts.
+
+\subsection{Retraining a fixed learner}
+Re-scoring published models cannot separate memorization from difficulty, so we retrained with and without the training copies. With a TF-IDF linear SVM on IMDB, removing the 124 training copies lowers accuracy on the leaked items from 100\% to 86.3\% and the full-test accuracy by 0.08 points. With BERT-mini on AG News, whose leaks are mostly near-duplicates, we trained on a 40,000-item subsample that contains every copy, with two training seeds. Training with the copies gives 0.16 points higher accuracy on the leaked items than training without them (95\% CI $-0.73$ to 1.05), and removing an equal number of random training items gives $-0.24$ (one draw). The two seeds without copies differ by 1.1 points on the leaked items, so this experiment cannot resolve an effect below about one point.
+
+\subsection{The rule across 99 datasets and three classifiers}
+\label{sec:probe}
+We selected the 108 audited datasets with $f_{\mathrm{es}} \geq 1\%$, $f_{\mathrm{ec}} \geq 1\%$ or near-duplicates $\geq 5\%$. Texts are embedded once with a multilingual sentence encoder (paraphrase-multilingual-MiniLM-L12-v2, \citealp{reimers2020}, 128 tokens). On a uniform sample of at most 2,000 test items, and a training sample of 5,000 items that always contains every training copy of the sampled leaked items (more than 5,000 in the nine datasets whose copies alone exceed that number), we score three classifiers on the same embeddings:
+\begin{itemize}
+\item \textbf{1-NN}: the label of the most cosine-similar training item, a pure memorizer;
+\item \textbf{LR}: logistic regression on the training sample (1,000 iterations);
+\item \textbf{MTEB few-shot}: the classification evaluator of mteb 2.28.2 \citep{muennighoff2023}, reproduced from its code. In each of 10 experiments a logistic regression (100 iterations) is fitted on a fixed number of examples per label drawn from the full training split with mteb's seed and shuffling, and the test scores are averaged. We use 16 examples per label for every dataset; mteb uses 16 for six of the audited MTEB tasks, 8 for 24 and 32 for three.
+\end{itemize}
+$\Delta$ needs a clean part that is large enough to measure. We fit on the 99 datasets with at least 100 clean items in the test sample. This leaves out the seven datasets with no clean item, 20 Newsgroups (whose clean items are empty texts) and LETZ-WoT (3 clean items). No dataset has between 3 and 184 clean items, so the cut does not depend on the threshold.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{paper/figures/fig2_rule_vs_inflation.pdf}
+\caption{Measured $\Delta$ (accuracy on the full test sample minus accuracy on its clean part, each panel with its own classifier's clean accuracy) against the rule of Equation~\eqref{eq:rule} for 100 leaking datasets, with (a) cosine 1-NN, (b) logistic regression on a training sample of up to 5,000 items that contains every copy and (c) MTEB's few-shot logistic regression. The solid line is a no-intercept fit on the 99 datasets with at least 100 clean items, with 95\% bootstrap intervals (2,000 resamples). The hollow marker is LETZ-WoT, left out of the fit. Triangles are points beyond $\pm 30$ points, drawn on the border: symptom-disease (top right in every panel), offenseval Malayalam (right edge in c) and LETZ-WoT.}
+\label{fig:rule}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Fits of Equation~\eqref{eq:rule} on the 99 datasets with at least 100 clean items. Brackets are 95\% bootstrap intervals over datasets (2,000 resamples). $R^2_0$ is the share of the variance of $\Delta$ around zero explained by a no-intercept fit.}
+\label{tab:fits}
+\begin{tabular}{lccc}
+\toprule
+ & 1-NN & LR & MTEB few-shot \\
+\midrule
+$m$, rule only & 1.05 [0.97, 1.29] & 0.75 [0.36, 0.93] & 0.51 [0.05, 0.82] \\
+$m$, without symptom-disease (98) & 1.08 [0.97, 1.37] & 0.48 [0.32, 0.67] & 0.16 [0.03, 0.36] \\
+$m_{\mathrm{n}}$, two-term fit & 0.94 [0.89, 0.98] & 0.24 [0.16, 0.45] & 0.13 [$-$0.01, 0.30] \\
+$R^2_0$: rule & 0.78 & 0.79 & 0.55 \\
+$R^2_0$: rule and near rule & 0.92 & 0.82 & 0.56 \\
+$R^2_0$: leak rate & 0.11 & 0.11 & 0.21 \\
+Sign of $\Delta$ matches, $|\mathrm{rule}| > 1$ & 45 of 45 & 29 of 39 & 37 of 53 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:rule} and Table~\ref{tab:fits} give the results.
+
+\paragraph{The rule against the leak rate.}
+For 1-NN and LR the rule explains 78 and 79\% of the variance of $\Delta$; the total leak rate explains 11\%. Without symptom-disease, the most influential dataset, the leak rate explains 0.3\% of the LR $\Delta$ and the rule 59\%. Of the 60 datasets in the fit that leak at least 5\%, 31 have an LR $\Delta$ below 1 point in absolute value. Out of sample the rule does less well. In leave-one-out prediction, with $m$ refitted each time, the rule's mean absolute error for the LR $\Delta$ is 1.25 points against 1.68 for always predicting zero and 1.74 for the leak rate; for 1-NN the rule and near rule together reach 0.52 against 3.89. For the few-shot $\Delta$, which is small in most datasets, no model beats predicting zero (1.73 for the rule against 1.28).
+
+\paragraph{The factor $m$ depends on the classifier and on the training sample.}
+1-NN returns the label of an identical training text, so $m \approx 1$ for exact copies is close to a check of the arithmetic; it confirms that the audit's copy counts are the ones the classifier sees. For LR and few-shot, the estimate rests on a few datasets. Symptom-disease carries 51\% of the leverage of the LR fit and 42\% of the few-shot fit. It has 866 labels and 5,634 training items, so 16 examples per label cover most of the training split and the shot set contains the copy of 83\% of the leaked items, against a median of 0.8\% over the 108 datasets. Without it, $m$ is 0.48 for LR and 0.16 for few-shot. The second most influential few-shot dataset, offenseval Malayalam, has a rule of 34 points and a $\Delta$ of $-0.4$; without both, the few-shot $m$ is 0.25 [0.08, 0.39]. The LR factor may also depend on the size of the training split: in the 19 datasets with at most 5,000 training items, where the training sample is the whole split, $m = 1.04$ [$-0.04$, 1.53], against 0.74 [0.34, 0.93] in the other 80; the intervals overlap.
+
+\paragraph{Near-duplicates.}
+For 1-NN, near-duplicates act almost like exact copies ($m_{\mathrm{n}} = 0.94$), and the near rule raises the explained variance from 78 to 92\%. For LR the factor is 0.24 and rests on two datasets: TrGLUE CoLA (40\% nc) and QR-AN (35.5\% ns) carry 80\% of its leverage, and without one or the other it ranges from 0.21 to 0.33. For few-shot it is 0.13 [$-0.01$, 0.30]. The BERT-mini experiment above found no effect of near-duplicates for that transformer, but it cannot exclude one below a point.
+
+\paragraph{Conflicting copies.}
+Three datasets have an LR rule below $-1$. For 1-NN their $\Delta$ is $-21.5$ (medical\_abstracts), $-29.5$ (LETZ-SYN) and $-4.0$ (arXiv classification), and removing the copies confirms that the copies cause it (Section~\ref{sec:strict}). For LR the $\Delta$ is $-10.1$, $-12.3$ and $-2.7$, but removing the copies changes the score by only $-1.8$, $-8.9$ and $-0.1$ points, so the copies cause most of the measured deflation only in LETZ-SYN.
+
+\subsection{What the copies add}
+\label{sec:strict}
+The rule compares leaked with clean items of the same test split. To measure what the copies themselves add, we rebuilt every training sample without them. For each of the 108 datasets we removed from the training sample every item whose character 5-gram Jaccard similarity to any sampled test item is at least 0.8 (exact copies included), refilled the sample to its original size with random training items that pass the same test, and refitted each classifier on the same embeddings and test sample. For the few-shot protocol, items above the threshold are excluded from the pool the shots are drawn from. We call the accuracy on the full test sample with the copies minus the accuracy without them the \emph{copy gain}. The classifiers trained with copies reproduce an earlier run within 0.3 points. In 23 datasets the split had too few other items to refill completely. In most of them less than 7\% of the sample was lost, but symptom-disease kept only 1,804 of its 5,000 training items, so its copy gain mixes the copies with a smaller training set.
+
+\paragraph{The clean part is not a copy-free score.}
+On the 99 datasets of Table~\ref{tab:fits}, the copy gain regressed on the rule has a slope of 0.99 [0.57, 1.30] for 1-NN, 0.67 [0.04, 1.00] for LR and 0.49 [$-0.02$, 0.89] for few-shot, close to the slopes of $\Delta$. Symptom-disease dominates these fits too. Without it, the slopes are 0.79 [0.52, 1.30], 0.17 [0.00, 0.40] and 0.03 [$-0.03$, 0.16], below the corresponding $m$ of Table~\ref{tab:fits}, and the $\Delta$ measured after removal still rises with the rule (slopes 0.27 [0.01, 0.41], 0.24 [0.05, 0.35] and 0.11 [0.00, 0.27]; only the LR interval is clearly above zero). Outside that one dataset, then, a part of the LR $\Delta$ does not go away with the copies, and the rule does not predict the LR copy gain out of sample (leave-one-out error 0.85 points against 0.83 for predicting zero). The same holds at a Jaccard threshold of 0.5 (LR copy-gain slope 0.23 [0.05, 0.57] without symptom-disease). Figure~\ref{fig:selection} shows why: without their copies, leaked items are still easier than clean ones. Under LR, over the 94 datasets that have both kinds of items, the median accuracy is 78.9\% on es items and 71.2\% on clean items; es items are more than 5 points above clean ones in 46 datasets and more than 5 points below in 19. The Japanese sentiment set of JMTEB-lite, 54\% leaked, is the clearest case: its LR $\Delta$ is 8.5 points, but the copies add 0.4. The median copy gain is 0.10 points for LR and 1.10 for 1-NN. In the 33 datasets where copies are less than 2\% of the training sample, the LR copy gain has a standard deviation of 0.40 points, which bounds the noise of a single refill.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{paper/figures/fig3_selection.pdf}
+\caption{Accuracy of the copy-free model (every training item with character 5-gram Jaccard $\geq 0.8$ to a sampled test item removed and replaced) on test items that had an exact same-label training copy, against its accuracy on clean items, for (a) logistic regression and (b) cosine 1-NN. Each point is one dataset, with marker area growing with the logarithm of the number of es items; hollow points have fewer than 20 items in either group. The solid line is $y = x$ and the dashed lines mark $\pm 5$ points. Counts give the datasets above, within and below this band for all 94 datasets with both groups and, in parentheses, for the 74 with at least 20 items in each. Medians: 78.9\% against 71.2\% for LR and 76.7\% against 62.8\% for 1-NN.}
+\label{fig:selection}
+\end{figure*}
+
+\input{paper/figures/table_near_total.tex}
+
+\paragraph{Almost entirely leaked datasets.}
+For the nine datasets of Table~\ref{tab:neartotal}, $\Delta$ cannot be measured, but the copy gain can. In all of them except MCEval8K the training sample with copies consists only of the training copies of the sampled test items, so the comparison is between a probe trained on the test items themselves and one trained on other documents of the split. In all of them except LETZ-WoT, removing the copies lowers LR accuracy by 3.1 (Yelp-2L) to 19.4 points (20 Newsgroups) and 1-NN accuracy by 7.7 to 73.3 points, while the few-shot score moves by less than 2 points. A probe trained on the full split, where each test item is one of many documents, would likely gain less. We did not run that setting and read these figures as an upper bound for it. LETZ-WoT goes the other way: its copies often carry both labels, and without them 1-NN and LR improve by 7.3 and 6.1 points.
+
+\paragraph{MTEB datasets.}
+29 of the probed datasets are MTEB configurations. Their LR $\Delta$ has a median of 0.26 points (6 above 1 point, at most 6.7 for NordicLang) and their few-shot $\Delta$ a median of 0.29 (5 above 1 point). The copy gain is smaller: under few-shot its median is 0.03 points, it exceeds 1 point in two datasets, and its maximum is 2.2 (NordicLang, where mteb itself uses 32 examples per label); under LR the median is 0.00 and the maximum 6.0 (AfriSenti Nigerian Pidgin).
+
+\section{Discussion}
+
+\paragraph{What to report.}
+A leak rate is a poor summary because it adds items that inflate, deflate and do nothing. The two numbers that matter are $f_{\mathrm{es}}$ and $f_{\mathrm{ec}}$, together with $f_{\mathrm{ns}}$ and $f_{\mathrm{nc}}$ for classifiers that use near matches, and the third is the accuracy on the clean part, which any evaluation script can compute once the audit exists. With those numbers a reader can compute the gain of a pure memorizer by setting $m=1$, the worst case for exact copies in our probe.
+
+\paragraph{The clean part is not a copy-free score.}
+Comparing the full test split with its clean part mixes what the copies add with a difference in difficulty between leaked and clean items. In our probe that difference is large enough that, outside one dataset, the LR copy gain is well below its $\Delta$. In an almost entirely leaked dataset there is no clean part at all. The direct estimate is to retrain without the copies, which for embedding probes costs one extra fit per dataset.
+
+\paragraph{Which evaluations are exposed.}
+Learners that can memorize and protocols that train on many examples are the exposed ones: fine-tuning, $k$-NN baselines and linear probes. MTEB's few-shot protocol draws 8 to 32 examples per label from training splits of thousands, so the shot set rarely contains the copy of a test item; in our probe it did so for a median of 0.8\% of the leaked items. Datasets with many labels and few training items per label, such as symptom-disease, lose this protection.
+
+\paragraph{Limitations.}
+The normalization merges texts that differ only in combining marks; Section~\ref{sec:method} measures the effect, at most 0.86 points in the exact rate and 1.04 in the total rate of a dataset. The detection check uses lightly edited copies, and near-duplicates in short texts are undercounted. The probe uses one encoder, a test sample of at most 2,000 items and a training sample of 5,000, so its LR differs from a probe trained on the full split, and the LR factor may depend on that choice. The estimates of $m$ for LR and few-shot depend on a few influential datasets, which we name. The copy-free retraining uses one refill per dataset; where copies fill most of the training sample it also changes the sample's composition, and in 23 datasets the refill fell short. Some exact duplicates are natural (stock phrases), and removing them would change the task rather than fix it. The type es counts an item as soon as one exact copy has its label, even if other copies carry other labels. Datasets above 500k training rows were not audited, and the catalog is a download-ranked sample of the Hub, not a random one. We audited the latest Hub revisions, which for six MTEB configurations differ from the data mteb evaluates.
+
+\section{Conclusion}
+Of the 306 Hub datasets we audited, most leak a little and about one in six leaks more than 10\%. Whether a leak changes a reported score depends on the learner and on label agreement, and Equation~\eqref{eq:rule} explains most of the score change from the audit and one clean-part accuracy for the two classifiers that train on many examples. Part of that change is a difference in difficulty rather than memorization, and retraining without the copies measures the memorization part directly. What remains open is how $m$ behaves for large fine-tuned models, where our evidence is limited to the 13 published models and the two BERT-mini training runs.
+
+\section*{Code and data}
+The audit, probe and figure scripts, the dataset catalog and the per-dataset result files are available from the author and will be released with a public version of this paper. Appendix~\ref{app:repro} lists them.
+
+\section*{Acknowledgments}
+Experiments in this work were run and tracked with OpenResearch~\citep{openresearch}.
+
+\begin{thebibliography}{20}
+\bibitem[Allamanis(2019)]{allamanis2019} Miltiadis Allamanis. The adverse effects of code duplication in machine learning models of code. arXiv:1812.06469, 2019.
+\bibitem[Barz and Denzler(2020)]{barz2020} Bj\"orn Barz and Joachim Denzler. Do we train on test data? Purging CIFAR of near-duplicates. \emph{Journal of Imaging}, 6(6):41, 2020.
+\bibitem[Elangovan et al.(2021)]{elangovan2021} Aparna Elangovan, Jiayuan He and Karin Verspoor. Memorization vs. generalization: Quantifying data leakage in NLP performance evaluation. In \emph{Proceedings of EACL}, pages 1325--1335, 2021.
+\bibitem[Enevoldsen et al.(2025)]{enevoldsen2025} Kenneth Enevoldsen, Isaac Chung, Imene Kerboua, M\'arton Kardos, et al. MMTEB: Massive multilingual text embedding benchmark. In \emph{Proceedings of ICLR}, 2025.
+\bibitem[Kapoor and Narayanan(2023)]{kapoor2023} Sayash Kapoor and Arvind Narayanan. Leakage and the reproducibility crisis in machine-learning-based science. \emph{Patterns}, 4(9):100804, 2023.
+\bibitem[Larson et al.(2026)]{larson2026} Stefan Larson, Attila Nagy, Sam Desai, et al. Revising RVL-CDIP: Quantifying errors and test-train overlap. In \emph{Proceedings of DocEng}, 2026. arXiv:2606.31446.
+\bibitem[Lee et al.(2022)]{lee2022} Katherine Lee, Daphne Ippolito, Andrew Nystrom, Chiyuan Zhang, Douglas Eck, Chris Callison-Burch and Nicholas Carlini. Deduplicating training data makes language models better. In \emph{Proceedings of ACL}, pages 8424--8445, 2022.
+\bibitem[Lewis et al.(2021)]{lewis2021} Patrick Lewis, Pontus Stenetorp and Sebastian Riedel. Question and answer test-train overlap in open-domain question answering datasets. In \emph{Proceedings of EACL}, pages 1000--1008, 2021.
+\bibitem[Magar and Schwartz(2022)]{magar2022} Inbal Magar and Roy Schwartz. Data contamination: From memorization to exploitation. In \emph{Proceedings of ACL (Volume 2: Short Papers)}, pages 157--165, 2022.
+\bibitem[Muennighoff et al.(2023)]{muennighoff2023} Niklas Muennighoff, Nouamane Tazi, Lo\"ic Magne and Nils Reimers. MTEB: Massive text embedding benchmark. In \emph{Proceedings of EACL}, pages 2014--2037, 2023.
+\bibitem[Northcutt et al.(2021)]{northcutt2021} Curtis G. Northcutt, Anish Athalye and Jonas Mueller. Pervasive label errors in test sets destabilize machine learning benchmarks. In \emph{NeurIPS Datasets and Benchmarks Track}, 2021.
+\bibitem[Opoku and Banahene(2026)]{opoku2026} Jeffery Opoku and David Banahene. CleanScore: Black-box benchmark audits with negative controls and sensitivity bounds. arXiv:2609.22183, 2026.
+\bibitem[Reimers and Gurevych(2020)]{reimers2020} Nils Reimers and Iryna Gurevych. Making monolingual sentence embeddings multilingual using knowledge distillation. In \emph{Proceedings of EMNLP}, pages 4512--4525, 2020.
+\bibitem[Sharma(2026)]{sharma2026} Ankit Sharma. Not all data leakage is equal: A controlled benchmark of evaluation inflation in tabular classification. arXiv:2611.18598, 2026.
+\bibitem[alphaXiv(2026)]{openresearch} alphaXiv. OpenResearch: The local-first harness and workspace for research agents. 2026. \url{https://github.com/alphaXiv/OpenResearch}.
+\end{thebibliography}
+
+\appendix
+\section{The most leaked datasets}
+\label{app:top}
+Table~\ref{tab:top-leak} lists the 15 audited datasets with the highest share of leaked test items, with the copy gain of Section~\ref{sec:strict} for LR and 1-NN.
+
+\input{paper/figures/table_top_leak.tex}
+
+\section{Reproducibility}
+\sloppy
+\label{app:repro}
+\paragraph{Files.} The files \path{catalog/dataset_catalog.json} and \path{catalog/dataset_catalog_meta.csv} list the 300 catalog entries (Hub id, configuration, splits, text and label columns, downloads). The six benchmarks are defined in \path{scripts/audit/hub_audit.py}, which runs the audit. The folder \path{scripts/causal/} holds the two retraining experiments of Section~\ref{sec:validation}, and \path{rescore.py} the embedding probe and the copy-free retraining. The script \path{scripts/analysis/revision_numbers.py} computes every fit, interval and count in Sections~\ref{sec:probe} and~\ref{sec:strict}, \path{scripts/analysis/normalization_check.py} measures the normalization issue of Section~\ref{sec:method}, \path{scripts/analysis/mteb_versions/} and \path{catalog/mteb_versions/} map the MTEB configurations to mteb 2.28.2 tasks, revisions and benchmarks, and \path{scripts/figures/} draws the figures and tables. Results are stored per dataset as JSON.
+\paragraph{Settings.} Normalization and MinHash as in Section~\ref{sec:method}; LSH threshold 0.8 for the audit and 0.5 for the candidate search of the copy-free retraining. Test and training samples use NumPy seed 0; the few-shot draws use mteb's seed 42; bootstrap intervals use 2,000 resamples with seed 0, and their endpoints move by up to 0.03 with the order of the datasets. Encoder: \path{sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2}, 128 tokens. Software: Python 3.13, datasets, datasketch, scikit-learn and sentence-transformers at the versions locked in \path{uv.lock}; mteb 2.28.2 for the few-shot reference.
+\paragraph{MTEB revisions.} For 84 of the 90 MTEB configurations the latest Hub revision we audited holds the same files as the revision mteb 2.28.2 pins. The exceptions are PAC and tweet\_sentiment\_extraction, whose latest revision holds the corrected data; the three amazon\_counterfactual configurations, whose latest \texttt{test} split is a copy of the leakage-filtered validation split (on the test split mteb evaluates, their overlap is 0\%, 0.54\% and 0.15\%); and DKHate, a mirror that no mteb task loads. mteb also evaluates some tasks differently from our audit: the legacy KorSarcasm, NepaliNews and DanishPoliticalComments tasks score on their training split, ToxicConversations on a 2,048-item sample of its test split, and the Macedonian tweet task keeps the 508 test items labeled $-1$ as a third class, which our audit dropped.
+
+\end{document}

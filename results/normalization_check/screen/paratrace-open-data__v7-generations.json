@@ -1,0 +1,30 @@
+{
+ "dataset": "paratrace-open-data__v7-generations",
+ "hub_id": "empirischtech/paratrace-open-data",
+ "mode": "streaming",
+ "n_test": 3967,
+ "n_test_audit": 3967,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999469141406645,
+ "scripts": {
+  "LATIN": 0.9999,
+  "GREEK": 0.0,
+  "HAN": 0.0,
+  "CYRILLIC": 0.0,
+  "HANGUL": 0.0,
+  "GENERIC": 0.0
+ },
+ "mark_share": 3.0695405956719786e-07,
+ "mark_scripts": {
+  "GENERIC": 2
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 2
+ },
+ "text_changed_share": 0.0005041593143433325,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 11.9
+}

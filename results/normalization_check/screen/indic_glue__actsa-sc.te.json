@@ -1,0 +1,32 @@
+{
+ "dataset": "indic_glue__actsa-sc.te",
+ "hub_id": "ai4bharat/indic_glue",
+ "mode": "streaming",
+ "n_test": 541,
+ "n_test_audit": 541,
+ "dominant_script": "TELUGU",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "TELUGU": 1.0
+ },
+ "mark_share": 0.4302063935443824,
+ "mark_scripts": {
+  "TELUGU": 22178
+ },
+ "top_marks": {
+  "U+0C4D TELUGU SIGN VIRAMA": 4746,
+  "U+0C3F TELUGU VOWEL SIGN I": 3730,
+  "U+0C3E TELUGU VOWEL SIGN AA": 3553,
+  "U+0C41 TELUGU VOWEL SIGN U": 3161,
+  "U+0C02 TELUGU SIGN ANUSVARA": 2499,
+  "U+0C47 TELUGU VOWEL SIGN EE": 1150,
+  "U+0C4B TELUGU VOWEL SIGN OO": 1112,
+  "U+0C40 TELUGU VOWEL SIGN II": 766
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 12,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 12,
+ "any_leak_frac_audit": 0.033271719038817,
+ "seconds": 9.3
+}

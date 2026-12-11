@@ -1,0 +1,237 @@
+{
+ "dataset": "letz__letz-top",
+ "hub_id": "fredxlpy/LETZ",
+ "config": "LETZ-TOP",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 19538,
+ "n_test": 2238,
+ "n_train_raw": 19538,
+ "n_test_raw": 2238,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0035746201966041107,
+ "f_near_conflict": 0.0035746201966041107,
+ "train_internal_dups": 15073,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 16,
+ "near_leak_frac": 0.0071492403932082215,
+ "near_leak_same_label": 8,
+ "any_leak_frac": 0.0071492403932082215,
+ "test_internal_dups": 1647,
+ "control_recall": 0.84,
+ "leaked_test_idx": [
+  37,
+  90,
+  125,
+  489,
+  505,
+  558,
+  616,
+  652,
+  691,
+  806,
+  841,
+  1375,
+  1767,
+  1861,
+  1907,
+  2125
+ ],
+ "leak_type": {
+  "37": "nc",
+  "90": "ns",
+  "125": "ns",
+  "489": "nc",
+  "505": "nc",
+  "558": "nc",
+  "616": "ns",
+  "652": "nc",
+  "691": "ns",
+  "806": "ns",
+  "841": "ns",
+  "1375": "nc",
+  "1767": "ns",
+  "1861": "ns",
+  "1907": "nc",
+  "2125": "nc"
+ },
+ "pairs": {
+  "37": [
+   573,
+   0.842
+  ],
+  "90": [
+   2945,
+   0.945
+  ],
+  "125": [
+   2945,
+   0.945
+  ],
+  "489": [
+   573,
+   0.842
+  ],
+  "505": [
+   7227,
+   0.846
+  ],
+  "558": [
+   2945,
+   0.945
+  ],
+  "616": [
+   573,
+   0.842
+  ],
+  "652": [
+   9004,
+   0.97
+  ],
+  "691": [
+   573,
+   0.842
+  ],
+  "806": [
+   7227,
+   0.846
+  ],
+  "841": [
+   7227,
+   0.846
+  ],
+  "1375": [
+   2945,
+   0.945
+  ],
+  "1767": [
+   9004,
+   0.97
+  ],
+  "1861": [
+   9004,
+   0.97
+  ],
+  "1907": [
+   7227,
+   0.846
+  ],
+  "2125": [
+   9004,
+   0.97
+  ]
+ },
+ "examples": [
+  {
+   "test": "D'Eepik ass niewent der Dramatik an der Lyrik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "train": "D'Dramatik ass niewent der Lyrik an der Epik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "jaccard": 0.842,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "Den Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "train": "Deen Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "jaccard": 0.945,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Den Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "train": "Deen Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "jaccard": 0.945,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "D'Eepik ass niewent der Dramatik an der Lyrik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "train": "D'Dramatik ass niewent der Lyrik an der Epik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "jaccard": 0.842,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "D'Element Rhenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "train": "D'Element Ruthenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "jaccard": 0.846,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "Den Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "train": "Deen Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "jaccard": 0.945,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "D'Eepik ass niewent der Dramatik an der Lyrik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "train": "D'Dramatik ass niewent der Lyrik an der Epik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "jaccard": 0.842,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "train": "D'Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "jaccard": 0.97,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "D'Eepik ass niewent der Dramatik an der Lyrik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "train": "D'Dramatik ass niewent der Lyrik an der Epik eng vun den dr\u00e4i grousse literaresche Gattungen.",
+   "jaccard": 0.842,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "D'Element Rhenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "train": "D'Element Ruthenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "jaccard": 0.846,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "D'Element Rhenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "train": "D'Element Ruthenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "jaccard": 0.846,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Den Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "train": "Deen Athleet huet de Weltrekord am Stafh\u00e9ichsprong gebrach.",
+   "jaccard": 0.945,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "train": "D'Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "jaccard": 0.97,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "train": "D'Scharlach ass eng Krankheet, d\u00e9i duerch Streptocoquen ausgel\u00e9ist g\u00ebtt.",
+   "jaccard": 0.97,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "D'Element Rhenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "train": "D'Element Ruthenium geh\u00e9iert zum Grupp vun den Iwwergangsmetaller.",
+   "jaccard": 0.846,
+   "test_label": 0,
+   "train_label": 1
+  }
+ ],
+ "seconds": 11.3
+}

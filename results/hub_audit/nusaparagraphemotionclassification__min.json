@@ -1,0 +1,62 @@
+{
+ "dataset": "nusaparagraphemotionclassification__min",
+ "hub_id": "mteb/NusaParagraphEmotionClassification",
+ "config": "min",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1996,
+ "n_test": 800,
+ "n_train_raw": 1996,
+ "n_test_raw": 800,
+ "n_empty_test": 0,
+ "n_labels": 7,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0025,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 2,
+ "near_leak_frac": 0.0025,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.0025,
+ "test_internal_dups": 0,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  521,
+  729
+ ],
+ "leak_type": {
+  "521": "ns",
+  "729": "ns"
+ },
+ "pairs": {
+  "521": [
+   1355,
+   0.884
+  ],
+  "729": [
+   310,
+   0.833
+  ]
+ },
+ "examples": [
+  {
+   "test": "Banyak kasus dimano urang maningga karano bunuah diri. Korban bullying bisa jadi salah ciek panyabab urang malakuan bunuah diri. Bullying atau mancimeeh adolah tindakan jaek. Dimano awak bausaho malakuan panindehan atau kakarehan nan dilakuan sacaro sangajo dan balanjuik taruih-taruihan. Hal iko bat",
+   "train": "Bullying atau mancimeeh adolah tindakan jaek. Dimano awak bausaho malakuan panindehan atau kakarehan nan dilakuan sacaro sangajo dan balanjuik taruih-taruihan. Hal iko batujuan untuak manyakikan fisik ataupun batin urang nan awak cimeeh. Kadang tindakan ko alah manjadi kabiasaan, sahinggo pambuli at",
+   "jaccard": 0.884,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Baranang adolah salah ciek kaahlian nan sagek baruntuang kalau awak miliki. Katiko awak bisa baranang awak bisa mangetekan kamungkinan maningga dalam kaadaan tabanam. Zaman kini alah banyak wahana bamain nan malibekan aia jadi katiko pai bamain ka situ kok dapek awak emang bisa baranang. Indak hanyo",
+   "train": "Tabanam adolah kondisi yang di sabekan sasak angok katiko aia atau cairan lainnyo mamanuahi paru-paru. Tabanam bisa di cagah jo katarampilan baranang. Baranang adolah salah ciek kaahlian nan sagek baruntuang kalau awak miliki. Katiko awak bisa baranang awak bisa mangetekan kamungkinan maningga dalam",
+   "jaccard": 0.833,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 10.4
+}

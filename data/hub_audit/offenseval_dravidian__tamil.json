@@ -1,0 +1,529 @@
+{
+ "dataset": "offenseval_dravidian__tamil",
+ "hub_id": "community-datasets/offenseval_dravidian",
+ "config": "tamil",
+ "train_split": "train",
+ "test_split": "validation",
+ "n_train": 35139,
+ "n_test": 4388,
+ "n_train_raw": 35139,
+ "n_test_raw": 4388,
+ "n_empty_test": 0,
+ "n_labels": 6,
+ "f_exact_same": 0.018231540565177756,
+ "f_exact_conflict": 0.0006836827711941659,
+ "f_near_same": 0.007748404740200547,
+ "f_near_conflict": 0.0006836827711941659,
+ "train_internal_dups": 349,
+ "exact_leak": 83,
+ "exact_leak_frac": 0.018915223336371922,
+ "exact_leak_same_label": 80,
+ "near_leak": 37,
+ "near_leak_frac": 0.008432087511394713,
+ "near_leak_same_label": 34,
+ "any_leak_frac": 0.027347310847766638,
+ "test_internal_dups": 13,
+ "control_recall": 0.805,
+ "leaked_test_idx": [
+  28,
+  30,
+  191,
+  225,
+  364,
+  413,
+  440,
+  503,
+  667,
+  672,
+  712,
+  726,
+  741,
+  748,
+  756,
+  843,
+  881,
+  889,
+  908,
+  911,
+  930,
+  982,
+  1011,
+  1026,
+  1032,
+  1037,
+  1065,
+  1083,
+  1220,
+  1327,
+  1347,
+  1416,
+  1426,
+  1450,
+  1471,
+  1481,
+  1535,
+  1541,
+  1702,
+  1755,
+  1763,
+  1769,
+  1771,
+  1775,
+  1828,
+  1843,
+  1859,
+  1989,
+  2053,
+  2062,
+  2096,
+  2114,
+  2118,
+  2163,
+  2182,
+  2195,
+  2216,
+  2279,
+  2287,
+  2372,
+  2389,
+  2399,
+  2476,
+  2481,
+  2501,
+  2507,
+  2508,
+  2510,
+  2515,
+  2526,
+  2587,
+  2615,
+  2637,
+  2654,
+  2711,
+  2772,
+  2891,
+  2899,
+  2959,
+  3007,
+  3022,
+  3028,
+  3054,
+  3091,
+  3129,
+  3130,
+  3237,
+  3318,
+  3324,
+  3362,
+  3374,
+  3451,
+  3455,
+  3521,
+  3527,
+  3530,
+  3544,
+  3636,
+  3650,
+  3749,
+  3776,
+  3792,
+  3819,
+  3832,
+  3923,
+  4051,
+  4120,
+  4150,
+  4162,
+  4185,
+  4190,
+  4219,
+  4241,
+  4248,
+  4267,
+  4270,
+  4288,
+  4291,
+  4349,
+  4353
+ ],
+ "leak_type": {
+  "28": "es",
+  "30": "es",
+  "191": "ns",
+  "225": "ns",
+  "364": "ns",
+  "413": "ns",
+  "440": "es",
+  "503": "es",
+  "667": "es",
+  "672": "es",
+  "712": "es",
+  "726": "es",
+  "741": "ns",
+  "748": "es",
+  "756": "es",
+  "843": "es",
+  "881": "ns",
+  "889": "es",
+  "908": "es",
+  "911": "ns",
+  "930": "es",
+  "982": "es",
+  "1011": "es",
+  "1026": "ns",
+  "1032": "es",
+  "1037": "ns",
+  "1065": "es",
+  "1083": "es",
+  "1220": "es",
+  "1327": "es",
+  "1347": "ns",
+  "1416": "ns",
+  "1426": "es",
+  "1450": "es",
+  "1471": "es",
+  "1481": "ec",
+  "1535": "es",
+  "1541": "es",
+  "1702": "es",
+  "1755": "es",
+  "1763": "es",
+  "1769": "ns",
+  "1771": "ns",
+  "1775": "ns",
+  "1828": "es",
+  "1843": "ns",
+  "1859": "es",
+  "1989": "es",
+  "2053": "es",
+  "2062": "ns",
+  "2096": "ns",
+  "2114": "ns",
+  "2118": "es",
+  "2163": "es",
+  "2182": "es",
+  "2195": "ns",
+  "2216": "es",
+  "2279": "ns",
+  "2287": "nc",
+  "2372": "ns",
+  "2389": "es",
+  "2399": "nc",
+  "2476": "es",
+  "2481": "es",
+  "2501": "es",
+  "2507": "es",
+  "2508": "ec",
+  "2510": "es",
+  "2515": "nc",
+  "2526": "es",
+  "2587": "ns",
+  "2615": "es",
+  "2637": "es",
+  "2654": "es",
+  "2711": "ns",
+  "2772": "es",
+  "2891": "es",
+  "2899": "ns",
+  "2959": "es",
+  "3007": "es",
+  "3022": "es",
+  "3028": "es",
+  "3054": "es",
+  "3091": "ns",
+  "3129": "es",
+  "3130": "es",
+  "3237": "ns",
+  "3318": "es",
+  "3324": "ec",
+  "3362": "ns",
+  "3374": "ns",
+  "3451": "es",
+  "3455": "es",
+  "3521": "es",
+  "3527": "es",
+  "3530": "es",
+  "3544": "es",
+  "3636": "es",
+  "3650": "es",
+  "3749": "es",
+  "3776": "es",
+  "3792": "es",
+  "3819": "ns",
+  "3832": "ns",
+  "3923": "es",
+  "4051": "es",
+  "4120": "es",
+  "4150": "ns",
+  "4162": "es",
+  "4185": "es",
+  "4190": "es",
+  "4219": "ns",
+  "4241": "es",
+  "4248": "es",
+  "4267": "ns",
+  "4270": "ns",
+  "4288": "es",
+  "4291": "es",
+  "4349": "es",
+  "4353": "es"
+ },
+ "pairs": {
+  "191": [
+   18534,
+   0.816
+  ],
+  "225": [
+   27589,
+   1.0
+  ],
+  "364": [
+   20086,
+   0.895
+  ],
+  "413": [
+   13324,
+   0.947
+  ],
+  "741": [
+   4506,
+   0.9
+  ],
+  "881": [
+   10670,
+   0.911
+  ],
+  "911": [
+   2143,
+   0.9
+  ],
+  "1026": [
+   33541,
+   1.0
+  ],
+  "1037": [
+   17979,
+   0.867
+  ],
+  "1347": [
+   33245,
+   0.864
+  ],
+  "1416": [
+   2363,
+   0.8
+  ],
+  "1769": [
+   24638,
+   0.825
+  ],
+  "1771": [
+   1177,
+   0.9
+  ],
+  "1775": [
+   30564,
+   1.0
+  ],
+  "1843": [
+   23329,
+   1.0
+  ],
+  "2062": [
+   21284,
+   0.9
+  ],
+  "2096": [
+   27180,
+   0.815
+  ],
+  "2114": [
+   28595,
+   0.894
+  ],
+  "2195": [
+   9912,
+   0.81
+  ],
+  "2279": [
+   26224,
+   0.8
+  ],
+  "2287": [
+   1757,
+   0.976
+  ],
+  "2372": [
+   26950,
+   0.878
+  ],
+  "2399": [
+   4937,
+   0.857
+  ],
+  "2515": [
+   10929,
+   0.909
+  ],
+  "2587": [
+   2503,
+   0.921
+  ],
+  "2711": [
+   27177,
+   0.818
+  ],
+  "2899": [
+   23248,
+   0.917
+  ],
+  "3091": [
+   7107,
+   0.9
+  ],
+  "3237": [
+   13965,
+   0.854
+  ],
+  "3362": [
+   27589,
+   1.0
+  ],
+  "3374": [
+   20305,
+   0.898
+  ],
+  "3819": [
+   21040,
+   0.85
+  ],
+  "3832": [
+   33810,
+   0.825
+  ],
+  "4150": [
+   20584,
+   0.859
+  ],
+  "4219": [
+   663,
+   0.841
+  ],
+  "4267": [
+   34624,
+   0.812
+  ],
+  "4270": [
+   23611,
+   0.863
+  ]
+ },
+ "examples": [
+  {
+   "test": "indha pongal namaku semma collection ma",
+   "train": "Indha pongal namaku sema collection ma",
+   "jaccard": 0.816,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Thalaaaaaa I love you SK SIVAKARTHIKEYAN Anna fans",
+   "train": "Thalaaaaa I love you SK SIVAKARTHIKEYAN Anna fans",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "39K left for 13M views",
+   "train": "79K left for 13M views",
+   "jaccard": 0.895,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "39K left for 500K likes",
+   "train": "9K left for 500K likes",
+   "jaccard": 0.947,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "90K left for 600K likes",
+   "train": "80K left for 600K likes",
+   "jaccard": 0.9,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "\u0b95\u0bb5\u0bc1\u0ba3\u0bcd\u0b9f\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bbe\u0bb0\u0bcd\u0baa\u0bbe\u0b95 \u0baa\u0b9f\u0bae\u0bcd \u0bb5\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf \u0baa\u0bc6\u0bb1 \u0bb5\u0bbe\u0bb4\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bcd",
+   "train": "\u0b95\u0bcb\u0bb5\u0bc8 \u0b95\u0bb5\u0bc1\u0ba3\u0bcd\u0b9f\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bbe\u0bb0\u0bcd\u0baa\u0bbe\u0b95 \u0baa\u0b9f\u0bae\u0bcd \u0bb5\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf \u0baa\u0bc6\u0bb1 \u0bb5\u0bbe\u0bb4\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bcd...",
+   "jaccard": 0.911,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "30K left for 500K likes",
+   "train": "10K left for 500K likes",
+   "jaccard": 0.9,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "mass Mass mass Mass mass Mass mass Mass mass Mass mass Mass mass Mass mass Mass",
+   "train": "Mass mass mass mass mass mass mass mass mass mass",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "500 k likes.... #kaapan from Tomorrow",
+   "train": "550 k likes... #kaapan from Tomorrow",
+   "jaccard": 0.867,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "1.m likes varuma  hit here...",
+   "train": "1m likes varuma  hit here..",
+   "jaccard": 0.864,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "#Arun Vijay  fans hit like here........",
+   "train": "Vijay fans hit like here ..:)",
+   "jaccard": 0.8,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Valthukkal enrum thalapathy rasigan samayan maduraikaran",
+   "train": "Valthukkal enrum thalapathy rasikan samayan MADURAIkaran",
+   "jaccard": 0.825,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "85K left for 600K likes",
+   "train": "65K left for 600K likes",
+   "jaccard": 0.9,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "varalam va varalam va varalam va bairavaaaaaaa",
+   "train": "varalam va varalam va varalam va varalam va bairavaaaaaa",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Surya Surya Surya Surya Surya Surya",
+   "train": "surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya surya",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 21.6
+}

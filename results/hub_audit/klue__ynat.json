@@ -1,0 +1,88 @@
+{
+ "dataset": "klue__ynat",
+ "hub_id": "klue/klue",
+ "config": "ynat",
+ "train_split": "train",
+ "test_split": "validation",
+ "n_train": 45678,
+ "n_test": 9107,
+ "n_train_raw": 45678,
+ "n_test_raw": 9107,
+ "n_empty_test": 0,
+ "n_labels": 7,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0004392225760404085,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 40,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 4,
+ "near_leak_frac": 0.0004392225760404085,
+ "near_leak_same_label": 4,
+ "any_leak_frac": 0.0004392225760404085,
+ "test_internal_dups": 0,
+ "control_recall": 0.76,
+ "leaked_test_idx": [
+  183,
+  1261,
+  4546,
+  7181
+ ],
+ "leak_type": {
+  "183": "ns",
+  "1261": "ns",
+  "4546": "ns",
+  "7181": "ns"
+ },
+ "pairs": {
+  "183": [
+   34565,
+   0.962
+  ],
+  "1261": [
+   22950,
+   0.962
+  ],
+  "4546": [
+   7484,
+   0.964
+  ],
+  "7181": [
+   3189,
+   0.85
+  ]
+ },
+ "examples": [
+  {
+   "test": "\uc544\uac00\uba54\uc988 33\ub4dd\uc810 \uc6b0\ub9ac\uce74\ub4dc KB\uc190\ud574\ubcf4\ud5d8 \uc644\ud30c\u20263\uc704 \uad73...",
+   "train": "\uc544\uac00\uba54\uc988 33\ub4dd\uc810 \uc6b0\ub9ac\uce74\ub4dc KB\uc190\ud574\ubcf4\ud5d8 \uc644\ud30c 3\uc704 \uad73\ud600",
+   "jaccard": 0.962,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "\ud608\uc5f0\ub18d\uad6c \ub17c\ub780 \uadf9\ubcf5 \ubabb\ud55c \ub18d\uad6c \ub300\ud1b5\ub839 \ud5c8\uc7ac \uc501\uc4f8\ud55c \ud1f4...",
+   "train": "\ud608\uc5f0\ub18d\uad6c \ub17c\ub780 \uadf9\ubcf5 \ubabb\ud55c \ub18d\uad6c \ub300\ud1b5\ub839 \ud5c8\uc7ac \uc501\uc4f8\ud55c \ud1f4\uc7a5",
+   "jaccard": 0.962,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "\ub958\ud604\uc9c4 \uc5ed\uc0ac\uc801\uc778 MLB \uc62c\uc2a4\ud0c0 \uc120\ubc1c \ub370\ubdd4\uc804\uc11c 1\uc774\ub2dd \ubb34\uc2e4...",
+   "train": "\ub958\ud604\uc9c4 \uc5ed\uc0ac\uc801\uc778 MLB \uc62c\uc2a4\ud0c0 \uc120\ubc1c \ub370\ubdd4\uc804\uc11c 1\uc774\ub2dd \ubb34\uc2e4\uc810",
+   "jaccard": 0.964,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "\ubd81\uc5d0\uc11c \uc628 \ud3c9\uc591\ub0a8\ubd81\uc815\uc0c1\ud68c\ub2f4 \uc120\ubb3c \ud48d\uc0b0\uac1c \uc1a1\uac15",
+   "train": "\ubd81\uc5d0\uc11c \uc628 \ud3c9\uc591\ub0a8\ubd81\uc815\uc0c1\ud68c\ub2f4 \uc120\ubb3c \ud48d\uc0b0\uac1c",
+   "jaccard": 0.85,
+   "test_label": 6,
+   "train_label": 6
+  }
+ ],
+ "seconds": 27.4
+}

@@ -1,0 +1,447 @@
+{
+ "dataset": "wikisqe_experiment__dead_link",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "dead link",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 166202,
+ "n_test": 1000,
+ "n_train_raw": 166202,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.018,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.045,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 2086,
+ "exact_leak": 18,
+ "exact_leak_frac": 0.018,
+ "exact_leak_same_label": 18,
+ "near_leak": 45,
+ "near_leak_frac": 0.045,
+ "near_leak_same_label": 45,
+ "any_leak_frac": 0.063,
+ "test_internal_dups": 0,
+ "control_recall": 0.885,
+ "leaked_test_idx": [
+  3,
+  4,
+  15,
+  16,
+  19,
+  38,
+  50,
+  63,
+  87,
+  115,
+  129,
+  130,
+  138,
+  139,
+  147,
+  152,
+  186,
+  193,
+  222,
+  230,
+  251,
+  256,
+  272,
+  283,
+  293,
+  315,
+  323,
+  349,
+  358,
+  372,
+  396,
+  424,
+  436,
+  438,
+  446,
+  459,
+  472,
+  479,
+  495,
+  500,
+  529,
+  551,
+  558,
+  569,
+  590,
+  636,
+  652,
+  658,
+  706,
+  785,
+  814,
+  815,
+  833,
+  834,
+  842,
+  851,
+  859,
+  899,
+  910,
+  924,
+  927,
+  934,
+  995
+ ],
+ "leak_type": {
+  "3": "es",
+  "4": "es",
+  "15": "es",
+  "16": "ns",
+  "19": "es",
+  "38": "es",
+  "50": "es",
+  "63": "ns",
+  "87": "ns",
+  "115": "ns",
+  "129": "es",
+  "130": "ns",
+  "138": "ns",
+  "139": "es",
+  "147": "ns",
+  "152": "ns",
+  "186": "ns",
+  "193": "ns",
+  "222": "ns",
+  "230": "ns",
+  "251": "ns",
+  "256": "ns",
+  "272": "ns",
+  "283": "ns",
+  "293": "ns",
+  "315": "ns",
+  "323": "ns",
+  "349": "es",
+  "358": "ns",
+  "372": "ns",
+  "396": "es",
+  "424": "ns",
+  "436": "ns",
+  "438": "ns",
+  "446": "ns",
+  "459": "es",
+  "472": "ns",
+  "479": "ns",
+  "495": "ns",
+  "500": "es",
+  "529": "ns",
+  "551": "es",
+  "558": "es",
+  "569": "ns",
+  "590": "ns",
+  "636": "ns",
+  "652": "ns",
+  "658": "es",
+  "706": "ns",
+  "785": "ns",
+  "814": "es",
+  "815": "es",
+  "833": "ns",
+  "834": "ns",
+  "842": "ns",
+  "851": "ns",
+  "859": "ns",
+  "899": "ns",
+  "910": "ns",
+  "924": "es",
+  "927": "ns",
+  "934": "ns",
+  "995": "ns"
+ },
+ "pairs": {
+  "16": [
+   127553,
+   0.827
+  ],
+  "63": [
+   65171,
+   0.902
+  ],
+  "87": [
+   43435,
+   0.906
+  ],
+  "115": [
+   28855,
+   0.94
+  ],
+  "130": [
+   5665,
+   0.872
+  ],
+  "138": [
+   109218,
+   0.923
+  ],
+  "147": [
+   79685,
+   0.884
+  ],
+  "152": [
+   62403,
+   0.875
+  ],
+  "186": [
+   107512,
+   0.881
+  ],
+  "193": [
+   151281,
+   0.973
+  ],
+  "222": [
+   51574,
+   0.836
+  ],
+  "230": [
+   100885,
+   0.849
+  ],
+  "251": [
+   85729,
+   0.919
+  ],
+  "256": [
+   28668,
+   0.903
+  ],
+  "272": [
+   139451,
+   0.873
+  ],
+  "283": [
+   39458,
+   0.983
+  ],
+  "293": [
+   97577,
+   0.984
+  ],
+  "315": [
+   44601,
+   0.892
+  ],
+  "323": [
+   63834,
+   0.841
+  ],
+  "358": [
+   133201,
+   0.975
+  ],
+  "372": [
+   64542,
+   0.976
+  ],
+  "424": [
+   23046,
+   0.894
+  ],
+  "436": [
+   155328,
+   0.845
+  ],
+  "438": [
+   114846,
+   0.898
+  ],
+  "446": [
+   140563,
+   0.961
+  ],
+  "472": [
+   98186,
+   0.841
+  ],
+  "479": [
+   23833,
+   0.887
+  ],
+  "495": [
+   58916,
+   0.903
+  ],
+  "529": [
+   113859,
+   0.964
+  ],
+  "569": [
+   152825,
+   0.889
+  ],
+  "590": [
+   90483,
+   0.824
+  ],
+  "636": [
+   152595,
+   0.87
+  ],
+  "652": [
+   34762,
+   0.847
+  ],
+  "706": [
+   135123,
+   0.907
+  ],
+  "785": [
+   4621,
+   0.935
+  ],
+  "833": [
+   121066,
+   0.912
+  ],
+  "834": [
+   102784,
+   0.843
+  ],
+  "842": [
+   162725,
+   0.937
+  ],
+  "851": [
+   150066,
+   0.805
+  ],
+  "859": [
+   128329,
+   0.973
+  ],
+  "899": [
+   142203,
+   0.848
+  ],
+  "910": [
+   164221,
+   0.966
+  ],
+  "927": [
+   131435,
+   0.933
+  ],
+  "934": [
+   96855,
+   0.817
+  ],
+  "995": [
+   66786,
+   0.82
+  ]
+ },
+ "examples": [
+  {
+   "test": "Rajvanshi, Anil K., Nikola Tesla \u2013 The Creator of Electric Age, Resonance, March 2007.",
+   "train": "Anil K. Rajvanshi, Nikola Tesla \u2013 The Creator of Electric Age, Resonance, March 2007.",
+   "jaccard": 0.827,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "When his parents discover the relationship and violently intervene, Zaza must choose between his family traditions or his love.",
+   "train": "When his parents discover the relationship and violently intervene, Zaza must choose between his family traditions and his love.",
+   "jaccard": 0.902,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "A. Fuli\u0144ski: On Marian Smoluchowski's life and contribution to physics pdf file, (English), Acta Phys.",
+   "train": "A. Fuli\u0144ski: On Marian Smoluchowski's life and contribution to physics pdf file, (in English), Acta Phys.",
+   "jaccard": 0.906,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bullard High SchoolLocation5445 N. Palm AvenueFresno California 93704USACoordinatesLua error: callParserFunction: function \"#coordinates\" was not found.InformationTypePublicFounded1955School districtFresno Unified School DistrictCEEB code050973PrincipalCarlos CastilloFaculty105.20 (on FTE basis)Grad",
+   "train": "Bullard High SchoolLocation5445 N. Palm AvenueFresno California 93704USACoordinatesLua error: callParserFunction: function \"#coordinates\" was not found.InformationTypePublicFounded1955School districtFresno Unified School DistrictCEEB code050973PrincipalCarlos CastilloFaculty105.20 (on FTE basis)Grad",
+   "jaccard": 0.94,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "This release can be purchased either through Valve's Steam digital distribution service, through OnLive cloud computing platform and through GOG.com where it started as free giveaway.",
+   "train": "This release can be purchased either through Valve's Steam digital distribution service, through OnLive cloud computing platform, through Greenman Gaming, and through GOG.com where it started as free giveaway.",
+   "jaccard": 0.872,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Alpha Kappa Rho\u0391\u039a\u03a1/\u03b1\u03ba\u03c1File:Alpha Kappa Rho.pngFoundedAugust 8, 1973; 45 years ago (1973-08-08)University of Santo TomasTypeHumanitarian ServiceScopeInternationalMottoVincit Omnia VeritasColors Red Gold Black WhiteChaptersInternational23x15px Philippines23x15px USA 23x15px Australia 23x15px Japan 23x",
+   "train": "Alpha Kappa Rho\u0391\u039a\u03a1/\u03b1\u03ba\u03c1File:Alpha Kappa Rho.pngFoundedAugust 8, 1973; 45 years ago (1973-08-08)University of Santo TomasTypeHumanitarian ServiceScopeInternationalMottoVincit Omnia VeritasColors Red Gold Black WhiteChaptersInternational23x15px Philippines23x15px USA 23x15px Australia 23x15px Japan 23x",
+   "jaccard": 0.923,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The 1878 Columbia Lions football team represented Columbia University in the 1878 college football season.",
+   "train": "The 1877 Columbia Lions football team represented Columbia University in the 1877 college football season.",
+   "jaccard": 0.884,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Faculty of Engineering and Technology ranked 1st in India (India Today 2007)",
+   "train": "Faculty of Engineering and Technology ranked 41st in India (India Today 2007)",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Tinkler / Nigel Tinler Appeal at the Horseracing Regulatory Authority",
+   "train": "Kim Tinkler / Nigel Tinkler Appeal at the Horseracing Regulatory Authority",
+   "jaccard": 0.881,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "USAF Historical Study 82: Combat Squadrons of the Air Force \u2013 World War II (Part 2)",
+   "train": "USAF Historical Study 82: Combat Squadrons of the Air Force \u2013 World War II (Part 1)",
+   "jaccard": 0.973,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "David Kaczynski, Ted's brother, who turned him in to the FBI, has never received a response to the monthly letters he sends to Ted in prison, as of 2007.",
+   "train": "David Kaczynski, Theodore's brother, who turned him in to the FBI, has never received a response to the monthly letters he sends to Theodore in prison, as of 2007.",
+   "jaccard": 0.836,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Caine Road Covered Bridge from Ohio Covered Bridges, Historic Bridges",
+   "train": "State Road Covered Bridge from Ohio Covered Bridges, Historic Bridges",
+   "jaccard": 0.849,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Roorkee is one of the largest railway stations in Uttarakhand.",
+   "train": "Roorkee is one of the largest railway stations in Uttarakhand state",
+   "jaccard": 0.919,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Two other species introduced in the animated series - Caitians and Edoans - could also be played.",
+   "train": "Two other species introduced in the animated series - Caitians and Edosians - could also be played.",
+   "jaccard": 0.903,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Number of hunters is dwindling\u2014Urbanization and cultural changes discourage newcomers to the sport, The News Journal (Wilmington, Delaware) 2007-09-06, retrieved 2007-10-30.",
+   "train": "Number of hunters is dwindling\u2014Urbanization and cultural changes discourage newcomers to the sport, The News Journal (Wilmington, Delaware) 2007-09-06, retrieved 30 October 2007.",
+   "jaccard": 0.873,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 135.1
+}

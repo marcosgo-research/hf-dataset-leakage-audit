@@ -1,0 +1,22 @@
+{
+ "dataset": "hate_speech_twitter",
+ "hub_id": "thefrankhsu/hate_speech_twitter",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999408237336279,
+ "scripts": {
+  "LATIN": 0.9999,
+  "GREEK": 0.0001
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 8.9
+}

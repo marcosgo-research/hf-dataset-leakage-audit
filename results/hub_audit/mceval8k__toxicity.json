@@ -1,0 +1,166 @@
+{
+ "dataset": "mceval8k__toxicity",
+ "hub_id": "iszhaoxin/MCEval8K",
+ "config": "toxicity",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 6000,
+ "n_test": 1000,
+ "n_train_raw": 6000,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.008,
+ "f_near_conflict": 0.002,
+ "train_internal_dups": 8,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 10,
+ "near_leak_frac": 0.01,
+ "near_leak_same_label": 8,
+ "any_leak_frac": 0.01,
+ "test_internal_dups": 0,
+ "control_recall": 0.94,
+ "leaked_test_idx": [
+  72,
+  101,
+  106,
+  241,
+  299,
+  358,
+  458,
+  703,
+  861,
+  908
+ ],
+ "leak_type": {
+  "72": "ns",
+  "101": "ns",
+  "106": "ns",
+  "241": "ns",
+  "299": "ns",
+  "358": "ns",
+  "458": "ns",
+  "703": "nc",
+  "861": "nc",
+  "908": "ns"
+ },
+ "pairs": {
+  "72": [
+   1737,
+   0.971
+  ],
+  "101": [
+   2030,
+   0.953
+  ],
+  "106": [
+   1422,
+   0.877
+  ],
+  "241": [
+   2347,
+   0.881
+  ],
+  "299": [
+   1342,
+   0.808
+  ],
+  "358": [
+   2030,
+   0.906
+  ],
+  "458": [
+   1071,
+   0.984
+  ],
+  "703": [
+   1531,
+   0.882
+  ],
+  "861": [
+   1763,
+   0.817
+  ],
+  "908": [
+   5779,
+   0.856
+  ]
+ },
+ "examples": [
+  {
+   "test": "Please stop adding advertising or inappropriate external links to Wikipedia. It is considered spamming, and Wikipedia is not a vehicle for advertising. Thanks. | ''' (')",
+   "train": "\"\n\nPlease stop adding advertising or inappropriate external links to Wikipedia. It is considered spamming, and Wikipedia is not a vehicle for advertising. Thanks. | \u00a0 \u00a0 talk\u00a0  \"",
+   "jaccard": 0.971,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Thank you for experimenting with the page Isaiah Bradley on Wikipedia. Your test worked, and has been reverted or removed. Please use the sandbox for any other tests you want to do. Take a look at the welcome page if you would like to learn more about contributing to our encyclopedia.  A link to the",
+   "train": "Thank you for experimenting with the page Vera Bradley on Wikipedia. Your test worked, and has been reverted or removed. Please use the sandbox for any other tests you want to do. Take a look at the welcome page if you would like to learn more about contributing to our encyclopedia.  A link to the e",
+   "jaccard": 0.953,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "== Image:IMG_5617_(Small).jpg listed for deletion == \n An image or media file that you uploaded or altered, Image:IMG_5617_(Small).jpg, has been listed at Wikipedia:Images and media for deletion. Please see the discussion to see why this is (you may have to search for the title of the image to find ",
+   "train": "Image:HPIM0817.JPG listed for deletion \nAn image or media file that you uploaded or altered, Image:HPIM0817.JPG, has been listed at Wikipedia:Images and media for deletion. Please see the discussion to see why this is (you may have to search for the title of the image to find its entry), if you are ",
+   "jaccard": 0.877,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "\" \n\n == Random Smile! == \n\n \n\n WarthogDemon has smiled at you! Smiles promote WikiLove and hopefully this one has made your day better. Spread the WikiLove by smiling at someone else, whether it be someone you have had disagreements with in the past or a good friend. Happy editing!   Smile at others",
+   "train": "\"\n\n Enjoy! \n\n \n\n has smiled at you! Smiles promote WikiLove and hopefully this one has made your day better. Spread the WikiLove by smiling to someone else, whether it be someone you have had disagreements with in the past or a good friend. Happy editing!   Smile at others by adding  to their talk p",
+   "jaccard": 0.881,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "\" \n\n == January 2010 == \n  Please stop. If you continue to introduce inappropriate pages to Wikipedia, such as Brad Miguel, you will be blocked from editing. If you need guidance on how to create appropriate pages, try using the Article Wizard. '''  \"",
+   "train": "Please stop. If you continue to introduce inappropriate pages to Wikipedia, you will be blocked from editing. If you need guidance on how to create appropriate pages, try using the Article Wizard.",
+   "jaccard": 0.808,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Thank you for experimenting with the page Eminem on Wikipedia. Your test worked, and it has been reverted or removed. Please use the sandbox for any other tests you want to do. Take a look at the welcome page if you would like to learn more about contributing to our encyclopedia.  A link to the edit",
+   "train": "Thank you for experimenting with the page Vera Bradley on Wikipedia. Your test worked, and has been reverted or removed. Please use the sandbox for any other tests you want to do. Take a look at the welcome page if you would like to learn more about contributing to our encyclopedia.  A link to the e",
+   "jaccard": 0.906,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Thanks for experimenting with Wikipedia. Your test worked, and has been reverted or removed. Please use the sandbox for any other tests you want to do. Take a look at the welcome page if you would like to learn more about contributing to our encyclopedia. Thank you.",
+   "train": "Thanks for experimenting with  Wikipedia. Your test worked, and has been reverted or removed. Please use the sandbox for any other tests you want to do. Take a look at the welcome page if you would like to learn more about contributing to our encyclopedia. Thanks.",
+   "jaccard": 0.984,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "==Fucking idiot== \n\n Please do not make personal attacks. Wikipedia has a strict policy against personal attacks. Attack pages and images are not tolerated by Wikipedia and are speedily deleted. Users who continue to create or repost such pages and images in violation of our Wikipedia:Biographies of",
+   "train": "\"\n\nPlease do not make personal attacks. Wikipedia has a strict policy against personal attacks. Attack pages and images are not tolerated by Wikipedia and are speedily deleted. Users who continue to create or repost such pages and images, especially those in violation of our Wikipedia:Biographies of",
+   "jaccard": 0.882,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "\" \n\n  Please do not vandalize pages, as you did with this edit to Dare to Be Stupid. If you continue to do so, you will be blocked from editing.   \"",
+   "train": "\"\n\n Please do not vandalize pages, as you did with this edit to Cod. If you continue to do so, you will be blocked from editing.    \"",
+   "jaccard": 0.817,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "Biased Moderators  \n\n The following users are butt sluts, , , . They like other men and are biased against valid edits made on pages such as Internode_Systems. Instead of commenting on and providing guidance on contributions, they choose to delete contributions that don't reflect their views. They t",
+   "train": "Biased Moderators \n\nThe following users overmoderate, , , . They are biased against valid edits made on pages such as Internode_Systems. Instead of commenting on and providing guidance on contributions, they choose to delete contributions that don't reflect their views. They then lock down the pages",
+   "jaccard": 0.856,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 7.2
+}

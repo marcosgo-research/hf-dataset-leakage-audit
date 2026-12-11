@@ -1,0 +1,590 @@
+{
+ "CzechProductReviewSentimentClassification.v2": {
+  "path": "mteb/czech_product_review_sentiment",
+  "revision": "1a3fb305bde30eec7067ab15ad2db9f61b115ca2",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 16,
+  "subsets": {
+   "default": {
+    "n_train": 19593,
+    "test": {
+     "n_eval": 2129,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2129,
+     "exact_same": 4,
+     "exact_conflict": 1,
+     "f_exact": 0.0023485204321277596,
+     "f_exact_same": 0.0018788163457022077,
+     "f_exact_conflict": 0.0004697040864255519,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 8.6
+ },
+ "SwedishSentimentClassification.v2": {
+  "path": "mteb/swedish_sentiment",
+  "revision": "f521560ac618eea57c85392c574c16b6c08c9487",
+  "eval_splits": [
+   "validation",
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 51790,
+    "validation": {
+     "n_eval": 2026,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2026,
+     "exact_same": 504,
+     "exact_conflict": 0,
+     "f_exact": 0.24876604146100692,
+     "f_exact_same": 0.24876604146100692,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 502,
+     "strip_match_unique": 502,
+     "is_train_split": false
+    },
+    "test": {
+     "n_eval": 1517,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 1517,
+     "exact_same": 2,
+     "exact_conflict": 0,
+     "f_exact": 0.0013183915622940012,
+     "f_exact_same": 0.0013183915622940012,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 11.1
+ },
+ "PAC.v2": {
+  "path": "mteb/pac",
+  "revision": "53c98e6a9173c550f1b60f0da9152e67e9618897",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 4281,
+    "test": {
+     "n_eval": 3449,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 3449,
+     "exact_same": 74,
+     "exact_conflict": 1,
+     "f_exact": 0.021745433458973614,
+     "f_exact_same": 0.0214554943461873,
+     "f_exact_conflict": 0.00028993911278631486,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 9.6
+ },
+ "TweetSentimentExtractionClassification.v2": {
+  "path": "mteb/tweet_sentiment_extraction",
+  "revision": "7261898ee3b9a739595e8dbf41df6b2332f429bb",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 32,
+  "subsets": {
+   "default": {
+    "n_train": 26732,
+    "test": {
+     "n_eval": 3432,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 3432,
+     "exact_same": 30,
+     "exact_conflict": 0,
+     "f_exact": 0.008741258741258742,
+     "f_exact_same": 0.008741258741258742,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 7,
+     "strip_match_unique": 7,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 8.4
+ },
+ "DBpediaClassification.v2": {
+  "path": "mteb/d_bpedia",
+  "revision": "e45aab5cbb44baba43d8a0640d809d2aa0a0a770",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 2048,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 84.1
+ },
+ "DKHateClassification.v2": {
+  "path": "mteb/dk_hate",
+  "revision": "0468ff11393992d8347cf4282fb706fe970608d4",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 16,
+  "subsets": {
+   "default": {
+    "n_train": 2620,
+    "test": {
+     "n_eval": 284,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 284,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 6.5
+ },
+ "DalajClassification.v2": {
+  "path": "mteb/dalaj",
+  "revision": "ecf6f2d83e8e85816ec3974896557a4aafce4f3e",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 16,
+  "subsets": {
+   "default": {
+    "n_train": 6337,
+    "test": {
+     "n_eval": 746,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 746,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 6.3
+ },
+ "DanishPoliticalCommentsClassification.v2": {
+  "path": "mteb/danish_political_comments",
+  "revision": "476a9e7327aba70ad3e97a169d7310b86be9b245",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 16,
+  "subsets": {
+   "default": {
+    "n_train": 4548,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 9,
+     "exact_conflict": 5,
+     "f_exact": 0.0068359375,
+     "f_exact_same": 0.00439453125,
+     "f_exact_conflict": 0.00244140625,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 6.4
+ },
+ "EstonianValenceClassification.v2": {
+  "path": "mteb/estonian_valence",
+  "revision": "8795961e2af5b83bcb8a6928636845ac2b92f92e",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 16,
+  "subsets": {
+   "default": {
+    "n_train": 3234,
+    "test": {
+     "n_eval": 797,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 797,
+     "exact_same": 1,
+     "exact_conflict": 0,
+     "f_exact": 0.0012547051442910915,
+     "f_exact_same": 0.0012547051442910915,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 5.1
+ },
+ "GeoreviewClassification.v2": {
+  "path": "mteb/georeview",
+  "revision": "5194395f82217bc31212fd6a275002fb405f9dfb",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 49960,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 18.6
+ },
+ "KorSarcasmClassification.v2": {
+  "path": "mteb/kor_sarcasm",
+  "revision": "0e5e17b4dba569776e445f5639ba13dc406b2b0e",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 2048,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 2,
+     "exact_conflict": 1,
+     "f_exact": 0.00146484375,
+     "f_exact_same": 0.0009765625,
+     "f_exact_conflict": 0.00048828125,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 6.2
+ },
+ "KurdishSentimentClassification.v2": {
+  "path": "mteb/kurdish_sentiment",
+  "revision": "f6b00b2a1fcbffd83f10a76c85f246ca750c83d2",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 5708,
+    "test": {
+     "n_eval": 1963,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 1963,
+     "exact_same": 11,
+     "exact_conflict": 0,
+     "f_exact": 0.0056036678553234845,
+     "f_exact_same": 0.0056036678553234845,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 2,
+     "strip_match_unique": 2,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 5.6
+ },
+ "MacedonianTweetSentimentClassification.v2": {
+  "path": "mteb/macedonian_tweet_sentiment",
+  "revision": "3a8d98dc743809835255f727698d09814b699126",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 8563,
+    "test": {
+     "n_eval": 1112,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 1112,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 6.9
+ },
+ "NepaliNewsClassification.v2": {
+  "path": "mteb/nepali_news",
+  "revision": "1e5e6cd30972f05f0f21af38bd3a887714d41938",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 2048,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 3,
+     "exact_conflict": 0,
+     "f_exact": 0.00146484375,
+     "f_exact_same": 0.00146484375,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 9.0
+ },
+ "NorwegianParliamentClassification.v2": {
+  "path": "mteb/norwegian_parliament",
+  "revision": "7f2012a878e67486ac871cb450d6ef0dc2ebed7f",
+  "eval_splits": [
+   "test",
+   "validation"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 3600,
+    "test": {
+     "n_eval": 1199,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 1199,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    },
+    "validation": {
+     "n_eval": 1200,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 1200,
+     "exact_same": 1,
+     "exact_conflict": 0,
+     "f_exact": 0.0008333333333333334,
+     "f_exact_same": 0.0008333333333333334,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 1,
+     "strip_match_unique": 1,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 9.1
+ },
+ "OdiaNewsClassification.v2": {
+  "path": "mteb/odia_news",
+  "revision": "a594be3144fdf15c1a7efcb0aa7484cbb9a8dba3",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 15024,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 3,
+     "exact_conflict": 0,
+     "f_exact": 0.00146484375,
+     "f_exact_same": 0.00146484375,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 1,
+     "strip_match_unique": 1,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 7.9
+ },
+ "PolEmo2.0-OUT.v2": {
+  "path": "mteb/pol_emo2_out",
+  "revision": "f7f3752b56dcbc4c84077274dfa687efa38476fb",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 5782,
+    "test": {
+     "n_eval": 493,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 493,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 7.6
+ },
+ "SlovakMovieReviewSentimentClassification.v2": {
+  "path": "mteb/slovak_movie_review_sentiment",
+  "revision": "29a7405aabcfd4860a51ae6f65a5650d63108f26",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 20181,
+    "test": {
+     "n_eval": 2008,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2008,
+     "exact_same": 2,
+     "exact_conflict": 0,
+     "f_exact": 0.00099601593625498,
+     "f_exact_same": 0.00099601593625498,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 11.7
+ },
+ "TswanaNewsClassification.v2": {
+  "path": "mteb/tswana_news",
+  "revision": "2bbd0687d1733ac419fba18378bd9d864aae081c",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 8,
+  "subsets": {
+   "default": {
+    "n_train": 3893,
+    "test": {
+     "n_eval": 487,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 487,
+     "exact_same": 0,
+     "exact_conflict": 0,
+     "f_exact": 0.0,
+     "f_exact_same": 0.0,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 9.3
+ },
+ "ToxicConversationsClassification.v2": {
+  "path": "mteb/toxic_conversations",
+  "revision": "7ae55309fbe51a11e13c24887ceed200153514e9",
+  "eval_splits": [
+   "test"
+  ],
+  "train_split": "train",
+  "samples_per_label": 16,
+  "subsets": {
+   "default": {
+    "n_train": 49130,
+    "test": {
+     "n_eval": 2048,
+     "n_empty_norm": 0,
+     "n_eval_nonempty": 2048,
+     "exact_same": 3,
+     "exact_conflict": 0,
+     "f_exact": 0.00146484375,
+     "f_exact_same": 0.00146484375,
+     "f_exact_conflict": 0.0,
+     "strip_match_rows": 0,
+     "strip_match_unique": 0,
+     "is_train_split": false
+    }
+   }
+  },
+  "seconds": 23.8
+ }
+}

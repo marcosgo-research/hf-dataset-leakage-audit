@@ -1,0 +1,38 @@
+{
+ "dataset": "dalajclassification",
+ "hub_id": "mteb/DalajClassification",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 7682,
+ "n_test": 888,
+ "n_train_raw": 7682,
+ "n_test_raw": 888,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0022522522522522522,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1407,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0022522522522522522,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0022522522522522522,
+ "test_internal_dups": 145,
+ "control_recall": 0.915,
+ "leaked_test_idx": [
+  288,
+  732
+ ],
+ "leak_type": {
+  "288": "es",
+  "732": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 8.7
+}

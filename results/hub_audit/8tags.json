@@ -1,0 +1,245 @@
+{
+ "dataset": "8tags",
+ "hub_id": "sdadas/8tags",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 40001,
+ "n_test": 4372,
+ "n_train_raw": 40001,
+ "n_test_raw": 4372,
+ "n_empty_test": 0,
+ "n_labels": 8,
+ "f_exact_same": 0.00022872827081427266,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0036596523330283625,
+ "f_near_conflict": 0.00022872827081427266,
+ "train_internal_dups": 2,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.00022872827081427266,
+ "exact_leak_same_label": 1,
+ "near_leak": 17,
+ "near_leak_frac": 0.003888380603842635,
+ "near_leak_same_label": 16,
+ "any_leak_frac": 0.004117108874656907,
+ "test_internal_dups": 0,
+ "control_recall": 0.885,
+ "leaked_test_idx": [
+  77,
+  236,
+  818,
+  999,
+  1013,
+  1108,
+  1126,
+  1218,
+  2053,
+  3123,
+  3168,
+  3410,
+  3552,
+  3975,
+  3986,
+  4187,
+  4277,
+  4295
+ ],
+ "leak_type": {
+  "77": "ns",
+  "236": "ns",
+  "818": "es",
+  "999": "ns",
+  "1013": "ns",
+  "1108": "ns",
+  "1126": "ns",
+  "1218": "ns",
+  "2053": "ns",
+  "3123": "ns",
+  "3168": "ns",
+  "3410": "ns",
+  "3552": "nc",
+  "3975": "ns",
+  "3986": "ns",
+  "4187": "ns",
+  "4277": "ns",
+  "4295": "ns"
+ },
+ "pairs": {
+  "77": [
+   61,
+   0.899
+  ],
+  "236": [
+   29490,
+   0.881
+  ],
+  "999": [
+   11647,
+   0.828
+  ],
+  "1013": [
+   7891,
+   0.812
+  ],
+  "1108": [
+   6918,
+   0.87
+  ],
+  "1126": [
+   21153,
+   0.828
+  ],
+  "1218": [
+   19781,
+   0.866
+  ],
+  "2053": [
+   19797,
+   0.828
+  ],
+  "3123": [
+   37089,
+   0.839
+  ],
+  "3168": [
+   39706,
+   0.862
+  ],
+  "3410": [
+   30409,
+   0.862
+  ],
+  "3552": [
+   39609,
+   0.83
+  ],
+  "3975": [
+   7748,
+   0.935
+  ],
+  "3986": [
+   4720,
+   0.86
+  ],
+  "4187": [
+   12209,
+   0.877
+  ],
+  "4277": [
+   2928,
+   0.902
+  ],
+  "4295": [
+   5914,
+   0.875
+  ]
+ },
+ "examples": [
+  {
+   "test": "Konieczna jest operacja, kt\u00f3ra ze wzgl\u0119du na to, \u017ce zaj\u0119te s\u0105 p\u0142uca, jest ostatni\u0105 szans\u0105 na uratowanie \u017cycia, nim choroba obejmie m\u00f3zg.",
+   "train": "Konieczna jest operacja, kt\u00f3ra ze wzgl\u0119du na to, \u017ce zaj\u0119te s\u0105 p\u0142uca, jest ostatni\u0105 szans\u0105 na uratowanie \u017cycia, nim choroba zajmie m\u00f3zg.",
+   "jaccard": 0.899,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Bia\u0142oruscy rekonstruktorzy odnowili groby strzelc\u00f3w s\u0142uckich WP.",
+   "train": "Bia\u0142oruscy rekonstruktorzy odnowili groby strzelc\u00f3w s\u0142uckich WP - Zwi\u0105zek..",
+   "jaccard": 0.881,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Stop Cham # 307 - Niebezpieczne i chamskie sytuacje na drogach.",
+   "train": "Stop Cham # 309 - Niebezpieczne i chamskie sytuacje na drogach.",
+   "jaccard": 0.828,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Ekonomi\u015bci wskazuj\u0105, \u017ce dalsze rekordy bezrobocia mog\u0105 by\u0107 trudne do osi\u0105gni\u0119cia, a ca\u0142y rynek przesuwa si\u0119 do \"nowego punktu r\u00f3wnowagi\".",
+   "train": "Ekonomi\u015bci wskazuj\u0105, \u017ce dalsze rekordy bezrobocia mog\u0105 by\u0107 trudne do osi\u0105gni\u0119cia, a ca\u0142y rynek przesuwa si\u0119 do",
+   "jaccard": 0.812,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Sama technologia jest ju\u017c w Polsce dost\u0119pna, ale konieczne jest jeszcze przydzielenie odpowiednich pasm i cz\u0119stotliwo\u015bci.",
+   "train": "Technologia jest ju\u017c w Polsce dost\u0119pna, ale konieczne jest jeszcze przydzielenie odpowiednich pasm i cz\u0119stotliwo\u015bci operatorom.",
+   "jaccard": 0.87,
+   "test_label": 7,
+   "train_label": 7
+  },
+  {
+   "test": "Stop Cham # 290 - Niebezpieczne i chamskie sytuacje na drogach.",
+   "train": "Stop Cham # 297 - Niebezpieczne i chamskie sytuacje na drogach.",
+   "jaccard": 0.828,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Rosyjski bokser Maksim Dadaszew zmar\u0142 w szpitalu po walce z Subrielem Matiasem - informuje Russia Today.",
+   "train": "Rosyjski bokser Maksim Dadaszew zmar\u0142 w szpitalu po walce z Subrielem Matiasem - informuje Russia Today i agencja TASS.",
+   "jaccard": 0.866,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "Stop Cham # 285 - Niebezpieczne i chamskie sytuacje na drogach.",
+   "train": "Stop Cham # 283 - Niebezpieczne i chamskie sytuacje na drogach.",
+   "jaccard": 0.828,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Zdiagnozowano u mnie rakowiaka.",
+   "train": "Zdiagnozowano u mnie rakowiaka p\u0142uc.",
+   "jaccard": 0.839,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Lista por\u00f3wnuje sceny jedenastu scen filmowych z obrazami, kt\u00f3re je zainspirowa\u0142y.",
+   "train": "Lista por\u00f3wnuje sceny jedenastu scen filmowych z obrazami, kt\u00f3re je zainspirowa\u0142y (cz\u0119\u015b\u0107 druga)",
+   "jaccard": 0.862,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "11 najlepszych film\u00f3w 2018 roku.",
+   "train": "15 najlepszych film\u00f3w 2018 roku.",
+   "jaccard": 0.862,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Opis musi mie\u0107 wi\u0119cej ni\u017c 10 znak\u00f3w i mniej",
+   "train": "Opis musi mie\u0107 wi\u0119cej ni\u017c 10 znak\u00f3w i mniej ni\u017c 300 znak\u00f3w",
+   "jaccard": 0.83,
+   "test_label": 7,
+   "train_label": 6
+  },
+  {
+   "test": "Ekstraklasowa Gie\u0142da Transferowa [4.",
+   "train": "Ekstraklasowa Gie\u0142da Transferowa [1.",
+   "jaccard": 0.935,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "IKEA odpowiada, \u017ce sprawa nie jest tak czarno - bia\u0142a.",
+   "train": "Firma odpowiada, \u017ce sprawa nie jest tak czarno - bia\u0142a.",
+   "jaccard": 0.86,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Organ zarz\u0105dzaj\u0105cy boksem amatorskim - Aiba, zosta\u0142 pozbawiony prawa do organizacji turnieju bokserskiego na igrzyskach olimpijskich w Tokio w 2020 roku.",
+   "train": "Aiba, czyli organ zarz\u0105dzaj\u0105cy boksem amatorskim, zosta\u0142 pozbawiony prawa do organizacji turnieju bokserskiego na igrzyskach olimpijskich w Tokio w 2020 roku.",
+   "jaccard": 0.877,
+   "test_label": 6,
+   "train_label": 6
+  }
+ ],
+ "seconds": 25.9
+}

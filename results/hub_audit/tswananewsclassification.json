@@ -1,0 +1,75 @@
+{
+ "dataset": "tswananewsclassification",
+ "hub_id": "mteb/TswanaNewsClassification",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3893,
+ "n_test": 487,
+ "n_train_raw": 3893,
+ "n_test_raw": 487,
+ "n_empty_test": 0,
+ "n_labels": 10,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.002053388090349076,
+ "f_near_conflict": 0.004106776180698152,
+ "train_internal_dups": 1,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 3,
+ "near_leak_frac": 0.006160164271047228,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.006160164271047228,
+ "test_internal_dups": 0,
+ "control_recall": 1.0,
+ "leaked_test_idx": [
+  15,
+  317,
+  404
+ ],
+ "leak_type": {
+  "15": "nc",
+  "317": "nc",
+  "404": "ns"
+ },
+ "pairs": {
+  "15": [
+   1374,
+   0.923
+  ],
+  "317": [
+   1229,
+   0.891
+  ],
+  "404": [
+   3719,
+   0.888
+  ]
+ },
+ "examples": [
+  {
+   "test": "Bagolwane ba khansele-potlana ya Letlhakeng mo kgaolong ya Kweneng ba ne ba tshwere kabo dimpho go lemoga badiri ba ba dirileng ka botswapelo monongwaga. Mokwaledi wa khansele eo, Rre Nigel Mangoye, o tlhalositse gore e re le ntswa ba sena ditlamelo tsotlhe tse di ka ba kgontshang tiro, badiri bangw",
+   "train": "Bagolwane ba khansele-potlana ya Letlhakeng mo kgaolong ya Kweneng, ba ne ba tshwere kabo dimpho ya badiri ba ba dirileng ka botswapelo monongwaga. Mokwaledi wa khansele eo, Rre Nigel Mangoye, o tlhalositse gore e re le ntswa ba sena ditlamelo tsotlhe tse di ka ba kgontshang tiro, badiri bangwe ba n",
+   "jaccard": 0.923,
+   "test_label": 9,
+   "train_label": 7
+  },
+  {
+   "test": "Tona wa Banana, Ngwao le Metshameko, Rre Shaw Kgathi o kopile batsadi go pataganela kago le kgodiso ya monana. Rre Kgathi o buile se mo diphuthegong tsa kgotla tse a neng a di buisa kwa metseng ya Oodi le Bokaa ka Labone mme a kopa batsadi go thusana le puso go aga monana ka e le ene bokamoso jwa le",
+   "train": "Tona wa Banana, Ngwao le Metshameko, Rre Shaw Kgathi o kopile batsadi go pataganela kago le kgodiso ya monana. Rre Kgathi o buile se mo diphuthegong tsa kgotla tse a neng a di buisa kwa metseng ya Oodi le Bokaa ka Labone, Mopitlo a tlhola malatsi a marataro, mme a kgothatsa batsadi go thusana le pus",
+   "jaccard": 0.891,
+   "test_label": 7,
+   "train_label": 9
+  },
+  {
+   "test": "Banni ba Dikgonnye mo kgaolong ya Kgatleng ba lebogetse puso go bo e goketse motlakase mo motseng wa bone. Fa a bua mo phuthegong e e neng e buisiwa ke maphata a puso a a farologaneng, modulasetilo wa komiti ya ditlhabololo tsa motse, Rre Kgotso Motlhabane o supile fa ba gokeletswe motlakase morago ",
+   "train": "Banni ba Dikgonnye mo kgaolong ya Kgatleng ba lebogile puso go bo e goketse motlakase mo motseng wa bone. Fa a bua mo phuthegong e e neng e buisiwa ke maphata a puso a a farologaneng, modulasetilo wa komiti ya ditlhabololo tsa motse, Rre Kgotso Motlhabane o supile fa ba gokeletswe motlakase morago g",
+   "jaccard": 0.888,
+   "test_label": 7,
+   "train_label": 7
+  }
+ ],
+ "seconds": 20.9
+}

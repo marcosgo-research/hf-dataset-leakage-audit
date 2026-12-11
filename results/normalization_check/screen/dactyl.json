@@ -1,0 +1,39 @@
+{
+ "dataset": "dactyl",
+ "hub_id": "ShantanuT01/DACTYL",
+ "mode": "streaming",
+ "n_test": 96998,
+ "n_test_audit": 96998,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999854857578662,
+ "scripts": {
+  "LATIN": 1.0,
+  "GREEK": 0.0,
+  "HEBREW": 0.0,
+  "ARABIC": 0.0,
+  "CYRILLIC": 0.0,
+  "HAN": 0.0
+ },
+ "mark_share": 7.922303991921936e-06,
+ "mark_scripts": {
+  "GENERIC": 742,
+  "DEVANAGARI": 22,
+  "HEBREW": 3
+ },
+ "top_marks": {
+  "U+0335 COMBINING SHORT STROKE OVERLAY": 21,
+  "U+034F COMBINING GRAPHEME JOINER": 19,
+  "U+0337 COMBINING SHORT SOLIDUS OVERLAY": 18,
+  "U+0321 COMBINING PALATALIZED HOOK BELOW": 18,
+  "U+0322 COMBINING RETROFLEX HOOK BELOW": 17,
+  "U+035D COMBINING DOUBLE BREVE": 16,
+  "U+0301 COMBINING ACUTE ACCENT": 16,
+  "U+035C COMBINING DOUBLE BREVE BELOW": 14
+ },
+ "text_changed_share": 0.00014433287284273903,
+ "n_exact_old": 7769,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 7769,
+ "any_leak_frac_audit": 0.08452751603125838,
+ "seconds": 64.1
+}

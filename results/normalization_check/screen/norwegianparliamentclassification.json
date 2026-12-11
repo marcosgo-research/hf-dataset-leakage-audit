@@ -1,0 +1,21 @@
+{
+ "dataset": "norwegianparliamentclassification",
+ "hub_id": "mteb/NorwegianParliamentClassification",
+ "mode": "streaming",
+ "n_test": 1200,
+ "n_test_audit": 1200,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 1,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1,
+ "any_leak_frac_audit": 0.0016666666666666668,
+ "seconds": 10.3
+}

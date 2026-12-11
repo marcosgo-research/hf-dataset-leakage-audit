@@ -1,0 +1,21 @@
+{
+ "dataset": "letz__letz-wot-v1.0",
+ "hub_id": "fredxlpy/LETZ",
+ "mode": "streaming",
+ "n_test": 4892,
+ "n_test_audit": 4892,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 4887,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 4887,
+ "any_leak_frac_audit": 0.9989779231398201,
+ "seconds": 9.1
+}

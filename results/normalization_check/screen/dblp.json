@@ -1,0 +1,29 @@
+{
+ "dataset": "dblp",
+ "hub_id": "waashk/dblp",
+ "mode": "streaming",
+ "n_test": 38128,
+ "n_test_audit": 38128,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999063270812026,
+ "scripts": {
+  "LATIN": 0.9999,
+  "GREEK": 0.0001,
+  "HAN": 0.0,
+  "HANGUL": 0.0,
+  "ARABIC": 0.0
+ },
+ "mark_share": 3.3083108142130064e-08,
+ "mark_scripts": {
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+0302 COMBINING CIRCUMFLEX ACCENT": 1
+ },
+ "text_changed_share": 2.6227444397817876e-05,
+ "n_exact_old": 38128,
+ "exact_changed_share": 2.6227444397817876e-05,
+ "exact_leak_audit": 38128,
+ "any_leak_frac_audit": 1.0,
+ "seconds": 35.4
+}

@@ -1,0 +1,42 @@
+{
+ "dataset": "besstie__en_uk",
+ "hub_id": "unswnlporg/BESSTIE",
+ "config": "en_UK",
+ "train_split": "train",
+ "test_split": "validation",
+ "n_train": 2822,
+ "n_test": 386,
+ "n_train_raw": 2822,
+ "n_test_raw": 386,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.010362694300518135,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 8,
+ "exact_leak": 4,
+ "exact_leak_frac": 0.010362694300518135,
+ "exact_leak_same_label": 4,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.010362694300518135,
+ "test_internal_dups": 0,
+ "control_recall": 0.95,
+ "leaked_test_idx": [
+  288,
+  294,
+  315,
+  377
+ ],
+ "leak_type": {
+  "288": "es",
+  "294": "es",
+  "315": "es",
+  "377": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 5.6
+}

@@ -1,0 +1,155 @@
+{
+ "dataset": "data-preprocessing-automl-benchmarks__financial_phrasebank",
+ "hub_id": "MothMalone/data-preprocessing-automl-benchmarks",
+ "config": "financial_phrasebank",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1358,
+ "n_test": 453,
+ "n_train_raw": 1358,
+ "n_test_raw": 453,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.002207505518763797,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.019867549668874173,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.002207505518763797,
+ "exact_leak_same_label": 1,
+ "near_leak": 9,
+ "near_leak_frac": 0.019867549668874173,
+ "near_leak_same_label": 9,
+ "any_leak_frac": 0.02207505518763797,
+ "test_internal_dups": 0,
+ "control_recall": 0.875,
+ "leaked_test_idx": [
+  1,
+  36,
+  90,
+  106,
+  118,
+  168,
+  185,
+  253,
+  303,
+  382
+ ],
+ "leak_type": {
+  "1": "ns",
+  "36": "ns",
+  "90": "ns",
+  "106": "ns",
+  "118": "ns",
+  "168": "ns",
+  "185": "es",
+  "253": "ns",
+  "303": "ns",
+  "382": "ns"
+ },
+ "pairs": {
+  "1": [
+   70,
+   0.823
+  ],
+  "36": [
+   500,
+   0.841
+  ],
+  "90": [
+   387,
+   0.926
+  ],
+  "106": [
+   841,
+   0.814
+  ],
+  "118": [
+   341,
+   0.909
+  ],
+  "168": [
+   433,
+   0.855
+  ],
+  "253": [
+   965,
+   0.868
+  ],
+  "303": [
+   1070,
+   0.802
+  ],
+  "382": [
+   92,
+   0.89
+  ]
+ },
+ "examples": [
+  {
+   "test": "Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products , and operates in Finland .",
+   "train": "Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",
+   "jaccard": 0.823,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Both operating profit and net sales for the 12-month period increased , respectively from EUR10 .5 m and EUR28 .8 m , as compared to the financial year 2004 .",
+   "train": "Both operating profit and net sales for the 12-month period increased , respectively from EUR20 .8 m and EUR177 .7 m , as compared to the financial year 2004 .",
+   "jaccard": 0.841,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "The copying , republication or redistribution of AFX News Content , including by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",
+   "train": "The copying , republication or redistribution of AFX News Content , inculding by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",
+   "jaccard": 0.926,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Earnings per share ( EPS ) amounted to EUR0 .98 , up from the loss of EUR0 .02 .",
+   "train": "Earnings per share EPS amounted to EUR0 .03 , up from the loss of EUR0 .08 .",
+   "jaccard": 0.814,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Closing of such transaction took place today .",
+   "train": "The closing of such transaction took place today .",
+   "jaccard": 0.909,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In the Czech Republic , the smaller profiling unit at Ostrava will be closed and the machinery will be gradually relocated to Ruukki 's bigger plants in Hungary , Poland and Romania by the end of the first quarter of 2009 .",
+   "train": "In the Czech Republic , the profiling unit at Ostrava will be closed and the machinery will be relocated to Ruukki 's bigger plants in Hungary , Poland and Romania by the end of the first quarter of 2009 .",
+   "jaccard": 0.855,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Cramo is a service company specialising in construction machinery and equipment rental and rental-related services , as well as the rental and sale of modular space .",
+   "train": "Cramo Plc is a service company specialising in construction machinery and equipment rental and rental-related services , as well as rental and sale of modular space .",
+   "jaccard": 0.868,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Both operating profit and net sales for the six-month period increased , respectively from EUR7 .5 m and EUR655 .5 m , as compared to the corresponding period in 2005 .",
+   "train": "Both operating profit and net sales for the six-month period increased , respectively from EUR18 .1 m and EUR127 .6 m , as compared to the corresponding period in 2006 .",
+   "jaccard": 0.802,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "The floor area of the Yliopistonrinne project will be 7,900 sq m and the building 's gross area will total 12,800 sq m. A total 25.1 % of the facilities have been let .",
+   "train": "The floor area of the Yliopistonrinne project will be 7,900 sq m 85,030 sq ft and the building 's gross area will total 12,800 sq m. A total 25.1 % of the facilities have been let .",
+   "jaccard": 0.89,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 3.9
+}

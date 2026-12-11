@@ -1,0 +1,53 @@
+{
+ "dataset": "indic_glue__inltkh.gu",
+ "hub_id": "ai4bharat/indic_glue",
+ "config": "inltkh.gu",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 5269,
+ "n_test": 659,
+ "n_train_raw": 5269,
+ "n_test_raw": 659,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0030349013657056147,
+ "f_near_same": 0.0015174506828528073,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 7,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0030349013657056147,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.0015174506828528073,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.004552352048558422,
+ "test_internal_dups": 0,
+ "control_recall": 0.735,
+ "leaked_test_idx": [
+  67,
+  235,
+  243
+ ],
+ "leak_type": {
+  "67": "ec",
+  "235": "ec",
+  "243": "ns"
+ },
+ "pairs": {
+  "243": [
+   1128,
+   0.857
+  ]
+ },
+ "examples": [
+  {
+   "test": "\u0aac\u0a9c\u0ac7\u0a9f 2016 \u0ab0\u0a9c\u0ac1 \u0a95\u0ab0\u0aa4\u0abe\u0a82 FM \u0a85\u0ab0\u0ac2\u0aa3 \u0a9c\u0ac7\u0a9f\u0ab2\u0ac0\u0a8f \u0ab6\u0ac1\u0a82 \u0a95\u0ab9\u0acd\u0aaf\u0ac1\u0a82? \u0a9c\u0acb\u0ab5\u0acb \u0aac\u0a9c\u0ac7\u0a9f \u0ab8\u0acd\u0aaa\u0ac0\u0a9a \u0aaa\u0abe\u0ab0\u0acd\u0a9f-2",
+   "train": "\u0aac\u0a9c\u0ac7\u0a9f 2016 \u0ab0\u0a9c\u0ac1 \u0a95\u0ab0\u0aa4\u0abe\u0a82 FM \u0a85\u0ab0\u0ac2\u0aa3 \u0a9c\u0ac7\u0a9f\u0ab2\u0ac0\u0a8f \u0ab6\u0ac1\u0a82 \u0a95\u0ab9\u0acd\u0aaf\u0ac1\u0a82, \u0a9c\u0acb\u0ab5\u0acb \u0aac\u0a9c\u0ac7\u0a9f \u0ab8\u0acd\u0aaa\u0ac0\u0a9a",
+   "jaccard": 0.857,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 8.0
+}

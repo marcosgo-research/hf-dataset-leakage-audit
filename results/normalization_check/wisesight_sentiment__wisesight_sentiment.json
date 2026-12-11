@@ -1,0 +1,313 @@
+{
+ "dataset": "wisesight_sentiment__wisesight_sentiment",
+ "hub_id": "pythainlp/wisesight_sentiment",
+ "config": "wisesight_sentiment",
+ "n_train": 21628,
+ "n_test": 2671,
+ "old_reproduces_audit": true,
+ "n_es_old": 32,
+ "n_ec_old": 14,
+ "n_es_fixed": 24,
+ "n_ec_fixed": 8,
+ "f_es_old": 0.011980531636091352,
+ "f_ec_old": 0.005241482590789966,
+ "f_es_fixed": 0.008985398727068513,
+ "f_ec_fixed": 0.002995132909022838,
+ "f_es_audit": 0.011980531636091352,
+ "f_ec_audit": 0.005241482590789966,
+ "f_ns_audit": 0.010108573567952079,
+ "f_nc_audit": 0.0011231748408835642,
+ "any_leak_frac_audit": 0.02845376263571696,
+ "n_exact_old": 46,
+ "n_exact_fixed": 32,
+ "n_lost": 14,
+ "lost_share": 0.30434782608695654,
+ "transitions": {
+  "es->es": 24,
+  "es->none": 8,
+  "ec->none": 6,
+  "ec->ec": 8
+ },
+ "n_lost_jacc_ge_0.8": 0,
+ "n_lost_jacc_ge_0.8_same_label": 0,
+ "n_lost_optional_diacritics_only": 0,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.0,
+  "0.25": 0.0,
+  "0.5": 0.167,
+  "0.75": 0.321,
+  "0.9": 0.75
+ },
+ "raw_identical_share_old": 0.10869565217391304,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.023212280044926994,
+ "any_leak_frac_old_recomputed": 0.02845376263571696,
+ "examples": [
+  {
+   "test_idx": 196,
+   "train_idx": 8990,
+   "test": "ดูๆๆๆ",
+   "train": "ดีๆๆๆ",
+   "old_norm": "ด ๆๆๆ",
+   "jaccard_fixed": 0.0,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test_idx": 328,
+   "train_idx": 14408,
+   "test": "อิอิ",
+   "train": "อือ",
+   "old_norm": "อ อ",
+   "jaccard_fixed": 0.0,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test_idx": 947,
+   "train_idx": 16983,
+   "test": "ฮอนด้าบรีโอ้มีไหมค่ะ",
+   "train": "ฮอนด้าบรีโอ้มีไหมค้ะ 👀",
+   "old_norm": "ฮอนด าบร โอ ม ไหมค ะ",
+   "jaccard_fixed": 0.778,
+   "test_label": 1,
+   "train_label": 3
+  },
+  {
+   "test_idx": 991,
+   "train_idx": 11837,
+   "test": "งื้ออออิ",
+   "train": "งื้ออออ",
+   "old_norm": "ง ออออ",
+   "jaccard_fixed": 0.75,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test_idx": 1016,
+   "train_idx": 9112,
+   "test": "อยากกีนนนนน",
+   "train": "อยากกินนนนน",
+   "old_norm": "อยากก นนนนน",
+   "jaccard_fixed": 0.167,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test_idx": 1090,
+   "train_idx": 14610,
+   "test": "ใครเลี้ยง",
+   "train": "ใครเลี่ยง",
+   "old_norm": "ใครเล ยง",
+   "jaccard_fixed": 0.25,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test_idx": 1142,
+   "train_idx": 317,
+   "test": "ป๊ะ",
+   "train": "ป่ะ​",
+   "old_norm": "ป ะ",
+   "jaccard_fixed": 0.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test_idx": 1238,
+   "train_idx": 10060,
+   "test": "ยุ่ง",
+   "train": "ยัง",
+   "old_norm": "ย ง",
+   "jaccard_fixed": 0.0,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test_idx": 1336,
+   "train_idx": 11653,
+   "test": "กุอยากกิน",
+   "train": "ก้อยากกิน",
+   "old_norm": "ก อยากก น",
+   "jaccard_fixed": 0.429,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test_idx": 1462,
+   "train_idx": 21192,
+   "test": "มิตซูบิชิ ปาเจโร สปอร์ต",
+   "train": "มิตซูบิชิปาเจโร่สปอร์ต",
+   "old_norm": "ม ตซ บ ช ปาเจโร สปอร ต",
+   "jaccard_fixed": 0.321,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test_idx": 2039,
+   "train_idx": 19664,
+   "test": "ง้อ",
+   "train": "งื้อ",
+   "old_norm": "ง อ",
+   "jaccard_fixed": 0.0,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test_idx": 2047,
+   "train_idx": 11495,
+   "test": "หิวเลย",
+   "train": "หืวเลย",
+   "old_norm": "ห วเลย",
+   "jaccard_fixed": 0.0,
+   "test_label": 1,
+   "train_label": 0
+  }
+ ],
+ "lost": {
+  "196": [
+   8990,
+   0.0,
+   1
+  ],
+  "328": [
+   14408,
+   0.0,
+   0
+  ],
+  "947": [
+   16983,
+   0.778,
+   0
+  ],
+  "991": [
+   11837,
+   0.75,
+   0
+  ],
+  "1016": [
+   9112,
+   0.167,
+   1
+  ],
+  "1090": [
+   14610,
+   0.25,
+   1
+  ],
+  "1142": [
+   317,
+   0.0,
+   1
+  ],
+  "1238": [
+   10060,
+   0.0,
+   1
+  ],
+  "1336": [
+   11653,
+   0.429,
+   0
+  ],
+  "1462": [
+   21192,
+   0.321,
+   1
+  ],
+  "2039": [
+   19664,
+   0.0,
+   1
+  ],
+  "2047": [
+   11495,
+   0.0,
+   0
+  ],
+  "2233": [
+   2369,
+   0.25,
+   1
+  ],
+  "2432": [
+   3770,
+   0.0,
+   0
+  ]
+ },
+ "near_old_reproduces_audit": true,
+ "n_near_old_recomputed": 30,
+ "n_near_audit": 30,
+ "n_ns_fixed": 26,
+ "n_nc_fixed": 2,
+ "f_ns_fixed": 0.009734181954324224,
+ "f_nc_fixed": 0.0007487832272557095,
+ "any_leak_frac_fixed": 0.022463496817671284,
+ "fixed_types_of_lost": {
+  "none": 14
+ },
+ "leak_type_fixed": {
+  "94": "es",
+  "289": "es",
+  "347": "ec",
+  "412": "ec",
+  "433": "es",
+  "470": "ns",
+  "472": "ns",
+  "508": "ns",
+  "618": "ns",
+  "635": "ns",
+  "695": "es",
+  "740": "ns",
+  "803": "es",
+  "863": "ns",
+  "882": "es",
+  "895": "ec",
+  "896": "es",
+  "903": "ns",
+  "941": "es",
+  "957": "ns",
+  "1010": "es",
+  "1012": "ns",
+  "1041": "es",
+  "1058": "ns",
+  "1083": "ns",
+  "1100": "es",
+  "1162": "ns",
+  "1203": "ns",
+  "1298": "ns",
+  "1331": "es",
+  "1350": "nc",
+  "1353": "es",
+  "1355": "es",
+  "1373": "ns",
+  "1379": "es",
+  "1399": "nc",
+  "1444": "es",
+  "1450": "ec",
+  "1548": "es",
+  "1574": "es",
+  "1661": "ec",
+  "1696": "es",
+  "1745": "es",
+  "1778": "ns",
+  "1804": "ns",
+  "1811": "es",
+  "1881": "ns",
+  "1995": "es",
+  "2005": "ns",
+  "2016": "es",
+  "2082": "ns",
+  "2131": "ec",
+  "2269": "ns",
+  "2278": "ns",
+  "2342": "ns",
+  "2390": "es",
+  "2392": "ec",
+  "2434": "ns",
+  "2441": "ec",
+  "2473": "ns"
+ },
+ "seconds": 33.2
+}

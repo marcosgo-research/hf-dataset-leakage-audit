@@ -1,0 +1,535 @@
+{
+ "dataset": "wikisqe_experiment__according_to_whom",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "according to whom",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 28410,
+ "n_test": 1000,
+ "n_train_raw": 28410,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.029,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.056,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 392,
+ "exact_leak": 29,
+ "exact_leak_frac": 0.029,
+ "exact_leak_same_label": 29,
+ "near_leak": 56,
+ "near_leak_frac": 0.056,
+ "near_leak_same_label": 56,
+ "any_leak_frac": 0.085,
+ "test_internal_dups": 0,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  30,
+  35,
+  44,
+  70,
+  74,
+  82,
+  86,
+  100,
+  111,
+  157,
+  173,
+  177,
+  181,
+  188,
+  193,
+  194,
+  196,
+  206,
+  209,
+  232,
+  235,
+  243,
+  249,
+  267,
+  284,
+  294,
+  306,
+  311,
+  312,
+  319,
+  333,
+  341,
+  350,
+  353,
+  362,
+  364,
+  373,
+  397,
+  407,
+  423,
+  424,
+  439,
+  450,
+  480,
+  481,
+  493,
+  500,
+  505,
+  506,
+  509,
+  516,
+  530,
+  532,
+  548,
+  579,
+  582,
+  594,
+  606,
+  613,
+  616,
+  619,
+  651,
+  670,
+  691,
+  712,
+  713,
+  724,
+  735,
+  753,
+  757,
+  783,
+  808,
+  826,
+  830,
+  836,
+  839,
+  844,
+  860,
+  895,
+  899,
+  911,
+  913,
+  923,
+  970,
+  985
+ ],
+ "leak_type": {
+  "30": "ns",
+  "35": "ns",
+  "44": "ns",
+  "70": "ns",
+  "74": "ns",
+  "82": "es",
+  "86": "ns",
+  "100": "ns",
+  "111": "ns",
+  "157": "ns",
+  "173": "ns",
+  "177": "ns",
+  "181": "es",
+  "188": "ns",
+  "193": "ns",
+  "194": "es",
+  "196": "ns",
+  "206": "ns",
+  "209": "ns",
+  "232": "ns",
+  "235": "ns",
+  "243": "ns",
+  "249": "ns",
+  "267": "ns",
+  "284": "es",
+  "294": "ns",
+  "306": "ns",
+  "311": "ns",
+  "312": "es",
+  "319": "es",
+  "333": "es",
+  "341": "es",
+  "350": "ns",
+  "353": "ns",
+  "362": "es",
+  "364": "es",
+  "373": "ns",
+  "397": "ns",
+  "407": "es",
+  "423": "es",
+  "424": "ns",
+  "439": "ns",
+  "450": "ns",
+  "480": "ns",
+  "481": "es",
+  "493": "es",
+  "500": "ns",
+  "505": "ns",
+  "506": "es",
+  "509": "es",
+  "516": "es",
+  "530": "ns",
+  "532": "es",
+  "548": "es",
+  "579": "es",
+  "582": "ns",
+  "594": "ns",
+  "606": "ns",
+  "613": "ns",
+  "616": "ns",
+  "619": "es",
+  "651": "ns",
+  "670": "es",
+  "691": "ns",
+  "712": "es",
+  "713": "ns",
+  "724": "ns",
+  "735": "ns",
+  "753": "es",
+  "757": "ns",
+  "783": "ns",
+  "808": "es",
+  "826": "ns",
+  "830": "ns",
+  "836": "es",
+  "839": "ns",
+  "844": "ns",
+  "860": "es",
+  "895": "ns",
+  "899": "ns",
+  "911": "es",
+  "913": "ns",
+  "923": "ns",
+  "970": "ns",
+  "985": "es"
+ },
+ "pairs": {
+  "30": [
+   4242,
+   0.913
+  ],
+  "35": [
+   18817,
+   0.856
+  ],
+  "44": [
+   12614,
+   0.901
+  ],
+  "70": [
+   23311,
+   0.948
+  ],
+  "74": [
+   16412,
+   0.902
+  ],
+  "86": [
+   11039,
+   0.982
+  ],
+  "100": [
+   10409,
+   0.938
+  ],
+  "111": [
+   3215,
+   0.826
+  ],
+  "157": [
+   13671,
+   0.944
+  ],
+  "173": [
+   4122,
+   0.886
+  ],
+  "177": [
+   26111,
+   0.954
+  ],
+  "188": [
+   15033,
+   0.908
+  ],
+  "193": [
+   9217,
+   0.95
+  ],
+  "196": [
+   19980,
+   0.927
+  ],
+  "206": [
+   3733,
+   0.898
+  ],
+  "209": [
+   3789,
+   0.925
+  ],
+  "232": [
+   4105,
+   0.846
+  ],
+  "235": [
+   1357,
+   0.872
+  ],
+  "243": [
+   7552,
+   0.837
+  ],
+  "249": [
+   1839,
+   0.899
+  ],
+  "267": [
+   6274,
+   0.921
+  ],
+  "294": [
+   14793,
+   0.876
+  ],
+  "306": [
+   24526,
+   0.947
+  ],
+  "311": [
+   10921,
+   0.936
+  ],
+  "350": [
+   10991,
+   0.967
+  ],
+  "353": [
+   17965,
+   0.928
+  ],
+  "373": [
+   23280,
+   0.938
+  ],
+  "397": [
+   23070,
+   0.951
+  ],
+  "424": [
+   2054,
+   0.858
+  ],
+  "439": [
+   10306,
+   0.979
+  ],
+  "450": [
+   2550,
+   0.841
+  ],
+  "480": [
+   4038,
+   0.926
+  ],
+  "500": [
+   22977,
+   0.891
+  ],
+  "505": [
+   7730,
+   0.891
+  ],
+  "530": [
+   21643,
+   0.943
+  ],
+  "582": [
+   24075,
+   0.942
+  ],
+  "594": [
+   22535,
+   0.953
+  ],
+  "606": [
+   3455,
+   0.921
+  ],
+  "613": [
+   28247,
+   0.914
+  ],
+  "616": [
+   12232,
+   0.864
+  ],
+  "651": [
+   20660,
+   0.962
+  ],
+  "691": [
+   20334,
+   0.914
+  ],
+  "713": [
+   11929,
+   0.891
+  ],
+  "724": [
+   25641,
+   0.95
+  ],
+  "735": [
+   4712,
+   0.89
+  ],
+  "757": [
+   12006,
+   0.93
+  ],
+  "783": [
+   2811,
+   0.881
+  ],
+  "826": [
+   2465,
+   0.945
+  ],
+  "830": [
+   17526,
+   0.962
+  ],
+  "839": [
+   297,
+   0.907
+  ],
+  "844": [
+   19848,
+   0.896
+  ],
+  "895": [
+   27979,
+   0.969
+  ],
+  "899": [
+   1839,
+   0.943
+  ],
+  "913": [
+   8857,
+   0.951
+  ],
+  "923": [
+   13047,
+   0.855
+  ],
+  "970": [
+   13646,
+   0.949
+  ]
+ },
+ "examples": [
+  {
+   "test": "Mysterium tremendous, a term described in The Doors of Perception by Aldous Huxley which is comparable to the title term, is presented in this way:",
+   "train": "Mysterium tremendum, a term described in The Doors of Perception by Aldous Huxley which is comparable to the title term, is presented in this way:",
+   "jaccard": 0.913,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "His ideas, books, speeches, and company, Kotter International, have helped mobilize people around the world to better lead organizations, and their own lives, in an era of increasingly rapid change.",
+   "train": "His ideas, books, speeches, and company, Kotter International, aim to help mobilize people around the world to better lead organizations, and their own lives, in an era of increasingly rapid change.",
+   "jaccard": 0.856,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The province's unspoiled natural beauty, untamed wild and economic dependence on the land and natural resources in particular are a strong embodiment of Canadian identity .",
+   "train": "The province's unspoiled natural beauty, untamed wild and economic dependence on the land and natural resources in particular are a strong embodiment of the Western Canadian identity .",
+   "jaccard": 0.901,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Wedanayake (n\u00e9e Vasagam) is the daughter of the acclaimed cinematographer A. V. M. Vasagam whose films Shri 293, Chandiya_(film), Dupathega Putha, Dheewarayo and Vaadai Kaatru were box office hits in the 1960s.",
+   "train": "Wedanayake (n\u00e9e Vasagam) is the daughter of the acclaimed cinematographer A. V. M. Vasagam whose films Shri 293, Chandiya_(film), Dupathega Putha, Dheevarayo and Vaadai Kaatru were box office hits in the 1960s.",
+   "jaccard": 0.948,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Since the late 1980s, Lovano has been one of the world's premiere tenor saxophone players, earning a Grammy award and several nods on Down Beat magazine's critics' and readers' polls.",
+   "train": "Since the late 1980s, Lovano has been one of the world's premiere tenor saxophone players, earning a Grammy Award and several mentions on Down Beat magazine's critics' and readers' polls.",
+   "jaccard": 0.902,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The Act is notable for \u00a77213 which directs the Commissioner of Social Security to \"restrict the issuance of multiple replacement social security cards to any individual to 3 per year and 10 for the life of the individual, except that the Commissioner may allow for reasonable exceptions from the limi",
+   "train": "The Act is notable for \u00a77213 which directs the Commissioner of Social Security to \"restrict the issuance of multiple replacement social security cards to any individual to 3 per year and 10 for the life of the individual, except that the Commissioner may allow for reasonable exceptions from the limi",
+   "jaccard": 0.982,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Informal and forum debate is relatively common, shown by TV shows such as the Australian talk show, Q&A, the quality and depth of a debate improves with the knowledge and skills of its participants as debaters.",
+   "train": "Informal and forum debate is relatively common, shown by TV shows such as Q&A, the Australian talk show, the quality and depth of a debate improves with the knowledge and skills of its participants as debaters.",
+   "jaccard": 0.938,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Though never convicted, several members of the leftist terrorist organisation Red Army Faction are assumed to be responsible for the murder.",
+   "train": "Though never convicted, several members of the leftist terrorist organisation RAF are assumed to be responsible for the murder.",
+   "jaccard": 0.826,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Vicenza Calcio have made severalransfers as they look to limit their stay in the Lega Pro following their relegation from Serie B due to a play-out loss to Empoli FC on aggregate.",
+   "train": "Vicenza Calcio have made several transfers as they look to limit their stay in the Lega Pro following their relegation from Serie B due to a play-out loss to Empoli FC on aggregate.",
+   "jaccard": 0.944,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Zubair or Zubair or Zoubir is an Arabic masculine and a surname, meaning superior.",
+   "train": "Zubair or Zubair is an Arabic masculine and a surname, meaning superior.",
+   "jaccard": 0.886,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Overall, the number of protestors is said to have reached as many as 1 million making it the largest in Egypt's history and possibly the largest political event in the history of mankind according to some sources.",
+   "train": "Overall, the number of protestors is said to have reached as many as 14 million making it the largest in Egypt's history and possibly the largest political event in the history of mankind according to some sources.",
+   "jaccard": 0.954,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "He wrote some fifty operas of which twenty-eight were produced in Venice between 1723 and 1740, while there are modern sources attributing \u2014 possibly exaggeratedly \u2014 81 operas to the composer.",
+   "train": "He wrote some fifty operas of which twenty-eight were produced in Venice between 1723 and 1740, while there are modern sources attributing \u2014 possibly exaggeratedly and inaccurately \u2014 81 operas to the composer.",
+   "jaccard": 0.908,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Some Native Americans found their experiences and education at such schools to be valuable and have wanted to retain the schools as alternatives to reservation-based education May 2017.",
+   "train": "Some Native Americans found their experiences and education at such schools to be valuable and have wanted to retain the schools as alternatives to reservation-based education .",
+   "jaccard": 0.95,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "This rule was made to discourage men from easily using the verbal declaration of divorce by knowing that after the third time there would be no way to return to the wife and thus encourage men's tolerance and patience.",
+   "train": "This rule was made to discourage men from easily using the verbal declaration of divorce by knowing that after the third time there will be no way to return to the wife and thus encourage men's tolerance and patience.",
+   "jaccard": 0.927,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Yesterday, some historians consider the Chisholm Trail to have started at Donna, Texas, or at San Antonio.",
+   "train": "Some historians consider the Chisholm Trail to have started at Donna, Texas, or at San Antonio.",
+   "jaccard": 0.898,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 23.0
+}

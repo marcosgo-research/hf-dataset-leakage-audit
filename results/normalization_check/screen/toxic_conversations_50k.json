@@ -1,0 +1,31 @@
+{
+ "dataset": "toxic_conversations_50k",
+ "hub_id": "mteb/toxic_conversations_50k",
+ "mode": "streaming",
+ "n_test": 50000,
+ "n_test_audit": 50000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.999963159824675,
+ "scripts": {
+  "LATIN": 1.0,
+  "CYRILLIC": 0.0,
+  "GREEK": 0.0,
+  "HAN": 0.0,
+  "GENERIC": 0.0,
+  "TAMIL": 0.0
+ },
+ "mark_share": 1.703666033754735e-07,
+ "mark_scripts": {
+  "GENERIC": 2
+ },
+ "top_marks": {
+  "U+035E COMBINING DOUBLE MACRON": 1,
+  "U+0307 COMBINING DOT ABOVE": 1
+ },
+ "text_changed_share": 4e-05,
+ "n_exact_old": 312,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 312,
+ "any_leak_frac_audit": 0.0069,
+ "seconds": 15.4
+}

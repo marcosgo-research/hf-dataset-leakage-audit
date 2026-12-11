@@ -1,0 +1,39 @@
+{
+ "dataset": "wikisqe_experiment__disambiguation_needed",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9994037948458064,
+ "scripts": {
+  "LATIN": 0.9994,
+  "DEVANAGARI": 0.0002,
+  "CYRILLIC": 0.0001,
+  "HAN": 0.0001,
+  "SINHALA": 0.0001,
+  "TAMIL": 0.0001
+ },
+ "mark_share": 0.00018146449102839557,
+ "mark_scripts": {
+  "DEVANAGARI": 20,
+  "TAMIL": 3,
+  "SINHALA": 2
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 9,
+  "U+093C DEVANAGARI SIGN NUKTA": 6,
+  "U+094D DEVANAGARI SIGN VIRAMA": 3,
+  "U+0BCD TAMIL SIGN VIRAMA": 2,
+  "U+093F DEVANAGARI VOWEL SIGN I": 1,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 1,
+  "U+0DCA SINHALA SIGN AL-LAKUNA": 1,
+  "U+0DCF SINHALA VOWEL SIGN AELA-PILLA": 1
+ },
+ "text_changed_share": 0.003,
+ "n_exact_old": 30,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 30,
+ "any_leak_frac_audit": 0.102,
+ "seconds": 8.7
+}

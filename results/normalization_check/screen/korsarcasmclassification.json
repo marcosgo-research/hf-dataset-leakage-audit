@@ -1,0 +1,26 @@
+{
+ "dataset": "korsarcasmclassification",
+ "hub_id": "mteb/KorSarcasmClassification",
+ "mode": "streaming",
+ "n_test": 301,
+ "n_test_audit": 301,
+ "dominant_script": "HANGUL",
+ "dominant_script_share": 0.7963104464578102,
+ "scripts": {
+  "HANGUL": 0.7963,
+  "LATIN": 0.1986,
+  "THAI": 0.0048,
+  "GREEK": 0.0001,
+  "KANA": 0.0001,
+  "HAN": 0.0001
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 8.6
+}

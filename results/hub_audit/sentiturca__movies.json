@@ -1,0 +1,225 @@
+{
+ "dataset": "sentiturca__movies",
+ "hub_id": "turkish-nlp-suite/SentiTurca",
+ "config": "movies",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 60411,
+ "n_test": 8934,
+ "n_train_raw": 60411,
+ "n_test_raw": 8934,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.003917618088202373,
+ "f_exact_conflict": 0.00011193194537721066,
+ "f_near_same": 0.0008954555630176853,
+ "f_near_conflict": 0.00011193194537721066,
+ "train_internal_dups": 167,
+ "exact_leak": 36,
+ "exact_leak_frac": 0.004029550033579583,
+ "exact_leak_same_label": 35,
+ "near_leak": 9,
+ "near_leak_frac": 0.0010073875083948958,
+ "near_leak_same_label": 8,
+ "any_leak_frac": 0.005036937541974479,
+ "test_internal_dups": 5,
+ "control_recall": 0.955,
+ "leaked_test_idx": [
+  176,
+  219,
+  572,
+  604,
+  700,
+  860,
+  1346,
+  1767,
+  1844,
+  2101,
+  2162,
+  2167,
+  2476,
+  2758,
+  2778,
+  3324,
+  3339,
+  3399,
+  3431,
+  3953,
+  4366,
+  4533,
+  5232,
+  5411,
+  5423,
+  5525,
+  5784,
+  5792,
+  5800,
+  5936,
+  6256,
+  6325,
+  6393,
+  6664,
+  7380,
+  7435,
+  7531,
+  7609,
+  7681,
+  8261,
+  8505,
+  8686,
+  8687,
+  8730,
+  8928
+ ],
+ "leak_type": {
+  "176": "ns",
+  "219": "es",
+  "572": "ec",
+  "604": "es",
+  "700": "es",
+  "860": "es",
+  "1346": "es",
+  "1767": "es",
+  "1844": "es",
+  "2101": "ns",
+  "2162": "es",
+  "2167": "es",
+  "2476": "es",
+  "2758": "es",
+  "2778": "es",
+  "3324": "nc",
+  "3339": "es",
+  "3399": "es",
+  "3431": "es",
+  "3953": "ns",
+  "4366": "es",
+  "4533": "es",
+  "5232": "es",
+  "5411": "es",
+  "5423": "ns",
+  "5525": "es",
+  "5784": "es",
+  "5792": "es",
+  "5800": "es",
+  "5936": "es",
+  "6256": "es",
+  "6325": "ns",
+  "6393": "es",
+  "6664": "es",
+  "7380": "es",
+  "7435": "ns",
+  "7531": "es",
+  "7609": "es",
+  "7681": "es",
+  "8261": "es",
+  "8505": "es",
+  "8686": "ns",
+  "8687": "ns",
+  "8730": "es",
+  "8928": "es"
+ },
+ "pairs": {
+  "176": [
+   52748,
+   0.89
+  ],
+  "2101": [
+   34197,
+   0.921
+  ],
+  "3324": [
+   26807,
+   0.943
+  ],
+  "3953": [
+   24230,
+   1.0
+  ],
+  "5423": [
+   23432,
+   0.965
+  ],
+  "6325": [
+   8058,
+   0.935
+  ],
+  "7435": [
+   9860,
+   0.87
+  ],
+  "8686": [
+   17311,
+   0.871
+  ],
+  "8687": [
+   45881,
+   0.994
+  ]
+ },
+ "examples": [
+  {
+   "test": "Ju-on bu filmin orjinali, izleyecekseniz onu izleyin, hi\u00e7 bula\u015fmay\u0131n bunlara.",
+   "train": "Ju-on 2 bu filmin orjinali, izleyecekseniz onu izleyin, hi\u00e7 bula\u015fmay\u0131n bunlara.",
+   "jaccard": 0.89,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "T\u00fcrkiyede film kalitesinin d\u00fc\u015ft\u00fc\u011f\u00fcn\u00fc g\u00f6rmek \u00e7ok \u00fcz\u00fcc\u00fc din \u00fczerinden yapt\u0131r\u0131mlarla filim yapt\u0131klar\u0131n\u0131 zanneden insanlar\u0131n g\u00f6sterisi,insanlar\u0131 dine odaklayarak dinin korkun\u00e7 bir\u015fey oldu\u011funu g\u00f6steren sa\u00e7ma bir yap\u0131t D\u0130N G\u0130B\u0130 G\u00dcZEL B\u0130R KONUDAN \u00c7IKARILAN SA\u00c7MA VE SAPTIRICI B\u0130R YAPIT. SANAT \u0130\u00c7\u0130N SANAT YAP",
+   "train": "T\u00fcrkiyede film kalitesinin d\u00fc\u015ft\u00fc\u011f\u00fcn\u00fc g\u00f6rmek \u00e7ok \u00fcz\u00fcc\u00fc din \u00fczerinden yapt\u0131r\u0131mlarla filim yapt\u0131klar\u0131n\u0131 zanneden insanlar\u0131n g\u00f6sterisi,insanlar\u0131 dine odaklayarak dinin korkun\u00e7 bir\u015fey oldu\u011funu g\u00f6steren sa\u00e7ma bir yap\u0131t D\u0130N G\u0130B\u0130 G\u00dcZEL B\u0130R KONUDAN \u00c7IKARILAN SA\u00c7MA VE SANAT \u0130\u00c7\u0130N SANAT YAPANLAR LAZIM BU M\u0130LLET",
+   "jaccard": 0.921,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Farkl\u0131 bir ya\u015fama sade bir bak\u0131\u015f... \u0130li\u015fkiler da\u011f\u0131t\u0131l\u0131yor, nas\u0131l toparlanacak diye d\u00fc\u015f\u00fcn\u00fcyorsunuz. Toparlan\u0131yor bir \u015fekilde ama kal\u0131c\u0131 bir iz b\u0131rakmadan. \u0130zlemeye de\u011fer... 7/10",
+   "train": "Farkl\u0131 bir ya\u015fama sade bir bak\u0131\u015f... \u0130li\u015fkler da\u011f\u0131t\u0131l\u0131yor, nas\u0131l toparlanacak diye d\u00fc\u015f\u00fcn\u00fcyorsunuz. Toparlan\u0131yor bir \u015fekilde ama kal\u0131c\u0131 bir iz b\u0131rakmadan. \u0130zlemeye de\u011fer... 7/10",
+   "jaccard": 0.943,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P- \u00c7\u00d6P-\u00c7\u00d6P",
+   "train": "\u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p \u00c7\u00f6p",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Komedi taraf\u0131ndan ziyade duygusal y\u00f6n\u00fc daha a\u011f\u0131r bas\u0131yor bence. Ya da benim duygusal an\u0131ma denk gelmi\u015f de olabilir. Ba\u015f\u0131 sonundan belli olsa da kendini izleten, samimi filmlerden. Mark Wahlberg Daddy's Home'dan beri bu baba rollerine \u00e7ok yak\u0131\u015fmaya ba\u015flad\u0131. Keza Rose Byrne de Neighbors'tan beri anne ",
+   "train": "Komedi taraf\u0131ndan ziyade duygusal y\u00f6n\u00fc daha a\u011f\u0131r bas\u0131yor bence. Ya da benim duygusal an\u0131ma denk gelmi\u015f de olabilir. Ba\u015f\u0131 sonundan belli olsa da kendini izleten, samimi filmlerden. Mark Wahlberg Daddy's Home'dan beri bu baba rollerine \u00e7ok yak\u0131\u015fmaya ba\u015flad\u0131. Keza Rose Byrne de Neighbors'tan beri anne ",
+   "jaccard": 0.965,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "politize olmu\u015f bir film oldu\u011fu i\u00e7in tarafs\u0131z olarak izlenmesi zor fakat siyasi oldu\u011fu kadar da i\u00e7erisinde sosyolojik/psikolojik \u00e7arp\u0131kl\u0131klara da de\u011finen bir yap\u0131m 7/10",
+   "train": "politize olmu\u015f bir film oldu\u011fu i\u00e7in tarafs\u0131z olarak izlenmesi zor fakat siyasi oldu\u011fu kadar da i\u00e7erisinde sosyolojik/psikolojik \u00e7arp\u0131kl\u0131klara da de\u011finen bir film.",
+   "jaccard": 0.935,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Ev halk\u0131 korku filmlerinden \u00e7ok korkmas\u0131na ra\u011fmen zorla izletti\u011fim, fakat hi\u00e7 kimsenin korkmad\u0131\u011f\u0131 ve hatta g\u00fcld\u00fc\u011f\u00fc bir film oldu bizim i\u00e7in. Evde durduk yere hadi b\u00f6yle bir video \u00e7ekelim demi\u015fler resmen. Senaryo yok. Bo\u015f. 1 y\u0131ld\u0131z\u0131 da el kameras\u0131n\u0131 ilk kullanan film oldu\u011fu i\u00e7in verdim. Yoksa o bile ",
+   "train": "Ev halk\u0131 korku filmlerinden \u00e7ok korkmas\u0131na ra\u011fmen zorla izletti\u011fim, fakat hi\u00e7 kimsenin korkmad\u0131\u011f\u0131 ve hatta g\u00fcld\u00fc\u011f\u00fc bir film oldu bizim i\u00e7in. Evde durduk yere hadi b\u00f6yle bir video \u00e7ekelim demi\u015fler resmen. Senaryo yok. Bo\u015f. 1 y\u0131ld\u0131z\u0131 da el kameras\u0131n\u0131 ilk kullanan film oldu\u011fu i\u00e7in verdim. Yoksa o bile ",
+   "jaccard": 0.87,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Hayat\u0131mda izledi\u011fim en berbat korku(!) filmiydi. Girdi\u011fim salonda ya\u015f ortalamas\u0131 13t\u00fc ve hepsi kahkaha at\u0131yordu resmen. Gidin Enes batur izleyin daha yararl\u0131 vakit gecirirsiniz.",
+   "train": "Hayat\u0131mda izledi\u011fim en berbat filmdi. Girdi\u011fim salonda ya\u015f ortalamas\u0131 13t\u00fc ve hepsi kahkaha at\u0131yordu resmen. Gidin Enes batur izleyin daha yararl\u0131 vakit gecirirsiniz.",
+   "jaccard": 0.871,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "film ba\u015flang\u0131\u00e7 fragman\u0131yla olsun,m\u00fczikleriyle olsun beni bir anda \u00e7ocuklu\u011fuma al\u0131p g\u00f6t\u00fcrd\u00fc...80'li y\u0131llar\u0131n art\u0131k k\u00fctle\u015fmi\u015f korku filmleri...belkide v\u0131deoculardan en \u00e7ok kiralad\u0131\u011f\u0131m kasetler bu tarz korku filmleriydi..13.Cuma serileri,Kar\u0131n De\u015fen Jack,Hortlaklar Vadisi,Zombiler,Gece Yar\u0131s\u0131 Yarat\u0131kla",
+   "train": "film ba\u015flang\u0131\u00e7 fragman\u0131yla olsun,m\u00fczikleriyle olsun beni bir anda \u00e7ocuklu\u011fuma al\u0131p g\u00f6t\u00fcrd\u00fc...80'li y\u0131llar\u0131n art\u0131k k\u00fctle\u015fmi\u015f korku filmleri...belkide v\u0131deoculardan en \u00e7ok kiralad\u0131\u011f\u0131m kasetler bu tarz korku filmleriydi..13.Cuma serileri,Kar\u0131n De\u015fen Jack,Hortlaklar Vadisi,Zombiler,Gece Yar\u0131s\u0131 Yarat\u0131kla",
+   "jaccard": 0.994,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 65.3
+}

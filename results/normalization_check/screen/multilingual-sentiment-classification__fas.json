@@ -1,0 +1,26 @@
+{
+ "dataset": "multilingual-sentiment-classification__fas",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 7000,
+ "n_test_audit": 7000,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.9970943028951971,
+ "scripts": {
+  "ARABIC": 0.9971,
+  "LATIN": 0.0029
+ },
+ "mark_share": 2.011485582677086e-06,
+ "mark_scripts": {
+  "ARABIC": 1
+ },
+ "top_marks": {
+  "U+0654 ARABIC HAMZA ABOVE": 1
+ },
+ "text_changed_share": 0.00014285714285714287,
+ "n_exact_old": 32,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 32,
+ "any_leak_frac_audit": 0.008857142857142857,
+ "seconds": 11.0
+}

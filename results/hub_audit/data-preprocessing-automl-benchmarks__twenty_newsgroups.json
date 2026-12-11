@@ -1,0 +1,335 @@
+{
+ "dataset": "data-preprocessing-automl-benchmarks__twenty_newsgroups",
+ "hub_id": "MothMalone/data-preprocessing-automl-benchmarks",
+ "config": "twenty_newsgroups",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 8485,
+ "n_test": 7532,
+ "n_train_raw": 8485,
+ "n_test_raw": 7532,
+ "n_empty_test": 223,
+ "n_labels": 20,
+ "f_exact_same": 0.0014604354753053638,
+ "f_exact_conflict": 0.0006638343069569836,
+ "f_near_same": 0.003319171534784918,
+ "f_near_conflict": 0.0002655337227827934,
+ "train_internal_dups": 24,
+ "exact_leak": 16,
+ "exact_leak_frac": 0.002124269782262347,
+ "exact_leak_same_label": 11,
+ "near_leak": 27,
+ "near_leak_frac": 0.003584705257567711,
+ "near_leak_same_label": 25,
+ "any_leak_frac": 0.005708975039830058,
+ "test_internal_dups": 22,
+ "control_recall": 0.975,
+ "leaked_test_idx": [
+  132,
+  203,
+  346,
+  503,
+  652,
+  692,
+  962,
+  994,
+  1005,
+  1046,
+  1105,
+  1169,
+  1258,
+  1687,
+  2041,
+  2595,
+  2760,
+  2968,
+  3484,
+  3862,
+  4292,
+  4327,
+  4667,
+  4734,
+  4736,
+  5278,
+  5384,
+  5515,
+  5529,
+  5687,
+  5773,
+  6137,
+  6157,
+  6295,
+  6388,
+  6470,
+  6479,
+  6508,
+  6826,
+  6840,
+  6945,
+  7016,
+  7162
+ ],
+ "leak_type": {
+  "132": "es",
+  "203": "ns",
+  "346": "ns",
+  "503": "ec",
+  "652": "es",
+  "692": "nc",
+  "962": "ns",
+  "994": "ns",
+  "1005": "es",
+  "1046": "es",
+  "1105": "ns",
+  "1169": "ns",
+  "1258": "ec",
+  "1687": "es",
+  "2041": "es",
+  "2595": "ns",
+  "2760": "ns",
+  "2968": "ns",
+  "3484": "ns",
+  "3862": "ns",
+  "4292": "ns",
+  "4327": "es",
+  "4667": "ns",
+  "4734": "ec",
+  "4736": "ns",
+  "5278": "ns",
+  "5384": "ns",
+  "5515": "ns",
+  "5529": "ns",
+  "5687": "es",
+  "5773": "es",
+  "6137": "ns",
+  "6157": "ec",
+  "6295": "ns",
+  "6388": "ns",
+  "6470": "ns",
+  "6479": "ns",
+  "6508": "es",
+  "6826": "ec",
+  "6840": "ns",
+  "6945": "ns",
+  "7016": "es",
+  "7162": "nc"
+ },
+ "pairs": {
+  "203": [
+   5678,
+   0.963
+  ],
+  "346": [
+   7540,
+   0.849
+  ],
+  "692": [
+   3062,
+   0.837
+  ],
+  "962": [
+   7540,
+   0.841
+  ],
+  "994": [
+   7178,
+   0.972
+  ],
+  "1105": [
+   5618,
+   0.917
+  ],
+  "1169": [
+   7649,
+   0.998
+  ],
+  "2595": [
+   8217,
+   0.91
+  ],
+  "2760": [
+   2742,
+   0.936
+  ],
+  "2968": [
+   144,
+   0.86
+  ],
+  "3484": [
+   5373,
+   0.966
+  ],
+  "3862": [
+   5202,
+   0.98
+  ],
+  "4292": [
+   3037,
+   0.87
+  ],
+  "4667": [
+   8254,
+   0.896
+  ],
+  "4736": [
+   7540,
+   0.886
+  ],
+  "5278": [
+   5678,
+   0.95
+  ],
+  "5384": [
+   6495,
+   0.983
+  ],
+  "5515": [
+   7540,
+   0.808
+  ],
+  "5529": [
+   7595,
+   0.817
+  ],
+  "6137": [
+   1953,
+   0.994
+  ],
+  "6295": [
+   4541,
+   0.899
+  ],
+  "6388": [
+   8217,
+   0.91
+  ],
+  "6470": [
+   3769,
+   0.992
+  ],
+  "6479": [
+   5619,
+   0.805
+  ],
+  "6840": [
+   3827,
+   0.966
+  ],
+  "6945": [
+   4537,
+   0.908
+  ],
+  "7162": [
+   1581,
+   0.992
+  ]
+ },
+ "examples": [
+  {
+   "test": "Acorn Software, Inc. has 3 tape drives (currently used on a VMS\nsystem) for sale.  These are all SCSI tape drives and are in\nworking condition.\n \n         WangDat 1300 4mm                $500.00\n         WangDat 2600 4mm (compression)  $650.00\n         Exabyte 8200 8mm                $650.00 (SALE P",
+   "train": "Acorn Software, Inc. has 3 tape drives (currently used on a VMS\nsystem) for sale.  These are all SCSI tape drives and are in\nworking condition.\n\n        WangDat 1300 4mm                $500.00\n        WangDat 2600 4mm (compression)  $650.00\n        Exabyte 8200 8mm                $650.00\n\nPlus shipp",
+   "jaccard": 0.963,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "The following comics are for auction.  The highest bid takes them! \n\n\nTITLE                                                   Minimum/Current \n--------------------------------------------------------------\nAlpha Flight 51 (Jim Lee's first work at Marvel)\t$ 5.00\n\nAliens 1 (1st app Aliens in comics, 1",
+   "train": "I am auctioning off the following comics.  These minimum bids are set\nbelow what I would normally sell them for.  Make an offer, and I will\naccept the highest bid after the auction has been completed.\n\nTITLE                                                   Minimum/Current \n-------------------------",
+   "jaccard": 0.849,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "THE WHITE HOUSE\n\n                    Office of the Press Secretary\n______________________________________________________________\nFor Immediate Release                             April 20, 1993     \n\n\t     \n                       REMARKS BY THE PRESIDENT\n            IN QUESTION AND ANSWER SESSION W",
+   "train": "Here is a press release from the White House.\n\n President Clinton's Remarks On Waco With Q/A\n To: National Desk\n Contact: White House Office of the Press Secretary, 202-456-2100\n\n   WASHINGTON, April 20 -- Following are remarks by President \nClinton in a question and answer session with the press:\n\n",
+   "jaccard": 0.837,
+   "test_label": 18,
+   "train_label": 16
+  },
+  {
+   "test": "The following comics are for auction.  The highest bid takes them! \n\nNew stuff added!! (Cyberrad, Marvel Presents, Spiderman Special, etc..)\n\nTITLE                                                   Minimum/Current \n--------------------------------------------------------------\nAlpha Flight 51 (Jim L",
+   "train": "I am auctioning off the following comics.  These minimum bids are set\nbelow what I would normally sell them for.  Make an offer, and I will\naccept the highest bid after the auction has been completed.\n\nTITLE                                                   Minimum/Current \n-------------------------",
+   "jaccard": 0.841,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "Archive-name: atheism/resources\nAlt-atheism-archive-name: resources\nLast-modified: 5 April 1993\nVersion: 1.1\n\n                              Atheist Resources\n\n                      Addresses of Atheist Organizations\n\n                                     USA\n\nFREEDOM FROM RELIGION FOUNDATION\n\nDarwin ",
+   "train": "Archive-name: atheism/resources\nAlt-atheism-archive-name: resources\nLast-modified: 11 December 1992\nVersion: 1.0\n\n                              Atheist Resources\n\n                      Addresses of Atheist Organizations\n\n                                     USA\n\nFREEDOM FROM RELIGION FOUNDATION\n\nDar",
+   "jaccard": 0.972,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "this is a repost... I like to find out more about this also...\n\n*** Message Part 2: Text ****************************************\nThe COSE announcement specifies that Motif will become the common\nGUI. But what does this mean exactly?\n \n- Do they mean that all \"COSE-complient\" apps will have the Moti",
+   "train": "The COSE announcement specifies that Motif will become the common\nGUI. But what does this mean exactly? \n\n- Do they mean that all \"COSE-complient\" apps will have the Motif\n  look and feel?\n\n- Do they mean that all \"COSE-complient\" apps will use the Motif\n  toolkit API?\n\n- Do they mean both of the ab",
+   "jaccard": 0.917,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Archive-name: graphics/resources-list/part3\nLast-modified: 1993/04/27\n\n\nComputer Graphics Resource Listing : WEEKLY POSTING [ PART 3/3 ]\n===================================================\nLast Change : 27 April 1993\n\n\n11. Scene generators/geographical data/Maps/Data files\n==========================",
+   "train": "Archive-name: graphics/resources-list/part3\nLast-modified: 1993/04/17\n\n\nComputer Graphics Resource Listing : WEEKLY POSTING [ PART 3/3 ]\n===================================================\nLast Change : 17 April 1993\n\n\n11. Scene generators/geographical data/Maps/Data files\n==========================",
+   "jaccard": 0.998,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "OK.  Instead of holding an auction, I have decided to compute prices for each comic (after many suggestions).  These are the most reasonable prices I can give (not negotiable).  If you would like to purchase a comic (or group), simply email me with the title and issue #'s you want.  The price for ea",
+   "train": "OK.  Instead of holding an auction, I have decided to compute prices for each comic (after many suggestions).  These are the most reasonable prices I can give (not negotiable).  If you would like to purchase a comic (or group), simply email me with the title and issue #'s you want.  The price for ea",
+   "jaccard": 0.91,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "\n\nIs that how the mind of a compulsive liar works? The scenario and \ngenocide staged by the Armenians 78 years ago in x-Soviet Armenia \nis being reenacted again - this time in Azerbaijan. There are remarkable \nsimilarities between the plots, the perpetrators, and the underdogs. \n\nThe stories of surv",
+   "train": "The scenario and genocide staged by the Armenians 78 years ago in \nx-Soviet Armenia is being reenacted again - this time in Azerbaijan. \n\nThe stories of survivors of Karabag massacre are in 'Milliyet' today.\n\n69 year old Hatin Nine telling:\n\n-''My Twin grandchildren were cut to pieces in front of my",
+   "jaccard": 0.936,
+   "test_label": 17,
+   "train_label": 17
+  },
+  {
+   "test": "\nMy apologies if this is a re-post - I submitted it on Friday, but \ngot a message that my post might not have gone out.  Considering \nthe confusing spitting contest over 'rights', (there are TOO \ninalienable rights damn it!  The majority can be just as destructive \nof liberty as a despot), I suspect",
+   "train": " (excerpts from posting on this topic) \n\n\n(I've seen satellites at midnight - they're not only in twilight.) :o) \n\n\nNow my comments: \n\nI'd like to add that some of the \"protests\" do not come from a strictly \npractical consideration of what pollution levels are acceptable for \nresearch activities by ",
+   "jaccard": 0.86,
+   "test_label": 14,
+   "train_label": 14
+  },
+  {
+   "test": "From mikefran Wed Apr 21 11:08:28 EDT 1993\nArticle: 56 of csc.general\nNewsgroups: dc.forsale,dc.general,um.general,csc.general\nPath: wam.umd.edu!mikefran\nFrom: mikefran@wam.umd.edu (Michael Francis)\nSubject: Car for Sale\nMessage-ID: <1993Apr21.142729.7039@wam.umd.edu>\nKeywords: 1981 Volkswagon Sciro",
+   "train": "From mikefran Wed Apr 21 10:55:39 EDT 1993\nArticle: 56 of csc.general\nNewsgroups: dc.forsale,dc.general,um.general,csc.general\nPath: wam.umd.edu!mikefran\nFrom: mikefran@wam.umd.edu (Michael Francis)\nSubject: Car for Sale\nMessage-ID: <1993Apr21.142729.7039@wam.umd.edu>\nKeywords: 1981 Volkswagon Sciro",
+   "jaccard": 0.966,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "I have following softwares for sale:\n\nNEW ITEMS (never opened):\n1. Lucid 3-D, three dimensional spreadsheet:\n   with pull-down menus, on-line help, up to 8 pages of notes behind every\n   cell for dynamic detail, 3-D capability, compatible with Lotus 1-2-3, etc.\n   $15 including shipping (manual, 5.2",
+   "train": "I have following softwares for sale:\n\nNEW ITEMS (never opened):\n1. Lucid 3-D, three dimensional spreadsheet:\n   with pull-down menus, on-line help, up to 8 pages of notes behind every\n   cell for dynamic detail, 3-D capability, compatible with Lotus 1-2-3, etc.\n   $15 including shipping (manual, 5.2",
+   "jaccard": 0.98,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "FOR SALE:  1990 Pontiac Grand Prix SE\n\n2-Door Coupe,\nWhite, White rims, Gray interior.\n58K miles (mostly highway),\n3.1 Litre V6 multi-port fuel-injected engine,\n5 speed manual transmission.\n\nOne owner.\n\nOptions include:\n\nA/C,\nRear defogger,\nPower steering,\nPower brakes,\nPower windows,\nPower locks,\nP",
+   "train": "For Sale:  1990 Pontiac Grand Prix SE\n\nWhite, White rims, Gray interior.\n58K miles (mostly highway),\n3.8 Litre V6 multi-port fuel-injected engine,\n5 speed manual transmission.\n\nOptions include:\n\nA/C,\nRear defogger,\nPower steering,\nPower brakes,\nPower windows,\nPower locks,\nPower mirrors,\nCruise contr",
+   "jaccard": 0.87,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "****UNIX****UNIX****UNIX****UNIX****UNIX****UNIX****UNIX****\n\nFORSALE:\n\n        ESIX UNIX System V Release 4 - NEW!\n        2 user license system - $400\n        Unlimited user license system - $450\n        2 user license system with dev kit - $500\n        Unlimited user license system with dev kit -",
+   "train": "****UNIX****UNIX****UNIX****UNIX****UNIX****UNIX****UNIX****\n\nFORSALE:\n\n        ESIX UNIX System V Release 4 - NEW!\n        2 user license system - $400\n        Unlimited user license system - $450\n        2 user license system with dev kit - $500\n        Unlimited user license system with dev kit -",
+   "jaccard": 0.896,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "The following comics are for auction.  The highest bid takes them!  New\nstuff added!  (Oooooh!  The Mr. T. premium comic!)\n\nTITLE                                                   Minimum/Current \n--------------------------------------------------------------\nAlpha Flight 51 (Jim Lee's first work at",
+   "train": "I am auctioning off the following comics.  These minimum bids are set\nbelow what I would normally sell them for.  Make an offer, and I will\naccept the highest bid after the auction has been completed.\n\nTITLE                                                   Minimum/Current \n-------------------------",
+   "jaccard": 0.886,
+   "test_label": 6,
+   "train_label": 6
+  }
+ ],
+ "seconds": 29.3
+}

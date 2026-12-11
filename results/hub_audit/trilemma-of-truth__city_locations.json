@@ -1,0 +1,237 @@
+{
+ "dataset": "trilemma-of-truth__city_locations",
+ "hub_id": "carlomarxx/trilemma-of-truth",
+ "config": "city_locations",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3999,
+ "n_test": 1855,
+ "n_train_raw": 3999,
+ "n_test_raw": 1855,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.001078167115902965,
+ "f_near_conflict": 0.007547169811320755,
+ "train_internal_dups": 2,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 16,
+ "near_leak_frac": 0.00862533692722372,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.00862533692722372,
+ "test_internal_dups": 1,
+ "control_recall": 0.79,
+ "leaked_test_idx": [
+  90,
+  115,
+  181,
+  455,
+  775,
+  839,
+  852,
+  876,
+  1020,
+  1176,
+  1208,
+  1279,
+  1342,
+  1427,
+  1650,
+  1817
+ ],
+ "leak_type": {
+  "90": "nc",
+  "115": "nc",
+  "181": "nc",
+  "455": "nc",
+  "775": "nc",
+  "839": "ns",
+  "852": "nc",
+  "876": "nc",
+  "1020": "nc",
+  "1176": "ns",
+  "1208": "nc",
+  "1279": "nc",
+  "1342": "nc",
+  "1427": "nc",
+  "1650": "nc",
+  "1817": "nc"
+ },
+ "pairs": {
+  "90": [
+   3219,
+   0.8
+  ],
+  "115": [
+   1880,
+   0.804
+  ],
+  "181": [
+   2297,
+   0.8
+  ],
+  "455": [
+   3078,
+   0.803
+  ],
+  "775": [
+   2599,
+   0.814
+  ],
+  "839": [
+   3597,
+   0.951
+  ],
+  "852": [
+   2091,
+   0.889
+  ],
+  "876": [
+   2379,
+   0.807
+  ],
+  "1020": [
+   2602,
+   0.833
+  ],
+  "1176": [
+   1167,
+   0.886
+  ],
+  "1208": [
+   3729,
+   0.8
+  ],
+  "1279": [
+   822,
+   0.804
+  ],
+  "1342": [
+   3785,
+   0.811
+  ],
+  "1427": [
+   1684,
+   0.809
+  ],
+  "1650": [
+   1032,
+   0.811
+  ],
+  "1817": [
+   2931,
+   0.804
+  ]
+ },
+ "examples": [
+  {
+   "test": "The city of Caltanissetta is located in Cuba.",
+   "train": "The city of Caltanissetta is located in Italy.",
+   "jaccard": 0.8,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "The city of Dededo Village is located in Guam.",
+   "train": "The city of Dededo Village is located in Chile.",
+   "jaccard": 0.804,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Tiruppur is not located in Israel.",
+   "train": "The city of Tiruppur is not located in India.",
+   "jaccard": 0.8,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Santiago de Quer\u00e9taro is not located in Mongolia.",
+   "train": "The city of Santiago de Quer\u00e9taro is not located in Mexico.",
+   "jaccard": 0.803,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Nah\u0101vand is not located in Cuba.",
+   "train": "The city of Nah\u0101vand is not located in Iran.",
+   "jaccard": 0.814,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Calabar is not located in Niger.",
+   "train": "The city of Calabar is not located in Nigeria.",
+   "jaccard": 0.951,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Hoppers Crossing is not located in Austria.",
+   "train": "The city of Hoppers Crossing is not located in Australia.",
+   "jaccard": 0.889,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of San Miguel Topilejo is not located in Spain.",
+   "train": "The city of San Miguel Topilejo is not located in Mexico.",
+   "jaccard": 0.807,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Xuchang is not located in Cuba.",
+   "train": "The city of Xuchang is not located in China.",
+   "jaccard": 0.833,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Huaia Rosa is located in Statedorda.",
+   "train": "The city of Huaia Rosa is located in Statede.",
+   "jaccard": 0.886,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "The city of Filderstadt is not located in Georgia.",
+   "train": "The city of Filderstadt is not located in Germany.",
+   "jaccard": 0.8,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The city of Bartolom\u00e9 Mas\u00f3 is not located in Cuba.",
+   "train": "The city of Bartolom\u00e9 Mas\u00f3 is not located in Mexico.",
+   "jaccard": 0.804,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "The city of Wulong is located in Cuba.",
+   "train": "The city of Wulong is located in China.",
+   "jaccard": 0.811,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "The city of Ueno-ebisumachi is located in Cuba.",
+   "train": "The city of Ueno-ebisumachi is located in Japan.",
+   "jaccard": 0.809,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "The city of Al Ma\u1e29allah al Kubr\u00e1 is located in Sudan.",
+   "train": "The city of Al Ma\u1e29allah al Kubr\u00e1 is located in Egypt.",
+   "jaccard": 0.811,
+   "test_label": 0,
+   "train_label": 1
+  }
+ ],
+ "seconds": 5.0
+}

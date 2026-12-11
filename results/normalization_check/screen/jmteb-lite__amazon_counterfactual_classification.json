@@ -1,0 +1,25 @@
+{
+ "dataset": "jmteb-lite__amazon_counterfactual_classification",
+ "hub_id": "sbintuitions/JMTEB-lite",
+ "mode": "streaming",
+ "n_test": 934,
+ "n_test_audit": 934,
+ "dominant_script": "KANA",
+ "dominant_script_share": 0.7224305460517312,
+ "scripts": {
+  "KANA": 0.7224,
+  "HAN": 0.2483,
+  "LATIN": 0.0286,
+  "IDEOGRAPHIC": 0.0007,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 30,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 30,
+ "any_leak_frac_audit": 0.033190578158458245,
+ "seconds": 13.9
+}

@@ -1,0 +1,135 @@
+{
+ "dataset": "reuters-21578",
+ "hub_id": "yangwang825/reuters-21578",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 5485,
+ "n_test": 2189,
+ "n_train_raw": 5485,
+ "n_test_raw": 2189,
+ "n_empty_test": 0,
+ "n_labels": 8,
+ "f_exact_same": 0.001827318410232983,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0031978072179077205,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 62,
+ "exact_leak": 4,
+ "exact_leak_frac": 0.001827318410232983,
+ "exact_leak_same_label": 4,
+ "near_leak": 7,
+ "near_leak_frac": 0.0031978072179077205,
+ "near_leak_same_label": 7,
+ "any_leak_frac": 0.005025125628140704,
+ "test_internal_dups": 13,
+ "control_recall": 0.95,
+ "leaked_test_idx": [
+  269,
+  277,
+  278,
+  296,
+  351,
+  360,
+  515,
+  724,
+  866,
+  1029,
+  1264
+ ],
+ "leak_type": {
+  "269": "ns",
+  "277": "ns",
+  "278": "es",
+  "296": "ns",
+  "351": "ns",
+  "360": "es",
+  "515": "ns",
+  "724": "ns",
+  "866": "ns",
+  "1029": "es",
+  "1264": "es"
+ },
+ "pairs": {
+  "269": [
+   4928,
+   1.0
+  ],
+  "277": [
+   5214,
+   1.0
+  ],
+  "296": [
+   4928,
+   1.0
+  ],
+  "351": [
+   3150,
+   0.873
+  ],
+  "515": [
+   4928,
+   1.0
+  ],
+  "724": [
+   1277,
+   0.962
+  ],
+  "866": [
+   3590,
+   0.831
+  ]
+ },
+ "examples": [
+  {
+   "test": "fhlbb changes short term discount note rates the federal home loan bank board adjusted the rates on its short term discount notes as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days days pct pct days reuter",
+   "train": "fhlbb changes short term discount note rates the federal home loan bank board adjusted the rates on its short term discount notes as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days reuter",
+   "jaccard": 1.0,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "sallie mae adjusts short term discount note rates the student loan marketing association said its rates on short term discount notes were as follows maturity new rate old rate maturity days pct pct days days pct pct days pct days pct days pct days pct days reuter",
+   "train": "sallie mae adjusts short term discount note rates the student loan marketing association said its rates on short term discount notes were as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days pct days pct days reuter",
+   "jaccard": 1.0,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "fhlbb changes short term discount note rates the federal home loan bank board adjusted the rates on its short term discount notes as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days days pct pct days reuter",
+   "train": "fhlbb changes short term discount note rates the federal home loan bank board adjusted the rates on its short term discount notes as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days reuter",
+   "jaccard": 1.0,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "final test inc fnlt th qtr loss shr loss six cts vs loss cts net loss vs loss revs vs year shr profit six cts vs loss dlrs net profit vs loss revs vs reuter",
+   "train": "final test inc fnlt th qtr loss shr loss six cts vs loss cts net loss vs loss sales vs year shr profit six cts vs loss dlrs net profit vs loss sales vs reuter",
+   "jaccard": 0.873,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "fhlbb changes short term discount note rates the federal home loan bank board adjusted the rates on its short term discount notes as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days days pct pct days reuter",
+   "train": "fhlbb changes short term discount note rates the federal home loan bank board adjusted the rates on its short term discount notes as follows maturity new rate old rate maturity days pct pct days days pct pct days days pct pct days days pct pct days reuter",
+   "jaccard": 1.0,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "u s bill auction rates average pct the u s treasury said its weekly auction of three month bills produced an average rate of pct with a pct rate on six month bills these rates compared with averages of pct for the three and pct for the six month bills sold last week the bond equivalent yield on thre",
+   "train": "u s bill auction rates average pct the u s treasury said its weekly auction of three month bills produced an average rate of pct with a pct rate on six month bills these rates compared with averages of pct for the three and pct for the six month bills sold last week the bond equivalent yield on thre",
+   "jaccard": 0.962,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "u k money market given mln stg late assistance the bank of england said it provided the money market with late assistance of around mln stg this takes the bank s total help today to some mln stg and compares with its latest forecast of a mln stg shortage reuter",
+   "train": "u k money market given mln stg late assistance the bank of england said it provided the money market with late help of about mln stg this takes the bank s total help today to some mln stg and compares with its forecast of a mln stg shortage reuter",
+   "jaccard": 0.831,
+   "test_label": 5,
+   "train_label": 5
+  }
+ ],
+ "seconds": 9.4
+}

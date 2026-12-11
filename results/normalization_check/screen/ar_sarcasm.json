@@ -1,0 +1,35 @@
+{
+ "dataset": "ar_sarcasm",
+ "hub_id": "iabufarha/ar_sarcasm",
+ "mode": "streaming",
+ "n_test": 2110,
+ "n_test_audit": 2110,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.8404229953027016,
+ "scripts": {
+  "ARABIC": 0.8404,
+  "LATIN": 0.1595,
+  "CYRILLIC": 0.0001,
+  "HAN": 0.0
+ },
+ "mark_share": 0.0022770617811940126,
+ "mark_scripts": {
+  "ARABIC": 394
+ },
+ "top_marks": {
+  "U+064B ARABIC FATHATAN": 140,
+  "U+0651 ARABIC SHADDA": 105,
+  "U+064F ARABIC DAMMA": 51,
+  "U+064E ARABIC FATHA": 50,
+  "U+0650 ARABIC KASRA": 23,
+  "U+064D ARABIC KASRATAN": 10,
+  "U+0652 ARABIC SUKUN": 8,
+  "U+064C ARABIC DAMMATAN": 7
+ },
+ "text_changed_share": 0.0985781990521327,
+ "n_exact_old": 140,
+ "exact_changed_share": 0.1,
+ "exact_leak_audit": 140,
+ "any_leak_frac_audit": 0.06824644549763033,
+ "seconds": 10.5
+}

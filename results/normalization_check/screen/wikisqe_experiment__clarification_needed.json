@@ -1,0 +1,36 @@
+{
+ "dataset": "wikisqe_experiment__clarification_needed",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9984256824747623,
+ "scripts": {
+  "LATIN": 0.9984,
+  "CYRILLIC": 0.0007,
+  "HAN": 0.0002,
+  "KANA": 0.0002,
+  "GREEK": 0.0002,
+  "DEVANAGARI": 0.0001
+ },
+ "mark_share": 9.50743560693092e-05,
+ "mark_scripts": {
+  "DEVANAGARI": 8,
+  "MYANMAR": 4
+ },
+ "top_marks": {
+  "U+094D DEVANAGARI SIGN VIRAMA": 6,
+  "U+103A MYANMAR SIGN ASAT": 2,
+  "U+102F MYANMAR VOWEL SIGN U": 1,
+  "U+1038 MYANMAR SIGN VISARGA": 1,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 1,
+  "U+093F DEVANAGARI VOWEL SIGN I": 1
+ },
+ "text_changed_share": 0.002,
+ "n_exact_old": 37,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 37,
+ "any_leak_frac_audit": 0.12,
+ "seconds": 11.1
+}

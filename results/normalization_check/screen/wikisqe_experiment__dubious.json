@@ -1,0 +1,40 @@
+{
+ "dataset": "wikisqe_experiment__dubious",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9986423900141967,
+ "scripts": {
+  "LATIN": 0.9986,
+  "CYRILLIC": 0.0003,
+  "ARABIC": 0.0002,
+  "GREEK": 0.0002,
+  "BENGALI": 0.0002,
+  "GENERIC": 0.0001
+ },
+ "mark_share": 0.0002128403545312191,
+ "mark_scripts": {
+  "BENGALI": 12,
+  "TAGALOG": 7,
+  "KANNADA": 5,
+  "DEVANAGARI": 4
+ },
+ "top_marks": {
+  "U+1713 TAGALOG VOWEL SIGN U": 4,
+  "U+09C0 BENGALI VOWEL SIGN II": 4,
+  "U+09BE BENGALI VOWEL SIGN AA": 4,
+  "U+1714 TAGALOG SIGN VIRAMA": 2,
+  "U+094D DEVANAGARI SIGN VIRAMA": 2,
+  "U+0CCD KANNADA SIGN VIRAMA": 2,
+  "U+1712 TAGALOG VOWEL SIGN I": 1,
+  "U+094B DEVANAGARI VOWEL SIGN O": 1
+ },
+ "text_changed_share": 0.004,
+ "n_exact_old": 23,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 23,
+ "any_leak_frac_audit": 0.123,
+ "seconds": 8.8
+}

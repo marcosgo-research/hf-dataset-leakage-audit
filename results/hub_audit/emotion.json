@@ -1,0 +1,84 @@
+{
+ "dataset": "emotion",
+ "hub_id": "dair-ai/emotion",
+ "config": "split",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 16000,
+ "n_test": 2000,
+ "n_train_raw": 16000,
+ "n_test_raw": 2000,
+ "n_empty_test": 0,
+ "n_labels": 6,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0055,
+ "f_near_same": 0.001,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 31,
+ "exact_leak": 11,
+ "exact_leak_frac": 0.0055,
+ "exact_leak_same_label": 0,
+ "near_leak": 2,
+ "near_leak_frac": 0.001,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.0065,
+ "test_internal_dups": 0,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  262,
+  265,
+  353,
+  415,
+  502,
+  586,
+  917,
+  959,
+  1026,
+  1275,
+  1470,
+  1887,
+  1893
+ ],
+ "leak_type": {
+  "262": "ec",
+  "265": "ec",
+  "353": "ec",
+  "415": "ec",
+  "502": "ec",
+  "586": "ec",
+  "917": "ec",
+  "959": "ec",
+  "1026": "ec",
+  "1275": "ec",
+  "1470": "ns",
+  "1887": "ec",
+  "1893": "ns"
+ },
+ "pairs": {
+  "1470": [
+   6079,
+   0.893
+  ],
+  "1893": [
+   11343,
+   0.933
+  ]
+ },
+ "examples": [
+  {
+   "test": "i did not care much about the number of viewers and the viewer ratings before but as the drama iris gained huge success i began to feel greedy",
+   "train": "i did not care much about the number of viewers and the viewer ratings before but as the drama iris gained huge success i began to feel greedy about being successful",
+   "jaccard": 0.893,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "i get scared i feel ignored i feel happy i get silly i choke on my own words i make wishes i have dreams and i still want to believe anything could happen in this world for an ordinary girl like you like me for an ordinary girl like you like me how are you",
+   "train": "i get scared i feel ignored i feel happy i get silly i choke on my own words i make wishes i have dreams and i still want to believe anything can happen in this world for an ordinary girl like you like me for an ordinary girl like you like me how are you",
+   "jaccard": 0.933,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 14.9
+}

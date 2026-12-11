@@ -1,0 +1,22 @@
+{
+ "dataset": "osdg__2024-01-01",
+ "hub_id": "albertmartinez/OSDG",
+ "mode": "streaming",
+ "n_test": 12791,
+ "n_test_audit": 12791,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999987748301723,
+ "scripts": {
+  "LATIN": 1.0,
+  "HAN": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 4,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 4,
+ "any_leak_frac_audit": 0.001876319286998671,
+ "seconds": 12.8
+}

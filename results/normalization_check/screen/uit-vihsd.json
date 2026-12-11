@@ -1,0 +1,26 @@
+{
+ "dataset": "uit-vihsd",
+ "hub_id": "ura-hcmut/UIT-ViHSD",
+ "mode": "streaming",
+ "n_test": 6680,
+ "n_test_audit": 6680,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999448388232848,
+ "scripts": {
+  "LATIN": 0.9999,
+  "KANA": 0.0001
+ },
+ "mark_share": 4.213950705204651e-06,
+ "mark_scripts": {
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+0309 COMBINING HOOK ABOVE": 1
+ },
+ "text_changed_share": 0.0001497005988023952,
+ "n_exact_old": 918,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 918,
+ "any_leak_frac_audit": 0.14251497005988023,
+ "seconds": 9.1
+}

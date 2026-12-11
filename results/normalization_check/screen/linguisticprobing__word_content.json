@@ -1,0 +1,21 @@
+{
+ "dataset": "linguisticprobing__word_content",
+ "hub_id": "tasksource/linguisticprobing",
+ "mode": "streaming",
+ "n_test": 8458,
+ "n_test_audit": 8458,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 37,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 37,
+ "any_leak_frac_audit": 0.004965712934499882,
+ "seconds": 11.1
+}

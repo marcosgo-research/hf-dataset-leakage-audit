@@ -1,0 +1,21 @@
+{
+ "dataset": "glue__cola",
+ "hub_id": "nyu-mll/glue",
+ "mode": "streaming",
+ "n_test": 1043,
+ "n_test_audit": 1043,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 18,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 18,
+ "any_leak_frac_audit": 0.045062320230105465,
+ "seconds": 9.2
+}

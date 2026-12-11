@@ -1,0 +1,35 @@
+{
+ "dataset": "ilist",
+ "hub_id": "kmi-linguistics/ilist",
+ "mode": "streaming",
+ "n_test": 9692,
+ "n_test_audit": 9692,
+ "dominant_script": "DEVANAGARI",
+ "dominant_script_share": 0.9307911595052132,
+ "scripts": {
+  "DEVANAGARI": 0.9308,
+  "LATIN": 0.0692,
+  "TAMIL": 0.0
+ },
+ "mark_share": 0.3524367008918178,
+ "mark_scripts": {
+  "DEVANAGARI": 222527,
+  "TAMIL": 4
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 55014,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 39363,
+  "U+093F DEVANAGARI VOWEL SIGN I": 22991,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 21393,
+  "U+094D DEVANAGARI SIGN VIRAMA": 20299,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 15101,
+  "U+094B DEVANAGARI VOWEL SIGN O": 11982,
+  "U+0941 DEVANAGARI VOWEL SIGN U": 9559
+ },
+ "text_changed_share": 0.9997936442426744,
+ "n_exact_old": 466,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 466,
+ "any_leak_frac_audit": 0.04993809327280231,
+ "seconds": 11.1
+}

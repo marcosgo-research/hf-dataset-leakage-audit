@@ -1,0 +1,33 @@
+{
+ "dataset": "multilingual-sentiment-classification__ara",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 706,
+ "n_test_audit": 706,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.9936852049822241,
+ "scripts": {
+  "ARABIC": 0.9937,
+  "LATIN": 0.0063
+ },
+ "mark_share": 0.0016230971644984383,
+ "mark_scripts": {
+  "ARABIC": 65,
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+064B ARABIC FATHATAN": 31,
+  "U+064F ARABIC DAMMA": 10,
+  "U+0651 ARABIC SHADDA": 8,
+  "U+0650 ARABIC KASRA": 8,
+  "U+064E ARABIC FATHA": 7,
+  "U+0652 ARABIC SUKUN": 1,
+  "U+FE0F VARIATION SELECTOR-16": 1
+ },
+ "text_changed_share": 0.049575070821529746,
+ "n_exact_old": 4,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 4,
+ "any_leak_frac_audit": 0.012747875354107648,
+ "seconds": 16.9
+}

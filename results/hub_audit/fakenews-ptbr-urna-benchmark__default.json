@@ -1,0 +1,565 @@
+{
+ "dataset": "fakenews-ptbr-urna-benchmark__default",
+ "hub_id": "brennercruvinel/fakenews-ptbr-urna-benchmark",
+ "config": "default",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 19549,
+ "n_test": 3786,
+ "n_train_raw": 19549,
+ "n_test_raw": 3786,
+ "n_empty_test": 0,
+ "n_labels": 1,
+ "f_exact_same": 0.0029054410987849975,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.017696777601690437,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 5,
+ "exact_leak": 11,
+ "exact_leak_frac": 0.0029054410987849975,
+ "exact_leak_same_label": 11,
+ "near_leak": 67,
+ "near_leak_frac": 0.017696777601690437,
+ "near_leak_same_label": 67,
+ "any_leak_frac": 0.020602218700475437,
+ "test_internal_dups": 1,
+ "control_recall": 0.975,
+ "leaked_test_idx": [
+  198,
+  426,
+  687,
+  754,
+  808,
+  974,
+  1159,
+  1168,
+  1324,
+  1396,
+  1437,
+  1882,
+  2358,
+  2444,
+  2454,
+  2501,
+  2612,
+  2614,
+  2631,
+  2635,
+  2690,
+  2691,
+  2706,
+  2750,
+  2797,
+  2808,
+  2809,
+  2810,
+  2818,
+  2835,
+  2846,
+  2856,
+  2866,
+  2903,
+  2908,
+  2916,
+  2924,
+  2927,
+  2938,
+  2948,
+  2960,
+  2965,
+  2969,
+  2988,
+  3012,
+  3050,
+  3091,
+  3113,
+  3129,
+  3142,
+  3163,
+  3180,
+  3207,
+  3239,
+  3243,
+  3247,
+  3249,
+  3264,
+  3282,
+  3300,
+  3304,
+  3311,
+  3318,
+  3388,
+  3404,
+  3474,
+  3478,
+  3578,
+  3589,
+  3610,
+  3616,
+  3638,
+  3692,
+  3710,
+  3736,
+  3742,
+  3743,
+  3781
+ ],
+ "leak_type": {
+  "198": "ns",
+  "426": "ns",
+  "687": "ns",
+  "754": "ns",
+  "808": "ns",
+  "974": "ns",
+  "1159": "ns",
+  "1168": "ns",
+  "1324": "ns",
+  "1396": "ns",
+  "1437": "ns",
+  "1882": "ns",
+  "2358": "ns",
+  "2444": "ns",
+  "2454": "ns",
+  "2501": "ns",
+  "2612": "ns",
+  "2614": "ns",
+  "2631": "ns",
+  "2635": "ns",
+  "2690": "ns",
+  "2691": "ns",
+  "2706": "es",
+  "2750": "ns",
+  "2797": "ns",
+  "2808": "ns",
+  "2809": "ns",
+  "2810": "ns",
+  "2818": "es",
+  "2835": "es",
+  "2846": "ns",
+  "2856": "ns",
+  "2866": "es",
+  "2903": "ns",
+  "2908": "es",
+  "2916": "ns",
+  "2924": "ns",
+  "2927": "ns",
+  "2938": "ns",
+  "2948": "ns",
+  "2960": "es",
+  "2965": "ns",
+  "2969": "ns",
+  "2988": "ns",
+  "3012": "ns",
+  "3050": "ns",
+  "3091": "ns",
+  "3113": "ns",
+  "3129": "ns",
+  "3142": "ns",
+  "3163": "ns",
+  "3180": "ns",
+  "3207": "ns",
+  "3239": "ns",
+  "3243": "ns",
+  "3247": "es",
+  "3249": "ns",
+  "3264": "ns",
+  "3282": "ns",
+  "3300": "es",
+  "3304": "ns",
+  "3311": "ns",
+  "3318": "ns",
+  "3388": "ns",
+  "3404": "ns",
+  "3474": "ns",
+  "3478": "es",
+  "3578": "ns",
+  "3589": "ns",
+  "3610": "ns",
+  "3616": "ns",
+  "3638": "ns",
+  "3692": "es",
+  "3710": "es",
+  "3736": "ns",
+  "3742": "ns",
+  "3743": "ns",
+  "3781": "ns"
+ },
+ "pairs": {
+  "198": [
+   1041,
+   0.854
+  ],
+  "426": [
+   5760,
+   0.958
+  ],
+  "687": [
+   4537,
+   0.909
+  ],
+  "754": [
+   4002,
+   0.901
+  ],
+  "808": [
+   3406,
+   0.847
+  ],
+  "974": [
+   5247,
+   0.9
+  ],
+  "1159": [
+   4437,
+   0.852
+  ],
+  "1168": [
+   1165,
+   0.906
+  ],
+  "1324": [
+   3592,
+   0.849
+  ],
+  "1396": [
+   2969,
+   0.978
+  ],
+  "1437": [
+   2530,
+   0.998
+  ],
+  "1882": [
+   3191,
+   0.936
+  ],
+  "2358": [
+   3964,
+   0.963
+  ],
+  "2444": [
+   4234,
+   0.96
+  ],
+  "2454": [
+   3725,
+   0.983
+  ],
+  "2501": [
+   4437,
+   0.851
+  ],
+  "2612": [
+   5293,
+   0.968
+  ],
+  "2614": [
+   6163,
+   0.983
+  ],
+  "2631": [
+   6528,
+   0.974
+  ],
+  "2635": [
+   4743,
+   0.865
+  ],
+  "2690": [
+   5938,
+   0.994
+  ],
+  "2691": [
+   4812,
+   0.905
+  ],
+  "2750": [
+   6117,
+   0.862
+  ],
+  "2797": [
+   5427,
+   0.819
+  ],
+  "2808": [
+   5447,
+   0.985
+  ],
+  "2809": [
+   4890,
+   0.989
+  ],
+  "2810": [
+   1285,
+   0.96
+  ],
+  "2846": [
+   6223,
+   0.9
+  ],
+  "2856": [
+   4823,
+   0.977
+  ],
+  "2903": [
+   5158,
+   0.946
+  ],
+  "2916": [
+   5135,
+   0.99
+  ],
+  "2924": [
+   5123,
+   0.991
+  ],
+  "2927": [
+   5208,
+   0.997
+  ],
+  "2938": [
+   6061,
+   0.995
+  ],
+  "2948": [
+   5052,
+   0.958
+  ],
+  "2965": [
+   6142,
+   0.944
+  ],
+  "2969": [
+   5097,
+   0.936
+  ],
+  "2988": [
+   4792,
+   0.988
+  ],
+  "3012": [
+   5003,
+   0.832
+  ],
+  "3050": [
+   5400,
+   0.85
+  ],
+  "3091": [
+   4664,
+   0.984
+  ],
+  "3113": [
+   19139,
+   0.842
+  ],
+  "3129": [
+   5055,
+   0.849
+  ],
+  "3142": [
+   5427,
+   0.979
+  ],
+  "3163": [
+   5378,
+   0.963
+  ],
+  "3180": [
+   5795,
+   0.968
+  ],
+  "3207": [
+   6129,
+   0.824
+  ],
+  "3239": [
+   6568,
+   0.992
+  ],
+  "3243": [
+   5944,
+   0.907
+  ],
+  "3249": [
+   4621,
+   0.936
+  ],
+  "3264": [
+   6594,
+   0.979
+  ],
+  "3282": [
+   5287,
+   0.985
+  ],
+  "3304": [
+   4995,
+   0.992
+  ],
+  "3311": [
+   4786,
+   0.992
+  ],
+  "3318": [
+   6365,
+   0.986
+  ],
+  "3388": [
+   4713,
+   0.859
+  ],
+  "3404": [
+   6146,
+   0.98
+  ],
+  "3474": [
+   6210,
+   0.86
+  ],
+  "3578": [
+   6237,
+   0.967
+  ],
+  "3589": [
+   5029,
+   0.914
+  ],
+  "3610": [
+   4886,
+   0.986
+  ],
+  "3616": [
+   6432,
+   0.975
+  ],
+  "3638": [
+   5434,
+   0.951
+  ],
+  "3736": [
+   4898,
+   0.975
+  ],
+  "3742": [
+   5666,
+   0.902
+  ],
+  "3743": [
+   4961,
+   0.992
+  ],
+  "3781": [
+   5521,
+   0.822
+  ]
+ },
+ "examples": [
+  {
+   "test": "Afastado ap\u00f3s bater em estudante, capit\u00e3o da PM j\u00e1 se envolveu em outros casos de agress\u00e3o. Apesar disso, Augusto Sampaio n\u00e3o tem puni\u00e7\u00f5es e acumula 34 elogios na ficha funcional. Manifestante que levou golpe de cassetete teve melhora respirat\u00f3ria, mas segue internado em estado grave em Goi\u00e2nia.. Af",
+   "train": "Estudante agredido em protesto tem melhora e n\u00e3o corre risco de morrer, diz boletim m\u00e9dico. Apesar do quadro est\u00e1vel, Mateus da Silva, de 33 anos, segue internado em estado grave; PM afastou capit\u00e3o que bateu em manifestante com cassetete. . O estudante Mateus Ferreira da Silva, de 33 anos, agredido",
+   "jaccard": 0.854,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Roberto Carlos arma: \"O lugar de Lula \u00e9 na Presid\u00eancia do Brasil, \u00e9 inaceitavel o que est\u00e1 acontecendo\". Nas ultimas semanas do \"Programa do J\u00f4\" o convidado especial foi o \"Rei\" Roberto Carlos, em que protagonizou uma cena que para a nossa Democracia n\u00e3o tenha sido muito agrad\u00e1vel. J\u00f4 Soares pergunt",
+   "train": "<i>roberto carlos afirma: o lugar de lula \u00e9 na presid\u00eancia do brasil, \u00e9 inaceitavel o que est\u00e1 acontecendo. nas ultimas semanas do \u201cprograma do j\u00f4\u201d o convidado especial foi o \u201crei\u201d roberto carlos, em que protagonizou uma cena que para a nossa democracia n\u00e3o tenha sido muito agrad\u00e1vel. </i>, <i>j\u00f4 so",
+   "jaccard": 0.958,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Mau tempo pode ter sido determinante para queda de helic\u00f3ptero, diz delegado. Para titular de delegacia de S\u00e3o Louren\u00e7o da Serra, aeronave pode ter batido em \u00e1rvore. Noiva a caminho do altar e mais 3 pessoas morreram na queda.. A Pol\u00edcia Civil de S\u00e3o Louren\u00e7o da Serra, na Grande S\u00e3o Paulo, investiga",
+   "train": "Aeron\u00e1utica analisa se h\u00e9lices de helic\u00f3ptero que levava noiva bateram em \u00e1rvore. Helic\u00f3ptero caiu no domingo (5) matando quatro pessoas, entre elas uma noiva a caminho do altar. . O major Caio Batalha, investigador do Servi\u00e7o Regional de Investiga\u00e7\u00e3o e Preven\u00e7\u00e3o de Acidentes Aeron\u00e1uticos (Seripa 4)",
+   "jaccard": 0.909,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Moro ouve Bumlai como testemunha de acusa\u00e7\u00e3o na 2a a\u00e7\u00e3o da Lava Jato contra Lula. Depoimentos desta ter\u00e7a-feira (9) ser\u00e3o realizados por videoconfer\u00eancia de S\u00e3o Paulo e de S\u00e3o Bernardo do Campo (SP), com a Justi\u00e7a Federal do Paran\u00e1, em Curitiba. . O juiz federal S\u00e9rgio Moro, respons\u00e1vel pelas a\u00e7\u00f5es ",
+   "train": "Bumlai chega a F\u00f3rum de SP para depor em 2a a\u00e7\u00e3o da Lava Jato contra Lula. O ex-presidente \u00e9 acusado de receber como propina um terreno onde seria constru\u00edda a nova sede do Instituto Lula. Pecuarista depor\u00e1 a Moro por videoconfer\u00eancia.. O pecuarista Jos\u00e9 Carlos Bumlai chegou por volta das 9h30 desta",
+   "jaccard": 0.901,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "O diretor-geral da Pol\u00edcia Federal, Fernando Seg\u00f3via, comunicou por telefone, na noite desta quinta-feira, 25, ao ministro da Justi\u00e7a, Torquato Jardim, da decis\u00e3o da Justi\u00e7a Federal de impedir o ex-presidente Luiz Inacio Lula da Silva de sair do pa\u00eds. O ministro orientou Seg\u00f3via a dar ci\u00eancia ao ex-",
+   "train": "A defesa do ex-presidente Lula diz receber \u2018com estarrecimento\u2019 a decis\u00e3o do juiz federal da 10a Vara de Bras\u00edlia, Ricardo Soares Leite, que mandou apreender o passaporte do petista. Os defensores afirmaram que o documento ser\u00e1 entregue \u00e0 Pol\u00edcia Federal nesta sexta-feira, 26, \u2018sem preju\u00edzo das medi",
+   "jaccard": 0.847,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Alunos e professores fazem protesto ap\u00f3s docente da Ufba ser amea\u00e7ada de morte em redes sociais . Nesta quarta-feira (22), estudantes da institui\u00e7\u00e3o protestaram contra o ocorrido. V\u00edtima faz pesquisa sobre g\u00eaneros na universidade.. Estudantes, professores e servidores da Universidade Federal da Bahi",
+   "train": "estudantes, professores e servidores da universidade federal da bahia (ufba) fizeram uma manifesta\u00e7\u00e3o na faculdade de filosofia e ci\u00eancias humanas, no campus de s\u00e3o l\u00e1zaro, na manh\u00e3 desta quarta-feira (22), contra a amea\u00e7a de morte sofrida por uma professora da institui\u00e7\u00e3o por meio de mensagens em r",
+   "jaccard": 0.9,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Dono da Learjet diz que atentado \u00e0s torres g\u00eameas foi planejado pelo governo dos EUA. . John conta que era \"fisicamente imposs\u00edvel\" que aeronaves Boeing 767 tivessem atingido as Torres g\u00eameas em no 11 de setembro. \"Eram pilotos amadores\" disse John. \"Nenhum Boeing 767 atingiu as torres g\u00eameas. Foi t",
+   "train": "Ex-piloto e ex-agente da CIA choca o mundo: \u0093Nenhum avi\u00e3o atingiu as torres g\u00eameas. Eram hologramas\u0094. O pol\u00eamico John Lear, filho de Bill Lear (inventor do Learjet \u0096 jato executivos de alta performance) deu uma entrevista explosiva em um canal de TV norte americano. John conta que era \u0091fisicamente i",
+   "jaccard": 0.852,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Defesa de Lula entrega \u00e0 PF de SP passaporte do ex-presidente. Ex-presidente teve que cancelar viagem para a Eti\u00f3pia nesta sexta (26). Decis\u00e3o foi tomada por juiz no processo que apura tr\u00e1fico de influ\u00eancia na compra de avi\u00f5es militares suecos. . O advogado Cristiano Zanin Martins, defensor do ex-pr",
+   "train": "Juiz do DF determina apreens\u00e3o do passaporte e pro\u00edbe Lula de deixar o pa\u00eds. Ex-presidente viajaria para a Eti\u00f3pia nesta sexta. Decis\u00e3o foi tomada por juiz no processo que apura tr\u00e1fico de influ\u00eancia na compra de ca\u00e7as. Defesa se diz estarrecida. PT v\u00ea persegui\u00e7\u00e3o judicial.. O juiz Ricardo Leite, da",
+   "jaccard": 0.906,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "A\u00e9cio chora muito e tem medo de ir para a cadeia. Ricardo Noblat, em sua coluna no Globo, informou que A\u00e9cio Neves chorou muito ao saber que a 1a turma do STF decidiu manter sua irm\u00e3, Andrea Neves, presa. Pessoas pr\u00f3ximas do senador disseram que ele est\u00e1 inconformado e tamb\u00e9m com muito medo de ser p",
+   "train": "Noblat: \"A\u00e9cio chora muito e tem medo de ir para a cadeia\". Ang\u00fastia e u\u00edsque. Ricardo Noblat, em sua coluna no Globo, informou que A\u00e9cio Neves chorou muito ao saber que a 1a turma do STF decidiu manter sua irm\u00e3, Andrea Neves, presa. Pessoas pr\u00f3ximas do senador disseram que ele est\u00e1 inconformado e t",
+   "jaccard": 0.849,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "O para\u00edso dos infratores Para conseguir um ter\u00e7o dos votos dos deputados, Temer decreta perd\u00e3o de multas Os projetos de privatiza\u00e7\u00e3o para melhorar o desempenho das contas p\u00fablicas est\u00e3o sendo golpeados no processo de conquista de um ter\u00e7o dos votos da C\u00e2mara para livrar o presidente Temer de respond",
+   "train": "Os projetos de privatiza\u00e7\u00e3o para melhorar o desempenho das contas p\u00fablicas est\u00e3o sendo golpeados no processo de conquista de um ter\u00e7o dos votos da C\u00e2mara para livrar o presidente Temer de responder a investiga\u00e7\u00e3o por crimes de organiza\u00e7\u00e3o criminosa e obstru\u00e7\u00e3o da Justi\u00e7a. Mais agora, depois que foi ",
+   "jaccard": 0.978,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "As \u2018lul\u00e9culas\u2019 de voc\u00eas Lula se acha a encarna\u00e7\u00e3o de um peda\u00e7o de c\u00e9lulas de cada brasileiro Lula nunca foi modesto. J\u00e1 se comparou a Jesus Cristo, Tiradentes, Nelson Mandela e tantos outros quantos lhe convenham \u00e0 hora e ao tempo. O ex-presidente mais popular do Brasil tem muitos defeitos, mas nunc",
+   "train": "Lula nunca foi modesto. J\u00e1 se comparou a Jesus Cristo, Tiradentes, Nelson Mandela e tantos outros quantos lhe convenham \u00e0 hora e ao tempo. O ex-presidente mais popular do Brasil tem muitos defeitos, mas nunca fez ou disse algo que n\u00e3o seja para se exaltar e engrandecer. Apequenar-se, nunca! Dia dest",
+   "jaccard": 0.998,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "TRF-4 encerra 2017 mantendo hist\u00f3rico de aumentar senten\u00e7as de S\u00e9rgio Moro. Desde 2015, 35 penas foram aumentadas, 20 foram mantidas e 16, reduzidas. Tribunal ainda condenou 6 absolvidos em 1a inst\u00e2ncia e absolveu outros 6 condenados. Dezessete absolvi\u00e7\u00f5es foram mantidas.. O Tribunal Regional Federa",
+   "train": "TRF4 encerra 2017 mantendo hist\u00f3rico de aumentar senten\u00e7as de S\u00e9rgio Moro Desde 2015, 35 penas foram aumentadas, 20 foram mantidas e 16, reduzidas. Tribunal ainda condenou 6 absolvidos em 1a inst\u00e2ncia e absolveu outros 6 l\u00e1 condenados. Dezessete absolvi\u00e7\u00f5es foram mantidas. Tribunal Regional Federal ",
+   "jaccard": 0.936,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Por 2018, Temer quer agenda social Planalto e PMDB tentam viabilizar a candidatura do presidente \u00e0 reelei\u00e7\u00e3o com aumento no Bolsa Fam\u00edlia e financiamento de casa pr\u00f3pria BRAS\u00cdLIA - O Pal\u00e1cio do Planalto e a c\u00fapula do PMDB t\u00eam uma estrat\u00e9gia pronta para tentar viabilizar a candidatura do presidente M",
+   "train": "Por 2018, Temer quer agenda social. Planalto e PMDB tentam viabilizar a candidatura do presidente \u00e0 reelei\u00e7\u00e3o com aumento no Bolsa Fam\u00edlia e financiamento de casa pr\u00f3pria. BRAS\u00cdLIA - O Pal\u00e1cio do Planalto e a c\u00fapula do PMDB t\u00eam uma estrat\u00e9gia pronta para tentar viabilizar a candidatura do presidente",
+   "jaccard": 0.963,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "DEM tra\u00e7a estrat\u00e9gia para lan\u00e7ar Rodrigo Maia como candidato \u00e0 Presid\u00eancia Em busca de apoio para se viabilizar como candidato, Maia tenta se firmar como l\u00edder do Centr\u00e3o, grupo do qual fazem parte partidos grandes e m\u00e9dios, entre eles PP, PR, PSD, PRB e PTB BRAS\u00cdLIA - O DEM trabalha para lan\u00e7ar o p",
+   "train": "DEM tra\u00e7a estrat\u00e9gia para lan\u00e7ar Rodrigo Maia como candidato \u00e0 Presid\u00eancia. Em busca de apoio para se viabilizar como candidato, Maia tenta se firmar como l\u00edder do Centr\u00e3o, grupo do qual fazem parte partidos grandes e m\u00e9dios, entre eles PP, PR, PSD, PRB e PTB. BRAS\u00cdLIA - O DEM trabalha para lan\u00e7ar o",
+   "jaccard": 0.96,
+   "test_label": false,
+   "train_label": false
+  },
+  {
+   "test": "Juiz determina \u00e1rea para manifestantes e pro\u00edbe acampamento do MST durante julgamento de Lula em Porto Alegre. Recurso do ex-presidente ser\u00e1 julgado em segunda inst\u00e2ncia em 24 de janeiro de 2018. Pedido do MPF para evitar protestos no dia foi atendido parcialmente pelo juiz. . O juiz federal Os\u00f3rio ",
+   "train": "Juiz determina \u00e1rea para manifestantes e pro\u00edbe acampamento do MST durante julgamento de Lula em Porto Alegre Recurso do ex-presidente ser\u00e1 julgado em segunda inst\u00e2ncia em 24 de janeiro de 2018. Pedido do MPF para evitar protestos no dia foi atendido parcialmente pelo juiz. juiz federal Os\u00f3rio \u00c1vila",
+   "jaccard": 0.983,
+   "test_label": false,
+   "train_label": false
+  }
+ ],
+ "seconds": 69.0
+}

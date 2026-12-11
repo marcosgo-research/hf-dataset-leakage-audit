@@ -1,0 +1,72 @@
+{
+ "dataset": "amazonreviewsclassification__en",
+ "hub_id": "mteb/AmazonReviewsClassification",
+ "config": "en",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 200000,
+ "n_test": 5000,
+ "n_train_raw": 200000,
+ "n_test_raw": 5000,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.001,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0002,
+ "f_near_conflict": 0.0002,
+ "train_internal_dups": 241,
+ "exact_leak": 5,
+ "exact_leak_frac": 0.001,
+ "exact_leak_same_label": 5,
+ "near_leak": 2,
+ "near_leak_frac": 0.0004,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.0014,
+ "test_internal_dups": 0,
+ "control_recall": 0.915,
+ "leaked_test_idx": [
+  15,
+  87,
+  1275,
+  3630,
+  4333,
+  4711,
+  4997
+ ],
+ "leak_type": {
+  "15": "es",
+  "87": "es",
+  "1275": "ns",
+  "3630": "es",
+  "4333": "es",
+  "4711": "es",
+  "4997": "nc"
+ },
+ "pairs": {
+  "1275": [
+   41664,
+   0.8
+  ],
+  "4997": [
+   80413,
+   0.8
+  ]
+ },
+ "examples": [
+  {
+   "test": "Eh\n\nNot what I expected.",
+   "train": "Ok\n\nNot what I expected",
+   "jaccard": 0.8,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Five Stars\n\nGreat price. Good quality.",
+   "train": "Three Stars\n\nGreat price, good quality.",
+   "jaccard": 0.8,
+   "test_label": 4,
+   "train_label": 2
+  }
+ ],
+ "seconds": 195.5
+}

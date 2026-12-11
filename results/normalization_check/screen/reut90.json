@@ -1,0 +1,21 @@
+{
+ "dataset": "reut90",
+ "hub_id": "waashk/reut90",
+ "mode": "streaming",
+ "n_test": 13327,
+ "n_test_audit": 13327,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 13327,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 13327,
+ "any_leak_frac_audit": 1.0,
+ "seconds": 21.8
+}

@@ -1,0 +1,26 @@
+{
+ "dataset": "cataloniatweetclassification__catalan",
+ "hub_id": "mteb/CataloniaTweetClassification",
+ "mode": "streaming",
+ "n_test": 2010,
+ "n_test_audit": 2010,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 5.5441411473110914e-05,
+ "mark_scripts": {
+  "GENERIC": 17
+ },
+ "top_marks": {
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 11,
+  "U+FE0F VARIATION SELECTOR-16": 6
+ },
+ "text_changed_share": 0.003980099502487562,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.004975124378109453,
+ "seconds": 18.3
+}

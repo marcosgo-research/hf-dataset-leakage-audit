@@ -1,0 +1,116 @@
+{
+ "dataset": "amazonreviewsclassification__de",
+ "hub_id": "mteb/AmazonReviewsClassification",
+ "config": "de",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 200000,
+ "n_test": 5000,
+ "n_train_raw": 200000,
+ "n_test_raw": 5000,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.0018,
+ "f_exact_conflict": 0.001,
+ "f_near_same": 0.0006,
+ "f_near_conflict": 0.0002,
+ "train_internal_dups": 227,
+ "exact_leak": 14,
+ "exact_leak_frac": 0.0028,
+ "exact_leak_same_label": 9,
+ "near_leak": 4,
+ "near_leak_frac": 0.0008,
+ "near_leak_same_label": 3,
+ "any_leak_frac": 0.0036,
+ "test_internal_dups": 0,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  884,
+  1696,
+  2133,
+  2814,
+  2879,
+  2911,
+  3431,
+  3474,
+  3653,
+  3960,
+  4004,
+  4211,
+  4315,
+  4536,
+  4550,
+  4617,
+  4672,
+  4689
+ ],
+ "leak_type": {
+  "884": "es",
+  "1696": "ec",
+  "2133": "es",
+  "2814": "ec",
+  "2879": "ec",
+  "2911": "ec",
+  "3431": "ec",
+  "3474": "es",
+  "3653": "ns",
+  "3960": "es",
+  "4004": "es",
+  "4211": "es",
+  "4315": "ns",
+  "4536": "es",
+  "4550": "es",
+  "4617": "ns",
+  "4672": "es",
+  "4689": "nc"
+ },
+ "pairs": {
+  "3653": [
+   125546,
+   0.84
+  ],
+  "4315": [
+   171363,
+   0.833
+  ],
+  "4617": [
+   188719,
+   0.865
+  ],
+  "4689": [
+   146959,
+   0.905
+  ]
+ },
+ "examples": [
+  {
+   "test": "Top\n\nGenau wie beschrieben. Top",
+   "train": "Top\n\nGenau wie beschrieben",
+   "jaccard": 0.84,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Schnelle lieferung\n\nSchnelle Lieferung, sehr zufrieden",
+   "train": "Sehr zufrieden! Schnelle Lieferung!\n\nSehr zufrieden! Schnelle Lieferung!",
+   "jaccard": 0.833,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Sehr zufrieden!\n\nAlles wie beschrieben, sehr zufrieden!",
+   "train": "Sehr zufrieden\n\nAlles wie beschrieben",
+   "jaccard": 0.865,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Bin zufrieden\n\nSchnelle Lieferung, gute Qualit\u00e4t",
+   "train": "Zufrieden\n\nSchnelle Lieferung. Gute Qualit\u00e4t",
+   "jaccard": 0.905,
+   "test_label": 4,
+   "train_label": 3
+  }
+ ],
+ "seconds": 223.5
+}

@@ -1,0 +1,36 @@
+{
+ "dataset": "norec_sentence__binary",
+ "hub_id": "ltg/norec_sentence",
+ "config": "binary",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3894,
+ "n_test": 583,
+ "n_train_raw": 3894,
+ "n_test_raw": 583,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0017152658662092624,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 12,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0017152658662092624,
+ "exact_leak_same_label": 1,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0017152658662092624,
+ "test_internal_dups": 0,
+ "control_recall": 0.87,
+ "leaked_test_idx": [
+  274
+ ],
+ "leak_type": {
+  "274": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 9.3
+}

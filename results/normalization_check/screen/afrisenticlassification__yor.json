@@ -1,0 +1,31 @@
+{
+ "dataset": "afrisenticlassification__yor",
+ "hub_id": "mteb/AfriSentiClassification",
+ "mode": "streaming",
+ "n_test": 2048,
+ "n_test_audit": 2048,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999923495929983,
+ "scripts": {
+  "LATIN": 1.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 0.038535943097145295,
+ "mark_scripts": {
+  "GENERIC": 5239
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 2702,
+  "U+0300 COMBINING GRAVE ACCENT": 2451,
+  "U+031F COMBINING PLUS SIGN BELOW": 56,
+  "U+0335 COMBINING SHORT STROKE OVERLAY": 23,
+  "U+0329 COMBINING VERTICAL LINE BELOW": 5,
+  "U+FE0F VARIATION SELECTOR-16": 2
+ },
+ "text_changed_share": 0.62646484375,
+ "n_exact_old": 20,
+ "exact_changed_share": 0.5,
+ "exact_leak_audit": 20,
+ "any_leak_frac_audit": 0.04345703125,
+ "seconds": 9.5
+}

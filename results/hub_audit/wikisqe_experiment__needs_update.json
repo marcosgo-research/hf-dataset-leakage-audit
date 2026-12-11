@@ -1,0 +1,885 @@
+{
+ "dataset": "wikisqe_experiment__needs_update",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "needs update",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 37100,
+ "n_test": 1000,
+ "n_train_raw": 37100,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.027,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.115,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 491,
+ "exact_leak": 27,
+ "exact_leak_frac": 0.027,
+ "exact_leak_same_label": 27,
+ "near_leak": 115,
+ "near_leak_frac": 0.115,
+ "near_leak_same_label": 115,
+ "any_leak_frac": 0.142,
+ "test_internal_dups": 0,
+ "control_recall": 0.895,
+ "leaked_test_idx": [
+  2,
+  7,
+  9,
+  13,
+  15,
+  27,
+  33,
+  41,
+  79,
+  80,
+  83,
+  86,
+  88,
+  91,
+  93,
+  99,
+  111,
+  112,
+  113,
+  114,
+  124,
+  132,
+  136,
+  137,
+  140,
+  149,
+  151,
+  153,
+  159,
+  169,
+  170,
+  177,
+  180,
+  192,
+  229,
+  244,
+  247,
+  255,
+  258,
+  262,
+  265,
+  266,
+  267,
+  277,
+  286,
+  288,
+  292,
+  297,
+  300,
+  302,
+  328,
+  337,
+  345,
+  347,
+  355,
+  358,
+  361,
+  367,
+  371,
+  372,
+  385,
+  387,
+  389,
+  404,
+  431,
+  436,
+  440,
+  452,
+  469,
+  471,
+  483,
+  502,
+  503,
+  515,
+  525,
+  534,
+  539,
+  541,
+  551,
+  556,
+  558,
+  565,
+  569,
+  589,
+  592,
+  597,
+  598,
+  639,
+  641,
+  645,
+  648,
+  662,
+  666,
+  674,
+  676,
+  691,
+  693,
+  696,
+  706,
+  709,
+  723,
+  735,
+  739,
+  741,
+  744,
+  746,
+  747,
+  749,
+  752,
+  754,
+  760,
+  761,
+  778,
+  792,
+  804,
+  815,
+  819,
+  827,
+  828,
+  831,
+  834,
+  845,
+  849,
+  852,
+  855,
+  865,
+  880,
+  886,
+  889,
+  890,
+  896,
+  897,
+  904,
+  907,
+  909,
+  919,
+  940,
+  941,
+  943,
+  950,
+  985,
+  986
+ ],
+ "leak_type": {
+  "2": "ns",
+  "7": "ns",
+  "9": "ns",
+  "13": "ns",
+  "15": "es",
+  "27": "ns",
+  "33": "ns",
+  "41": "ns",
+  "79": "ns",
+  "80": "ns",
+  "83": "ns",
+  "86": "ns",
+  "88": "ns",
+  "91": "ns",
+  "93": "ns",
+  "99": "es",
+  "111": "ns",
+  "112": "ns",
+  "113": "ns",
+  "114": "ns",
+  "124": "ns",
+  "132": "ns",
+  "136": "ns",
+  "137": "es",
+  "140": "ns",
+  "149": "ns",
+  "151": "ns",
+  "153": "ns",
+  "159": "ns",
+  "169": "ns",
+  "170": "es",
+  "177": "es",
+  "180": "ns",
+  "192": "ns",
+  "229": "es",
+  "244": "ns",
+  "247": "ns",
+  "255": "ns",
+  "258": "ns",
+  "262": "ns",
+  "265": "ns",
+  "266": "ns",
+  "267": "ns",
+  "277": "ns",
+  "286": "ns",
+  "288": "ns",
+  "292": "ns",
+  "297": "es",
+  "300": "ns",
+  "302": "ns",
+  "328": "es",
+  "337": "ns",
+  "345": "ns",
+  "347": "ns",
+  "355": "ns",
+  "358": "ns",
+  "361": "es",
+  "367": "es",
+  "371": "ns",
+  "372": "ns",
+  "385": "ns",
+  "387": "ns",
+  "389": "ns",
+  "404": "ns",
+  "431": "es",
+  "436": "ns",
+  "440": "ns",
+  "452": "ns",
+  "469": "ns",
+  "471": "ns",
+  "483": "ns",
+  "502": "ns",
+  "503": "ns",
+  "515": "es",
+  "525": "ns",
+  "534": "ns",
+  "539": "es",
+  "541": "ns",
+  "551": "ns",
+  "556": "ns",
+  "558": "ns",
+  "565": "ns",
+  "569": "ns",
+  "589": "es",
+  "592": "ns",
+  "597": "ns",
+  "598": "ns",
+  "639": "ns",
+  "641": "ns",
+  "645": "ns",
+  "648": "ns",
+  "662": "ns",
+  "666": "ns",
+  "674": "ns",
+  "676": "ns",
+  "691": "ns",
+  "693": "es",
+  "696": "ns",
+  "706": "ns",
+  "709": "ns",
+  "723": "es",
+  "735": "ns",
+  "739": "ns",
+  "741": "ns",
+  "744": "ns",
+  "746": "ns",
+  "747": "ns",
+  "749": "ns",
+  "752": "ns",
+  "754": "ns",
+  "760": "es",
+  "761": "es",
+  "778": "es",
+  "792": "ns",
+  "804": "ns",
+  "815": "ns",
+  "819": "ns",
+  "827": "es",
+  "828": "ns",
+  "831": "ns",
+  "834": "ns",
+  "845": "ns",
+  "849": "ns",
+  "852": "es",
+  "855": "es",
+  "865": "es",
+  "880": "ns",
+  "886": "ns",
+  "889": "ns",
+  "890": "ns",
+  "896": "es",
+  "897": "es",
+  "904": "ns",
+  "907": "ns",
+  "909": "ns",
+  "919": "ns",
+  "940": "es",
+  "941": "ns",
+  "943": "es",
+  "950": "ns",
+  "985": "ns",
+  "986": "ns"
+ },
+ "pairs": {
+  "2": [
+   29054,
+   0.89
+  ],
+  "7": [
+   20493,
+   0.928
+  ],
+  "9": [
+   10943,
+   0.974
+  ],
+  "13": [
+   19712,
+   0.885
+  ],
+  "27": [
+   5437,
+   0.961
+  ],
+  "33": [
+   4214,
+   0.944
+  ],
+  "41": [
+   21736,
+   0.905
+  ],
+  "79": [
+   13486,
+   0.894
+  ],
+  "80": [
+   12588,
+   0.933
+  ],
+  "83": [
+   5662,
+   0.876
+  ],
+  "86": [
+   1463,
+   0.972
+  ],
+  "88": [
+   5299,
+   0.843
+  ],
+  "91": [
+   21368,
+   0.907
+  ],
+  "93": [
+   8986,
+   0.921
+  ],
+  "111": [
+   5548,
+   0.941
+  ],
+  "112": [
+   9064,
+   0.933
+  ],
+  "113": [
+   14003,
+   0.95
+  ],
+  "114": [
+   25666,
+   0.958
+  ],
+  "124": [
+   6090,
+   0.895
+  ],
+  "132": [
+   3651,
+   0.972
+  ],
+  "136": [
+   11673,
+   0.836
+  ],
+  "140": [
+   22035,
+   0.938
+  ],
+  "149": [
+   21877,
+   0.905
+  ],
+  "151": [
+   27851,
+   0.983
+  ],
+  "153": [
+   775,
+   0.952
+  ],
+  "159": [
+   17825,
+   0.914
+  ],
+  "169": [
+   2193,
+   0.924
+  ],
+  "180": [
+   32798,
+   0.936
+  ],
+  "192": [
+   21710,
+   0.91
+  ],
+  "244": [
+   24852,
+   0.95
+  ],
+  "247": [
+   3134,
+   0.955
+  ],
+  "255": [
+   20553,
+   0.959
+  ],
+  "258": [
+   23217,
+   0.907
+  ],
+  "262": [
+   534,
+   0.948
+  ],
+  "265": [
+   13947,
+   0.841
+  ],
+  "266": [
+   14991,
+   0.92
+  ],
+  "267": [
+   35393,
+   0.972
+  ],
+  "277": [
+   3731,
+   0.981
+  ],
+  "286": [
+   15217,
+   0.997
+  ],
+  "288": [
+   6705,
+   0.968
+  ],
+  "292": [
+   20954,
+   0.815
+  ],
+  "300": [
+   9762,
+   0.969
+  ],
+  "302": [
+   6066,
+   0.93
+  ],
+  "337": [
+   28998,
+   0.948
+  ],
+  "345": [
+   3005,
+   0.948
+  ],
+  "347": [
+   1755,
+   0.903
+  ],
+  "355": [
+   5050,
+   0.887
+  ],
+  "358": [
+   25015,
+   0.946
+  ],
+  "371": [
+   643,
+   0.868
+  ],
+  "372": [
+   1691,
+   0.942
+  ],
+  "385": [
+   9762,
+   0.969
+  ],
+  "387": [
+   36689,
+   0.929
+  ],
+  "389": [
+   33560,
+   0.976
+  ],
+  "404": [
+   15787,
+   0.83
+  ],
+  "436": [
+   1905,
+   0.933
+  ],
+  "440": [
+   21846,
+   0.828
+  ],
+  "452": [
+   24479,
+   0.973
+  ],
+  "469": [
+   18685,
+   0.917
+  ],
+  "471": [
+   8674,
+   0.963
+  ],
+  "483": [
+   21040,
+   0.929
+  ],
+  "502": [
+   17492,
+   0.983
+  ],
+  "503": [
+   25880,
+   0.931
+  ],
+  "525": [
+   36801,
+   0.861
+  ],
+  "534": [
+   18665,
+   0.867
+  ],
+  "541": [
+   18175,
+   0.93
+  ],
+  "551": [
+   4070,
+   0.874
+  ],
+  "556": [
+   5763,
+   0.84
+  ],
+  "558": [
+   1792,
+   0.98
+  ],
+  "565": [
+   13009,
+   0.965
+  ],
+  "569": [
+   20808,
+   0.935
+  ],
+  "592": [
+   24870,
+   0.929
+  ],
+  "597": [
+   14455,
+   0.97
+  ],
+  "598": [
+   7913,
+   0.938
+  ],
+  "639": [
+   26548,
+   0.906
+  ],
+  "641": [
+   2359,
+   0.944
+  ],
+  "645": [
+   35218,
+   0.892
+  ],
+  "648": [
+   22316,
+   0.98
+  ],
+  "662": [
+   16717,
+   0.843
+  ],
+  "666": [
+   2338,
+   0.868
+  ],
+  "674": [
+   6760,
+   0.966
+  ],
+  "676": [
+   37021,
+   0.95
+  ],
+  "691": [
+   22611,
+   0.821
+  ],
+  "696": [
+   19049,
+   0.83
+  ],
+  "706": [
+   5333,
+   0.965
+  ],
+  "709": [
+   34067,
+   0.864
+  ],
+  "735": [
+   9472,
+   0.869
+  ],
+  "739": [
+   2946,
+   0.975
+  ],
+  "741": [
+   32172,
+   0.971
+  ],
+  "744": [
+   1518,
+   0.907
+  ],
+  "746": [
+   5386,
+   0.919
+  ],
+  "747": [
+   2469,
+   0.963
+  ],
+  "749": [
+   31118,
+   0.857
+  ],
+  "752": [
+   5160,
+   0.967
+  ],
+  "754": [
+   32093,
+   0.938
+  ],
+  "792": [
+   14523,
+   0.984
+  ],
+  "804": [
+   5421,
+   0.971
+  ],
+  "815": [
+   25948,
+   0.817
+  ],
+  "819": [
+   8423,
+   0.816
+  ],
+  "828": [
+   33673,
+   0.866
+  ],
+  "831": [
+   5895,
+   0.879
+  ],
+  "834": [
+   8518,
+   0.975
+  ],
+  "845": [
+   2804,
+   0.951
+  ],
+  "849": [
+   17583,
+   0.941
+  ],
+  "880": [
+   36966,
+   0.958
+  ],
+  "886": [
+   7126,
+   0.93
+  ],
+  "889": [
+   12674,
+   0.972
+  ],
+  "890": [
+   28512,
+   0.926
+  ],
+  "904": [
+   31579,
+   0.976
+  ],
+  "907": [
+   26050,
+   0.908
+  ],
+  "909": [
+   28147,
+   0.896
+  ],
+  "919": [
+   15260,
+   0.9
+  ],
+  "941": [
+   19154,
+   0.925
+  ],
+  "950": [
+   15563,
+   0.971
+  ],
+  "985": [
+   32409,
+   0.915
+  ],
+  "986": [
+   33057,
+   0.949
+  ]
+ },
+ "examples": [
+  {
+   "test": "Joseph Lawrence (Lary) Kuharich, Jr. (December 20, 1945-11/13/2016) is a former American football coach who was most recently the offensive coordinator of the Arena Football League's Columbus Destroyers.",
+   "train": "Joseph Lawrence (Lary) Kuharich, Jr. (born December 20, 1945-Died 11/13/2016) is a former American football coach who was most recently the offensive coordinator of the Arena Football League's Columbus Destroyers.",
+   "jaccard": 0.89,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Phase 2 of project VALKYRIE consisted of testing a scaled-down version of the cryobot in Matanuska Glacier, Alaska in 2015.",
+   "train": "Phase 2 of project VALKYRIE consisted of testing a scaled-down version of the cryobot in Matanuska Glacier, Alaska in 2014 and 2015.",
+   "jaccard": 0.928,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Field 1 has yet to open during the 2010 season and although the park office has not officially suspended service at Field 1, it is unlikely it will open at all during 2010.90px",
+   "train": "Field 1 has yet to open during the 2010 season and although the park office has not officially suspended service at Field 1, it is unlikely it will open at all during 2010.",
+   "jaccard": 0.974,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "However, starting in 2008 US spending has turned sharply upwards to reach an estimated 42.7% of GDP in 2009",
+   "train": "However, starting in 2008 US spending has turned sharply upwards to reach an estimated 26.7% of GDP in 2009",
+   "jaccard": 0.885,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Scott DonaldsonFile:Scott Donaldson PHC 2016-1.jpgPaul Hunter Classic 2016Born (1994-03-19) 19 March 1994 (age 25)Perth, ScotlandSport country23x15px ScotlandNicknameScotty D, The Don ManProfessional2012\u2013Highest ranking49 (September\u2013October 2018)Current ranking53 (as of 19 November 2018)Career winni",
+   "train": "Scott DonaldsonFile:Scott Donaldson PHC 2016-1.jpgPaul Hunter Classic 2016Born (1994-03-19) 19 March 1994 (age 25)Perth, ScotlandSport country23x15px ScotlandNicknameScotty D, The Don ManProfessional2012\u2013Highest ranking49 (September\u2013October 2018)Current ranking53 (as of 19 November 2018)Career winni",
+   "jaccard": 0.961,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The most recent supermoon occurred on January 31, 2018, and the next one will be on December 22, 2018. The one on November 14, 2016 was the closest supermoon since January 26, 1948, and will not be surpassed until November 25, 2034.",
+   "train": "The most recent supermoon occurred on January 31, 2018, and the next (full) one will be on December 22, 2018. The one on November 14, 2016 was the closest supermoon since January 26, 1948, and will not be surpassed until November 25, 2034.",
+   "jaccard": 0.944,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Michael GeorgiouFile:Michael Georgiou PHC 2016-2.jpgPaul Hunter Classic 2016Born (1988-01-18) 18 January 1988 (age 31)Forest Hill, EnglandSport country23x15px England (until 2016) 23x15px Cyprus (2016\u2013present)Professional2008/09, 2014\u2013Highest ranking49 (May 2018)Current ranking53 (as of 22 October 2",
+   "train": "Michael GeorgiouFile:Michael Georgiou PHC 2016-2.jpgPaul Hunter Classic 2016Born (1988-01-18) 18 January 1988 (age 31)Forest Hill, EnglandSport country23x15px England (until 2016) 23x15px Cyprus (2016\u2013present)Professional2008/09, 2014\u2013Highest ranking49 (May 2018)Current ranking59 (as of 10 December ",
+   "jaccard": 0.905,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "On the Hot R&B/Hip-Hop Songs, the song debuted at number seventy-nine on January 1, 2011, reaching number three and in its fourteenth charting week .",
+   "train": "On the Hot R&B/Hip-Hop Songs, the song debuted at number seventy-nine on January 1, 2011, reaching number three and in its sixteenth charting week .",
+   "jaccard": 0.894,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "It has since been confirmed that Breaking Bad Season 3 will premiere on March 21, 2010.LOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOL",
+   "train": "It has since been confirmed that Breaking Bad Season 3 will premiere on March 21, 2010.LOL",
+   "jaccard": 0.933,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "For Fall 2010, the company will be collaborating with one of the oldest French fashion houses, Lanvin for their 2010 Guest Designer.",
+   "train": "For Fall 2010, the company will be collaborating with one of the oldest French fashion houses, Lanvin for its 2010 guest designer.",
+   "jaccard": 0.876,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Joe PerryFile:Joe Perry PHC 2016-1.JPGPaul Hunter Classic 2016Born (1974-08-13) 13 August 1974 (age 44)Wisbech, EnglandSport country23x15px EnglandNicknameThe Fen PotterThe GentlemanProfessional1992\u2013Highest ranking8 (December 2016)Current ranking19 (as of 10 December 2018)Career winnings\u00a32,105,684Hi",
+   "train": "Joe PerryFile:Joe Perry PHC 2016-1.JPGPaul Hunter Classic 2016Born (1974-08-13) 13 August 1974 (age 44)Wisbech, EnglandSport country23x15px EnglandNicknameThe Fen PotterThe GentlemanProfessional1992\u2013Highest ranking8 (December 2016)Current ranking19 (as of 10 December 2018)Career winnings\u00a32,105,684Hi",
+   "jaccard": 0.972,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "On 6 May 2014, the National Assembly unanimously adopted a resolution to lift the ban, but as of 26 June 2014 it was still in effect.",
+   "train": "On 6 May 2014, the National Assembly unanimously adopted a resolution to lift the ban, but as of 2 August 2014 it was still in effect.",
+   "jaccard": 0.843,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Basem EltahhanFile:Basem Eltahhan PHC 2018-1.jpgPaul Hunter Classic 2018Born (1982-08-17) 17 August 1982 (age 36)Alexandria, EgyptSport country23x15px EgyptNicknameThe MagicoProfessional2017\u2013Highest ranking97 (June 2018)Current ranking123 (as of 22 October 2018)Career winnings\u00a3500Highest break99: 20",
+   "train": "Basem EltahhanFile:Basem Eltahhan PHC 2018-1.jpgPaul Hunter Classic 2018Born (1982-08-17) 17 August 1982 (age 36)Alexandria, EgyptSport country23x15px EgyptNicknameThe MagicoProfessional2017\u2013Highest ranking97 (June 2018)Current ranking125 (as of 5 November 2018)Career winnings\u00a3500Highest break99: 20",
+   "jaccard": 0.907,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "McDonald signed a three-album deal with Mercury/Universal in 2012 and her debut album is set to be released in 2017. In 2014, she released a single featuring Snoop Dogg called \"Vay-K\".",
+   "train": "McDonald signed a three-album deal with Mercury/Universal in 2012 and her debut album is set to be released in 2017. In 2014, McDonald released a single featuring Snoop Dogg called \"Vay-K\".",
+   "jaccard": 0.921,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In 2009, Brooke returned to cult horror movie status with the lead role in horror icon Herschell Gordon Lewis's The Uh-Oh Show due to be released spring of 2010.",
+   "train": "In 2009, Brooke returned to cult horror movie status with the lead role in horror icon Herschell Gordon Lewis's Uh-Oh Show, due to be released spring of 2010.",
+   "jaccard": 0.941,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 30.7
+}

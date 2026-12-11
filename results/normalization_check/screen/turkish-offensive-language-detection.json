@@ -1,0 +1,29 @@
+{
+ "dataset": "turkish-offensive-language-detection",
+ "hub_id": "Toygar/turkish-offensive-language-detection",
+ "mode": "streaming",
+ "n_test": 8851,
+ "n_test_audit": 8851,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999619471636367,
+ "scripts": {
+  "LATIN": 1.0,
+  "HANGUL": 0.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 0.0018355186987584363,
+ "mark_scripts": {
+  "GENERIC": 1560
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 1542,
+  "U+FE0F VARIATION SELECTOR-16": 9,
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 9
+ },
+ "text_changed_share": 0.08631793017738108,
+ "n_exact_old": 20,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 20,
+ "any_leak_frac_audit": 0.005536097616088578,
+ "seconds": 9.4
+}

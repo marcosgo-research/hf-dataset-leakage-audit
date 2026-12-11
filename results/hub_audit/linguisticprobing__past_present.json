@@ -1,0 +1,77 @@
+{
+ "dataset": "linguisticprobing__past_present",
+ "hub_id": "tasksource/linguisticprobing",
+ "config": "past_present",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 85700,
+ "n_test": 8666,
+ "n_train_raw": 85700,
+ "n_test_raw": 8666,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.00011539349180706209,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0003461804754211862,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1334,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.00011539349180706209,
+ "exact_leak_same_label": 1,
+ "near_leak": 3,
+ "near_leak_frac": 0.0003461804754211862,
+ "near_leak_same_label": 3,
+ "any_leak_frac": 0.00046157396722824835,
+ "test_internal_dups": 70,
+ "control_recall": 0.845,
+ "leaked_test_idx": [
+  444,
+  2474,
+  5852,
+  6922
+ ],
+ "leak_type": {
+  "444": "ns",
+  "2474": "es",
+  "5852": "ns",
+  "6922": "ns"
+ },
+ "pairs": {
+  "444": [
+   10907,
+   0.938
+  ],
+  "5852": [
+   12331,
+   0.923
+  ],
+  "6922": [
+   48023,
+   0.875
+  ]
+ },
+ "examples": [
+  {
+   "test": "What kind of errands?",
+   "train": "What kind of errand?",
+   "jaccard": 0.938,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "' I guess ,' I mumble.",
+   "train": "I guess, I mumbled.",
+   "jaccard": 0.923,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "No, I mumble.",
+   "train": "No, I mumbled.",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 47.2
+}

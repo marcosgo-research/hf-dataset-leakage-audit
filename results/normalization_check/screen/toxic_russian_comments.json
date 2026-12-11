@@ -1,0 +1,28 @@
+{
+ "dataset": "toxic_russian_comments",
+ "hub_id": "AlexSham/Toxic_Russian_Comments",
+ "mode": "streaming",
+ "n_test": 24829,
+ "n_test_audit": 24829,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 0.9934991156075021,
+ "scripts": {
+  "CYRILLIC": 0.9935,
+  "LATIN": 0.0065,
+  "GEORGIAN": 0.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 8.969385565055274e-06,
+ "mark_scripts": {
+  "GENERIC": 14
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 14
+ },
+ "text_changed_share": 0.00048330581175238635,
+ "n_exact_old": 760,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 760,
+ "any_leak_frac_audit": 0.03507994683636071,
+ "seconds": 10.8
+}

@@ -1,0 +1,521 @@
+{
+ "dataset": "clinc_oos__plus",
+ "hub_id": "clinc/clinc_oos",
+ "config": "plus",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 15250,
+ "n_test": 5500,
+ "n_train_raw": 15250,
+ "n_test_raw": 5500,
+ "n_empty_test": 0,
+ "n_labels": 151,
+ "f_exact_same": 0.0030909090909090908,
+ "f_exact_conflict": 0.0003636363636363636,
+ "f_near_same": 0.010181818181818183,
+ "f_near_conflict": 0.0001818181818181818,
+ "train_internal_dups": 28,
+ "exact_leak": 19,
+ "exact_leak_frac": 0.0034545454545454545,
+ "exact_leak_same_label": 17,
+ "near_leak": 57,
+ "near_leak_frac": 0.010363636363636363,
+ "near_leak_same_label": 56,
+ "any_leak_frac": 0.013818181818181818,
+ "test_internal_dups": 1,
+ "control_recall": 0.76,
+ "leaked_test_idx": [
+  62,
+  146,
+  389,
+  456,
+  461,
+  512,
+  516,
+  522,
+  585,
+  599,
+  814,
+  831,
+  834,
+  871,
+  938,
+  944,
+  957,
+  1132,
+  1177,
+  1227,
+  1254,
+  1301,
+  1305,
+  1331,
+  1399,
+  1445,
+  1569,
+  1591,
+  1594,
+  1595,
+  1598,
+  1632,
+  1761,
+  1777,
+  1786,
+  1813,
+  1859,
+  1952,
+  1961,
+  1965,
+  1974,
+  2236,
+  2310,
+  2481,
+  2483,
+  2585,
+  2640,
+  2806,
+  2887,
+  2891,
+  2892,
+  2893,
+  2898,
+  3127,
+  3176,
+  3477,
+  3540,
+  3550,
+  3552,
+  3553,
+  3555,
+  3559,
+  3569,
+  3570,
+  3597,
+  3614,
+  3627,
+  3637,
+  3645,
+  3652,
+  3656,
+  3678,
+  3784,
+  3993,
+  4123,
+  4281
+ ],
+ "leak_type": {
+  "62": "ns",
+  "146": "ns",
+  "389": "ns",
+  "456": "ns",
+  "461": "ns",
+  "512": "ns",
+  "516": "ns",
+  "522": "ns",
+  "585": "ns",
+  "599": "ec",
+  "814": "es",
+  "831": "ns",
+  "834": "ns",
+  "871": "ns",
+  "938": "ec",
+  "944": "ns",
+  "957": "ns",
+  "1132": "ns",
+  "1177": "ns",
+  "1227": "ns",
+  "1254": "ns",
+  "1301": "ns",
+  "1305": "es",
+  "1331": "ns",
+  "1399": "es",
+  "1445": "ns",
+  "1569": "ns",
+  "1591": "es",
+  "1594": "es",
+  "1595": "ns",
+  "1598": "es",
+  "1632": "ns",
+  "1761": "ns",
+  "1777": "ns",
+  "1786": "ns",
+  "1813": "ns",
+  "1859": "nc",
+  "1952": "ns",
+  "1961": "ns",
+  "1965": "ns",
+  "1974": "es",
+  "2236": "es",
+  "2310": "ns",
+  "2481": "ns",
+  "2483": "ns",
+  "2585": "ns",
+  "2640": "ns",
+  "2806": "ns",
+  "2887": "es",
+  "2891": "es",
+  "2892": "es",
+  "2893": "es",
+  "2898": "ns",
+  "3127": "ns",
+  "3176": "ns",
+  "3477": "ns",
+  "3540": "ns",
+  "3550": "es",
+  "3552": "es",
+  "3553": "ns",
+  "3555": "es",
+  "3559": "es",
+  "3569": "es",
+  "3570": "ns",
+  "3597": "ns",
+  "3614": "ns",
+  "3627": "ns",
+  "3637": "ns",
+  "3645": "ns",
+  "3652": "ns",
+  "3656": "ns",
+  "3678": "ns",
+  "3784": "ns",
+  "3993": "ns",
+  "4123": "ns",
+  "4281": "ns"
+ },
+ "pairs": {
+  "62": [
+   296,
+   0.882
+  ],
+  "146": [
+   482,
+   0.8
+  ],
+  "389": [
+   1200,
+   0.864
+  ],
+  "456": [
+   1559,
+   0.937
+  ],
+  "461": [
+   1593,
+   0.846
+  ],
+  "512": [
+   1789,
+   0.909
+  ],
+  "516": [
+   1771,
+   0.824
+  ],
+  "522": [
+   1766,
+   0.893
+  ],
+  "585": [
+   1985,
+   0.885
+  ],
+  "831": [
+   2774,
+   0.822
+  ],
+  "834": [
+   2774,
+   0.8
+  ],
+  "871": [
+   2983,
+   0.814
+  ],
+  "944": [
+   3198,
+   0.889
+  ],
+  "957": [
+   3140,
+   0.8
+  ],
+  "1132": [
+   3721,
+   0.867
+  ],
+  "1177": [
+   3904,
+   0.826
+  ],
+  "1227": [
+   4080,
+   0.838
+  ],
+  "1254": [
+   4181,
+   0.852
+  ],
+  "1301": [
+   4355,
+   0.889
+  ],
+  "1331": [
+   4475,
+   0.861
+  ],
+  "1445": [
+   4873,
+   0.825
+  ],
+  "1569": [
+   5237,
+   0.812
+  ],
+  "1595": [
+   5382,
+   0.824
+  ],
+  "1632": [
+   5477,
+   0.809
+  ],
+  "1761": [
+   5862,
+   0.923
+  ],
+  "1777": [
+   5951,
+   0.806
+  ],
+  "1786": [
+   5946,
+   0.897
+  ],
+  "1813": [
+   6052,
+   0.864
+  ],
+  "1859": [
+   11582,
+   0.889
+  ],
+  "1952": [
+   6534,
+   0.824
+  ],
+  "1961": [
+   6511,
+   0.857
+  ],
+  "1965": [
+   6573,
+   0.875
+  ],
+  "2310": [
+   7795,
+   0.889
+  ],
+  "2481": [
+   8233,
+   0.85
+  ],
+  "2483": [
+   8274,
+   0.8
+  ],
+  "2585": [
+   8648,
+   0.844
+  ],
+  "2640": [
+   8802,
+   0.893
+  ],
+  "2806": [
+   9321,
+   0.971
+  ],
+  "2898": [
+   9635,
+   0.833
+  ],
+  "3127": [
+   10444,
+   0.869
+  ],
+  "3176": [
+   10517,
+   0.933
+  ],
+  "3477": [
+   11515,
+   0.931
+  ],
+  "3540": [
+   11861,
+   0.812
+  ],
+  "3553": [
+   11874,
+   0.812
+  ],
+  "3570": [
+   11917,
+   0.909
+  ],
+  "3597": [
+   11912,
+   0.852
+  ],
+  "3614": [
+   12087,
+   0.833
+  ],
+  "3627": [
+   12090,
+   0.857
+  ],
+  "3637": [
+   12108,
+   0.83
+  ],
+  "3645": [
+   12180,
+   0.808
+  ],
+  "3652": [
+   12128,
+   0.854
+  ],
+  "3656": [
+   12152,
+   0.927
+  ],
+  "3678": [
+   12213,
+   0.81
+  ],
+  "3784": [
+   12657,
+   0.814
+  ],
+  "3993": [
+   13397,
+   0.884
+  ],
+  "4123": [
+   13782,
+   0.811
+  ],
+  "4281": [
+   14286,
+   0.886
+  ]
+ },
+ "examples": [
+  {
+   "test": "set a 3 minute timer",
+   "train": "get a 3 minute timer",
+   "jaccard": 0.882,
+   "test_label": 32,
+   "train_label": 32
+  },
+  {
+   "test": "is there meaning in life",
+   "train": "where is there meaning in life",
+   "jaccard": 0.8,
+   "test_label": 22,
+   "train_label": 22
+  },
+  {
+   "test": "what date do i get paid",
+   "train": "on what date do i get paid",
+   "jaccard": 0.864,
+   "test_label": 79,
+   "train_label": 79
+  },
+  {
+   "test": "i want to know if my credit card application has been processed",
+   "train": "i want to know if my credit card application has been processed yet",
+   "jaccard": 0.937,
+   "test_label": 103,
+   "train_label": 103
+  },
+  {
+   "test": "can you tell me the status of my credit card application",
+   "train": "tell me the status of my credit card application",
+   "jaccard": 0.846,
+   "test_label": 103,
+   "train_label": 103
+  },
+  {
+   "test": "give me the results of a coin flip",
+   "train": "ai, give me the results of a coin flip",
+   "jaccard": 0.909,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "ai, flip a coin for me",
+   "train": "flip a coin for me",
+   "jaccard": 0.824,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "can you do a coin flip for me ai",
+   "train": "can you do a coin flip for me",
+   "jaccard": 0.893,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "what location were you born",
+   "train": "what location were you born in",
+   "jaccard": 0.885,
+   "test_label": 77,
+   "train_label": 77
+  },
+  {
+   "test": "could you please put a stop on my bank account",
+   "train": "can you please put a stop on my bank account",
+   "jaccard": 0.822,
+   "test_label": 20,
+   "train_label": 20
+  },
+  {
+   "test": "please put a stop on my bank account",
+   "train": "can you please put a stop on my bank account",
+   "jaccard": 0.8,
+   "test_label": 20,
+   "train_label": 20
+  },
+  {
+   "test": "what is the name of the person who made you",
+   "train": "what is the name of the person who made the ai",
+   "jaccard": 0.814,
+   "test_label": 96,
+   "train_label": 96
+  },
+  {
+   "test": "what name do you have for me",
+   "train": "so what name do you have for me",
+   "jaccard": 0.889,
+   "test_label": 11,
+   "train_label": 11
+  },
+  {
+   "test": "what do you know me by",
+   "train": "what do you know me as",
+   "jaccard": 0.8,
+   "test_label": 11,
+   "train_label": 11
+  },
+  {
+   "test": "i need to pay my electric bill",
+   "train": "i need to pay my electric bill now",
+   "jaccard": 0.867,
+   "test_label": 111,
+   "train_label": 111
+  }
+ ],
+ "seconds": 15.8
+}

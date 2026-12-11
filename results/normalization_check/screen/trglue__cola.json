@@ -1,0 +1,25 @@
+{
+ "dataset": "trglue__cola",
+ "hub_id": "turkish-nlp-suite/TrGLUE",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0009443339960238568,
+ "mark_scripts": {
+  "GENERIC": 76
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 76
+ },
+ "text_changed_share": 0.064,
+ "n_exact_old": 4,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 4,
+ "any_leak_frac_audit": 0.447,
+ "seconds": 8.5
+}

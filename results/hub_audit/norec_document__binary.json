@@ -1,0 +1,423 @@
+{
+ "dataset": "norec_document__binary",
+ "hub_id": "ltg/norec_document",
+ "config": "binary",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 23445,
+ "n_test": 2955,
+ "n_train_raw": 23445,
+ "n_test_raw": 2955,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.015905245346869712,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 47,
+ "near_leak_frac": 0.015905245346869712,
+ "near_leak_same_label": 47,
+ "any_leak_frac": 0.015905245346869712,
+ "test_internal_dups": 0,
+ "control_recall": 0.99,
+ "leaked_test_idx": [
+  383,
+  385,
+  388,
+  393,
+  395,
+  415,
+  418,
+  420,
+  423,
+  424,
+  425,
+  427,
+  479,
+  483,
+  485,
+  490,
+  491,
+  518,
+  521,
+  525,
+  530,
+  531,
+  542,
+  543,
+  553,
+  554,
+  555,
+  558,
+  563,
+  565,
+  573,
+  581,
+  582,
+  586,
+  588,
+  1103,
+  2089,
+  2092,
+  2093,
+  2095,
+  2096,
+  2098,
+  2100,
+  2103,
+  2111,
+  2114,
+  2814
+ ],
+ "leak_type": {
+  "383": "ns",
+  "385": "ns",
+  "388": "ns",
+  "393": "ns",
+  "395": "ns",
+  "415": "ns",
+  "418": "ns",
+  "420": "ns",
+  "423": "ns",
+  "424": "ns",
+  "425": "ns",
+  "427": "ns",
+  "479": "ns",
+  "483": "ns",
+  "485": "ns",
+  "490": "ns",
+  "491": "ns",
+  "518": "ns",
+  "521": "ns",
+  "525": "ns",
+  "530": "ns",
+  "531": "ns",
+  "542": "ns",
+  "543": "ns",
+  "553": "ns",
+  "554": "ns",
+  "555": "ns",
+  "558": "ns",
+  "563": "ns",
+  "565": "ns",
+  "573": "ns",
+  "581": "ns",
+  "582": "ns",
+  "586": "ns",
+  "588": "ns",
+  "1103": "ns",
+  "2089": "ns",
+  "2092": "ns",
+  "2093": "ns",
+  "2095": "ns",
+  "2096": "ns",
+  "2098": "ns",
+  "2100": "ns",
+  "2103": "ns",
+  "2111": "ns",
+  "2114": "ns",
+  "2814": "ns"
+ },
+ "pairs": {
+  "383": [
+   9895,
+   0.824
+  ],
+  "385": [
+   9896,
+   0.924
+  ],
+  "388": [
+   9898,
+   0.869
+  ],
+  "393": [
+   9901,
+   0.912
+  ],
+  "395": [
+   9897,
+   0.872
+  ],
+  "415": [
+   9893,
+   0.921
+  ],
+  "418": [
+   9889,
+   0.914
+  ],
+  "420": [
+   9891,
+   0.978
+  ],
+  "423": [
+   9890,
+   0.881
+  ],
+  "424": [
+   9894,
+   0.924
+  ],
+  "425": [
+   9887,
+   0.909
+  ],
+  "427": [
+   9888,
+   0.907
+  ],
+  "479": [
+   9879,
+   0.926
+  ],
+  "483": [
+   9892,
+   0.948
+  ],
+  "485": [
+   9883,
+   0.983
+  ],
+  "490": [
+   9876,
+   0.934
+  ],
+  "491": [
+   9875,
+   0.933
+  ],
+  "518": [
+   9882,
+   0.957
+  ],
+  "521": [
+   9877,
+   0.92
+  ],
+  "525": [
+   9867,
+   0.935
+  ],
+  "530": [
+   9873,
+   0.944
+  ],
+  "531": [
+   9872,
+   0.927
+  ],
+  "542": [
+   9868,
+   0.926
+  ],
+  "543": [
+   9865,
+   0.902
+  ],
+  "553": [
+   9864,
+   0.945
+  ],
+  "554": [
+   9854,
+   0.923
+  ],
+  "555": [
+   9861,
+   0.944
+  ],
+  "558": [
+   9851,
+   0.908
+  ],
+  "563": [
+   9847,
+   0.88
+  ],
+  "565": [
+   9858,
+   0.917
+  ],
+  "573": [
+   9860,
+   0.887
+  ],
+  "581": [
+   9862,
+   0.913
+  ],
+  "582": [
+   9849,
+   0.886
+  ],
+  "586": [
+   9848,
+   0.888
+  ],
+  "588": [
+   9840,
+   0.88
+  ],
+  "1103": [
+   12205,
+   0.943
+  ],
+  "2089": [
+   22541,
+   0.974
+  ],
+  "2092": [
+   22536,
+   0.973
+  ],
+  "2093": [
+   22558,
+   0.968
+  ],
+  "2095": [
+   22504,
+   0.95
+  ],
+  "2096": [
+   22534,
+   0.98
+  ],
+  "2098": [
+   22519,
+   0.937
+  ],
+  "2100": [
+   22489,
+   0.98
+  ],
+  "2103": [
+   22510,
+   0.961
+  ],
+  "2111": [
+   22427,
+   0.962
+  ],
+  "2114": [
+   22446,
+   0.953
+  ],
+  "2814": [
+   22462,
+   0.992
+  ]
+ },
+ "examples": [
+  {
+   "test": "Bokanmeldelse:Karen Dionne \u00abMyrkongens datter\u00bb \n\nHevn og hat. \nFarskj\u00e6rlighet og forakt. \nF\u00f8lelser og forvirring. \nEn datters forhold til sin farlige far gj\u00f8r denne thrilleren til et fengslende og skremmende dypdykk i menneskesinnet. \n\nKrimsjangeren beskyldes ofte for frav\u00e6ret av originalitet. \n\u00abMyr",
+   "train": "Fengslende thriller - kan bli sommerens bestselger:Bokanmeldelse: \nKaren Dionne \u00abMyrkongens datter\u00bb \n\nHevn og hat. \nFarskj\u00e6rlighet og forakt. \nF\u00f8lelser og forvirring. \nEn datters forhold til sin farlige far gj\u00f8r denne thrilleren til et fengslende og skremmende dypdykk i menneskesinnet. \n\nKrimsjanger",
+   "jaccard": 0.824,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "L\u00e5tanmeldelse:Nico & Vinz \u2013 \u00abIntrigued\u00bb \n\nMektig og overraskende comeback. \n\nDa Vincent \u00abVinz\u00bb Dery dukket opp solo p\u00e5 h\u00f8stens praktfulle \u00abHeartbreak Hotel\u00bb med Lars Vaular, l\u00e5 det en potensiell solokarriere i kortene. \nDet var nok flere som tenkte at Nico & Vinz n\u00e5 var historie. \n\nEtter flere uheld",
+   "train": "L\u00e5tanmeldelse:Nico & Vinz \u2013 \u00abIntrigued\u00bb \n\nMektig og overraskende comeback. \n\nL\u00c5T: \nPOP \n\nNico & Vinz \n\n\u00abIntrigued\u00bb \n\n(Warner) \n\nDa Vincent \u00abVinz\u00bb Dery dukket opp solo p\u00e5 h\u00f8stens praktfulle \u00abHeartbreak Hotel\u00bb med Lars Vaular, l\u00e5 det en potensiell solokarriere i kortene. \nDet var nok flere som tenkte ",
+   "jaccard": 0.924,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bokanmeldelse:Torill Kove: \n\u00abTr\u00e5der\u00bb \n\nDen norske Oscarvinneren Torill Kove er ute med ny bildebok som ber\u00f8rer b\u00e5de voksne og barn. \n\nNoen f\u00e5 norske forfattere har kanskje en Brage-statuett p\u00e5 skrivebordet eller et trykk fra Nordisk r\u00e5d p\u00e5 veggen. \nTorill Kove er derimot s\u00e5 heldig \u00e5 ha en skinnende ",
+   "train": "Sterk barnebok fra norsk Oscar-vinner:Bokanmeldelse: \nTorill Kove: \n\u00abTr\u00e5der\u00bb \n\nDen norske Oscarvinneren Torill Kove er ute med ny bildebok som ber\u00f8rer b\u00e5de voksne og barn. \n\nNoen f\u00e5 norske forfattere har kanskje en Brage-statuett p\u00e5 skrivebordet eller et trykk fra Nordisk r\u00e5d p\u00e5 veggen. \nTorill Kove",
+   "jaccard": 0.869,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "L\u00e5tanmeldelse:Admiral P feat. \nOnklP & Eben Jr. \u2013 \u00abBobler\u00bb \n\nHjerned\u00f8dt, gjort riktig. \n\nAdmiral P feat. \nOnklP & Eben Jr. \n\nSist admiralen og onkelen slo P-ene sine sammen var p\u00e5 den forglemmelige \u00abHatere\u00bb for tre \u00e5r siden. \nN\u00e5 reiser de kjerringa ved \u00e5 plante l\u00e5ttittelen \u00abBobler\u00bb i lytterens tempo",
+   "train": "L\u00e5tanmeldelse:Admiral P feat. \nOnklP & Eben Jr. \u2013 \u00abBobler\u00bb \n\nHjerned\u00f8dt, gjort riktig. \n\nL\u00c5T: REGGAE \n\nAdmiral P feat. \nOnklP & Eben Jr. \n\n\u00abBobler\u00bb \n\n(Knirckefritt) \n\nSist admiralen og onkelen slo P-ene sine sammen var p\u00e5 den forglemmelige \u00abHatere\u00bb for tre \u00e5r siden. \nN\u00e5 reiser de kjerringa ved \u00e5 pla",
+   "jaccard": 0.912,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Milan Kundera:\u00abEn fest for ubetydeligheten\u00bb \n\nNoen middelaldrende menn reflekterer omkring seksualitet, sykdom og kjedsomhet. \nKan det bli god litteratur av slikt? \nSvaret er ja, n\u00e5r forfatteren heter Milan Kundera. \n\nI en alder av 88 \u00e5r er han alts\u00e5 tilbake p\u00e5 norsk, forfatterlegenden Milan Kundera",
+   "train": "Milan Kundera er tilbake!:Milan Kundera: \n\u00abEn fest for ubetydeligheten\u00bb \n\nNoen middelaldrende menn reflekterer omkring seksualitet, sykdom og kjedsomhet. \nKan det bli god litteratur av slikt? \nSvaret er ja, n\u00e5r forfatteren heter Milan Kundera. \n\nI en alder av 88 \u00e5r er han alts\u00e5 tilbake p\u00e5 norsk, for",
+   "jaccard": 0.872,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bokanmeldelse:Claire-Louise Bennett \u00abDam\u00bb \n\nClaire-Louise \nBennett har skrevet en fantastisk roman om de sm\u00e5 detaljene som utgir et helt liv. \n\nAlle disse b\u00f8kene man skal lese. \nFlere av dem skal man slite seg gjennom. \nOg s\u00e5 bare plutselig er den der. \nMellom hendene dine. \nEn roman s\u00e5 sterk at du ",
+   "train": "\u00abS\u00e5 sterk at du nesten ikke tror det er sant\u00bb:Bokanmeldelse: \nClaire-Louise Bennett \u00abDam\u00bb \n\nClaire-Louise \nBennett har skrevet en fantastisk roman om de sm\u00e5 detaljene som utgir et helt liv. \n\nAlle disse b\u00f8kene man skal lese. \nFlere av dem skal man slite seg gjennom. \nOg s\u00e5 bare plutselig er den der.",
+   "jaccard": 0.921,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bokanmeldelse:Geir Tangen: \n\u00abHjerteknuser\u00bb \n\nDet er lenge, sv\u00e6rt lenge, siden jeg har kjedet meg s\u00e5 grundig under lesningen av en krimbok. \n\nGeir Tangen, som n\u00e5 lanserer sin andre krimbok samtidig med kona Agnes Lovise Matre, er i og for seg noe av et fenomen i norsk bokbransje. \nEtter at han debute",
+   "train": "VGs dom:\u00abStyr unna. \nFor eksempel i retning kona.\u00bb: \nBokanmeldelse: \nGeir Tangen: \n\u00abHjerteknuser\u00bb \n\nDet er lenge, sv\u00e6rt lenge, siden jeg har kjedet meg s\u00e5 grundig under lesningen av en krimbok. \n\nGeir Tangen, som n\u00e5 lanserer sin andre krimbok samtidig med kona Agnes Lovise Matre, er i og for seg noe",
+   "jaccard": 0.914,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Teateranmeldelse:\u00abAlbert& Anna\u00bb \n\nMed tangoens brusende rytmer som akkompagnement er fortellingen om Albert og Anna blitt en varm og vemodig livsdans. \n\nEt langt samliv \u2013 et langt kj\u00e6rlighetsliv \u2013 er ikke alltid en dans p\u00e5 roser. \nVel s\u00e5 ofte skj\u00e6rer det ut i sinne, irritasjon og melankoli, f\u00f8r tr\u00e5d",
+   "train": "Teateranmeldelse:\u00abAlbert& Anna\u00bb \n\nMed tangoens brusende rytmer som akkompagnement er fortellingen om Albert og Anna blitt en varm og vemodig livsdans. \n\nFrodig livsdans \n\nEt langt samliv \u2013 et langt kj\u00e6rlighetsliv \u2013 er ikke alltid en dans p\u00e5 roser. \nVel s\u00e5 ofte skj\u00e6rer det ut i sinne, irritasjon og m",
+   "jaccard": 0.978,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bokanmeldelse:Bj\u00f8rn F. R\u00f8rvik og Gry Moursund: \n\u00abBukkene Bruse begynner p\u00e5 skolen\u00bb \n\nDe har klart det igjen! \n\u00abBukkene Bruse begynner p\u00e5 skolen\u00bb er en herlig bildebok som vil f\u00e5 voksne til \u00e5 le og barn til \u00e5 hvine av skrekk og fryd. \n\nSerien om bukkene Bruse har v\u00e6rt en enorm suksess for forfatter B",
+   "train": "Bukkene Bruse er stor komikk for store og sm\u00e5:Bokanmeldelse: \nBj\u00f8rn F. R\u00f8rvik og Gry Moursund: \n\u00abBukkene Bruse begynner p\u00e5 skolen\u00bb \n\nDe har klart det igjen! \n\u00abBukkene Bruse begynner p\u00e5 skolen\u00bb er en herlig bildebok som vil f\u00e5 voksne til \u00e5 le og barn til \u00e5 hvine av skrekk og fryd. \n\nSerien om bukkene",
+   "jaccard": 0.881,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bokanmeldelse:J\u00f8rgen Brekke: \n\u00abAvgrunnsblikk\u00bb \n\nOverraskelsene st\u00e5r i k\u00f8 i J\u00f8rgen Brekkes nye krimroman \u00abAvgrunnsblikk\u00bb. \nDen viser en ny side av forfatterskapet hans. \n\nI \u00abAvgrunnsblikk\u00bb har Brekke forlatt de eventyrlige krimeposene til fordel for en mer realistisk intrige, men han har tatt med seg",
+   "train": "Intens og uhyggelig:Bokanmeldelse: \nJ\u00f8rgen Brekke: \n\u00abAvgrunnsblikk\u00bb \n\nOverraskelsene st\u00e5r i k\u00f8 i J\u00f8rgen Brekkes nye krimroman \u00abAvgrunnsblikk\u00bb. \nDen viser en ny side av forfatterskapet hans. \n\nI \u00abAvgrunnsblikk\u00bb har Brekke forlatt de eventyrlige krimeposene til fordel for en mer realistisk intrige, me",
+   "jaccard": 0.924,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "L\u00e5tanmeldelse Marcus & Martinus feat.Silent\u00f3 \n- \u00abLike It Like It\u00bb \n\nNesten stryk i engelsk. \n\nMarcus & Martinus feat. \nSilent\u00f3 \n\n\u00abLike It Like It\u00bb \n\nTvillingene fra Trofors er en seri\u00f8s business. \n\nDuoen er det f\u00f8rste vaskeekte teen pop-fenomenet fra Norge og de hersker snart over mer nordisk jord e",
+   "train": "L\u00e5tanmeldelse Marcus & Martinus feat.Silent\u00f3 \n- \u00abLike It Like It\u00bb \n\nNesten stryk i engelsk. \n\nL\u00c5T: \nPOP \n\nMarcus & Martinus feat. \nSilent\u00f3 \n\n\u00abLike It Like It\u00bb \n\n(Sony) \n\nTvillingene fra Trofors er en seri\u00f8s business. \n\nDuoen er det f\u00f8rste vaskeekte teen pop-fenomenet fra Norge og de hersker snart ov",
+   "jaccard": 0.909,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Bokanmeldelse:Paula Hawkins: \n\u00abUt i vannet\u00bb \n\nKRIM: \nPaula Hawkins er en glimrende forteller. \nDerfor er det synd at det glipper for henne i den nye romanen, som er b\u00e5de spennende og velskrevet \u2013 men fullstendig forvirrende. \n\nHawkins\u2019 internasjonale bestselger \u00abPiken p\u00e5 toget\u00bb f\u00f8yde seg inn i rekke",
+   "train": "\u00abPiken p\u00e5 toget\u00bb-oppf\u00f8lger:Fullstendig forvirrende!: \nBokanmeldelse: \nPaula Hawkins: \n\u00abUt i vannet\u00bb \n\nKRIM: \nPaula Hawkins er en glimrende forteller. \nDerfor er det synd at det glipper for henne i den nye romanen, som er b\u00e5de spennende og velskrevet \u2013 men fullstendig forvirrende. \n\nHawkins\u2019 internas",
+   "jaccard": 0.907,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Plateanmeldelse:Blood Command \u00abCult drugs\u00bb \n\nSterk bergensk blodoverf\u00f8ring. \n\nDet m\u00e5tte nesten komme en reaksjon til alt det koselige og trivelige som skrus sammen av musikk for tiden. \nFor, uavhengig av Freddy Kalas, det er mye jovialt som havner fremst i \u00f8regangene. \nIkke minst for den delen av vi",
+   "train": "Hoved-kommandoen\nSterk bergensk blodoverf\u00f8ring. \n\nDet m\u00e5tte nesten komme en reaksjon til alt det koselige og trivelige som skrus sammen av musikk for tiden. \nFor, uavhengig av Freddy Kalas, det er mye jovialt som havner fremst i \u00f8regangene. \nIkke minst for den delen av virkeligheten som f\u00e5r ny musik",
+   "jaccard": 0.926,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Kunstanmeldelse:\u00abMot skogen - Knausg\u00e5rd og Munch\u00bb \n\nDa Edvard Munch kuttet ut fylla og begynte \u00e5 male dekorative bilder kom den store suksessen! \nDet er en ny genistrek av Karl Ove Knausg\u00e5rd \u00e5 trekke fram denne siden av kunstneren i Munchmuseets nye utstilling \u00abMot skogen \u2013 Knausg\u00e5rd om Munch\u00bb. \n\nEn",
+   "train": "Knausg\u00e5rds Munch-utstilling er en genistrek:Kunstanmeldelse: \n\u00abMot skogen - Knausg\u00e5rd og Munch\u00bb \n\nDa Edvard Munch kuttet ut fylla og begynte \u00e5 male dekorative bilder kom den store suksessen! \nDet er en ny genistrek av Karl Ove Knausg\u00e5rd \u00e5 trekke fram denne siden av kunstneren i Munchmuseets nye utst",
+   "jaccard": 0.948,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bokanmeldelse:Kristoffer Egeberg: \n\u00abFredsnasjonen Norge\u00bb \n\nDokumentar: \nEn stor og viktig bok om noen av de mest kontroversielle forsvarspolitiske veivalgene Norge har gjort de siste ti\u00e5rene. \n\nDenne historien om \u00abfredsnasjonen\u00bb Norge har du aldri lest tidligere. \n\nFor f\u00f8rste gang foreligger en saml",
+   "train": "Krig for fred:Bokanmeldelse: \nKristoffer Egeberg: \n\u00abFredsnasjonen Norge\u00bb \n\nDokumentar: \nEn stor og viktig bok om noen av de mest kontroversielle forsvarspolitiske veivalgene Norge har gjort de siste ti\u00e5rene. \n\nDenne historien om \u00abfredsnasjonen\u00bb Norge har du aldri lest tidligere. \n\nFor f\u00f8rste gang fo",
+   "jaccard": 0.983,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 124.9
+}

@@ -1,0 +1,22 @@
+{
+ "dataset": "ukrainian-court-decisions__default",
+ "hub_id": "JoTalbot/ukrainian-court-decisions",
+ "mode": "streaming",
+ "n_test": 15000,
+ "n_test_audit": 15000,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 0.9969123313421749,
+ "scripts": {
+  "CYRILLIC": 0.9969,
+  "LATIN": 0.0031
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 563,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 563,
+ "any_leak_frac_audit": 0.14626666666666666,
+ "seconds": 57.9
+}

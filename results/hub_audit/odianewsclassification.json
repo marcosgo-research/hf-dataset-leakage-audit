@@ -1,0 +1,100 @@
+{
+ "dataset": "odianewsclassification",
+ "hub_id": "mteb/OdiaNewsClassification",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 15200,
+ "n_test": 2048,
+ "n_train_raw": 15200,
+ "n_test_raw": 2048,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.001953125,
+ "f_exact_conflict": 0.0009765625,
+ "f_near_same": 0.00146484375,
+ "f_near_conflict": 0.00048828125,
+ "train_internal_dups": 28,
+ "exact_leak": 6,
+ "exact_leak_frac": 0.0029296875,
+ "exact_leak_same_label": 4,
+ "near_leak": 4,
+ "near_leak_frac": 0.001953125,
+ "near_leak_same_label": 3,
+ "any_leak_frac": 0.0048828125,
+ "test_internal_dups": 1,
+ "control_recall": 0.725,
+ "leaked_test_idx": [
+  48,
+  243,
+  269,
+  307,
+  333,
+  523,
+  975,
+  1392,
+  1394,
+  1521
+ ],
+ "leak_type": {
+  "48": "nc",
+  "243": "ns",
+  "269": "es",
+  "307": "ec",
+  "333": "ns",
+  "523": "es",
+  "975": "ns",
+  "1392": "es",
+  "1394": "ec",
+  "1521": "es"
+ },
+ "pairs": {
+  "48": [
+   4348,
+   0.86
+  ],
+  "243": [
+   2682,
+   0.864
+  ],
+  "333": [
+   5808,
+   0.857
+  ],
+  "975": [
+   2646,
+   0.912
+  ]
+ },
+ "examples": [
+  {
+   "test": " \u0b05\u0b2e\u0b3f\u0b24\u0b3e\u0b2d\u0b19\u0b4d\u0b15 \u0b28\u0b3f\u0b2c\u0b47\u0b36 \u0b2e\u0b3e\u0b24\u0b4d\u0b30 \u0b68 \u0b2c\u0b30\u0b4d\u0b37\u0b30\u0b47 \u0b6d\u0b66 \u0b17\u0b41\u0b23 \u0b2c\u0b22\u0b3f\u0b17\u0b32\u0b3e, \u0b15\u0b3f\u0b2a\u0b30\u0b3f\u2026 ",
+   "train": " \u0b05\u0b2e\u0b3f\u0b24\u0b3e\u0b2d\u0b19\u0b4d\u0b15 \u0b28\u0b3f\u0b2c\u0b47\u0b36 \u0b2e\u0b3e\u0b24\u0b4d\u0b30 \u0b68 \u0b2c\u0b30\u0b4d\u0b37\u0b30\u0b47 \u0b6d\u0b66 \u0b17\u0b41\u0b23 \u0b2c\u0b22\u0b3f\u0b17\u0b32\u0b3e, \u0b15\u0b3f\u0b2a\u0b30\u0b3f \u0b1c\u0b3e\u0b23\u0b28\u0b4d\u0b24\u0b41 ",
+   "jaccard": 0.86,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": " \u0b30\u0b3f\u0b32\u0b3f\u0b1c \u0b39\u0b47\u0b32\u0b3e \u0b30\u0b47\u0b5c\u0b3f\u0b13 \u0b1a\u0b15\u0b4d\u200c\u0b32\u0b47\u0b1f\u0b4d\u200c\u0b30 \u0b28\u0b42\u0b06 \u0b30\u0b4b\u0b2e\u0b3e\u0b23\u0b4d\u0b1f\u0b3f\u0b15\u0b4d\u200c \u0b17\u0b40\u0b24 ",
+   "train": " \u0b30\u0b3f\u0b32\u0b3f\u0b1c\u0b4d\u200c \u0b39\u0b47\u0b32\u0b3e \u0b30\u0b47\u0b21\u0b3f\u0b13 \u0b1a\u0b15\u0b4d\u200c\u0b32\u0b47\u0b1f\u0b4d\u200c\u0b30 \u0b28\u0b42\u0b06 \u0b30\u0b4b\u0b2e\u0b3e\u0b23\u0b4d\u0b1f\u0b3f\u0b15\u0b4d\u200c \u0b17\u0b40\u0b24 \u2019\u0b2a\u0b4d\u0b30\u0b47\u0b2e\u2026 ",
+   "jaccard": 0.864,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": " \u0b28\u0b3f\u0b30\u0b2c, \u0b1a\u0b4b\u0b15\u0b4d\u200c\u0b38\u0b3f\u0b19\u0b4d\u0b15 \u0b2c\u0b3f\u0b30\u0b4b\u0b27\u0b30\u0b47 \u0b30\u0b47\u0b21\u0b4d\u200c \u0b15\u0b30\u0b4d\u0b23\u0b4d\u0b23\u0b30 \u0b28\u0b4b\u0b1f\u0b3f\u0b38\u0b4d\u200c! ",
+   "train": " \u0b1a\u0b47\u0b3e\u0b15\u0b4d\u200c\u0b38\u0b3f\u0b19\u0b4d\u0b15 \u0b2c\u0b3f\u0b30\u0b47\u0b3e\u0b27\u0b30\u0b47 \u0b30\u0b47\u0b21\u0b4d \u0b15\u0b30\u0b4d\u0b23\u0b4d\u0b23\u0b30 \u0b28\u0b47\u0b3e\u0b1f\u0b3f\u0b38\u0b4d\u200c ",
+   "jaccard": 0.857,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": " \u0b05\u0b28\u0b4d\u0b24\u0b03\u0b2e\u0b39\u0b3e\u0b2c\u0b3f\u0b26\u0b4d\u0b5f\u0b3e\u0b33\u0b5f \u0b15\u0b4d\u0b30\u0b3f\u0b15\u0b47\u0b1f\u0b4d\u200c: \u0b0f\u0b15\u0b3e\u0b2e\u0b4d\u0b30 \u0b2c\u0b3f\u0b1c\u0b47\u0b24\u0b3e ",
+   "train": " \u0b05\u0b28\u0b4d\u0b24\u0b03\u0b2e\u0b39\u0b3e\u0b2c\u0b3f\u0b26\u0b4d\u0b5f\u0b3e\u0b33\u0b5f \u0b15\u0b4d\u0b30\u0b3f\u0b15\u0b47\u0b1f\u0b4d\u200c: \u0b0f\u0b15\u0b3e\u0b2e\u0b4d\u0b30 \u0b2c\u0b3f\u0b1c\u0b5f\u0b40 ",
+   "jaccard": 0.912,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 11.0
+}

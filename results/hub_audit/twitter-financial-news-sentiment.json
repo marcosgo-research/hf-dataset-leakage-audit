@@ -1,0 +1,273 @@
+{
+ "dataset": "twitter-financial-news-sentiment",
+ "hub_id": "zeroshot/twitter-financial-news-sentiment",
+ "config": null,
+ "train_split": "train",
+ "test_split": "validation",
+ "n_train": 9543,
+ "n_test": 2388,
+ "n_train_raw": 9543,
+ "n_test_raw": 2388,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0046063651591289785,
+ "f_exact_conflict": 0.0004187604690117253,
+ "f_near_same": 0.007537688442211055,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 19,
+ "exact_leak": 12,
+ "exact_leak_frac": 0.005025125628140704,
+ "exact_leak_same_label": 11,
+ "near_leak": 18,
+ "near_leak_frac": 0.007537688442211055,
+ "near_leak_same_label": 18,
+ "any_leak_frac": 0.01256281407035176,
+ "test_internal_dups": 0,
+ "control_recall": 0.855,
+ "leaked_test_idx": [
+  201,
+  208,
+  277,
+  338,
+  431,
+  433,
+  601,
+  689,
+  751,
+  754,
+  789,
+  794,
+  902,
+  970,
+  974,
+  983,
+  1036,
+  1064,
+  1141,
+  1219,
+  1222,
+  1301,
+  1330,
+  1404,
+  1518,
+  1616,
+  1647,
+  1748,
+  1761,
+  1880
+ ],
+ "leak_type": {
+  "201": "ns",
+  "208": "ns",
+  "277": "ns",
+  "338": "ns",
+  "431": "es",
+  "433": "ns",
+  "601": "ns",
+  "689": "ns",
+  "751": "es",
+  "754": "es",
+  "789": "es",
+  "794": "ns",
+  "902": "ns",
+  "970": "ns",
+  "974": "es",
+  "983": "es",
+  "1036": "es",
+  "1064": "es",
+  "1141": "es",
+  "1219": "ns",
+  "1222": "ns",
+  "1301": "es",
+  "1330": "ns",
+  "1404": "es",
+  "1518": "ns",
+  "1616": "ec",
+  "1647": "ns",
+  "1748": "ns",
+  "1761": "ns",
+  "1880": "ns"
+ },
+ "pairs": {
+  "201": [
+   3335,
+   0.859
+  ],
+  "208": [
+   909,
+   0.859
+  ],
+  "277": [
+   1188,
+   0.831
+  ],
+  "338": [
+   1427,
+   0.926
+  ],
+  "433": [
+   1830,
+   0.928
+  ],
+  "601": [
+   2335,
+   0.842
+  ],
+  "689": [
+   2714,
+   0.843
+  ],
+  "794": [
+   3055,
+   0.833
+  ],
+  "902": [
+   1019,
+   0.821
+  ],
+  "970": [
+   3790,
+   0.858
+  ],
+  "1219": [
+   4830,
+   0.882
+  ],
+  "1222": [
+   5441,
+   0.811
+  ],
+  "1330": [
+   5227,
+   0.843
+  ],
+  "1518": [
+   6027,
+   0.895
+  ],
+  "1647": [
+   6506,
+   0.826
+  ],
+  "1748": [
+   3877,
+   0.859
+  ],
+  "1761": [
+   7047,
+   0.806
+  ],
+  "1880": [
+   7557,
+   0.806
+  ]
+ },
+ "examples": [
+  {
+   "test": "Oaktree Strategic Income NII misses by $0.01, misses on total investment income",
+   "train": "Oaktree Strategic Income NII misses by $0.02, misses on total investment income",
+   "jaccard": 0.859,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Exxon is cutting billions of dollars in investments to keep its financial footing during the worst oil-price rout i\u2026 https://t.co/MI5vCEkhlm",
+   "train": "Exxon is cutting billions of dollars in investments to keep its financial footing during the worst oil-price rout i\u2026 https://t.co/QoPqAc2J9a",
+   "jaccard": 0.859,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "3M is exploring a sale of its drug delivery systems unit, which could fetch about $1 billion https://t.co/ISlbwO3FCd",
+   "train": "3M is exploring a sale of its drug delivery systems unit, which could fetch about $1 billion https://t.co/vTe9IF8sz4",
+   "jaccard": 0.831,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Eli Lilly : Reyvow Migraine Treatment Available for Prescription Use #EliLillyand #Stock #MarketScreener\u00e2\u20ac\u00a6 https://t.co/8l20k7DcPy",
+   "train": "Eli Lilly : Reyvow Migraine Treatment Available for Prescription Use #EliLillyand #Stock #MarketScreener\u2026 https://t.co/8l20k7DcPy",
+   "jaccard": 0.926,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Restaurant Brands International : Burger King says it never promised Impossible Whoppers w...\u2026 https://t.co/lglPK2jij4",
+   "train": "Restaurant Brands International : Burger King says it never promised Impossible Whoppers w...\u00e2\u20ac\u00a6 https://t.co/lglPK2jij4",
+   "jaccard": 0.928,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "WVS Financial goes ex-dividend tomorrow",
+   "train": "BOK Financial goes ex-dividend tomorrow",
+   "jaccard": 0.842,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Edited Transcript of GNW earnings conference call or presentation 5-Feb-20 2:00pm GMT",
+   "train": "Edited Transcript of GSK.L earnings conference call or presentation 5-Feb-20 2:00pm GMT",
+   "jaccard": 0.843,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "JUST RELEASED: Oil Price Dynamics Report Oil prices rose over the past week owing to decreased supply.\u2026 https://t.co/GDfcDZqNZ0",
+   "train": "JUST RELEASED: Oil Price Dynamics Report Oil prices rose over the past week owing to decreased supply.\u2026 https://t.co/7jbfqZG2tJ",
+   "jaccard": 0.833,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Sanofi eyes more EPS growth this year as it narrows focus",
+   "train": "Sanofi eyes more growth this year as it narrows focus",
+   "jaccard": 0.821,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The job loss reflected in Friday's report is a shock that is unprecedented, as is the uncertainty surrounding it-\u009dwh\u2026 https://t.co/zqYuNg31Kb",
+   "train": "The job loss reflected in Friday's report is a shock that is unprecedented, as is the uncertainty surrounding it-\u009dwh\u2026 https://t.co/cXIDgk5QcD",
+   "jaccard": 0.858,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Make the Most of Your Retirement with These Top-Ranked Mutual Funds - February 06, 2020",
+   "train": "Make the Most of Your Retirement with These Top-Ranked Mutual Funds - February 07, 2020",
+   "jaccard": 0.882,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Market Movers: What changed for D-Street while you were sleeping - Economic Times",
+   "train": "What changed for D-Street while you were sleeping - Economic Times",
+   "jaccard": 0.811,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "The number of new coronavirus cases in Indonesia surges by more than 200 for second consecutive day https://t.co/bdhN2NroqM",
+   "train": "The number of new coronavirus cases in Indonesia surges by more than 200 for second consecutive day https://t.co/482HK2JttV",
+   "jaccard": 0.843,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Exclusive: Daimler seeks majority control of its main China joint venture - sources",
+   "train": "Exclusive: Daimler seeks majority control of its main China joint venture",
+   "jaccard": 0.895,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Greenhouse gas emissions in the U.S. are forecast to decline by a whopping 7.5% this year https://t.co/MjBXKkouHy",
+   "train": "Greenhouse gas emissions in the U.S. are forecast to decline by a whopping 7.5% this year https://t.co/nxxvDqphKR",
+   "jaccard": 0.826,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 7.3
+}

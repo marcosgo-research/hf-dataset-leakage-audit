@@ -1,0 +1,31 @@
+{
+ "dataset": "vihatephobert-tdtu__default",
+ "hub_id": "BonTori/ViHatePhoBERT-TDTU",
+ "mode": "streaming",
+ "n_test": 9633,
+ "n_test_audit": 9633,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9997628565177117,
+ "scripts": {
+  "LATIN": 0.9998,
+  "HAN": 0.0001,
+  "KANA": 0.0001,
+  "HANGUL": 0.0,
+  "GENERIC": 0.0,
+  "KANNADA": 0.0
+ },
+ "mark_share": 2.5783994585361135e-06,
+ "mark_scripts": {
+  "GENERIC": 2
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 1,
+  "U+0309 COMBINING HOOK ABOVE": 1
+ },
+ "text_changed_share": 0.00020761964081802137,
+ "n_exact_old": 176,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 176,
+ "any_leak_frac_audit": 0.02377244887366345,
+ "seconds": 11.2
+}

@@ -1,0 +1,29 @@
+{
+ "dataset": "sentiment-dksf",
+ "hub_id": "hezarai/sentiment-dksf",
+ "mode": "streaming",
+ "n_test": 2315,
+ "n_test_audit": 2315,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.9883052610076325,
+ "scripts": {
+  "ARABIC": 0.9883,
+  "LATIN": 0.0117
+ },
+ "mark_share": 0.00010606948012119591,
+ "mark_scripts": {
+  "ARABIC": 23
+ },
+ "top_marks": {
+  "U+064B ARABIC FATHATAN": 16,
+  "U+0650 ARABIC KASRA": 3,
+  "U+0651 ARABIC SHADDA": 3,
+  "U+064E ARABIC FATHA": 1
+ },
+ "text_changed_share": 0.00734341252699784,
+ "n_exact_old": 654,
+ "exact_changed_share": 0.00764525993883792,
+ "exact_leak_audit": 654,
+ "any_leak_frac_audit": 0.2833693304535637,
+ "seconds": 9.4
+}

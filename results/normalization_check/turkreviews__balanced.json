@@ -1,0 +1,94 @@
+{
+ "dataset": "turkreviews__balanced",
+ "hub_id": "kulliyat/TurkReviews",
+ "config": "balanced",
+ "n_train": 280000,
+ "n_test": 35000,
+ "old_reproduces_audit": true,
+ "n_es_old": 3131,
+ "n_ec_old": 609,
+ "n_es_fixed": 3128,
+ "n_ec_fixed": 609,
+ "f_es_old": 0.08945714285714286,
+ "f_ec_old": 0.0174,
+ "f_es_fixed": 0.08937142857142857,
+ "f_ec_fixed": 0.0174,
+ "f_es_audit": 0.08945714285714286,
+ "f_ec_audit": 0.0174,
+ "f_ns_audit": 0.0026857142857142856,
+ "f_nc_audit": 0.0037714285714285714,
+ "any_leak_frac_audit": 0.11331428571428571,
+ "n_exact_old": 3740,
+ "n_exact_fixed": 3737,
+ "n_lost": 3,
+ "lost_share": 0.0008021390374331551,
+ "transitions": {
+  "es->es": 3128,
+  "ec->ec": 609,
+  "es->none": 3
+ },
+ "n_lost_jacc_ge_0.8": 1,
+ "n_lost_jacc_ge_0.8_same_label": 1,
+ "n_lost_optional_diacritics_only": 3,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.308,
+  "0.25": 0.308,
+  "0.5": 0.308,
+  "0.75": 0.929,
+  "0.9": 0.929
+ },
+ "raw_identical_share_old": 0.9053475935828877,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.11325714285714286,
+ "any_leak_frac_old_recomputed": 0.11331428571428571,
+ "examples": [
+  {
+   "test_idx": 23653,
+   "train_idx": 74409,
+   "test": "İYİ SAYILIR",
+   "train": "İyi sayilir",
+   "old_norm": "i yi sayilir",
+   "jaccard_fixed": 0.308,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test_idx": 25985,
+   "train_idx": 10505,
+   "test": "ÜRÜN DEFOLU GELDİ",
+   "train": "Ürün defolu geldi",
+   "old_norm": "ürün defolu geldi",
+   "jaccard_fixed": 0.929,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test_idx": 31722,
+   "train_idx": 74409,
+   "test": "İYİ  SAYILIR",
+   "train": "İyi sayilir",
+   "old_norm": "i yi sayilir",
+   "jaccard_fixed": 0.308,
+   "test_label": 3,
+   "train_label": 3
+  }
+ ],
+ "lost": {
+  "23653": [
+   74409,
+   0.308,
+   1
+  ],
+  "25985": [
+   10505,
+   0.929,
+   1
+  ],
+  "31722": [
+   74409,
+   0.308,
+   1
+  ]
+ },
+ "seconds": 49.9
+}

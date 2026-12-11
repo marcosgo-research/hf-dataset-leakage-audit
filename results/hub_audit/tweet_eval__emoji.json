@@ -1,0 +1,427 @@
+{
+ "dataset": "tweet_eval__emoji",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "config": "emoji",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 45000,
+ "n_test": 50000,
+ "n_train_raw": 45000,
+ "n_test_raw": 50000,
+ "n_empty_test": 0,
+ "n_labels": 20,
+ "f_exact_same": 0.00056,
+ "f_exact_conflict": 0.00086,
+ "f_near_same": 0.00014,
+ "f_near_conflict": 0.00034,
+ "train_internal_dups": 634,
+ "exact_leak": 71,
+ "exact_leak_frac": 0.00142,
+ "exact_leak_same_label": 28,
+ "near_leak": 24,
+ "near_leak_frac": 0.00048,
+ "near_leak_same_label": 7,
+ "any_leak_frac": 0.0019,
+ "test_internal_dups": 67,
+ "control_recall": 0.85,
+ "leaked_test_idx": [
+  259,
+  896,
+  1754,
+  1852,
+  1898,
+  1933,
+  2900,
+  3583,
+  3651,
+  4038,
+  4064,
+  4505,
+  4722,
+  5405,
+  5594,
+  6011,
+  6252,
+  6425,
+  6475,
+  7424,
+  7553,
+  7775,
+  7797,
+  7911,
+  10506,
+  10926,
+  11142,
+  12384,
+  13210,
+  13492,
+  14178,
+  16499,
+  16890,
+  17920,
+  18145,
+  18314,
+  18400,
+  18717,
+  18782,
+  19308,
+  19607,
+  19926,
+  20434,
+  20541,
+  20610,
+  21326,
+  22575,
+  23245,
+  23537,
+  24742,
+  24764,
+  25113,
+  25261,
+  25333,
+  25536,
+  25735,
+  25827,
+  26807,
+  26808,
+  27466,
+  28268,
+  28669,
+  29761,
+  30533,
+  30614,
+  31046,
+  31241,
+  34258,
+  34641,
+  35860,
+  35938,
+  36275,
+  36843,
+  37593,
+  38077,
+  38092,
+  39688,
+  41483,
+  41905,
+  42041,
+  42751,
+  43297,
+  43600,
+  43635,
+  44193,
+  45153,
+  45311,
+  45697,
+  46019,
+  46870,
+  47477,
+  49024,
+  49509,
+  49600,
+  49739
+ ],
+ "leak_type": {
+  "259": "ec",
+  "896": "es",
+  "1754": "ec",
+  "1852": "ec",
+  "1898": "ec",
+  "1933": "ec",
+  "2900": "es",
+  "3583": "nc",
+  "3651": "es",
+  "4038": "nc",
+  "4064": "ns",
+  "4505": "ec",
+  "4722": "es",
+  "5405": "nc",
+  "5594": "ec",
+  "6011": "es",
+  "6252": "ec",
+  "6425": "es",
+  "6475": "es",
+  "7424": "ec",
+  "7553": "ns",
+  "7775": "nc",
+  "7797": "ec",
+  "7911": "nc",
+  "10506": "nc",
+  "10926": "es",
+  "11142": "nc",
+  "12384": "ec",
+  "13210": "ec",
+  "13492": "ec",
+  "14178": "es",
+  "16499": "ec",
+  "16890": "es",
+  "17920": "ec",
+  "18145": "ns",
+  "18314": "ec",
+  "18400": "es",
+  "18717": "es",
+  "18782": "ec",
+  "19308": "ns",
+  "19607": "es",
+  "19926": "ec",
+  "20434": "es",
+  "20541": "ec",
+  "20610": "nc",
+  "21326": "ec",
+  "22575": "ec",
+  "23245": "ec",
+  "23537": "ec",
+  "24742": "ec",
+  "24764": "es",
+  "25113": "ec",
+  "25261": "ec",
+  "25333": "nc",
+  "25536": "nc",
+  "25735": "ec",
+  "25827": "ns",
+  "26807": "es",
+  "26808": "ec",
+  "27466": "es",
+  "28268": "es",
+  "28669": "ns",
+  "29761": "nc",
+  "30533": "ec",
+  "30614": "ec",
+  "31046": "nc",
+  "31241": "es",
+  "34258": "es",
+  "34641": "nc",
+  "35860": "nc",
+  "35938": "ec",
+  "36275": "es",
+  "36843": "ec",
+  "37593": "es",
+  "38077": "ec",
+  "38092": "nc",
+  "39688": "ec",
+  "41483": "es",
+  "41905": "ec",
+  "42041": "nc",
+  "42751": "ec",
+  "43297": "ec",
+  "43600": "es",
+  "43635": "ec",
+  "44193": "ns",
+  "45153": "nc",
+  "45311": "ec",
+  "45697": "es",
+  "46019": "es",
+  "46870": "es",
+  "47477": "ec",
+  "49024": "ec",
+  "49509": "ec",
+  "49600": "es",
+  "49739": "ec"
+ },
+ "pairs": {
+  "3583": [
+   39566,
+   0.818
+  ],
+  "4038": [
+   39001,
+   0.857
+  ],
+  "4064": [
+   3004,
+   0.886
+  ],
+  "5405": [
+   11637,
+   0.814
+  ],
+  "7553": [
+   23914,
+   0.905
+  ],
+  "7775": [
+   7811,
+   0.917
+  ],
+  "7911": [
+   13096,
+   0.865
+  ],
+  "10506": [
+   2388,
+   0.818
+  ],
+  "11142": [
+   11362,
+   0.8
+  ],
+  "18145": [
+   57,
+   0.857
+  ],
+  "19308": [
+   40031,
+   0.8
+  ],
+  "20610": [
+   22409,
+   0.857
+  ],
+  "25333": [
+   19235,
+   0.844
+  ],
+  "25536": [
+   2470,
+   0.842
+  ],
+  "25827": [
+   36639,
+   0.862
+  ],
+  "28669": [
+   7459,
+   0.867
+  ],
+  "29761": [
+   24643,
+   0.812
+  ],
+  "31046": [
+   3004,
+   0.839
+  ],
+  "34641": [
+   34870,
+   0.838
+  ],
+  "35860": [
+   36024,
+   0.808
+  ],
+  "38092": [
+   3004,
+   0.849
+  ],
+  "42041": [
+   33355,
+   0.817
+  ],
+  "44193": [
+   43638,
+   0.833
+  ],
+  "45153": [
+   7227,
+   0.87
+  ]
+ },
+ "examples": [
+  {
+   "test": "@ Bakersfield, California",
+   "train": "Lol @ Bakersfield, California",
+   "jaccard": 0.818,
+   "test_label": 4,
+   "train_label": 6
+  },
+  {
+   "test": "@ The Cheesecake Factory",
+   "train": "18 @ The Cheesecake Factory",
+   "jaccard": 0.857,
+   "test_label": 6,
+   "train_label": 7
+  },
+  {
+   "test": "halez21 @ The Wizarding World of Harry Potter at Universal Studios Hollywood",
+   "train": "@ The Wizarding World of Harry Potter at Universal Studios Hollywood",
+   "jaccard": 0.886,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Merry Christmas From My Family To Yours. \u2026",
+   "train": "Merry Christmas from my family to yours \ufe0f @ Viscaya",
+   "jaccard": 0.814,
+   "test_label": 17,
+   "train_label": 0
+  },
+  {
+   "test": "THE BRIDGE @ Golden Gate Bridge",
+   "train": "Golden Gate Bridge.... \ufe0f \ufe0f @ Golden Gate Bridge",
+   "jaccard": 0.905,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "I \ufe0f #DISNEYLAND !! @ Disneyland",
+   "train": "Disneyland @ Disneyland",
+   "jaccard": 0.917,
+   "test_label": 0,
+   "train_label": 6
+  },
+  {
+   "test": "Disneyland \ufe0f @ Disney California Adventure Park",
+   "train": "Disneyland. @ Disney California Adventure",
+   "jaccard": 0.865,
+   "test_label": 0,
+   "train_label": 5
+  },
+  {
+   "test": "Lit. @ Hollywood Walk of Fame",
+   "train": "@ Hollywood Walk of Fame",
+   "jaccard": 0.818,
+   "test_label": 4,
+   "train_label": 6
+  },
+  {
+   "test": "#cali @ Beverly Hills, California",
+   "train": "@ Beverly Hills, California",
+   "jaccard": 0.8,
+   "test_label": 10,
+   "train_label": 2
+  },
+  {
+   "test": "Hi \ufe0f @ Los Angeles, California",
+   "train": "\ufe0f \ufe0f \ufe0f @ Los Angeles, California",
+   "jaccard": 0.857,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "findings @ LACMA Los Angeles County Museum of Art",
+   "train": "sis @ LACMA Los Angeles County Museum of Art",
+   "jaccard": 0.8,
+   "test_label": 18,
+   "train_label": 18
+  },
+  {
+   "test": "My baby @ Los Angeles, California",
+   "train": "LA baby \ufe0f @ Los Angeles, California",
+   "jaccard": 0.857,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "@ Point Defiance Zoo &amp; Aquarium",
+   "train": "#ootd @ Point Defiance Zoo &amp; Aquarium",
+   "jaccard": 0.844,
+   "test_label": 5,
+   "train_label": 2
+  },
+  {
+   "test": "em San Diego, California",
+   "train": "\ufe0f @ San Diego, California",
+   "jaccard": 0.842,
+   "test_label": 8,
+   "train_label": 0
+  },
+  {
+   "test": "@ The Mission Inn Hotel &amp; Spa",
+   "train": "Mission inn @ The Mission Inn Hotel &amp; Spa",
+   "jaccard": 0.862,
+   "test_label": 17,
+   "train_label": 17
+  }
+ ],
+ "seconds": 43.6
+}

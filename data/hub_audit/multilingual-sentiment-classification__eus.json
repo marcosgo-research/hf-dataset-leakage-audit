@@ -1,0 +1,40 @@
+{
+ "dataset": "multilingual-sentiment-classification__eus",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "config": "eus",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 789,
+ "n_test": 227,
+ "n_train_raw": 789,
+ "n_test_raw": 227,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.013215859030837005,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 3,
+ "exact_leak": 3,
+ "exact_leak_frac": 0.013215859030837005,
+ "exact_leak_same_label": 3,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.013215859030837005,
+ "test_internal_dups": 2,
+ "control_recall": 0.865,
+ "leaked_test_idx": [
+  56,
+  122,
+  160
+ ],
+ "leak_type": {
+  "56": "es",
+  "122": "es",
+  "160": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 14.5
+}

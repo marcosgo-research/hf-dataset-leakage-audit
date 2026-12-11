@@ -1,0 +1,27 @@
+{
+ "dataset": "sentiturca__movies",
+ "hub_id": "turkish-nlp-suite/SentiTurca",
+ "mode": "streaming",
+ "n_test": 8934,
+ "n_test_audit": 8934,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999936263232848,
+ "scripts": {
+  "LATIN": 1.0,
+  "CYRILLIC": 0.0,
+  "HAN": 0.0
+ },
+ "mark_share": 0.0011449713539335765,
+ "mark_scripts": {
+  "GENERIC": 2891
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 2891
+ },
+ "text_changed_share": 0.16890530557421088,
+ "n_exact_old": 36,
+ "exact_changed_share": 0.05555555555555555,
+ "exact_leak_audit": 36,
+ "any_leak_frac_audit": 0.005036937541974479,
+ "seconds": 9.5
+}

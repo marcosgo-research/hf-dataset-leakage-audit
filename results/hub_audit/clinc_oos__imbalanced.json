@@ -1,0 +1,407 @@
+{
+ "dataset": "clinc_oos__imbalanced",
+ "hub_id": "clinc/clinc_oos",
+ "config": "imbalanced",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 10625,
+ "n_test": 5500,
+ "n_train_raw": 10625,
+ "n_test_raw": 5500,
+ "n_empty_test": 0,
+ "n_labels": 151,
+ "f_exact_same": 0.0023636363636363638,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.007272727272727273,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 21,
+ "exact_leak": 13,
+ "exact_leak_frac": 0.0023636363636363638,
+ "exact_leak_same_label": 13,
+ "near_leak": 40,
+ "near_leak_frac": 0.007272727272727273,
+ "near_leak_same_label": 40,
+ "any_leak_frac": 0.009636363636363636,
+ "test_internal_dups": 1,
+ "control_recall": 0.81,
+ "leaked_test_idx": [
+  62,
+  146,
+  512,
+  516,
+  585,
+  871,
+  944,
+  957,
+  1227,
+  1301,
+  1305,
+  1331,
+  1399,
+  1445,
+  1569,
+  1591,
+  1594,
+  1595,
+  1598,
+  1777,
+  1813,
+  1952,
+  1961,
+  1965,
+  2236,
+  2481,
+  2585,
+  2640,
+  2806,
+  2887,
+  2891,
+  2892,
+  2893,
+  2898,
+  3127,
+  3176,
+  3477,
+  3540,
+  3550,
+  3553,
+  3559,
+  3569,
+  3570,
+  3597,
+  3614,
+  3627,
+  3637,
+  3645,
+  3656,
+  3784,
+  3993,
+  4123,
+  4281
+ ],
+ "leak_type": {
+  "62": "ns",
+  "146": "ns",
+  "512": "ns",
+  "516": "ns",
+  "585": "ns",
+  "871": "ns",
+  "944": "ns",
+  "957": "ns",
+  "1227": "ns",
+  "1301": "ns",
+  "1305": "es",
+  "1331": "ns",
+  "1399": "es",
+  "1445": "ns",
+  "1569": "ns",
+  "1591": "es",
+  "1594": "es",
+  "1595": "ns",
+  "1598": "es",
+  "1777": "ns",
+  "1813": "ns",
+  "1952": "ns",
+  "1961": "ns",
+  "1965": "ns",
+  "2236": "es",
+  "2481": "ns",
+  "2585": "ns",
+  "2640": "ns",
+  "2806": "ns",
+  "2887": "es",
+  "2891": "es",
+  "2892": "es",
+  "2893": "es",
+  "2898": "ns",
+  "3127": "ns",
+  "3176": "ns",
+  "3477": "ns",
+  "3540": "ns",
+  "3550": "es",
+  "3553": "ns",
+  "3559": "es",
+  "3569": "es",
+  "3570": "ns",
+  "3597": "ns",
+  "3614": "ns",
+  "3627": "ns",
+  "3637": "ns",
+  "3645": "ns",
+  "3656": "ns",
+  "3784": "ns",
+  "3993": "ns",
+  "4123": "ns",
+  "4281": "ns"
+ },
+ "pairs": {
+  "62": [
+   5031,
+   0.882
+  ],
+  "146": [
+   9949,
+   0.8
+  ],
+  "512": [
+   7814,
+   0.909
+  ],
+  "516": [
+   7778,
+   0.824
+  ],
+  "585": [
+   1717,
+   0.885
+  ],
+  "871": [
+   9160,
+   0.814
+  ],
+  "944": [
+   6523,
+   0.889
+  ],
+  "957": [
+   6465,
+   0.8
+  ],
+  "1227": [
+   10268,
+   0.838
+  ],
+  "1301": [
+   3005,
+   0.889
+  ],
+  "1331": [
+   1050,
+   0.861
+  ],
+  "1445": [
+   3490,
+   0.825
+  ],
+  "1569": [
+   6937,
+   0.812
+  ],
+  "1595": [
+   9082,
+   0.824
+  ],
+  "1777": [
+   9799,
+   0.806
+  ],
+  "1813": [
+   102,
+   0.864
+  ],
+  "1952": [
+   7004,
+   0.824
+  ],
+  "1961": [
+   7016,
+   0.857
+  ],
+  "1965": [
+   7072,
+   0.875
+  ],
+  "2481": [
+   1161,
+   0.85
+  ],
+  "2585": [
+   1798,
+   0.844
+  ],
+  "2640": [
+   4243,
+   0.893
+  ],
+  "2806": [
+   5358,
+   0.971
+  ],
+  "2898": [
+   10337,
+   0.833
+  ],
+  "3127": [
+   7972,
+   0.869
+  ],
+  "3176": [
+   392,
+   0.933
+  ],
+  "3477": [
+   6296,
+   0.931
+  ],
+  "3540": [
+   1877,
+   0.812
+  ],
+  "3553": [
+   1935,
+   0.812
+  ],
+  "3570": [
+   8592,
+   0.909
+  ],
+  "3597": [
+   8587,
+   0.852
+  ],
+  "3614": [
+   6776,
+   0.833
+  ],
+  "3627": [
+   6741,
+   0.857
+  ],
+  "3637": [
+   16,
+   0.83
+  ],
+  "3645": [
+   42,
+   0.808
+  ],
+  "3656": [
+   46,
+   0.927
+  ],
+  "3784": [
+   3682,
+   0.814
+  ],
+  "3993": [
+   3247,
+   0.884
+  ],
+  "4123": [
+   2614,
+   0.811
+  ],
+  "4281": [
+   8986,
+   0.886
+  ]
+ },
+ "examples": [
+  {
+   "test": "set a 3 minute timer",
+   "train": "get a 3 minute timer",
+   "jaccard": 0.882,
+   "test_label": 32,
+   "train_label": 32
+  },
+  {
+   "test": "is there meaning in life",
+   "train": "where is there meaning in life",
+   "jaccard": 0.8,
+   "test_label": 22,
+   "train_label": 22
+  },
+  {
+   "test": "give me the results of a coin flip",
+   "train": "ai, give me the results of a coin flip",
+   "jaccard": 0.909,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "ai, flip a coin for me",
+   "train": "flip a coin for me",
+   "jaccard": 0.824,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "what location were you born",
+   "train": "what location were you born in",
+   "jaccard": 0.885,
+   "test_label": 77,
+   "train_label": 77
+  },
+  {
+   "test": "what is the name of the person who made you",
+   "train": "what is the name of the person who made the ai",
+   "jaccard": 0.814,
+   "test_label": 96,
+   "train_label": 96
+  },
+  {
+   "test": "what name do you have for me",
+   "train": "so what name do you have for me",
+   "jaccard": 0.889,
+   "test_label": 11,
+   "train_label": 11
+  },
+  {
+   "test": "what do you know me by",
+   "train": "what do you know me as",
+   "jaccard": 0.8,
+   "test_label": 11,
+   "train_label": 11
+  },
+  {
+   "test": "let me know what my credit score is today",
+   "train": "let me know what my credit score is",
+   "jaccard": 0.838,
+   "test_label": 69,
+   "train_label": 69
+  },
+  {
+   "test": "could you repeat that",
+   "train": "would you repeat that",
+   "jaccard": 0.889,
+   "test_label": 13,
+   "train_label": 13
+  },
+  {
+   "test": "what is the highway mpg on this car like",
+   "train": "what is the highway mpg on this car",
+   "jaccard": 0.861,
+   "test_label": 142,
+   "train_label": 142
+  },
+  {
+   "test": "which insurance plan am i enrolled in",
+   "train": "which insurance plan am i enrolled in, please",
+   "jaccard": 0.825,
+   "test_label": 74,
+   "train_label": 74
+  },
+  {
+   "test": "tell me my car's tire pressure",
+   "train": "tell me my car's tire pressure level",
+   "jaccard": 0.812,
+   "test_label": 98,
+   "train_label": 98
+  },
+  {
+   "test": "that isn't correct",
+   "train": "no that isn't correct",
+   "jaccard": 0.824,
+   "test_label": 30,
+   "train_label": 30
+  },
+  {
+   "test": "please tell me what the date is tomorrow",
+   "train": "tell me what the date is tomorrow",
+   "jaccard": 0.806,
+   "test_label": 95,
+   "train_label": 95
+  }
+ ],
+ "seconds": 15.2
+}

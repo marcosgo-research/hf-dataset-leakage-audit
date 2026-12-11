@@ -1,0 +1,33 @@
+{
+ "dataset": "indic_glue__iitp-pr.hi",
+ "hub_id": "ai4bharat/indic_glue",
+ "mode": "streaming",
+ "n_test": 523,
+ "n_test_audit": 523,
+ "dominant_script": "DEVANAGARI",
+ "dominant_script_share": 0.9838117949188296,
+ "scripts": {
+  "DEVANAGARI": 0.9838,
+  "LATIN": 0.0162
+ },
+ "mark_share": 0.3675247413088223,
+ "mark_scripts": {
+  "DEVANAGARI": 13035
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 2415,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 2261,
+  "U+094D DEVANAGARI SIGN VIRAMA": 1633,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 1516,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 1245,
+  "U+093F DEVANAGARI VOWEL SIGN I": 1208,
+  "U+0948 DEVANAGARI VOWEL SIGN AI": 938,
+  "U+094B DEVANAGARI VOWEL SIGN O": 920
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 2,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.0076481835564053535,
+ "seconds": 11.4
+}

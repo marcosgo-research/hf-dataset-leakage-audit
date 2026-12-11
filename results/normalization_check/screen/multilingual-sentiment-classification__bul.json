@@ -1,0 +1,21 @@
+{
+ "dataset": "multilingual-sentiment-classification__bul",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 1673,
+ "n_test_audit": 1673,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "CYRILLIC": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 353,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 353,
+ "any_leak_frac_audit": 0.21578003586371788,
+ "seconds": 14.3
+}

@@ -1,0 +1,64 @@
+{
+ "dataset": "tweet_eval__stance_hillary",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "config": "stance_hillary",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 620,
+ "n_test": 295,
+ "n_train_raw": 620,
+ "n_test_raw": 295,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.003389830508474576,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.006779661016949152,
+ "train_internal_dups": 12,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.003389830508474576,
+ "exact_leak_same_label": 0,
+ "near_leak": 2,
+ "near_leak_frac": 0.006779661016949152,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.010169491525423728,
+ "test_internal_dups": 0,
+ "control_recall": 0.85,
+ "leaked_test_idx": [
+  69,
+  182,
+  270
+ ],
+ "leak_type": {
+  "69": "ec",
+  "182": "nc",
+  "270": "nc"
+ },
+ "pairs": {
+  "182": [
+   437,
+   0.835
+  ],
+  "270": [
+   437,
+   0.816
+  ]
+ },
+ "examples": [
+  {
+   "test": "@user Thanks for the follow Charles, may God bless you and your family !  #freeallfour #SemST",
+   "train": "@user Thanks for the follow, may God bless you and your family !  #freeallfour #SemST",
+   "jaccard": 0.835,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "@user Thanks for the follow counselor, may God bless you and your family !  #freeallfour #SemST",
+   "train": "@user Thanks for the follow, may God bless you and your family !  #freeallfour #SemST",
+   "jaccard": 0.816,
+   "test_label": 0,
+   "train_label": 1
+  }
+ ],
+ "seconds": 7.6
+}

@@ -1,0 +1,21 @@
+{
+ "dataset": "tweet_sentiment_extraction",
+ "hub_id": "mteb/tweet_sentiment_extraction",
+ "mode": "streaming",
+ "n_test": 3432,
+ "n_test_audit": 3432,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 30,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 30,
+ "any_leak_frac_audit": 0.012237762237762238,
+ "seconds": 8.8
+}

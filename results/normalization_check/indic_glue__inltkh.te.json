@@ -1,0 +1,110 @@
+{
+ "dataset": "indic_glue__inltkh.te",
+ "hub_id": "ai4bharat/indic_glue",
+ "config": "inltkh.te",
+ "n_train": 4328,
+ "n_test": 541,
+ "old_reproduces_audit": true,
+ "n_es_old": 6,
+ "n_ec_old": 10,
+ "n_es_fixed": 6,
+ "n_ec_fixed": 8,
+ "f_es_old": 0.011090573012939002,
+ "f_ec_old": 0.018484288354898338,
+ "f_es_fixed": 0.011090573012939002,
+ "f_ec_fixed": 0.014787430683918669,
+ "f_es_audit": 0.011090573012939002,
+ "f_ec_audit": 0.018484288354898338,
+ "f_ns_audit": 0.0036968576709796672,
+ "f_nc_audit": 0.0,
+ "any_leak_frac_audit": 0.033271719038817,
+ "n_exact_old": 16,
+ "n_exact_fixed": 14,
+ "n_lost": 2,
+ "lost_share": 0.125,
+ "transitions": {
+  "ec->ec": 8,
+  "es->es": 6,
+  "ec->none": 2
+ },
+ "n_lost_jacc_ge_0.8": 2,
+ "n_lost_jacc_ge_0.8_same_label": 0,
+ "n_lost_optional_diacritics_only": 0,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.909,
+  "0.25": 0.909,
+  "0.5": 0.929,
+  "0.75": 0.929,
+  "0.9": 0.929
+ },
+ "raw_identical_share_old": 0.875,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.033271719038817,
+ "any_leak_frac_old_recomputed": 0.033271719038817,
+ "examples": [
+  {
+   "test_idx": 396,
+   "train_idx": 2599,
+   "test": "వేర్పాటువాదులు భారత ప్రభుత్వానికి వ్యతిరేకంగా బహిరంగంగా మాట్లాడటమే కాకుండా పాకిస్తాన్ జెండాలను కాశ్మీర్లోయలో ఎగురవేస్తున్నారు.",
+   "train": "వేర్పాటువాదులు భారత ప్రభుత్వానికి వ్యతిరేకంగా బహిరంగంగా మాట్లాడటమే కాకుండా పాకిస్తాన్ జెండాలను కాశ్మీర్ లోయలో ఎగురవేస్తున్నారు.",
+   "old_norm": "వ ర ప ట వ ద ల భ రత ప రభ త వ న క వ యత ర క గ బహ ర గ గ మ ట ల డటమ క క డ ప క స త న జ డ లన క శ మ ర ల యల ఎగ రవ స త న న ర",
+   "jaccard_fixed": 0.929,
+   "test_label": 7,
+   "train_label": 8
+  },
+  {
+   "test_idx": 451,
+   "train_idx": 4309,
+   "test": "గత రెండు వారాల్లో సుమారుగా 60 మంది అక్రమ చొరబాటుదారులు సరిహద్దు దాటేశారని నిఘా వర్గాలు చెబుతున్నాయి.",
+   "train": "గత రెండు వారాల్లో సుమారుగా 60 మంది అక్రమ చొరబాటుదారులు సరిహద్దు దాటేశారని నిఘావర్గాలు చెబుతున్నాయి.",
+   "old_norm": "గత ర డ వ ర ల ల స మ ర గ 60 మ ద అక రమ చ రబ ట ద ర ల సర హద ద ద ట శ రన న ఘ వర గ ల చ బ త న న య",
+   "jaccard_fixed": 0.909,
+   "test_label": 9,
+   "train_label": 8
+  }
+ ],
+ "lost": {
+  "396": [
+   2599,
+   0.929,
+   0
+  ],
+  "451": [
+   4309,
+   0.909,
+   0
+  ]
+ },
+ "near_old_reproduces_audit": true,
+ "n_near_old_recomputed": 2,
+ "n_near_audit": 2,
+ "n_ns_fixed": 2,
+ "n_nc_fixed": 2,
+ "f_ns_fixed": 0.0036968576709796672,
+ "f_nc_fixed": 0.0036968576709796672,
+ "any_leak_frac_fixed": 0.033271719038817,
+ "fixed_types_of_lost": {
+  "nc": 2
+ },
+ "leak_type_fixed": {
+  "9": "ec",
+  "42": "es",
+  "70": "ec",
+  "76": "ec",
+  "78": "ns",
+  "141": "es",
+  "262": "es",
+  "288": "ec",
+  "290": "es",
+  "304": "es",
+  "321": "ec",
+  "373": "ec",
+  "395": "ns",
+  "396": "nc",
+  "446": "ec",
+  "451": "nc",
+  "460": "ec",
+  "483": "es"
+ },
+ "seconds": 18.4
+}

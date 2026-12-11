@@ -1,0 +1,87 @@
+{
+ "dataset": "emotion",
+ "n_leaked": 13,
+ "n_conflict": 11,
+ "n_train_removed": 13,
+ "full": {
+  "cond": "FULL",
+  "n_train": 16000,
+  "acc_leaked": 0.15384615384615385,
+  "acc_clean": 0.879718168092602,
+  "acc_full": 0.875,
+  "conflict_pred_train_label": 11,
+  "conflict_pred_test_label": 0,
+  "secs": 2.1
+ },
+ "dedup": {
+  "cond": "DEDUP",
+  "n_train": 15987,
+  "acc_leaked": 0.5384615384615384,
+  "acc_clean": 0.8802214393558128,
+  "acc_full": 0.878,
+  "conflict_pred_train_label": 5,
+  "conflict_pred_test_label": 5,
+  "secs": 2.3
+ },
+ "random": [
+  {
+   "cond": "RANDOM0",
+   "n_train": 15987,
+   "acc_leaked": 0.15384615384615385,
+   "acc_clean": 0.879214896829391,
+   "acc_full": 0.8745,
+   "conflict_pred_train_label": 11,
+   "conflict_pred_test_label": 0,
+   "secs": 2.2
+  },
+  {
+   "cond": "RANDOM1",
+   "n_train": 15987,
+   "acc_leaked": 0.15384615384615385,
+   "acc_clean": 0.8782083543029693,
+   "acc_full": 0.8735,
+   "conflict_pred_train_label": 11,
+   "conflict_pred_test_label": 0,
+   "secs": 2.2
+  },
+  {
+   "cond": "RANDOM2",
+   "n_train": 15987,
+   "acc_leaked": 0.15384615384615385,
+   "acc_clean": 0.8802214393558128,
+   "acc_full": 0.8755,
+   "conflict_pred_train_label": 11,
+   "conflict_pred_test_label": 0,
+   "secs": 2.4
+  },
+  {
+   "cond": "RANDOM3",
+   "n_train": 15987,
+   "acc_leaked": 0.15384615384615385,
+   "acc_clean": 0.8802214393558128,
+   "acc_full": 0.8755,
+   "conflict_pred_train_label": 11,
+   "conflict_pred_test_label": 0,
+   "secs": 2.3
+  },
+  {
+   "cond": "RANDOM4",
+   "n_train": 15987,
+   "acc_leaked": 0.15384615384615385,
+   "acc_clean": 0.8807247106190237,
+   "acc_full": 0.876,
+   "conflict_pred_train_label": 11,
+   "conflict_pred_test_label": 0,
+   "secs": 2.2
+  }
+ ],
+ "effect_leaked_pp": -38.46153846153846,
+ "effect_leaked_ci_pp": [
+  -69.23076923076923,
+  -15.384615384615385
+ ],
+ "random_effect_leaked_pp": 0.0,
+ "effect_clean_pp": -0.050327126321081384,
+ "random_effect_clean_pp": 0.0,
+ "inflation_full_vs_clean_pp": -0.47181680926019487
+}

@@ -1,0 +1,30 @@
+{
+ "dataset": "wikisqe_experiment__by_whom",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9995990723635078,
+ "scripts": {
+  "LATIN": 0.9996,
+  "CYRILLIC": 0.0002,
+  "HAN": 0.0001,
+  "GENERIC": 0.0,
+  "GREEK": 0.0,
+  "ARABIC": 0.0
+ },
+ "mark_share": 7.712359827860128e-06,
+ "mark_scripts": {
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 1
+ },
+ "text_changed_share": 0.001,
+ "n_exact_old": 33,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 33,
+ "any_leak_frac_audit": 0.128,
+ "seconds": 9.0
+}

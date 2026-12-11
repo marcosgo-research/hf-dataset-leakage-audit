@@ -1,0 +1,31 @@
+{
+ "dataset": "multilingual-sentiment-classification__cmn",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 8915,
+ "n_test_audit": 8915,
+ "dominant_script": "HAN",
+ "dominant_script_share": 0.9351354493377969,
+ "scripts": {
+  "HAN": 0.9351,
+  "LATIN": 0.0648,
+  "KANA": 0.0,
+  "HANGUL": 0.0,
+  "BOPOMOFO": 0.0,
+  "THAI": 0.0
+ },
+ "mark_share": 1.374388195137253e-05,
+ "mark_scripts": {
+  "GENERIC": 17
+ },
+ "top_marks": {
+  "U+FE0F VARIATION SELECTOR-16": 12,
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 5
+ },
+ "text_changed_share": 0.0006730229949523276,
+ "n_exact_old": 942,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 942,
+ "any_leak_frac_audit": 0.10633763320246775,
+ "seconds": 11.1
+}

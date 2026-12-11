@@ -1,0 +1,633 @@
+{
+ "dataset": "wikisqe_experiment__disambiguation_needed",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "disambiguation needed",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 213906,
+ "n_test": 1000,
+ "n_train_raw": 213906,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.03,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.072,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 2873,
+ "exact_leak": 30,
+ "exact_leak_frac": 0.03,
+ "exact_leak_same_label": 30,
+ "near_leak": 72,
+ "near_leak_frac": 0.072,
+ "near_leak_same_label": 72,
+ "any_leak_frac": 0.102,
+ "test_internal_dups": 0,
+ "control_recall": 0.915,
+ "leaked_test_idx": [
+  3,
+  5,
+  9,
+  26,
+  30,
+  31,
+  48,
+  59,
+  67,
+  71,
+  76,
+  80,
+  83,
+  86,
+  100,
+  102,
+  114,
+  122,
+  137,
+  144,
+  145,
+  172,
+  180,
+  190,
+  193,
+  202,
+  204,
+  215,
+  223,
+  247,
+  253,
+  259,
+  269,
+  281,
+  290,
+  308,
+  317,
+  326,
+  333,
+  350,
+  371,
+  377,
+  384,
+  391,
+  420,
+  424,
+  430,
+  442,
+  460,
+  462,
+  467,
+  488,
+  490,
+  498,
+  500,
+  513,
+  562,
+  564,
+  568,
+  578,
+  592,
+  619,
+  624,
+  625,
+  628,
+  632,
+  653,
+  654,
+  670,
+  694,
+  698,
+  716,
+  727,
+  728,
+  735,
+  739,
+  758,
+  762,
+  768,
+  800,
+  815,
+  829,
+  836,
+  843,
+  844,
+  855,
+  859,
+  901,
+  915,
+  919,
+  922,
+  936,
+  939,
+  943,
+  955,
+  956,
+  958,
+  964,
+  972,
+  975,
+  976,
+  995
+ ],
+ "leak_type": {
+  "3": "ns",
+  "5": "ns",
+  "9": "ns",
+  "26": "ns",
+  "30": "ns",
+  "31": "ns",
+  "48": "ns",
+  "59": "es",
+  "67": "ns",
+  "71": "ns",
+  "76": "ns",
+  "80": "ns",
+  "83": "ns",
+  "86": "ns",
+  "100": "es",
+  "102": "ns",
+  "114": "ns",
+  "122": "ns",
+  "137": "ns",
+  "144": "es",
+  "145": "ns",
+  "172": "ns",
+  "180": "ns",
+  "190": "es",
+  "193": "ns",
+  "202": "ns",
+  "204": "ns",
+  "215": "es",
+  "223": "ns",
+  "247": "es",
+  "253": "ns",
+  "259": "es",
+  "269": "ns",
+  "281": "ns",
+  "290": "ns",
+  "308": "es",
+  "317": "ns",
+  "326": "es",
+  "333": "ns",
+  "350": "es",
+  "371": "es",
+  "377": "ns",
+  "384": "ns",
+  "391": "ns",
+  "420": "ns",
+  "424": "ns",
+  "430": "ns",
+  "442": "ns",
+  "460": "es",
+  "462": "ns",
+  "467": "ns",
+  "488": "es",
+  "490": "ns",
+  "498": "ns",
+  "500": "es",
+  "513": "ns",
+  "562": "ns",
+  "564": "ns",
+  "568": "ns",
+  "578": "es",
+  "592": "es",
+  "619": "ns",
+  "624": "ns",
+  "625": "es",
+  "628": "ns",
+  "632": "ns",
+  "653": "ns",
+  "654": "ns",
+  "670": "es",
+  "694": "ns",
+  "698": "ns",
+  "716": "ns",
+  "727": "es",
+  "728": "ns",
+  "735": "es",
+  "739": "ns",
+  "758": "es",
+  "762": "ns",
+  "768": "ns",
+  "800": "ns",
+  "815": "ns",
+  "829": "es",
+  "836": "es",
+  "843": "es",
+  "844": "ns",
+  "855": "ns",
+  "859": "ns",
+  "901": "es",
+  "915": "ns",
+  "919": "ns",
+  "922": "es",
+  "936": "ns",
+  "939": "ns",
+  "943": "ns",
+  "955": "ns",
+  "956": "ns",
+  "958": "es",
+  "964": "es",
+  "972": "es",
+  "975": "es",
+  "976": "ns",
+  "995": "ns"
+ },
+ "pairs": {
+  "3": [
+   38404,
+   0.898
+  ],
+  "5": [
+   170107,
+   0.9
+  ],
+  "9": [
+   91714,
+   0.906
+  ],
+  "26": [
+   56754,
+   0.838
+  ],
+  "30": [
+   101306,
+   0.916
+  ],
+  "31": [
+   139111,
+   0.993
+  ],
+  "48": [
+   9666,
+   0.968
+  ],
+  "67": [
+   88051,
+   0.975
+  ],
+  "71": [
+   213055,
+   0.898
+  ],
+  "76": [
+   7074,
+   0.902
+  ],
+  "80": [
+   196851,
+   0.973
+  ],
+  "83": [
+   161920,
+   0.911
+  ],
+  "86": [
+   33554,
+   0.929
+  ],
+  "102": [
+   171399,
+   0.976
+  ],
+  "114": [
+   189242,
+   0.943
+  ],
+  "122": [
+   61475,
+   0.917
+  ],
+  "137": [
+   193446,
+   0.817
+  ],
+  "145": [
+   40068,
+   0.897
+  ],
+  "172": [
+   95149,
+   0.837
+  ],
+  "180": [
+   83104,
+   0.987
+  ],
+  "193": [
+   48728,
+   0.947
+  ],
+  "202": [
+   177093,
+   0.972
+  ],
+  "204": [
+   71836,
+   0.869
+  ],
+  "223": [
+   91693,
+   0.889
+  ],
+  "253": [
+   121353,
+   0.952
+  ],
+  "269": [
+   126328,
+   0.895
+  ],
+  "281": [
+   209563,
+   0.899
+  ],
+  "290": [
+   53592,
+   0.941
+  ],
+  "317": [
+   162758,
+   0.81
+  ],
+  "333": [
+   207525,
+   0.966
+  ],
+  "377": [
+   4355,
+   0.946
+  ],
+  "384": [
+   75953,
+   0.965
+  ],
+  "391": [
+   168749,
+   0.805
+  ],
+  "420": [
+   179283,
+   0.875
+  ],
+  "424": [
+   180930,
+   0.809
+  ],
+  "430": [
+   130350,
+   0.88
+  ],
+  "442": [
+   51274,
+   0.939
+  ],
+  "462": [
+   23250,
+   0.945
+  ],
+  "467": [
+   179699,
+   0.854
+  ],
+  "490": [
+   22209,
+   0.987
+  ],
+  "498": [
+   163938,
+   0.918
+  ],
+  "513": [
+   145545,
+   0.954
+  ],
+  "562": [
+   103787,
+   0.955
+  ],
+  "564": [
+   112472,
+   0.864
+  ],
+  "568": [
+   39170,
+   0.832
+  ],
+  "619": [
+   112956,
+   0.987
+  ],
+  "624": [
+   29213,
+   0.958
+  ],
+  "628": [
+   17203,
+   0.982
+  ],
+  "632": [
+   173524,
+   0.954
+  ],
+  "653": [
+   102850,
+   0.948
+  ],
+  "654": [
+   135742,
+   0.921
+  ],
+  "694": [
+   39741,
+   0.938
+  ],
+  "698": [
+   77624,
+   0.917
+  ],
+  "716": [
+   155383,
+   0.872
+  ],
+  "728": [
+   145734,
+   0.956
+  ],
+  "739": [
+   88326,
+   0.982
+  ],
+  "762": [
+   142985,
+   0.926
+  ],
+  "768": [
+   120556,
+   0.927
+  ],
+  "800": [
+   37247,
+   0.855
+  ],
+  "815": [
+   11341,
+   0.961
+  ],
+  "844": [
+   43556,
+   0.952
+  ],
+  "855": [
+   89091,
+   0.939
+  ],
+  "859": [
+   15620,
+   0.845
+  ],
+  "915": [
+   27705,
+   0.893
+  ],
+  "919": [
+   16025,
+   0.9
+  ],
+  "936": [
+   148882,
+   0.922
+  ],
+  "939": [
+   55256,
+   0.901
+  ],
+  "943": [
+   150846,
+   0.953
+  ],
+  "955": [
+   29815,
+   0.985
+  ],
+  "956": [
+   170118,
+   0.957
+  ],
+  "976": [
+   51911,
+   0.931
+  ],
+  "995": [
+   63154,
+   0.909
+  ]
+ },
+ "examples": [
+  {
+   "test": "Wave motion transfers energy from one point to another, which may or may not displace particles of the medium\u2014that is, with little or no associated mass transport.",
+   "train": "Wave motion transfers energy from one point to another, which may or may not displace particles of the transmission medium\u2014that is, with little or no associated mass transport.",
+   "jaccard": 0.898,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Stanko Bubalo200pxPersonal informationFull nameStanko BubaloDate of birth26 April 1973 (1973-04-26) (age 46)Place of birth\u0160iroki Brijeg, SFR YugoslaviaHeight1.85mPlaying positionStrikerClub informationCurrent clubFreeNumber9",
+   "train": "Stanko Bubalo200pxPersonal informationFull nameStanko BubaloDate of birthApril 26, 1973 (1973-04-26) (age 46)Place of birth\u0160iroki Brijeg, SFR YugoslaviaHeight1.85mPlaying positionStrikerClub informationCurrent clubFreeNumber9",
+   "jaccard": 0.9,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In pre-contact Tonga, newly pubescent males were kamu (tefe), or circumcised by cutting one slit in the foreskin, on the underside of the penis.",
+   "train": "In post-contact Tonga, newly pubescent males were kamu (tefe), or circumcised by cutting one slit in the foreskin, on the underside of the penis.",
+   "jaccard": 0.906,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Tod Wodicka's non-fiction has appeared in The Guardian, Tank Magazine, The New Statesman, The National, and Granta.",
+   "train": "Tod Wodicka's non-fiction has appeared in The Guardian, Tank, New Statesman, The National, and Granta.",
+   "jaccard": 0.838,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "A traffic enforcement camera (also red light camera, road safety camera, road rule camera, photo radar, photo enforcement, speed camera, Gatso, safety camera, bus lane camera, flash for cash, Safe-T-Cam, depending on use) is a camera which may be mounted beside or over a road or installed in an enfo",
+   "train": "A traffic enforcement camera (also red light camera, road safety camera, road rule camera, photo radar, photo enforcement, speed camera, Gatso, safety camera, bus lane camera, flash for cash, Safe-T-Cam, depending on use) is a camera which may be mounted beside or over a road or installed in an enfo",
+   "jaccard": 0.916,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Other parts that have been found to contain a significant proportion of haplogroup T individuals include Estonia (11/207 or 5.3%), Gagauzes in Kongaz (3/48 or 6.3%), Tenerife (11/178 or 6.2%), Aveiro (4/66 or 6.1%), Arag\u00f3n (2/34 or 5.9%), Corsica (2/34 or 5.9%), Extremadura (3/52 or 5.8%), North Hol",
+   "train": "Other parts that have been found to contain a significant proportion of haplogroup T individuals include Estonia (11/207 or 5.3%), Gagauzes in Kongaz (3/48 or 6.3%), Tenerife (11/178 or 6.2%), Aveiro (4/66 or 6.1%), Arag\u00f3n (2/34 or 5.9%), Corsica (2/34 or 5.9%), Extremadura (3/52 or 5.8%), North Hol",
+   "jaccard": 0.993,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Among the notable works of this period are Twenty Poems (1960), a cycle of E. E. Cummings's poems for eight dancers and one actor with a commissioned score by Teiji Ito, performed in the round at the Circle in the Square Theatre in Greenwich Village and The Castle, an exploration of improvised and s",
+   "train": "Among the notable works of this period are Twenty Poems (1960), a cycle of E. E. Cummings's poems for eight dancers and one actor with a commissioned score by Teiji Ito, performed in the round at the Circle in the Square Theatre in Greenwich Village and The Castle, an exploration of improvised and s",
+   "jaccard": 0.968,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Seing the late season as an excuse, he did not counter-attack Abbas I and decided to stay in Van until the end of the winter.",
+   "train": "Seeing the late season as an excuse, he did not counter-attack Abbas I and decided to stay in Van until the end of the winter.",
+   "jaccard": 0.975,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Within the church is the 15th century tomb of John Harrington who fought alongside Henry V in France in 1417.",
+   "train": "Within the church is a 15th century tomb of John Harrington who fought alongside Henry V in France in 1417.",
+   "jaccard": 0.898,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Torte: many varieties of cakes, from moist to puffy, most typical ones being Kyjivskyj, Prazhskyj, and .",
+   "train": "Torte: many varieties of cakes, from moist to puffy, most typical ones being Kyjivskyj, Prazhskyj, and Trufelnyj.",
+   "jaccard": 0.902,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In Advanced Dungeons & Dragons, this became a two-dimensional grid, one axis of which measures a \"moral\" continuum between good and evil, and the other \"ethical\" between law and chaos, with a middle ground of \"neutrality\" on both axis for those who are indifferent, committed to balance, or lacking t",
+   "train": "In Advanced Dungeons & Dragons, this became a two-dimensional grid, one axis of which measures a \"moral\" continuum between good and evil, and the other \"ethical\" between law and chaos, with a middle ground of \"neutrality\" on both axes for those who are indifferent, committed to balance, or lacking t",
+   "jaccard": 0.973,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "They included El Diario, Excelsior, El Informador, Iniversal, El Norte, Novedades, La Opinion, and La Prensa.",
+   "train": "They included El Diaro, Excelsior, El Informador, Iniversal, El Norte, Novedades, La Opinion, and La Prensa.",
+   "jaccard": 0.911,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Monster Madness is the second book in the Nightmare Academy series by author Dean Lorey following the fictional events in the lives of characters Charlie Benjamin and his friends, Theodore Dagget and Violet Sweet, in their attempt to prevent the remaining Named from traveling back to Earth and summo",
+   "train": "Monster Revenge is the second book in the Nightmare Academy series by author Dean Lorey following the fictional events in the lives of characters Charlie Benjamin and his friends, Theodore Dagget and Violet Sweet, in their attempt to prevent the remaining Named from traveling back to Earth and summo",
+   "jaccard": 0.929,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The broader Reka region is divided into Mala|Mala (small), Dolna (lower) and Golema (large) or Gorna (Upper) sub-regions (ethnographic/geographic regions).",
+   "train": "The broader Reka region is divided into Mala (small), Dolna (lower) and Golema (large) or Gorna (Upper) sub-regions (ethnographic/geographic regions).",
+   "jaccard": 0.976,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The kultarr has distinguishing elongated hind legs having four toes similar to Macropods.",
+   "train": "The kultarr has distinguishing elongated hind legs having four toes similar to Macropodidae.",
+   "jaccard": 0.943,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 202.2
+}

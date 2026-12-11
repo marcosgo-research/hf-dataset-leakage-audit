@@ -1,0 +1,33 @@
+{
+ "dataset": "indic_glue__inltkh.ml",
+ "hub_id": "ai4bharat/indic_glue",
+ "mode": "streaming",
+ "n_test": 630,
+ "n_test_audit": 630,
+ "dominant_script": "MALAYALAM",
+ "dominant_script_share": 0.998879677347076,
+ "scripts": {
+  "MALAYALAM": 0.9989,
+  "LATIN": 0.0011
+ },
+ "mark_share": 0.4307765914585012,
+ "mark_scripts": {
+  "MALAYALAM": 17107
+ },
+ "top_marks": {
+  "U+0D4D MALAYALAM SIGN VIRAMA": 7115,
+  "U+0D3F MALAYALAM VOWEL SIGN I": 3217,
+  "U+0D41 MALAYALAM VOWEL SIGN U": 1658,
+  "U+0D3E MALAYALAM VOWEL SIGN AA": 1544,
+  "U+0D46 MALAYALAM VOWEL SIGN E": 895,
+  "U+0D02 MALAYALAM SIGN ANUSVARA": 891,
+  "U+0D4B MALAYALAM VOWEL SIGN OO": 588,
+  "U+0D47 MALAYALAM VOWEL SIGN EE": 384
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 112,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 112,
+ "any_leak_frac_audit": 0.19523809523809524,
+ "seconds": 9.3
+}

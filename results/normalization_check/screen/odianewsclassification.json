@@ -1,0 +1,33 @@
+{
+ "dataset": "odianewsclassification",
+ "hub_id": "mteb/OdiaNewsClassification",
+ "mode": "streaming",
+ "n_test": 2048,
+ "n_test_audit": 2048,
+ "dominant_script": "ORIYA",
+ "dominant_script_share": 0.9999794766546947,
+ "scripts": {
+  "ORIYA": 1.0,
+  "LATIN": 0.0
+ },
+ "mark_share": 0.38179264115139117,
+ "mark_scripts": {
+  "ORIYA": 30984
+ },
+ "top_marks": {
+  "U+0B4D ORIYA SIGN VIRAMA": 8538,
+  "U+0B3E ORIYA VOWEL SIGN AA": 6622,
+  "U+0B3F ORIYA VOWEL SIGN I": 6609,
+  "U+0B47 ORIYA VOWEL SIGN E": 3634,
+  "U+0B41 ORIYA VOWEL SIGN U": 2234,
+  "U+0B4B ORIYA VOWEL SIGN O": 993,
+  "U+0B40 ORIYA VOWEL SIGN II": 971,
+  "U+0B3C ORIYA SIGN NUKTA": 410
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 6,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 6,
+ "any_leak_frac_audit": 0.0048828125,
+ "seconds": 10.3
+}

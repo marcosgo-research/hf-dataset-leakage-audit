@@ -1,0 +1,114 @@
+{
+ "dataset": "trilemma-of-truth__word_definitions",
+ "hub_id": "carlomarxx/trilemma-of-truth",
+ "config": "word_definitions",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 4717,
+ "n_test": 2155,
+ "n_train_raw": 4717,
+ "n_test_raw": 2155,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0027842227378190253,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 3,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 6,
+ "near_leak_frac": 0.0027842227378190253,
+ "near_leak_same_label": 6,
+ "any_leak_frac": 0.0027842227378190253,
+ "test_internal_dups": 1,
+ "control_recall": 0.76,
+ "leaked_test_idx": [
+  0,
+  268,
+  1213,
+  1291,
+  1295,
+  2046
+ ],
+ "leak_type": {
+  "0": "ns",
+  "268": "ns",
+  "1213": "ns",
+  "1291": "ns",
+  "1295": "ns",
+  "2046": "ns"
+ },
+ "pairs": {
+  "0": [
+   1519,
+   0.923
+  ],
+  "268": [
+   3288,
+   0.871
+  ],
+  "1213": [
+   1716,
+   0.812
+  ],
+  "1291": [
+   607,
+   0.875
+  ],
+  "1295": [
+   4320,
+   0.8
+  ],
+  "2046": [
+   2568,
+   0.886
+  ]
+ },
+ "examples": [
+  {
+   "test": "Dropper is a type of a pipette.",
+   "train": "Dropper is a type of a pipet.",
+   "jaccard": 0.923,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Sheepherder is a type of a herdsman.",
+   "train": "Sheepherder is a type of a herder.",
+   "jaccard": 0.871,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Chimera is a type of an imaging.",
+   "train": "Chimera is a type of an imagination.",
+   "jaccard": 0.812,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Yardiomy is a type of a levisible servant.",
+   "train": "Pherdiomy is a type of a levisible servant.",
+   "jaccard": 0.875,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Reding is not a synonym of a shtink.",
+   "train": "Pugling is not a synonym of a shtink.",
+   "jaccard": 0.8,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Sheepherder is not a type of a herdsman.",
+   "train": "Sheepherder is not a type of a herder.",
+   "jaccard": 0.886,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 6.0
+}

@@ -1,0 +1,21 @@
+{
+ "dataset": "agentic-prompt-injection-boundary-pairs",
+ "hub_id": "3nesdeniz/agentic-prompt-injection-boundary-pairs",
+ "mode": "streaming",
+ "n_test": 240,
+ "n_test_audit": 240,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0125,
+ "seconds": 8.7
+}

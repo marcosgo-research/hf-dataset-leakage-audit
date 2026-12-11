@@ -1,0 +1,22 @@
+{
+ "dataset": "twitter-financial-news-sentiment",
+ "hub_id": "zeroshot/twitter-financial-news-sentiment",
+ "mode": "streaming",
+ "n_test": 2388,
+ "n_test_audit": 2388,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999378928278637,
+ "scripts": {
+  "LATIN": 0.9999,
+  "HAN": 0.0001
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 12,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 12,
+ "any_leak_frac_audit": 0.01256281407035176,
+ "seconds": 7.5
+}

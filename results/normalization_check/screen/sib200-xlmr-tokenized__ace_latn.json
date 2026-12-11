@@ -1,0 +1,22 @@
+{
+ "dataset": "sib200-xlmr-tokenized__ace_latn",
+ "hub_id": "mikaberidze/sib200-xlmr-tokenized",
+ "mode": "streaming",
+ "n_test": 204,
+ "n_test_audit": 204,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9990610729375613,
+ "scripts": {
+  "LATIN": 0.9991,
+  "CYRILLIC": 0.0009
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 9.7
+}

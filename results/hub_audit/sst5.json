@@ -1,0 +1,38 @@
+{
+ "dataset": "sst5",
+ "hub_id": "SetFit/sst5",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 8544,
+ "n_test": 2210,
+ "n_train_raw": 8544,
+ "n_test_raw": 2210,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.0009049773755656109,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 11,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0009049773755656109,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0009049773755656109,
+ "test_internal_dups": 0,
+ "control_recall": 0.87,
+ "leaked_test_idx": [
+  180,
+  1751
+ ],
+ "leak_type": {
+  "180": "es",
+  "1751": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 8.5
+}

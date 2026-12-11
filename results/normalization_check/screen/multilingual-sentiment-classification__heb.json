@@ -1,0 +1,33 @@
+{
+ "dataset": "multilingual-sentiment-classification__heb",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "mode": "streaming",
+ "n_test": 2305,
+ "n_test_audit": 2305,
+ "dominant_script": "HEBREW",
+ "dominant_script_share": 0.9895587156710944,
+ "scripts": {
+  "HEBREW": 0.9896,
+  "LATIN": 0.0104
+ },
+ "mark_share": 0.004272317302885077,
+ "mark_scripts": {
+  "HEBREW": 846
+ },
+ "top_marks": {
+  "U+05B0 HEBREW POINT SHEVA": 152,
+  "U+05B8 HEBREW POINT QAMATS": 134,
+  "U+05BC HEBREW POINT DAGESH OR MAPIQ": 123,
+  "U+05B7 HEBREW POINT PATAH": 91,
+  "U+05B4 HEBREW POINT HIRIQ": 88,
+  "U+05B9 HEBREW POINT HOLAM": 81,
+  "U+05B6 HEBREW POINT SEGOL": 57,
+  "U+05B5 HEBREW POINT TSERE": 45
+ },
+ "text_changed_share": 0.003036876355748373,
+ "n_exact_old": 1094,
+ "exact_changed_share": 0.003656307129798903,
+ "exact_leak_audit": 1094,
+ "any_leak_frac_audit": 0.4767895878524946,
+ "seconds": 13.0
+}

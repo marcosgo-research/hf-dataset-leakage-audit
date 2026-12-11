@@ -1,0 +1,64 @@
+{
+ "dataset": "sentiturca__e-commerce",
+ "hub_id": "turkish-nlp-suite/SentiTurca",
+ "config": "e-commerce",
+ "n_train": 73920,
+ "n_test": 15000,
+ "old_reproduces_audit": true,
+ "n_es_old": 247,
+ "n_ec_old": 71,
+ "n_es_fixed": 246,
+ "n_ec_fixed": 71,
+ "f_es_old": 0.016466666666666668,
+ "f_ec_old": 0.004733333333333333,
+ "f_es_fixed": 0.0164,
+ "f_ec_fixed": 0.004733333333333333,
+ "f_es_audit": 0.016466666666666668,
+ "f_ec_audit": 0.004733333333333333,
+ "f_ns_audit": 0.0048,
+ "f_nc_audit": 0.0029333333333333334,
+ "any_leak_frac_audit": 0.028933333333333332,
+ "n_exact_old": 318,
+ "n_exact_fixed": 317,
+ "n_lost": 1,
+ "lost_share": 0.0031446540880503146,
+ "transitions": {
+  "es->none": 1,
+  "ec->ec": 71,
+  "es->es": 246
+ },
+ "n_lost_jacc_ge_0.8": 1,
+ "n_lost_jacc_ge_0.8_same_label": 1,
+ "n_lost_optional_diacritics_only": 1,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.923,
+  "0.25": 0.923,
+  "0.5": 0.923,
+  "0.75": 0.923,
+  "0.9": 0.923
+ },
+ "raw_identical_share_old": 0.31446540880503143,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.028933333333333332,
+ "any_leak_frac_old_recomputed": 0.028933333333333332,
+ "examples": [
+  {
+   "test_idx": 139,
+   "train_idx": 24080,
+   "test": "ÜRÜN BOZUK GELDİ",
+   "train": "Ürün bozuk geldi",
+   "old_norm": "ürün bozuk geldi",
+   "jaccard_fixed": 0.923,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "lost": {
+  "139": [
+   24080,
+   0.923,
+   1
+  ]
+ },
+ "seconds": 13.6
+}

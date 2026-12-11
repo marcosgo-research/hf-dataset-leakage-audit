@@ -1,0 +1,51 @@
+{
+ "dataset": "norwegianparliamentclassification",
+ "hub_id": "mteb/NorwegianParliamentClassification",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3600,
+ "n_test": 1200,
+ "n_train_raw": 3600,
+ "n_test_raw": 1200,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0008333333333333334,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0008333333333333334,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0008333333333333334,
+ "exact_leak_same_label": 1,
+ "near_leak": 1,
+ "near_leak_frac": 0.0008333333333333334,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.0016666666666666668,
+ "test_internal_dups": 0,
+ "control_recall": 0.99,
+ "leaked_test_idx": [
+  183,
+  514
+ ],
+ "leak_type": {
+  "183": "ns",
+  "514": "es"
+ },
+ "pairs": {
+  "183": [
+   1736,
+   0.832
+  ]
+ },
+ "examples": [
+  {
+   "test": "P\u00e5 vegne av stortingsrepresentantene Per-Willy Amundsen, Per Sandberg og meg selv vil jeg fremme forslag om \u00e5 forby hijab, niqab, burka og andre religi\u00f8se eller politiske symboler som del av arbeidsantrekk for norske dommere.",
+   "train": "P\u00e5 vegne av stortingsrepresentantene Per-Willy Amundsen, Per Sandberg og meg selv har jeg gleden av \u00e5 fremme et forslag om \u00e5 forby hijab, niqab, burka og andre religi\u00f8se eller politiske symboler som del av arbeidsantrekk for norske dommere.",
+   "jaccard": 0.832,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 20.5
+}

@@ -1,0 +1,77 @@
+{
+ "dataset": "superlim-2__argumentation-sentences",
+ "hub_id": "sprakbanken-se/superlim-2",
+ "config": "argumentation-sentences",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3450,
+ "n_test": 1065,
+ "n_train_raw": 3450,
+ "n_test_raw": 1065,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0009389671361502347,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0018779342723004694,
+ "f_near_conflict": 0.0009389671361502347,
+ "train_internal_dups": 11,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0009389671361502347,
+ "exact_leak_same_label": 1,
+ "near_leak": 3,
+ "near_leak_frac": 0.0028169014084507044,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.003755868544600939,
+ "test_internal_dups": 1,
+ "control_recall": 0.915,
+ "leaked_test_idx": [
+  14,
+  494,
+  611,
+  613
+ ],
+ "leak_type": {
+  "14": "ns",
+  "494": "es",
+  "611": "nc",
+  "613": "ns"
+ },
+ "pairs": {
+  "14": [
+   3265,
+   0.892
+  ],
+  "611": [
+   2395,
+   0.844
+  ],
+  "613": [
+   2472,
+   0.848
+  ]
+ },
+ "examples": [
+  {
+   "test": "I upprepade studier sedan b\u00f6rjan av 1980-talet har ledande experter kommit fram till att abort inte utg\u00f6r n\u00e5gon risk f\u00f6r kvinnors psykiska h\u00e4lsa.",
+   "train": "I upprepade studier sedan b\u00f6rjan av 1980-talet har ledande experter kommit fram till att abort inte utg\u00f6r n\u00e5gon fara f\u00f6r kvinnors psykiska h\u00e4lsa.",
+   "jaccard": 0.892,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Platser som g\u00f6r reklam f\u00f6r m\u00f6jligheten av m\u00e4nsklig kloning och en trend dyker upp: M\u00e5nga amerikaner f\u00f6rst\u00e5r inte vad kloning inneb\u00e4r, \u00e4n mindre hur riskfyllda djurf\u00f6rs\u00f6k...",
+   "train": "Platser som tippar m\u00f6jligheten av m\u00e4nsklig kloning och en trend dyker upp: M\u00e5nga amerikaner f\u00f6rst\u00e5r inte vad kloning inneb\u00e4r, \u00e4n mindre hur riskfyllda djurf\u00f6rs\u00f6k...",
+   "jaccard": 0.844,
+   "test_label": 2,
+   "train_label": 1
+  },
+  {
+   "test": "Ers\u00e4ttningskloning inneb\u00e4r ers\u00e4ttning av en kraftigt skadad, misslyckad eller misslyckad kropp genom kloning f\u00f6ljt av hel eller partiell hj\u00e4rntransplantation.",
+   "train": "Ers\u00e4ttningskloning skulle inneb\u00e4ra ers\u00e4ttning av en kraftigt skadad, misslyckad eller misslyckad kropp genom kloning f\u00f6ljt av hel eller partiell hj\u00e4rntransplantation.",
+   "jaccard": 0.848,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 9.6
+}

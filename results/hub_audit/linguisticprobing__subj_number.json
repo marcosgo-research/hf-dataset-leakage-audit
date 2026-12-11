@@ -1,0 +1,49 @@
+{
+ "dataset": "linguisticprobing__subj_number",
+ "hub_id": "tasksource/linguisticprobing",
+ "config": "subj_number",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 82010,
+ "n_test": 8149,
+ "n_train_raw": 82010,
+ "n_test_raw": 8149,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.00012271444348999877,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 597,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.00012271444348999877,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.00012271444348999877,
+ "test_internal_dups": 7,
+ "control_recall": 0.85,
+ "leaked_test_idx": [
+  2755
+ ],
+ "leak_type": {
+  "2755": "ns"
+ },
+ "pairs": {
+  "2755": [
+   30667,
+   0.857
+  ]
+ },
+ "examples": [
+  {
+   "test": "Footsteps sounded behind her.",
+   "train": "His footsteps sounded behind her.",
+   "jaccard": 0.857,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 43.1
+}

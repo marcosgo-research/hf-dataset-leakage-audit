@@ -1,0 +1,22 @@
+{
+ "dataset": "semeval2024-task8__subtaskc",
+ "hub_id": "d0rj/SemEval2024-task8",
+ "mode": "streaming",
+ "n_test": 11123,
+ "n_test_audit": 11123,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999989113612652,
+ "scripts": {
+  "LATIN": 1.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 16.4
+}

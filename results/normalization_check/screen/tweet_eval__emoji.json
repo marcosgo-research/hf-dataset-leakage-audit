@@ -1,0 +1,40 @@
+{
+ "dataset": "tweet_eval__emoji",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "mode": "streaming",
+ "n_test": 50000,
+ "n_test_audit": 50000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.99988687038001,
+ "scripts": {
+  "LATIN": 0.9999,
+  "HAN": 0.0,
+  "KANA": 0.0,
+  "CYRILLIC": 0.0,
+  "GREEK": 0.0,
+  "THAI": 0.0
+ },
+ "mark_share": 3.49264222705271e-05,
+ "mark_scripts": {
+  "GENERIC": 81,
+  "THAI": 11,
+  "MONGOLIAN": 3,
+  "MYANMAR": 2
+ },
+ "top_marks": {
+  "U+FE0F VARIATION SELECTOR-16": 73,
+  "U+0338 COMBINING LONG SOLIDUS OVERLAY": 7,
+  "U+0E49 THAI CHARACTER MAI THO": 4,
+  "U+180C MONGOLIAN FREE VARIATION SELECTOR TWO": 3,
+  "U+0E48 THAI CHARACTER MAI EK": 2,
+  "U+0E39 THAI CHARACTER SARA UU": 2,
+  "U+1039 MYANMAR SIGN VIRAMA": 2,
+  "U+0307 COMBINING DOT ABOVE": 1
+ },
+ "text_changed_share": 0.00152,
+ "n_exact_old": 71,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 71,
+ "any_leak_frac_audit": 0.0019,
+ "seconds": 11.9
+}

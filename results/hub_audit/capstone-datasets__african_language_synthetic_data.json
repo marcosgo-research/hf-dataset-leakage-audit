@@ -1,0 +1,62 @@
+{
+ "dataset": "capstone-datasets__african_language_synthetic_data",
+ "hub_id": "Similoluwa/capstone-datasets",
+ "config": "african_language_synthetic_data",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 2238,
+ "n_test": 640,
+ "n_train_raw": 2238,
+ "n_test_raw": 640,
+ "n_empty_test": 0,
+ "n_labels": 40,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.003125,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 2,
+ "near_leak_frac": 0.003125,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.003125,
+ "test_internal_dups": 0,
+ "control_recall": 0.88,
+ "leaked_test_idx": [
+  358,
+  539
+ ],
+ "leak_type": {
+  "358": "ns",
+  "539": "ns"
+ },
+ "pairs": {
+  "358": [
+   1268,
+   0.944
+  ],
+  "539": [
+   1882,
+   0.873
+  ]
+ },
+ "examples": [
+  {
+   "test": "ni nchi gani hutumia plagi za aina ya B",
+   "train": "ni nchi gani hutumia plagi za  aina ya H",
+   "jaccard": 0.944,
+   "test_label": 22,
+   "train_label": 22
+  },
+  {
+   "test": "Onyesha shughuli za kibenki nilizofanya siku ya jumanne.",
+   "train": "Onyesha shughuli za kibenki nilizofanya siku ya jumatatu.",
+   "jaccard": 0.873,
+   "test_label": 33,
+   "train_label": 33
+  }
+ ],
+ "seconds": 7.1
+}

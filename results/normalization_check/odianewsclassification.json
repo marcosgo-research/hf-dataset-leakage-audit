@@ -1,0 +1,86 @@
+{
+ "dataset": "odianewsclassification",
+ "hub_id": "mteb/OdiaNewsClassification",
+ "config": null,
+ "n_train": 15200,
+ "n_test": 2048,
+ "old_reproduces_audit": true,
+ "n_es_old": 4,
+ "n_ec_old": 2,
+ "n_es_fixed": 3,
+ "n_ec_fixed": 2,
+ "f_es_old": 0.001953125,
+ "f_ec_old": 0.0009765625,
+ "f_es_fixed": 0.00146484375,
+ "f_ec_fixed": 0.0009765625,
+ "f_es_audit": 0.001953125,
+ "f_ec_audit": 0.0009765625,
+ "f_ns_audit": 0.00146484375,
+ "f_nc_audit": 0.00048828125,
+ "any_leak_frac_audit": 0.0048828125,
+ "n_exact_old": 6,
+ "n_exact_fixed": 5,
+ "n_lost": 1,
+ "lost_share": 0.16666666666666666,
+ "transitions": {
+  "es->es": 3,
+  "ec->ec": 2,
+  "es->none": 1
+ },
+ "n_lost_jacc_ge_0.8": 0,
+ "n_lost_jacc_ge_0.8_same_label": 0,
+ "n_lost_optional_diacritics_only": 0,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.727,
+  "0.25": 0.727,
+  "0.5": 0.727,
+  "0.75": 0.727,
+  "0.9": 0.727
+ },
+ "raw_identical_share_old": 0.5,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.00439453125,
+ "any_leak_frac_old_recomputed": 0.0048828125,
+ "examples": [
+  {
+   "test_idx": 523,
+   "train_idx": 14614,
+   "test": " ବିନୁ ମଙ୍କଡ଼ ଟ୍ରଫିରେ ଓଡ଼ିଶା ପରାସ୍ତ ",
+   "train": " ବିନୁମଙ୍କଡ଼ ଟ୍ରଫିରେ ଓଡ଼ିଶା ପରାସ୍ତ ",
+   "old_norm": "ବ ନ ମଙ କଡ ଟ ରଫ ର ଓଡ ଶ ପର ସ ତ",
+   "jaccard_fixed": 0.727,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "lost": {
+  "523": [
+   14614,
+   0.727,
+   1
+  ]
+ },
+ "near_old_reproduces_audit": true,
+ "n_near_old_recomputed": 4,
+ "n_near_audit": 4,
+ "n_ns_fixed": 3,
+ "n_nc_fixed": 1,
+ "f_ns_fixed": 0.00146484375,
+ "f_nc_fixed": 0.00048828125,
+ "any_leak_frac_fixed": 0.00439453125,
+ "fixed_types_of_lost": {
+  "none": 1
+ },
+ "leak_type_fixed": {
+  "269": "es",
+  "307": "ec",
+  "333": "ns",
+  "975": "ns",
+  "1179": "ns",
+  "1392": "es",
+  "1394": "ec",
+  "1521": "es",
+  "1855": "nc"
+ },
+ "seconds": 19.8
+}

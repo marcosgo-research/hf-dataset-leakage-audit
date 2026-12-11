@@ -1,0 +1,127 @@
+{
+ "dataset": "multilingual-sentiment-classification__bam",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "config": "bam",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1569,
+ "n_test": 673,
+ "n_train_raw": 1569,
+ "n_test_raw": 673,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.010401188707280832,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 7,
+ "near_leak_frac": 0.010401188707280832,
+ "near_leak_same_label": 7,
+ "any_leak_frac": 0.010401188707280832,
+ "test_internal_dups": 0,
+ "control_recall": 0.78,
+ "leaked_test_idx": [
+  16,
+  18,
+  170,
+  215,
+  391,
+  429,
+  474
+ ],
+ "leak_type": {
+  "16": "ns",
+  "18": "ns",
+  "170": "ns",
+  "215": "ns",
+  "391": "ns",
+  "429": "ns",
+  "474": "ns"
+ },
+ "pairs": {
+  "16": [
+   802,
+   0.872
+  ],
+  "18": [
+   120,
+   0.812
+  ],
+  "170": [
+   1070,
+   0.907
+  ],
+  "215": [
+   1298,
+   0.917
+  ],
+  "391": [
+   419,
+   0.895
+  ],
+  "429": [
+   1162,
+   0.8
+  ],
+  "474": [
+   1242,
+   0.875
+  ]
+ },
+ "examples": [
+  {
+   "test": "team gladia c est la loi iba one fo saya",
+   "train": "team gladia c est la loi iba one fo sa ya",
+   "jaccard": 0.872,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "merci tg c est la loi iba one fosaya",
+   "train": "tg c est la loi iba one fosaya",
+   "jaccard": 0.812,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "super iba one monebo den fo saya du courage",
+   "train": "super iba one monebo den fo saya du courage iba one",
+   "jaccard": 0.907,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "iba one fo sayan",
+   "train": "iba one fo saya",
+   "jaccard": 0.917,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "adan do kankou moussa",
+   "train": "adan do kankou moussa 1",
+   "jaccard": 0.895,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "iba one adan",
+   "train": "iba one adando",
+   "jaccard": 0.8,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "adan do trop",
+   "train": "adan do tro",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 5.5
+}

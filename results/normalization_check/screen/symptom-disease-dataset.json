@@ -1,0 +1,21 @@
+{
+ "dataset": "symptom-disease-dataset",
+ "hub_id": "dux-tecblic/symptom-disease-dataset",
+ "mode": "streaming",
+ "n_test": 1409,
+ "n_test_audit": 1409,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 980,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 980,
+ "any_leak_frac_audit": 0.6976579134137686,
+ "seconds": 11.1
+}

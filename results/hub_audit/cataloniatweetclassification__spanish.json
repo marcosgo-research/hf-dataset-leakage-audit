@@ -1,0 +1,241 @@
+{
+ "dataset": "cataloniatweetclassification__spanish",
+ "hub_id": "mteb/CataloniaTweetClassification",
+ "config": "spanish",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 6046,
+ "n_test": 2016,
+ "n_train_raw": 6046,
+ "n_test_raw": 2016,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.000496031746031746,
+ "f_exact_conflict": 0.000496031746031746,
+ "f_near_same": 0.006944444444444444,
+ "f_near_conflict": 0.000992063492063492,
+ "train_internal_dups": 3,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.000992063492063492,
+ "exact_leak_same_label": 1,
+ "near_leak": 16,
+ "near_leak_frac": 0.007936507936507936,
+ "near_leak_same_label": 14,
+ "any_leak_frac": 0.008928571428571428,
+ "test_internal_dups": 0,
+ "control_recall": 0.905,
+ "leaked_test_idx": [
+  44,
+  67,
+  278,
+  358,
+  394,
+  491,
+  533,
+  684,
+  916,
+  1182,
+  1267,
+  1485,
+  1508,
+  1539,
+  1623,
+  1651,
+  1659,
+  1973
+ ],
+ "leak_type": {
+  "44": "ns",
+  "67": "ns",
+  "278": "ns",
+  "358": "ns",
+  "394": "ns",
+  "491": "ns",
+  "533": "ns",
+  "684": "ns",
+  "916": "ns",
+  "1182": "ns",
+  "1267": "ec",
+  "1485": "ns",
+  "1508": "ns",
+  "1539": "es",
+  "1623": "ns",
+  "1651": "nc",
+  "1659": "ns",
+  "1973": "nc"
+ },
+ "pairs": {
+  "44": [
+   2626,
+   0.81
+  ],
+  "67": [
+   5564,
+   0.931
+  ],
+  "278": [
+   5432,
+   0.85
+  ],
+  "358": [
+   2741,
+   0.806
+  ],
+  "394": [
+   844,
+   0.897
+  ],
+  "491": [
+   4265,
+   0.93
+  ],
+  "533": [
+   2810,
+   0.869
+  ],
+  "684": [
+   1473,
+   0.924
+  ],
+  "916": [
+   4383,
+   0.922
+  ],
+  "1182": [
+   2248,
+   0.866
+  ],
+  "1485": [
+   2805,
+   0.958
+  ],
+  "1508": [
+   3703,
+   0.838
+  ],
+  "1623": [
+   321,
+   0.924
+  ],
+  "1651": [
+   1609,
+   0.822
+  ],
+  "1659": [
+   1029,
+   0.941
+  ],
+  "1973": [
+   5473,
+   0.871
+  ]
+ },
+ "examples": [
+  {
+   "test": "Guaid\u00f3 llega al Aeropuerto de Maiquet\u00eda y pasa los controles sin ser detenido  https://t.co/jV8XsAnyyq",
+   "train": "Guaid\u00f3 llega al Aeropuerto de Maiquet\u00eda y pasa los controles sin ser detenido https://t.co/UEamUv7m7h",
+   "jaccard": 0.81,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "10/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric. #FreeTothom #UsVolemACasa  #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/g4t5tORc",
+   "train": "07/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric. #FreeTothom #UsVolemACasa  #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/g4ZB6qtz",
+   "jaccard": 0.931,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Testigos involucrados: ni mienten ni dicen la verdad, por Isabel Elbal, @isaelbal, socia del bufete Boye, Elbal y Asociados, encargado de la defensa de Carles Puigdemont, Meritxell Serret y Toni Com\u00edn en el juicio del 1-O https://t.co/w8FXRGs3d0 v\u00eda @Contrapoder_CM",
+   "train": "OPINI\u00d3N | Testigos involucrados: ni mienten ni dicen la verdad, por Isabel Elbal, @isaelbal, socia del bufete Boye, Elbal y Asociados, encargado de la defensa de Carles Puigdemont, Meritxell Serret y Toni Com\u00edn en el juicio del 1-O https://t.co/w2dTN6WmYD via @Contrapoder_CM",
+   "jaccard": 0.85,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "El Ej\u00e9rcito venezolano bloquea la entrada de ayuda humanitaria por Colombia https://t.co/EgDyNf9Dq8",
+   "train": "El Ej\u00e9rcito venezolano bloquea la entrada de ayuda humanitaria por Colombia  https://t.co/luTZzXqauN",
+   "jaccard": 0.806,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Dimecres a sessi\u00f3 control Congr\u00e9s @Esquerra_ERC far\u00e0 aquesta pregunta a @sanchezcastejon  \u00bfCu\u00e1l cree  q es la mejor f\u00f3rmula para que independentistas y no independentistas puedan decidir su futuro en igualdad de condiciones sin ver vulneradas sus leg\u00edtimas aspiraciones pol\u00edticas?",
+   "train": "Dimecres a sessi\u00f3 control Congr\u00e9s @Esquerra_ERC preguntar\u00e0 a @sanchezcastejon  \u00bfCu\u00e1l cree  q es la mejor f\u00f3rmula para que independentistas y no independentistas puedan decidir su futuro en igualdad de condiciones sin ver vulneradas sus leg\u00edtimas aspiraciones pol\u00edticas?",
+   "jaccard": 0.897,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "25/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs @fiscal_es Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric #FreeTothom #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/cjJg7Bkqqf",
+   "train": "15/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs @fiscal_es Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric #FreeTothom #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/c0s31mCVOo",
+   "jaccard": 0.93,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Ex portavoz parlamentaria con Rubalcaba, ha sido muy cr\u00edtica con el proceso independentista https://t.co/xVMUSeRn1Q",
+   "train": "RT @LaVanguardia: Ex portavoz parlamentaria con Rubalcaba, ha sido muy cr\u00edtica con el proceso independentista https://t.co/xVMUSeRn1Q",
+   "jaccard": 0.869,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "29/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs @fiscal_es Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric #FreeTothom #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/CXSpKOrQ12",
+   "train": "19/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs @fiscal_es Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric #FreeTothom #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/DBxjFwKYnx",
+   "jaccard": 0.924,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "N\u00e3o me sinto confort\u00e1vel em mostrar, mas temos que expor a verdade para a popula\u00e7\u00e3o ter conhecimento e sempre tomar suas prioridades. \u00c9 isto que tem virado muitos blocos de rua no carnaval brasileiro. Comentem e tirem suas conslus\u00f5es: https://t.co/u0qbPu9sie",
+   "train": "N\u00e3o me sinto confort\u00e1vel em mostrar, mas temos que expor a verdade para a popula\u00e7\u00e3o ter conhecimento e sempre tomar suas prioridades. \u00c9 isto que tem virado muitos blocos de rua no carnaval brasileiro. Comentem e tirem suas conslus\u00f5es: https://t.co/Pzegd17R8D",
+   "jaccard": 0.922,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Muchas relaciones amorosas est\u00e1n basadas en un ideario que las conduce al sufrimiento https://t.co/2uWXPvl3Wi",
+   "train": "RT @LaVanguardia: Muchas relaciones amorosas est\u00e1n basadas en un ideario que las conduce al sufrimiento https://t.co/2uWXPvl3Wi",
+   "jaccard": 0.866,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "TVE no pregunta a Irene Montero por el important\u00edsimo boicot medi\u00e1tico a su partido que la propia RTVE reconoce pero le pregunta por su casa y por un pa\u00eds a 7.000 km...  #MonteroEnRTVE #28A   https://t.co/l6oa1I4Lpo",
+   "train": "TVE no pregunta a irenemontero por el important\u00edsimo boicot medi\u00e1tico a su partido que la propia RTVE reconoce pero le pregunta por su casa y por un pa\u00eds a 7.000 km...  #MonteroEnRTVE #28A   https://t.co/l6oa1I4Lpo",
+   "jaccard": 0.958,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "RT @LaVanguardia: Un Boeing 747 hundido deliberadamente ser\u00e1 la principal atracci\u00f3n https://t.co/JmnOXaUfPm",
+   "train": "Un Boeing 747 hundido deliberadamente ser\u00e1 la principal atracci\u00f3n https://t.co/JmnOXaUfPm",
+   "jaccard": 0.838,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "26/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs @fiscal_es Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric #FreeTothom #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/wyOYwZwXI6",
+   "train": "16/09/18 @sanchezcastejon @meritxell_batet @desdelamoncloa @justiciagob @PoderJudicialEs @fiscal_es Seguimos a la espera de la liberaci\u00f3n de los 9 rehenes que el Estado tiene secuestrados en Lledoners, Puig de les Basses y Mas d'Enric #FreeTothom #LlibertatPresosPol\u00edtics \ud83c\udf97 https://t.co/jEF1FyQoc4",
+   "jaccard": 0.924,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "TV-3 reconoce por primera vez que la declaraci\u00f3n de independencia fue 'fake' https://t.co/GaflzibJQs",
+   "train": "TV-3 reconoce por primera vez que la declaraci\u00f3n de independencia fue 'fake' https://t.co/GD0wcTG9Ye",
+   "jaccard": 0.822,
+   "test_label": 2,
+   "train_label": 1
+  },
+  {
+   "test": "Los partidos independentistas que tanto gritan contra el 155 hacen todo para no evitarlo. Lo hicieron con la DUI. Lo hacen tumbando el gobierno de Pedro pedrosanchez. Abriendo la puerta a las derechas. No aprenden, han llegado a su m\u00e1ximo nivel de incompetencia. #28A",
+   "train": "Los partidos independentistas que tanto gritan contra el 155 hacen todo para no evitarlo. Lo hicieron con la DUI. Lo hacen tumbando el gobierno de Pedro S\u00e1nchez. Abriendo la puerta a las derechas. No aprenden, han llegado a su m\u00e1ximo nivel de incompetencia. #28A",
+   "jaccard": 0.941,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 10.8
+}

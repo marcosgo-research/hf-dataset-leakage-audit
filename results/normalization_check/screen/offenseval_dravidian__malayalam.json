@@ -1,0 +1,34 @@
+{
+ "dataset": "offenseval_dravidian__malayalam",
+ "hub_id": "community-datasets/offenseval_dravidian",
+ "mode": "streaming",
+ "n_test": 1999,
+ "n_test_audit": 1999,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.7198733191865982,
+ "scripts": {
+  "LATIN": 0.7199,
+  "MALAYALAM": 0.28,
+  "ARABIC": 0.0002
+ },
+ "mark_share": 0.16221991682848758,
+ "mark_scripts": {
+  "MALAYALAM": 18295
+ },
+ "top_marks": {
+  "U+0D4D MALAYALAM SIGN VIRAMA": 6830,
+  "U+0D3F MALAYALAM VOWEL SIGN I": 2928,
+  "U+0D41 MALAYALAM VOWEL SIGN U": 2018,
+  "U+0D3E MALAYALAM VOWEL SIGN AA": 1941,
+  "U+0D46 MALAYALAM VOWEL SIGN E": 1225,
+  "U+0D02 MALAYALAM SIGN ANUSVARA": 1059,
+  "U+0D4B MALAYALAM VOWEL SIGN OO": 779,
+  "U+0D47 MALAYALAM VOWEL SIGN EE": 562
+ },
+ "text_changed_share": 0.38319159579789897,
+ "n_exact_old": 951,
+ "exact_changed_share": 0.35331230283911674,
+ "exact_leak_audit": 951,
+ "any_leak_frac_audit": 0.47723861930965483,
+ "seconds": 10.0
+}

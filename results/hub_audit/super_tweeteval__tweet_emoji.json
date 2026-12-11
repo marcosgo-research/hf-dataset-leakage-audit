@@ -1,0 +1,243 @@
+{
+ "dataset": "super_tweeteval__tweet_emoji",
+ "hub_id": "cardiffnlp/super_tweeteval",
+ "config": "tweet_emoji",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 50000,
+ "n_test": 50000,
+ "n_train_raw": 50000,
+ "n_test_raw": 50000,
+ "n_empty_test": 0,
+ "n_labels": 100,
+ "f_exact_same": 2e-05,
+ "f_exact_conflict": 4e-05,
+ "f_near_same": 0.00016,
+ "f_near_conflict": 0.00016,
+ "train_internal_dups": 2,
+ "exact_leak": 3,
+ "exact_leak_frac": 6e-05,
+ "exact_leak_same_label": 1,
+ "near_leak": 16,
+ "near_leak_frac": 0.00032,
+ "near_leak_same_label": 8,
+ "any_leak_frac": 0.00038,
+ "test_internal_dups": 0,
+ "control_recall": 0.825,
+ "leaked_test_idx": [
+  1470,
+  3610,
+  14262,
+  14272,
+  16526,
+  16562,
+  19627,
+  20764,
+  29755,
+  34442,
+  37394,
+  37509,
+  40550,
+  41465,
+  44510,
+  45235,
+  46662,
+  49363,
+  49921
+ ],
+ "leak_type": {
+  "1470": "ec",
+  "3610": "ns",
+  "14262": "nc",
+  "14272": "nc",
+  "16526": "nc",
+  "16562": "ns",
+  "19627": "ns",
+  "20764": "es",
+  "29755": "nc",
+  "34442": "ec",
+  "37394": "nc",
+  "37509": "ns",
+  "40550": "ns",
+  "41465": "nc",
+  "44510": "ns",
+  "45235": "ns",
+  "46662": "nc",
+  "49363": "nc",
+  "49921": "ns"
+ },
+ "pairs": {
+  "3610": [
+   18622,
+   0.958
+  ],
+  "14262": [
+   15869,
+   0.833
+  ],
+  "14272": [
+   15069,
+   0.9
+  ],
+  "16526": [
+   21903,
+   0.857
+  ],
+  "16562": [
+   4029,
+   0.859
+  ],
+  "19627": [
+   32480,
+   0.899
+  ],
+  "29755": [
+   32024,
+   0.818
+  ],
+  "37394": [
+   3432,
+   0.968
+  ],
+  "37509": [
+   37248,
+   0.941
+  ],
+  "40550": [
+   18622,
+   0.958
+  ],
+  "41465": [
+   42550,
+   0.893
+  ],
+  "44510": [
+   3788,
+   0.966
+  ],
+  "45235": [
+   4029,
+   0.866
+  ],
+  "46662": [
+   15869,
+   0.833
+  ],
+  "49363": [
+   30996,
+   0.828
+  ],
+  "49921": [
+   27942,
+   0.978
+  ]
+ },
+ "examples": [
+  {
+   "test": "32 I vote #MTVLAHITMYUNIVERSE (@BTS_twt) as this year's Hit Global Del Ano at the #PremiosMTVMiaw 2022 ",
+   "train": "47 I vote #MTVLAHITMYUNIVERSE (@BTS_twt) as this year's Hit Global Del Ano at the #PremiosMTVMiaw 2022 ",
+   "jaccard": 0.958,
+   "test_label": 98,
+   "train_label": 98
+  },
+  {
+   "test": "REQUEST @user @MTV #FridayLivestream 52",
+   "train": "REQUEST @user @MTV #FridayLivestream K100",
+   "jaccard": 0.833,
+   "test_label": 2,
+   "train_label": 31
+  },
+  {
+   "test": "I miss youuuu.. ",
+   "train": "I MISS YOUUUUUUU. ",
+   "jaccard": 0.9,
+   "test_label": 68,
+   "train_label": 27
+  },
+  {
+   "test": "REQUEST @user @MTV #FridayLivestream 84",
+   "train": "REQUEST @user @MTV #FridayLivestream 253 ",
+   "jaccard": 0.857,
+   "test_label": 59,
+   "train_label": 94
+  },
+  {
+   "test": "my worst fear is dying in a car crash while listening to modest mouse and at my funeral i get fucking cremated to one chance ",
+   "train": "my worst fear is dying in a car crash while listening to modest mouse and at my funeral i get fucking cremated to float on ",
+   "jaccard": 0.859,
+   "test_label": 83,
+   "train_label": 83
+  },
+  {
+   "test": "18. I vote for #BUTTER by @BTS_twt as #TheMusicVideo of 2021 at the #PCAs ",
+   "train": "\u0686\u0627\u0631\u062f\u0647 I vote for #BUTTER by @BTS_twt as #TheMusicVideo of 2021 at the #PCAs ",
+   "jaccard": 0.899,
+   "test_label": 98,
+   "train_label": 98
+  },
+  {
+   "test": "mes flashbacks...",
+   "train": "Les flashbacks ",
+   "jaccard": 0.818,
+   "test_label": 13,
+   "train_label": 56
+  },
+  {
+   "test": "I\u2019m voting for BLACKPINK (#BLACKPINK / @BLACKPINK ) for Favorite K-Pop Artist at the #AMAs ! ",
+   "train": "I\u2019m voting for BLACKPINK (#BLACKPINK /@BLACKPINK) for Favorite K-Pop Artist at the #AMAs (4) ",
+   "jaccard": 0.968,
+   "test_label": 37,
+   "train_label": 79
+  },
+  {
+   "test": "14 I vote for #BTSARMY as the #BestFanArmy at the #iHeartAwards 2022 (@BTS_twt) ",
+   "train": "13\u2661 I vote for #BTSARMY as the #BestFanArmy at the #iHeartAwards 2022 (@BTS_twt) ",
+   "jaccard": 0.941,
+   "test_label": 98,
+   "train_label": 98
+  },
+  {
+   "test": "26 I vote #MTVLAHITMYUNIVERSE (@BTS_twt) as this year's Hit Global Del Ano at the #PremiosMTVMiaw 2022 ",
+   "train": "47 I vote #MTVLAHITMYUNIVERSE (@BTS_twt) as this year's Hit Global Del Ano at the #PremiosMTVMiaw 2022 ",
+   "jaccard": 0.958,
+   "test_label": 98,
+   "train_label": 98
+  },
+  {
+   "test": "Hear about the new restaurant called by \u201cKarma\u201d There\u2019s no menu \u201cYou get what you deserve\u201d ",
+   "train": "Hear about the new restaurant called Karma? . . . . . . . . . . . . . . . . . There\u2019s no menu - you get what you deserve. ",
+   "jaccard": 0.893,
+   "test_label": 66,
+   "train_label": 70
+  },
+  {
+   "test": "20 I vote #LeftandRight as #TheMusicVideo of the year at the 2022 People\u2019s Choice Awards (#PCAs). ",
+   "train": "6 I vote #LeftandRight as #TheMusicVideo of the year at the 2022 People\u2019s Choice Awards (#PCAs). ",
+   "jaccard": 0.966,
+   "test_label": 98,
+   "train_label": 98
+  },
+  {
+   "test": "my worst fear is dying in a car crash while listening to modest mouse and at my funeral i get fucking cremated to dashboard ",
+   "train": "my worst fear is dying in a car crash while listening to modest mouse and at my funeral i get fucking cremated to float on ",
+   "jaccard": 0.866,
+   "test_label": 83,
+   "train_label": 83
+  },
+  {
+   "test": "REQUEST @user @MTV #FridayLivestream 43",
+   "train": "REQUEST @user @MTV #FridayLivestream K100",
+   "jaccard": 0.833,
+   "test_label": 2,
+   "train_label": 31
+  },
+  {
+   "test": "Good morning, have a nice day loff ",
+   "train": "good morning.... have a nice day ",
+   "jaccard": 0.828,
+   "test_label": 64,
+   "train_label": 8
+  }
+ ],
+ "seconds": 47.4
+}

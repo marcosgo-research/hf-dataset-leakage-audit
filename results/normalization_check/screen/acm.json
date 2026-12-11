@@ -1,0 +1,26 @@
+{
+ "dataset": "acm",
+ "hub_id": "waashk/acm",
+ "mode": "streaming",
+ "n_test": 24897,
+ "n_test_audit": 24897,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999524888666733,
+ "scripts": {
+  "LATIN": 1.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 1.1522451092668276e-07,
+ "mark_scripts": {
+  "SAMARITAN": 1
+ },
+ "top_marks": {
+  "U+0821 SAMARITAN VOWEL SIGN OVERLONG A": 1
+ },
+ "text_changed_share": 4.016548178495401e-05,
+ "n_exact_old": 24897,
+ "exact_changed_share": 4.016548178495401e-05,
+ "exact_leak_audit": 24897,
+ "any_leak_frac_audit": 1.0,
+ "seconds": 20.8
+}

@@ -1,0 +1,35 @@
+{
+ "dataset": "prism-hinglish-hate-speech",
+ "hub_id": "pankajbiswas6/prism-hinglish-hate-speech",
+ "mode": "streaming",
+ "n_test": 8852,
+ "n_test_audit": 8852,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.8583053985953785,
+ "scripts": {
+  "LATIN": 0.8583,
+  "DEVANAGARI": 0.1417,
+  "ARABIC": 0.0,
+  "GENERIC": 0.0
+ },
+ "mark_share": 0.08567352148841904,
+ "mark_scripts": {
+  "DEVANAGARI": 92354
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 21065,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 14584,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 10628,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 8916,
+  "U+094D DEVANAGARI SIGN VIRAMA": 8761,
+  "U+093F DEVANAGARI VOWEL SIGN I": 8570,
+  "U+094B DEVANAGARI VOWEL SIGN O": 7919,
+  "U+0948 DEVANAGARI VOWEL SIGN AI": 3991
+ },
+ "text_changed_share": 0.32760957975598737,
+ "n_exact_old": 32,
+ "exact_changed_share": 0.84375,
+ "exact_leak_audit": 32,
+ "any_leak_frac_audit": 0.01016719385449616,
+ "seconds": 11.9
+}

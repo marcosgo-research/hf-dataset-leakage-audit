@@ -1,0 +1,49 @@
+{
+ "dataset": "dbpediaclassification",
+ "hub_id": "mteb/DBpediaClassification",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 2048,
+ "n_test": 2048,
+ "n_train_raw": 2048,
+ "n_test_raw": 2048,
+ "n_empty_test": 0,
+ "n_labels": 14,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.00048828125,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.00048828125,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.00048828125,
+ "test_internal_dups": 0,
+ "control_recall": 0.925,
+ "leaked_test_idx": [
+  1014
+ ],
+ "leak_type": {
+  "1014": "ns"
+ },
+ "pairs": {
+  "1014": [
+   1330,
+   0.847
+  ]
+ },
+ "examples": [
+  {
+   "test": " Turbonilla gofasi is a species of sea snail a marine gastropod mollusk in the family Pyramidellidae the pyrams and their allies.",
+   "train": " Turbonilla perelloi is a species of sea snail a marine gastropod mollusk in the family Pyramidellidae the pyrams and their allies.",
+   "jaccard": 0.847,
+   "test_label": 9,
+   "train_label": 9
+  }
+ ],
+ "seconds": 7.3
+}

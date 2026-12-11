@@ -1,0 +1,693 @@
+{
+ "dataset": "wikisqe_experiment__original_research",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "original research",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 136898,
+ "n_test": 1000,
+ "n_train_raw": 136898,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.036,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.08,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 2655,
+ "exact_leak": 36,
+ "exact_leak_frac": 0.036,
+ "exact_leak_same_label": 36,
+ "near_leak": 80,
+ "near_leak_frac": 0.08,
+ "near_leak_same_label": 80,
+ "any_leak_frac": 0.116,
+ "test_internal_dups": 1,
+ "control_recall": 0.915,
+ "leaked_test_idx": [
+  10,
+  12,
+  29,
+  34,
+  58,
+  70,
+  74,
+  79,
+  91,
+  99,
+  102,
+  108,
+  126,
+  127,
+  129,
+  132,
+  138,
+  151,
+  158,
+  162,
+  165,
+  203,
+  205,
+  208,
+  210,
+  215,
+  225,
+  229,
+  233,
+  243,
+  260,
+  266,
+  273,
+  277,
+  282,
+  319,
+  327,
+  330,
+  337,
+  341,
+  354,
+  362,
+  364,
+  373,
+  376,
+  377,
+  381,
+  385,
+  389,
+  414,
+  446,
+  448,
+  449,
+  457,
+  461,
+  467,
+  471,
+  478,
+  487,
+  498,
+  519,
+  538,
+  561,
+  562,
+  569,
+  574,
+  575,
+  580,
+  582,
+  583,
+  590,
+  592,
+  597,
+  625,
+  633,
+  634,
+  640,
+  647,
+  656,
+  662,
+  665,
+  685,
+  738,
+  746,
+  749,
+  753,
+  757,
+  763,
+  766,
+  769,
+  770,
+  771,
+  774,
+  776,
+  780,
+  781,
+  791,
+  793,
+  794,
+  800,
+  804,
+  820,
+  821,
+  833,
+  849,
+  883,
+  891,
+  908,
+  918,
+  920,
+  921,
+  949,
+  979,
+  980,
+  982,
+  986
+ ],
+ "leak_type": {
+  "10": "ns",
+  "12": "ns",
+  "29": "ns",
+  "34": "ns",
+  "58": "ns",
+  "70": "ns",
+  "74": "ns",
+  "79": "ns",
+  "91": "ns",
+  "99": "ns",
+  "102": "es",
+  "108": "ns",
+  "126": "es",
+  "127": "ns",
+  "129": "ns",
+  "132": "ns",
+  "138": "ns",
+  "151": "ns",
+  "158": "ns",
+  "162": "ns",
+  "165": "ns",
+  "203": "ns",
+  "205": "ns",
+  "208": "es",
+  "210": "es",
+  "215": "ns",
+  "225": "ns",
+  "229": "es",
+  "233": "ns",
+  "243": "ns",
+  "260": "ns",
+  "266": "es",
+  "273": "ns",
+  "277": "ns",
+  "282": "es",
+  "319": "ns",
+  "327": "es",
+  "330": "ns",
+  "337": "ns",
+  "341": "ns",
+  "354": "ns",
+  "362": "es",
+  "364": "es",
+  "373": "ns",
+  "376": "es",
+  "377": "ns",
+  "381": "es",
+  "385": "ns",
+  "389": "ns",
+  "414": "ns",
+  "446": "es",
+  "448": "ns",
+  "449": "ns",
+  "457": "ns",
+  "461": "ns",
+  "467": "ns",
+  "471": "ns",
+  "478": "ns",
+  "487": "ns",
+  "498": "ns",
+  "519": "ns",
+  "538": "ns",
+  "561": "ns",
+  "562": "ns",
+  "569": "es",
+  "574": "es",
+  "575": "ns",
+  "580": "ns",
+  "582": "ns",
+  "583": "es",
+  "590": "ns",
+  "592": "es",
+  "597": "es",
+  "625": "ns",
+  "633": "ns",
+  "634": "es",
+  "640": "es",
+  "647": "ns",
+  "656": "es",
+  "662": "ns",
+  "665": "ns",
+  "685": "ns",
+  "738": "es",
+  "746": "ns",
+  "749": "ns",
+  "753": "ns",
+  "757": "ns",
+  "763": "ns",
+  "766": "es",
+  "769": "es",
+  "770": "ns",
+  "771": "ns",
+  "774": "ns",
+  "776": "ns",
+  "780": "ns",
+  "781": "ns",
+  "791": "es",
+  "793": "es",
+  "794": "es",
+  "800": "ns",
+  "804": "es",
+  "820": "ns",
+  "821": "es",
+  "833": "ns",
+  "849": "ns",
+  "883": "ns",
+  "891": "ns",
+  "908": "es",
+  "918": "es",
+  "920": "es",
+  "921": "es",
+  "949": "es",
+  "979": "ns",
+  "980": "es",
+  "982": "ns",
+  "986": "es"
+ },
+ "pairs": {
+  "10": [
+   38283,
+   0.877
+  ],
+  "12": [
+   33891,
+   0.959
+  ],
+  "29": [
+   121513,
+   0.858
+  ],
+  "34": [
+   66548,
+   0.904
+  ],
+  "58": [
+   126930,
+   0.927
+  ],
+  "70": [
+   33891,
+   0.959
+  ],
+  "74": [
+   17434,
+   0.82
+  ],
+  "79": [
+   29688,
+   0.914
+  ],
+  "91": [
+   54459,
+   0.962
+  ],
+  "99": [
+   74450,
+   0.963
+  ],
+  "108": [
+   11355,
+   0.882
+  ],
+  "127": [
+   64084,
+   0.859
+  ],
+  "129": [
+   51855,
+   0.926
+  ],
+  "132": [
+   43984,
+   0.969
+  ],
+  "138": [
+   40782,
+   0.952
+  ],
+  "151": [
+   108956,
+   0.934
+  ],
+  "158": [
+   101049,
+   0.967
+  ],
+  "162": [
+   103960,
+   0.887
+  ],
+  "165": [
+   11031,
+   0.824
+  ],
+  "203": [
+   31085,
+   0.868
+  ],
+  "205": [
+   106322,
+   0.861
+  ],
+  "215": [
+   47708,
+   0.852
+  ],
+  "225": [
+   6157,
+   0.831
+  ],
+  "233": [
+   1087,
+   0.807
+  ],
+  "243": [
+   89789,
+   0.837
+  ],
+  "260": [
+   28920,
+   0.917
+  ],
+  "273": [
+   92309,
+   0.936
+  ],
+  "277": [
+   50806,
+   0.885
+  ],
+  "319": [
+   125905,
+   0.844
+  ],
+  "330": [
+   129227,
+   0.939
+  ],
+  "337": [
+   115503,
+   0.97
+  ],
+  "341": [
+   51883,
+   0.901
+  ],
+  "354": [
+   18120,
+   0.833
+  ],
+  "373": [
+   58370,
+   0.933
+  ],
+  "377": [
+   8806,
+   0.948
+  ],
+  "385": [
+   42331,
+   0.841
+  ],
+  "389": [
+   51822,
+   0.897
+  ],
+  "414": [
+   41041,
+   0.971
+  ],
+  "448": [
+   54215,
+   0.87
+  ],
+  "449": [
+   101348,
+   0.894
+  ],
+  "457": [
+   133816,
+   0.909
+  ],
+  "461": [
+   28086,
+   0.958
+  ],
+  "467": [
+   67089,
+   0.908
+  ],
+  "471": [
+   73080,
+   0.9
+  ],
+  "478": [
+   56719,
+   0.986
+  ],
+  "487": [
+   26844,
+   0.949
+  ],
+  "498": [
+   74191,
+   0.922
+  ],
+  "519": [
+   40901,
+   0.97
+  ],
+  "538": [
+   83732,
+   0.903
+  ],
+  "561": [
+   130330,
+   0.944
+  ],
+  "562": [
+   81471,
+   0.903
+  ],
+  "575": [
+   4411,
+   0.937
+  ],
+  "580": [
+   131150,
+   0.889
+  ],
+  "582": [
+   76196,
+   0.904
+  ],
+  "590": [
+   50600,
+   0.935
+  ],
+  "625": [
+   29109,
+   0.926
+  ],
+  "633": [
+   67609,
+   0.815
+  ],
+  "647": [
+   79737,
+   0.865
+  ],
+  "662": [
+   29618,
+   0.891
+  ],
+  "665": [
+   37383,
+   0.9
+  ],
+  "685": [
+   60734,
+   0.887
+  ],
+  "746": [
+   110824,
+   0.813
+  ],
+  "749": [
+   65086,
+   0.936
+  ],
+  "753": [
+   68325,
+   0.964
+  ],
+  "757": [
+   33152,
+   0.873
+  ],
+  "763": [
+   84275,
+   0.921
+  ],
+  "770": [
+   24576,
+   0.827
+  ],
+  "771": [
+   101386,
+   0.845
+  ],
+  "774": [
+   27662,
+   0.954
+  ],
+  "776": [
+   55010,
+   0.851
+  ],
+  "780": [
+   73413,
+   0.888
+  ],
+  "781": [
+   82780,
+   0.926
+  ],
+  "800": [
+   40364,
+   0.907
+  ],
+  "820": [
+   31265,
+   0.86
+  ],
+  "833": [
+   103224,
+   0.867
+  ],
+  "849": [
+   46516,
+   0.851
+  ],
+  "883": [
+   93926,
+   0.848
+  ],
+  "891": [
+   100794,
+   0.952
+  ],
+  "979": [
+   90495,
+   0.93
+  ],
+  "982": [
+   81398,
+   0.897
+  ]
+ },
+ "examples": [
+  {
+   "test": "Xavi Goal 3'Deco Goal 13'Deco Booked in the 42dinal/th minute 42'Deco Goal 61'",
+   "train": "Xavi Goal 3'Deco Goal 13'Deco Goal 61'Deco Booked in the 42dinal/th minute 42'",
+   "jaccard": 0.877,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The word bergamot is etymologically derived from bergomotta in Italian, originating from Bergamo, a town in Italy; earlier (1610) references exist indicating derivation from Turkish beg-armudi \"prince's pear\" or \"prince of pears.\"",
+   "train": "The word bergamot is etymologically derived from bergomotta in Italian, origining from Bergamo, a town in Italy; earlier (1610) references exist indicating derivation from Turkish beg-armudi \"prince's pear\" or \"prince of pears.",
+   "jaccard": 0.959,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Other forms of pica include the compulsion of eating one's own hair (also trichophagia and Rapunzel syndrome), which can form a hairball (trichobezoar) in the stomach.",
+   "train": "Other forms of pica include the compulsion of eating one's own hair (also trichophagia and Desirae syndrome), which can form a hairball (trichobezoar) in the stomach.",
+   "jaccard": 0.858,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Brett Evans Scored in the 49dinal/th minute 49'Eduardo Ferreira Scored in the 90dinal/th minute 90'Mabhuti Khanyeza Scored in the 120dinal/th minute 120'",
+   "train": "Brett Evans Scored in the 49dinal/th minute 49'Eduardo Ferreira Scored in the 90dinal/th minute 90'Mabhuti Khenyeza Scored in the 120dinal/th minute 120'",
+   "jaccard": 0.904,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "D. Alegre Field goal scored in the 64dinal/th minutes 64'",
+   "train": "David ALEGRE Field goal scored in the 64dinal/th minutes 64'",
+   "jaccard": 0.927,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The word bergamot is etymologically derived from bergomotta in Italian, originating from Bergamo, a town in Italy; earlier (1610) references exist indicating derivation from Turkish beg-armudi \"prince's pear\" or \"prince of pears.",
+   "train": "The word bergamot is etymologically derived from bergomotta in Italian, origining from Bergamo, a town in Italy; earlier (1610) references exist indicating derivation from Turkish beg-armudi \"prince's pear\" or \"prince of pears.",
+   "jaccard": 0.959,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Baudet Sent off in the 18dinal/th minute 18'Carrington Booked in the 19dinal/th minute 19'Daniel Scored in the 30dinal/th minute 30'Daniel Booked in the 69dinal/th minute 69'O'Connor Booked in the 70dinal/th minute 70'",
+   "train": "Baudet Sent off in the 18dinal/th minute 18'Carrington Booked in the 19dinal/th minute 19'Daniel Goal 30'Daniel Booked in the 69dinal/th minute 69'O'Connor Booked in the 70dinal/th minute 70'",
+   "jaccard": 0.82,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Trump's narrow victory continued Florida's tradition of being a swing state in presidential elections, having not voted for a losing candidate since 1992.",
+   "train": "Trump's victory continued Florida's tradition of being a swing state in presidential elections, having not voted for a losing candidate since 1992.",
+   "jaccard": 0.914,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "G\u00f3mez Goal 2'Dias Booked in the 10dinal/th minute 10'Araujo Goal 110' Goal 112' Goal 113' Goal 119'",
+   "train": "G\u00f3mez Goal 2'Dias Booked in the 10dinal/th minute 10'Araujo Goal 110' Goal 112' Goal 113' Goal 129'",
+   "jaccard": 0.962,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Member of the U.S. House of Representatives from ]1847 - 1848",
+   "train": "Member of the U.S. House of Representatives from ]1847 - 1849",
+   "jaccard": 0.963,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The tiny shrimp appear only during the rainy season, and it is believed that the adult shrimp die when the pools dry up, leaving behind eggs to survive until the next rains.they do not play ps3.",
+   "train": "The tiny shrimp appear only during the rainy season, and it is believed that the adult shrimp die when the pools dry up, leaving behind eggs to survive until the next rains.",
+   "jaccard": 0.882,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Clinton, though, won with a plurality in Plymouth County, the first time since 1992 that any of Massachusetts's counties failed to give a Democratic candidate a majority of the vote, although the county had swung 3% Democratic from the last election.Plymouth County in that election was also Bill Cli",
+   "train": "Clinton, though, won with a plurality in Plymouth County, the first time since 1992 that any of Massachusetts's counties failed to give a Democratic candidate a majority of the vote, although the county had swung 3% Democratic from the last election.",
+   "jaccard": 0.859,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Bianchi Goal 13' Modesto Booked in the 30dinal/th minute 30' Amoruso Goal 54' Goal 71' (pen.)",
+   "train": "Bianchi Goal 13' Modesto Booked in the 30dinal/th minute 30' Amoruso Goal 54' Amoruso Goal 71' (pen.)",
+   "jaccard": 0.926,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Member of the U.S. House of Representatives from ]January 3, 1979 \u2013 January 3, 1997",
+   "train": "Member of the U.S. House of Representatives from ]January 3, 1979\u2013January 3, 1993",
+   "jaccard": 0.969,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Because of this, the waiting lists for the PSS were long, especially in areas like Navarre, where pacifism, Basque nationalism and a low unemployment rate discouraged young males from the army.",
+   "train": "Because of this, the waiting lists for the PSS were long, especially in areas like Navarre, wherepacifism, Basque nationalism and a low unemployment rate discouraged young males from the army.",
+   "jaccard": 0.952,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 117.2
+}

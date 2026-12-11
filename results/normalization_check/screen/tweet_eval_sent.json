@@ -1,0 +1,31 @@
+{
+ "dataset": "tweet_eval_sent",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "mode": "streaming",
+ "n_test": 12284,
+ "n_test_audit": 12284,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9998176901684045,
+ "scripts": {
+  "LATIN": 0.9998,
+  "ARABIC": 0.0001,
+  "HAN": 0.0,
+  "CYRILLIC": 0.0,
+  "KANA": 0.0,
+  "HANGUL": 0.0
+ },
+ "mark_share": 1.3463555837292928e-05,
+ "mark_scripts": {
+  "GENERIC": 12
+ },
+ "top_marks": {
+  "U+FE0F VARIATION SELECTOR-16": 6,
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 6
+ },
+ "text_changed_share": 0.00016281341582546403,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 9.4
+}

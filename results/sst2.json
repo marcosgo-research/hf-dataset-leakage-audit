@@ -1,0 +1,24 @@
+{
+ "dataset": "sst2",
+ "hub_id": "stanfordnlp/sst2",
+ "config": null,
+ "train_split": "train",
+ "test_split": "validation",
+ "n_train": 67349,
+ "n_test": 872,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0022935779816513763,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0022935779816513763,
+ "test_internal_dups": 0,
+ "control_recall": 0.885,
+ "leaked_test_idx": [
+  203,
+  289
+ ],
+ "examples": [],
+ "seconds": 44.8
+}

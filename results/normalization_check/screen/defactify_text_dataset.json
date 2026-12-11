@@ -1,0 +1,26 @@
+{
+ "dataset": "defactify_text_dataset",
+ "hub_id": "Rajarshi-Roy-research/Defactify_Text_Dataset",
+ "mode": "streaming",
+ "n_test": 10963,
+ "n_test_audit": 10963,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9998614489636091,
+ "scripts": {
+  "LATIN": 0.9999,
+  "HAN": 0.0001,
+  "GREEK": 0.0,
+  "GENERIC": 0.0,
+  "CYRILLIC": 0.0,
+  "ARABIC": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 2,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.0032837726899571287,
+ "seconds": 26.0
+}

@@ -1,0 +1,31 @@
+{
+ "dataset": "amazonreviewsclassification__ja",
+ "hub_id": "mteb/AmazonReviewsClassification",
+ "mode": "streaming",
+ "n_test": 5000,
+ "n_test_audit": 5000,
+ "dominant_script": "KANA",
+ "dominant_script_share": 0.7076770654905074,
+ "scripts": {
+  "KANA": 0.7077,
+  "HAN": 0.2753,
+  "LATIN": 0.0164,
+  "IDEOGRAPHIC": 0.0005,
+  "GREEK": 0.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 7.868083708542574e-06,
+ "mark_scripts": {
+  "GENERIC": 4
+ },
+ "top_marks": {
+  "U+309A COMBINING KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK": 3,
+  "U+FE0F VARIATION SELECTOR-16": 1
+ },
+ "text_changed_share": 0.0008,
+ "n_exact_old": 6,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 6,
+ "any_leak_frac_audit": 0.0018,
+ "seconds": 10.6
+}

@@ -1,0 +1,176 @@
+{
+ "dataset": "auditor_sentiment",
+ "hub_id": "FinanceInc/auditor_sentiment",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3877,
+ "n_test": 969,
+ "n_train_raw": 3877,
+ "n_test_raw": 969,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0041279669762641896,
+ "f_exact_conflict": 0.0010319917440660474,
+ "f_near_same": 0.008255933952528379,
+ "f_near_conflict": 0.0020639834881320948,
+ "train_internal_dups": 6,
+ "exact_leak": 5,
+ "exact_leak_frac": 0.005159958720330237,
+ "exact_leak_same_label": 4,
+ "near_leak": 10,
+ "near_leak_frac": 0.010319917440660475,
+ "near_leak_same_label": 8,
+ "any_leak_frac": 0.015479876160990712,
+ "test_internal_dups": 0,
+ "control_recall": 0.87,
+ "leaked_test_idx": [
+  48,
+  51,
+  128,
+  164,
+  246,
+  265,
+  314,
+  345,
+  472,
+  565,
+  604,
+  629,
+  691,
+  714,
+  785
+ ],
+ "leak_type": {
+  "48": "ns",
+  "51": "ns",
+  "128": "nc",
+  "164": "ec",
+  "246": "es",
+  "265": "nc",
+  "314": "ns",
+  "345": "ns",
+  "472": "es",
+  "565": "ns",
+  "604": "es",
+  "629": "es",
+  "691": "ns",
+  "714": "ns",
+  "785": "ns"
+ },
+ "pairs": {
+  "48": [
+   3316,
+   0.837
+  ],
+  "51": [
+   2003,
+   0.816
+  ],
+  "128": [
+   284,
+   0.979
+  ],
+  "265": [
+   2070,
+   0.925
+  ],
+  "314": [
+   2925,
+   0.828
+  ],
+  "345": [
+   397,
+   0.88
+  ],
+  "565": [
+   2420,
+   0.823
+  ],
+  "691": [
+   62,
+   0.827
+  ],
+  "714": [
+   2348,
+   0.855
+  ],
+  "785": [
+   231,
+   0.92
+  ]
+ },
+ "examples": [
+  {
+   "test": "Operating profit rose to EUR 4.7 mn from EUR 4.6 mn .",
+   "train": "Operating profit rose to EUR 4.7 mn from EUR 3.6 mn .",
+   "jaccard": 0.837,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Press release 9 October 2009 Ruukki has signed a contract to deliver and install the steel structures for a bridge over the Kyronsalmi strait in Savonlinna , Finland .",
+   "train": "Ruukki has signed a contract to deliver and install the steel structures for a bridge over the Kyronsalmi strait in Savonlinna , Finland .",
+   "jaccard": 0.816,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "18 January 2010 - Finnish IT consultancy Trainers ' House Oyj HEL : TRH1V said last Friday it resolved to issue a EUR5m hybrid bond to domestic investors in a bid to strengthen its capital structure .",
+   "train": "hybrid bond 18 January 2010 - Finnish IT consultancy Trainers ' House Oyj HEL : TRH1V said last Friday it resolved to issue a EUR5m hybrid bond to domestic investors in a bid to strengthen its capital structure .",
+   "jaccard": 0.979,
+   "test_label": 2,
+   "train_label": 1
+  },
+  {
+   "test": "Our strong company brands - ESL Shipping , Leipurin , Telko and Kaukomarkkinat - aim to be the market leaders in their sectors .",
+   "train": "Aspo 's strong company brands - ESL Shipping , Leipurin , Telko and Kaukomarkkinat - aim to be the market leaders in their sectors .",
+   "jaccard": 0.925,
+   "test_label": 2,
+   "train_label": 1
+  },
+  {
+   "test": "Pharmaceuticals - Spain This brand-new market analysis gives a clear overview of the actual situation and future outlook of the pharmaceutical market in Spain .",
+   "train": "Pharmaceuticals - Poland This brand-new market analysis gives a clear overview of the actual situation and future outlook of the pharmaceutical market in Poland .",
+   "jaccard": 0.828,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The new policy was also aimed at making the companies more profitable and competitive .",
+   "train": "The policy was also aimed at making the companies more profitable and competitive .",
+   "jaccard": 0.88,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",
+   "train": "Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products , and operates in Finland .",
+   "jaccard": 0.823,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Ahlstrom , headquartered in Helsinki , Finland , is a global leader in the development , manufacture and marketing of high performance fibre-based materials .",
+   "train": "Ahlstrom , headquartered in Helsinki , Finland , is a global company involved in the development , manufacture and marketing of high performance fibre-based materials .",
+   "jaccard": 0.827,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In the Czech Republic , the smaller profiling unit at Ostrava will be closed and the machinery will be gradually relocated to Ruukki 's bigger plants in Hungary , Poland and Romania by the end of the first quarter of 2009 .",
+   "train": "In the Czech Republic , the profiling unit at Ostrava will be closed and the machinery will be relocated to Ruukki 's bigger plants in Hungary , Poland and Romania by the end of the first quarter of 2009 .",
+   "jaccard": 0.855,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Earnings per share ( EPS ) amounted to a loss of EUR0 .05 .",
+   "train": "Earnings per share ( EPS ) amounted to a loss of EUR0 .38 .",
+   "jaccard": 0.92,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 8.0
+}

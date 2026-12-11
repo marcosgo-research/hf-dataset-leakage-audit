@@ -1,0 +1,657 @@
+{
+ "dataset": "patent-classification__patent",
+ "hub_id": "ccdv/patent-classification",
+ "config": "patent",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 25000,
+ "n_test": 5000,
+ "n_train_raw": 25000,
+ "n_test_raw": 5000,
+ "n_empty_test": 0,
+ "n_labels": 9,
+ "f_exact_same": 0.0058,
+ "f_exact_conflict": 0.0002,
+ "f_near_same": 0.014,
+ "f_near_conflict": 0.0012,
+ "train_internal_dups": 69,
+ "exact_leak": 30,
+ "exact_leak_frac": 0.006,
+ "exact_leak_same_label": 29,
+ "near_leak": 76,
+ "near_leak_frac": 0.0152,
+ "near_leak_same_label": 70,
+ "any_leak_frac": 0.0212,
+ "test_internal_dups": 4,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  131,
+  174,
+  179,
+  205,
+  247,
+  291,
+  292,
+  429,
+  472,
+  544,
+  570,
+  583,
+  639,
+  648,
+  712,
+  720,
+  751,
+  794,
+  838,
+  845,
+  882,
+  897,
+  903,
+  935,
+  954,
+  1128,
+  1129,
+  1130,
+  1163,
+  1187,
+  1205,
+  1490,
+  1516,
+  1517,
+  1630,
+  1633,
+  1637,
+  1703,
+  1711,
+  1736,
+  1817,
+  1928,
+  1946,
+  2048,
+  2054,
+  2102,
+  2121,
+  2151,
+  2177,
+  2264,
+  2301,
+  2374,
+  2392,
+  2405,
+  2440,
+  2505,
+  2535,
+  2671,
+  2716,
+  2733,
+  2779,
+  2800,
+  2810,
+  3078,
+  3141,
+  3203,
+  3240,
+  3416,
+  3480,
+  3497,
+  3542,
+  3623,
+  3637,
+  3665,
+  3723,
+  3827,
+  3845,
+  3929,
+  3937,
+  3984,
+  4014,
+  4019,
+  4054,
+  4055,
+  4065,
+  4101,
+  4137,
+  4175,
+  4301,
+  4313,
+  4332,
+  4455,
+  4464,
+  4472,
+  4518,
+  4586,
+  4629,
+  4657,
+  4700,
+  4763,
+  4821,
+  4935,
+  4945,
+  4981,
+  4991,
+  4994
+ ],
+ "leak_type": {
+  "131": "es",
+  "174": "ns",
+  "179": "nc",
+  "205": "ns",
+  "247": "nc",
+  "291": "ns",
+  "292": "es",
+  "429": "ns",
+  "472": "ns",
+  "544": "ns",
+  "570": "es",
+  "583": "ns",
+  "639": "ns",
+  "648": "ns",
+  "712": "ns",
+  "720": "ns",
+  "751": "ns",
+  "794": "ns",
+  "838": "ns",
+  "845": "ns",
+  "882": "es",
+  "897": "nc",
+  "903": "es",
+  "935": "es",
+  "954": "ns",
+  "1128": "ns",
+  "1129": "ns",
+  "1130": "es",
+  "1163": "ns",
+  "1187": "ec",
+  "1205": "es",
+  "1490": "ns",
+  "1516": "ns",
+  "1517": "es",
+  "1630": "es",
+  "1633": "es",
+  "1637": "ns",
+  "1703": "ns",
+  "1711": "ns",
+  "1736": "ns",
+  "1817": "es",
+  "1928": "ns",
+  "1946": "ns",
+  "2048": "ns",
+  "2054": "ns",
+  "2102": "ns",
+  "2121": "ns",
+  "2151": "ns",
+  "2177": "ns",
+  "2264": "ns",
+  "2301": "ns",
+  "2374": "ns",
+  "2392": "ns",
+  "2405": "ns",
+  "2440": "ns",
+  "2505": "ns",
+  "2535": "ns",
+  "2671": "es",
+  "2716": "ns",
+  "2733": "ns",
+  "2779": "es",
+  "2800": "es",
+  "2810": "es",
+  "3078": "ns",
+  "3141": "ns",
+  "3203": "ns",
+  "3240": "es",
+  "3416": "ns",
+  "3480": "es",
+  "3497": "ns",
+  "3542": "ns",
+  "3623": "ns",
+  "3637": "es",
+  "3665": "ns",
+  "3723": "ns",
+  "3827": "ns",
+  "3845": "es",
+  "3929": "es",
+  "3937": "ns",
+  "3984": "es",
+  "4014": "ns",
+  "4019": "nc",
+  "4054": "nc",
+  "4055": "ns",
+  "4065": "ns",
+  "4101": "es",
+  "4137": "es",
+  "4175": "ns",
+  "4301": "es",
+  "4313": "ns",
+  "4332": "nc",
+  "4455": "es",
+  "4464": "es",
+  "4472": "es",
+  "4518": "ns",
+  "4586": "ns",
+  "4629": "ns",
+  "4657": "ns",
+  "4700": "es",
+  "4763": "ns",
+  "4821": "ns",
+  "4935": "ns",
+  "4945": "ns",
+  "4981": "ns",
+  "4991": "ns",
+  "4994": "ns"
+ },
+ "pairs": {
+  "174": [
+   5538,
+   0.997
+  ],
+  "179": [
+   8073,
+   0.986
+  ],
+  "205": [
+   21184,
+   0.997
+  ],
+  "247": [
+   11253,
+   0.976
+  ],
+  "291": [
+   6142,
+   0.993
+  ],
+  "429": [
+   6651,
+   0.998
+  ],
+  "472": [
+   13870,
+   0.976
+  ],
+  "544": [
+   15325,
+   0.98
+  ],
+  "583": [
+   9784,
+   0.991
+  ],
+  "639": [
+   15324,
+   1.0
+  ],
+  "648": [
+   23685,
+   0.997
+  ],
+  "712": [
+   18567,
+   0.932
+  ],
+  "720": [
+   21261,
+   0.997
+  ],
+  "751": [
+   900,
+   0.99
+  ],
+  "794": [
+   21374,
+   0.988
+  ],
+  "838": [
+   17099,
+   0.997
+  ],
+  "845": [
+   14963,
+   0.999
+  ],
+  "897": [
+   4221,
+   0.919
+  ],
+  "954": [
+   17403,
+   0.958
+  ],
+  "1128": [
+   1823,
+   0.988
+  ],
+  "1129": [
+   21470,
+   0.995
+  ],
+  "1163": [
+   17733,
+   0.997
+  ],
+  "1490": [
+   21970,
+   0.806
+  ],
+  "1516": [
+   22909,
+   0.997
+  ],
+  "1637": [
+   8644,
+   0.98
+  ],
+  "1703": [
+   10407,
+   0.996
+  ],
+  "1711": [
+   15947,
+   0.964
+  ],
+  "1736": [
+   6431,
+   0.959
+  ],
+  "1928": [
+   2818,
+   0.99
+  ],
+  "1946": [
+   16774,
+   1.0
+  ],
+  "2048": [
+   24864,
+   0.931
+  ],
+  "2054": [
+   10280,
+   0.999
+  ],
+  "2102": [
+   14884,
+   0.984
+  ],
+  "2121": [
+   13178,
+   0.978
+  ],
+  "2151": [
+   9512,
+   0.993
+  ],
+  "2177": [
+   12849,
+   0.995
+  ],
+  "2264": [
+   12761,
+   0.989
+  ],
+  "2301": [
+   12059,
+   0.992
+  ],
+  "2374": [
+   10952,
+   0.999
+  ],
+  "2392": [
+   20319,
+   0.98
+  ],
+  "2405": [
+   6434,
+   0.993
+  ],
+  "2440": [
+   3231,
+   0.985
+  ],
+  "2505": [
+   6651,
+   0.997
+  ],
+  "2535": [
+   2777,
+   0.989
+  ],
+  "2716": [
+   6253,
+   0.99
+  ],
+  "2733": [
+   16528,
+   0.992
+  ],
+  "3078": [
+   13962,
+   1.0
+  ],
+  "3141": [
+   2228,
+   0.978
+  ],
+  "3203": [
+   19898,
+   0.982
+  ],
+  "3416": [
+   12955,
+   0.964
+  ],
+  "3497": [
+   19800,
+   0.993
+  ],
+  "3542": [
+   14585,
+   0.997
+  ],
+  "3623": [
+   8852,
+   0.974
+  ],
+  "3665": [
+   17638,
+   0.995
+  ],
+  "3723": [
+   13285,
+   0.99
+  ],
+  "3827": [
+   2831,
+   0.836
+  ],
+  "3937": [
+   830,
+   0.998
+  ],
+  "4014": [
+   7853,
+   0.997
+  ],
+  "4019": [
+   24158,
+   1.0
+  ],
+  "4054": [
+   2610,
+   0.996
+  ],
+  "4055": [
+   3278,
+   0.997
+  ],
+  "4065": [
+   16299,
+   0.958
+  ],
+  "4175": [
+   9157,
+   0.996
+  ],
+  "4313": [
+   20747,
+   0.887
+  ],
+  "4332": [
+   4493,
+   0.993
+  ],
+  "4518": [
+   8375,
+   0.996
+  ],
+  "4586": [
+   8068,
+   0.999
+  ],
+  "4629": [
+   4869,
+   1.0
+  ],
+  "4657": [
+   11282,
+   1.0
+  ],
+  "4763": [
+   24837,
+   0.999
+  ],
+  "4821": [
+   4152,
+   0.987
+  ],
+  "4935": [
+   23734,
+   0.992
+  ],
+  "4945": [
+   3359,
+   0.989
+  ],
+  "4981": [
+   15108,
+   0.962
+  ],
+  "4991": [
+   20481,
+   0.992
+  ],
+  "4994": [
+   13895,
+   0.999
+  ]
+ },
+ "examples": [
+  {
+   "test": "a cover 20 is illustrated in fig1 and has gauntlets or sleeves 22 attached to one side of the cover 20 , as shown in fig2 a - b . the cover 20 can be , for example , a blanket or a towel . in the example of fig1 , the cover 20 is a blanket . the blanket 20 can alternate as a blanket for warmth or , ",
+   "train": "a cover 20 is illustrated in fig1 and has gauntlets or sleeves 22 attached to one side of the cover 20 , as shown in fig2 a - b . the cover 20 can be , for example , a blanket or a towel . in the example of fig1 , the cover 20 is a blanket . the blanket 20 can alternate as a blanket for warmth or , ",
+   "jaccard": 0.997,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "fig1 illustrates one exemplary embodiment of a container of the present invention , which is generally referred to as 10 . the container 10 may include a plurality of support members such as loop segments 12 circumferentially disposed around a base member such as a circular rim 14 . each loop segmen",
+   "train": "[ 0024 ] fig1 illustrates one exemplary embodiment of a container of the present invention , which is generally referred to as 10 . the container 10 may include a plurality of support members such as loop segments 12 circumferentially disposed around a base member such as a circular rim 14 . each lo",
+   "jaccard": 0.986,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "the present invention will now be described more fully hereinafter with reference to the accompanying drawings , in which preferred embodiments of the invention are shown . unless otherwise defined , all technical and scientific terms used herein have the same meaning as commonly understood by one o",
+   "train": "the present invention will now be described more fully hereinafter with reference to the accompanying drawings , in which preferred embodiments of the invention are shown . unless otherwise defined , all technical and scientific terms used herein have the same meaning as commonly understood by one o",
+   "jaccard": 0.997,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "the term \u201c star \u201d configuration refers to novel battery configurations having 2 or more battery arms , which will be understood from the description below and the drawing figures . the \u201c h \u201d configuration refers to a \u201c star \u201d configuration with only 4 arms and is a subset of star configurations . st",
+   "train": "the term \u201c star \u201d configuration refers to novel battery configurations having 2 or more battery arms , which will be understood from the description below and the drawing figures . the \u201c h \u201d configuration refers to a \u201c star \u201d configuration with only 4 arms and is a subset of star configurations . st",
+   "jaccard": 0.976,
+   "test_label": 1,
+   "train_label": 8
+  },
+  {
+   "test": "reference now will be made in detail to the presently preferred embodiments of the invention , one or more examples of which are illustrated in the accompanying drawings . each example is provided by way of explanation of the invention , which is not restricted to the specifics of the examples . in ",
+   "train": "reference now will be made in detail to the presently preferred embodiments of the invention , one or more examples of which are illustrated in the accompanying drawings . each example is provided by way of explanation of the invention , which is not restricted to the specifics of the examples . in ",
+   "jaccard": 0.993,
+   "test_label": 7,
+   "train_label": 7
+  },
+  {
+   "test": "various embodiments and aspects of the inventions will be described with reference to details discussed below , and the accompanying drawings will illustrate the various embodiments . the following description and drawings are illustrative of the invention and are not to be construed as limiting the",
+   "train": "various embodiments and aspects of the inventions will be described with reference to details discussed below , and the accompanying drawings will illustrate the various embodiments . the following description and drawings are illustrative of the invention and are not to be construed as limiting the",
+   "jaccard": 0.998,
+   "test_label": 8,
+   "train_label": 8
+  },
+  {
+   "test": "the structure and operation of the present invention is dependent upon the partitioning of one of the multiplying factors into a plurality of k bit - wide pieces . thus , instead of representing a binary number a as \u2211 i = 0 n - 1 \u2062 \u2062 a i \u2062 2 i , one of the multiplying factors in the present inventio",
+   "train": "the structure and operation of the present invention is dependent upon the partitioning of one of the multiplying factors into a plurality of k bit - wide pieces . thus , instead of representing a binary number a as \u2211 i = 0 n - 1 \ue89e \ue89e a i \ue89e 2 i , a i 2 i , one of the multiplying factors in the presen",
+   "jaccard": 0.976,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "in general , cdsd is a spectrum identification technique based on similarities between an established set of spectral signatures and an unknown spectrum to be tested . it is used to discriminate between very similar spectral signatures of non - reacting chemicals within a limited spectral band , and",
+   "train": "in general , cdsd is a spectrum identification technique based on similarities between an established set of spectral signatures and an unknown spectrum to be tested . it is used to discriminate between very similar spectral signatures of non - reacting chemicals within a limited spectral band , and",
+   "jaccard": 0.98,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "reference will now be made in detail to the embodiments of the present invention , examples of which are illustrated in the accompanying drawings , wherein like reference numerals refer to the like elements throughout . the embodiments are described below to explain the present invention by referrin",
+   "train": "reference will now be made in detail to the embodiments of the present invention , examples of which are illustrated in the accompanying drawings , wherein like reference numerals refer to the like elements throughout . the embodiments are described below to explain the present invention by referrin",
+   "jaccard": 0.991,
+   "test_label": 7,
+   "train_label": 7
+  },
+  {
+   "test": "a first embodiment of the balloon ( fig1 ) of the present invention is broadly denoted by the numeral 10 and includes a balloon body 11 having a pair of hollow , inflatable , non - expandable parts 12 and 14 of flexible material , such as pet or kevlar . parts 12 and 14 have a suction tube 16 thereb",
+   "train": "a first embodiment of the balloon ( fig1 ) of the present invention is broadly denoted by the numeral 10 and includes a balloon body 11 having a pair of hollow , inflatable , non - expandable parts 12 and 14 of flexible material , such as pet or kevlar . parts 12 and 14 have a suction tube 16 thereb",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "hereinafter , embodiments will be described with reference to drawings . however , the embodiments can be implemented with various modes . it will be readily appreciated by those skilled in the art that modes and details can be changed in various ways without departing from the spirit and scope of t",
+   "train": "hereinafter , embodiments will be described with reference to drawings . however , the embodiments can be implemented with various modes . it will be readily appreciated by those skilled in the art that modes and details can be changed in various ways without departing from the spirit and scope of t",
+   "jaccard": 0.997,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "reference will now be made in detail to the example embodiments of the present invention that are illustrated in the accompanying drawings . wherever possible , the same reference numbers will be used throughout the drawings to refer to the same or like parts . to begin with , before an embodiment o",
+   "train": "reference will now be made in detail to the example embodiments of the present invention that are illustrated in the accompanying drawings . wherever possible , the same reference numbers will be used throughout the drawings to refer to the same or like parts . to begin with , before an embodiment o",
+   "jaccard": 0.932,
+   "test_label": 7,
+   "train_label": 7
+  },
+  {
+   "test": "the invention is illustrated by way of example and not by way of limitation in the figures of the accompanying drawings in which like references indicate similar elements . it should be noted that references to \u201c an \u201d or \u201c one \u201d embodiment in this disclosure are not necessarily to the same embodimen",
+   "train": "the invention is illustrated by way of example and not by way of limitation in the figures of the accompanying drawings in which like references indicate similar elements . it should be noted that references to \u201c an \u201d or \u201c one \u201d embodiment in this disclosure are not necessarily to the same embodimen",
+   "jaccard": 0.997,
+   "test_label": 6,
+   "train_label": 6
+  },
+  {
+   "test": "in the preferred embodiment illustrated , there is provided a mobile phone having an internal printer which includes a separately detachable printhead and ink supply module . the printer phone can be produced at or close to a standard size phone for any system including phs , gsm and gprs , thereby ",
+   "train": "in the preferred embodiment illustrated , there is provided a mobile phone having an internal printer which includes a separately detachable printhead and ink supply module . the printer phone can be produced at or close to a standard size phone for any system including phs , gsm and gprs , thereby ",
+   "jaccard": 0.99,
+   "test_label": 7,
+   "train_label": 7
+  },
+  {
+   "test": "as used in the specification and appended claims , unless specified to the contrary , the following terms have the meaning indicated : &# 34 ; lower alkyl &# 34 ; refers to a straight or branched chain monovalent radical consisting solely of carbon and hydrogen , containing no unsaturation and havin",
+   "train": "as used in the specification and appended claims , unless specified to the contrary , the following terms have the meaning indicated : &# 34 ; lower alkyl &# 34 ; refers to a straight or branched chain monovalent radical consisting solely of carbon and hydrogen , containing no unsaturation and havin",
+   "jaccard": 0.988,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 409.6
+}

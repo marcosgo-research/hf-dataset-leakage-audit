@@ -1,0 +1,22 @@
+{
+ "dataset": "afrisenticlassification__amh",
+ "hub_id": "mteb/AfriSentiClassification",
+ "mode": "streaming",
+ "n_test": 1999,
+ "n_test_audit": 1999,
+ "dominant_script": "ETHIOPIC",
+ "dominant_script_share": 0.9078673236548828,
+ "scripts": {
+  "ETHIOPIC": 0.9079,
+  "LATIN": 0.0921
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 11.4
+}

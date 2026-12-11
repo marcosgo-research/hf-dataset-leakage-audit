@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Agent / tooling state
+.claude/
+.agents/
+orx_run.py
+
+# LaTeX build files
+*.aux
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+
+# Hugging Face cache / local encoder
+.cache/
+encoder_local/

@@ -1,0 +1,29 @@
+{
+ "dataset": "afrisenticlassification__por",
+ "hub_id": "mteb/AfriSentiClassification",
+ "mode": "streaming",
+ "n_test": 2048,
+ "n_test_audit": 2048,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999328780225866,
+ "scripts": {
+  "LATIN": 0.9999,
+  "GREEK": 0.0,
+  "THAI": 0.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 9.912440112340987e-05,
+ "mark_scripts": {
+  "GENERIC": 12
+ },
+ "top_marks": {
+  "U+FE0F VARIATION SELECTOR-16": 6,
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 6
+ },
+ "text_changed_share": 0.00146484375,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 11.7
+}

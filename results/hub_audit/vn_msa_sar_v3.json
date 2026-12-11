@@ -1,0 +1,465 @@
+{
+ "dataset": "vn_msa_sar_v3",
+ "hub_id": "phamluan/vn_msa_sar_v3",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 43095,
+ "n_test": 5527,
+ "n_train_raw": 60406,
+ "n_test_raw": 8227,
+ "n_empty_test": 0,
+ "n_labels": 4,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.008684639044689704,
+ "f_near_conflict": 0.001085579880586213,
+ "train_internal_dups": 7593,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 54,
+ "near_leak_frac": 0.009770218925275919,
+ "near_leak_same_label": 48,
+ "any_leak_frac": 0.009770218925275919,
+ "test_internal_dups": 866,
+ "control_recall": 0.82,
+ "leaked_test_idx": [
+  36,
+  122,
+  151,
+  244,
+  285,
+  735,
+  812,
+  1098,
+  1289,
+  1586,
+  1603,
+  1605,
+  1867,
+  1973,
+  2091,
+  2138,
+  2309,
+  2483,
+  2538,
+  2619,
+  2706,
+  2867,
+  2897,
+  2900,
+  2908,
+  2949,
+  2959,
+  3066,
+  3073,
+  3187,
+  3286,
+  3346,
+  3547,
+  3632,
+  3830,
+  3880,
+  4021,
+  4027,
+  4030,
+  4178,
+  4227,
+  4294,
+  4435,
+  4446,
+  4452,
+  4569,
+  4612,
+  4660,
+  4876,
+  4899,
+  5130,
+  5135,
+  5317,
+  5473
+ ],
+ "leak_type": {
+  "36": "ns",
+  "122": "ns",
+  "151": "ns",
+  "244": "nc",
+  "285": "ns",
+  "735": "ns",
+  "812": "nc",
+  "1098": "ns",
+  "1289": "ns",
+  "1586": "ns",
+  "1603": "ns",
+  "1605": "ns",
+  "1867": "nc",
+  "1973": "ns",
+  "2091": "ns",
+  "2138": "nc",
+  "2309": "ns",
+  "2483": "ns",
+  "2538": "ns",
+  "2619": "ns",
+  "2706": "ns",
+  "2867": "ns",
+  "2897": "ns",
+  "2900": "ns",
+  "2908": "ns",
+  "2949": "ns",
+  "2959": "ns",
+  "3066": "ns",
+  "3073": "ns",
+  "3187": "ns",
+  "3286": "ns",
+  "3346": "ns",
+  "3547": "ns",
+  "3632": "ns",
+  "3830": "ns",
+  "3880": "ns",
+  "4021": "ns",
+  "4027": "ns",
+  "4030": "ns",
+  "4178": "ns",
+  "4227": "ns",
+  "4294": "ns",
+  "4435": "ns",
+  "4446": "ns",
+  "4452": "ns",
+  "4569": "ns",
+  "4612": "nc",
+  "4660": "ns",
+  "4876": "ns",
+  "4899": "ns",
+  "5130": "ns",
+  "5135": "ns",
+  "5317": "nc",
+  "5473": "ns"
+ },
+ "pairs": {
+  "36": [
+   18903,
+   0.913
+  ],
+  "122": [
+   37065,
+   0.9
+  ],
+  "151": [
+   16771,
+   0.857
+  ],
+  "244": [
+   8792,
+   0.814
+  ],
+  "285": [
+   349,
+   0.928
+  ],
+  "735": [
+   349,
+   0.928
+  ],
+  "812": [
+   9890,
+   0.913
+  ],
+  "1098": [
+   35009,
+   0.824
+  ],
+  "1289": [
+   349,
+   0.928
+  ],
+  "1586": [
+   35973,
+   0.937
+  ],
+  "1603": [
+   2889,
+   1.0
+  ],
+  "1605": [
+   42377,
+   0.842
+  ],
+  "1867": [
+   9890,
+   0.88
+  ],
+  "1973": [
+   37122,
+   0.976
+  ],
+  "2091": [
+   32871,
+   0.947
+  ],
+  "2138": [
+   4397,
+   0.833
+  ],
+  "2309": [
+   42170,
+   0.871
+  ],
+  "2483": [
+   16597,
+   0.944
+  ],
+  "2538": [
+   34430,
+   0.943
+  ],
+  "2619": [
+   2911,
+   0.966
+  ],
+  "2706": [
+   349,
+   0.928
+  ],
+  "2867": [
+   42024,
+   0.867
+  ],
+  "2897": [
+   349,
+   0.928
+  ],
+  "2900": [
+   18277,
+   0.928
+  ],
+  "2908": [
+   22517,
+   0.846
+  ],
+  "2949": [
+   35009,
+   0.824
+  ],
+  "2959": [
+   34430,
+   0.943
+  ],
+  "3066": [
+   40918,
+   0.8
+  ],
+  "3073": [
+   24121,
+   0.929
+  ],
+  "3187": [
+   13267,
+   0.882
+  ],
+  "3286": [
+   21343,
+   0.988
+  ],
+  "3346": [
+   17235,
+   0.895
+  ],
+  "3547": [
+   36328,
+   0.857
+  ],
+  "3632": [
+   24121,
+   0.929
+  ],
+  "3830": [
+   18447,
+   0.92
+  ],
+  "3880": [
+   2889,
+   1.0
+  ],
+  "4021": [
+   14795,
+   0.8
+  ],
+  "4027": [
+   349,
+   0.928
+  ],
+  "4030": [
+   20189,
+   0.921
+  ],
+  "4178": [
+   8702,
+   0.85
+  ],
+  "4227": [
+   25598,
+   0.92
+  ],
+  "4294": [
+   27740,
+   0.941
+  ],
+  "4435": [
+   8605,
+   0.906
+  ],
+  "4446": [
+   23774,
+   0.886
+  ],
+  "4452": [
+   15981,
+   0.818
+  ],
+  "4569": [
+   34690,
+   0.887
+  ],
+  "4612": [
+   11813,
+   0.909
+  ],
+  "4660": [
+   36134,
+   0.917
+  ],
+  "4876": [
+   34594,
+   0.908
+  ],
+  "4899": [
+   36172,
+   0.898
+  ],
+  "5130": [
+   28800,
+   0.815
+  ],
+  "5135": [
+   34271,
+   0.941
+  ],
+  "5317": [
+   40652,
+   0.973
+  ],
+  "5473": [
+   20365,
+   0.837
+  ]
+ },
+ "examples": [
+  {
+   "test": "Kh\u00f4ng \u0103n l\u00e0 th\u1eadt \u0111\u00e1ng ti\u1ebfc",
+   "train": "Kh\u00f4ng \u0103n l\u00e0 th\u1eadt \u0111\u00e1ng ti\u1ebft",
+   "jaccard": 0.913,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "I will definitely return.",
+   "train": "Will definitely return!",
+   "jaccard": 0.9,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "\u7a7a\u6e2f\u3068\u306e\u30a2\u30af\u30bb\u30b7\u30d3\u30ea\u30c6\u30a3\u3082\u826f\u304f\u3001\u65c5\u884c\u958b\u59cb\u3084\u4ed5\u4e0a\u3052\u306e\u5bbf\u3068\u3057\u3066\u3082\u6700\u9ad8\u3067\u3059\u3002",
+   "train": "\u6700\u9ad8\u3067\u3059\uff3e\uff3e \u7a7a\u6e2f\u3068\u306e\u30a2\u30af\u30bb\u30b7\u30d3\u30ea\u30c6\u30a3\u3082\u826f\u304f\u3001\u65c5\u884c\u958b\u59cb\u3084\u4ed5\u4e0a\u3052\u306e\u5bbf\u3068\u3057\u3066\u3082\u6700\u9ad8\u3067\u3059\u3002",
+   "jaccard": 0.857,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Overall, I would definitely recommend this hotel.",
+   "train": "I would definitely recommend this hotel!",
+   "jaccard": 0.814,
+   "test_label": 2,
+   "train_label": 3
+  },
+  {
+   "test": "T\u1ea5t c\u1ea3 m\u1ecdi th\u1ee9 \u0111\u1ec1u tuy\u1ec7t v\u1eddi, nh\u00e2n vi\u00ean nhi\u1ec7t t\u00ecnh, c\u0103n villa r\u1ea5t \u0111\u1eb9p v\u00e0 s\u1ea1ch s\u1ebd, h\u1ed3 b\u01a1i r\u1ed9ng d\u1ecbch v\u1ee5 t\u1ed1t, c\u1ea3nh quan \u0111\u1eb9p, v\u1ecb tr\u00ed t\u1ed1t.",
+   "train": "T\u1ea5t c\u1ea3 m\u1ecdi th\u1ee9 \u0111\u1ec1u tuy\u1ec7t v\u1eddi, nh\u00e2n vi\u00ean nhi\u1ec7t t\u00ecnh, c\u0103n villa r\u1ea5t \u0111\u1eb9p v\u00e0 s\u1ea1ch s\u1ebd, h\u1ed3 b\u01a1i r\u1ed9ngd\u1ecbch v\u1ee5 t\u1ed1t, c\u1ea3nh quan \u0111\u1eb9p, v\u1ecb tr\u00ed t\u1ed1t.",
+   "jaccard": 0.928,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "T\u1ea5t c\u1ea3 m\u1ecdi th\u1ee9 \u0111\u1ec1u tuy\u1ec7t v\u1eddi, nh\u00e2n vi\u00ean nhi\u1ec7t t\u00ecnh, c\u0103n villa r\u1ea5t \u0111\u1eb9p v\u00e0 s\u1ea1ch s\u1ebd, h\u1ed3 b\u01a1i r\u1ed9ng d\u1ecbch v\u1ee5 t\u1ed1t, c\u1ea3nh quan \u0111\u1eb9p, v\u1ecb tr\u00ed t\u1ed1t.",
+   "train": "T\u1ea5t c\u1ea3 m\u1ecdi th\u1ee9 \u0111\u1ec1u tuy\u1ec7t v\u1eddi, nh\u00e2n vi\u00ean nhi\u1ec7t t\u00ecnh, c\u0103n villa r\u1ea5t \u0111\u1eb9p v\u00e0 s\u1ea1ch s\u1ebd, h\u1ed3 b\u01a1i r\u1ed9ngd\u1ecbch v\u1ee5 t\u1ed1t, c\u1ea3nh quan \u0111\u1eb9p, v\u1ecb tr\u00ed t\u1ed1t.",
+   "jaccard": 0.928,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Will definitely come back \ud83e\udd70",
+   "train": "I will definitely come back!",
+   "jaccard": 0.913,
+   "test_label": 2,
+   "train_label": 3
+  },
+  {
+   "test": "ph\u00f2ng r\u1ed9ng v\u00e0 s\u1ea1ch",
+   "train": "ph\u00f2ng r\u1ed9ng v\u00e0 s\u1ea1ch s\u1ebd.",
+   "jaccard": 0.824,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "T\u1ea5t c\u1ea3 m\u1ecdi th\u1ee9 \u0111\u1ec1u tuy\u1ec7t v\u1eddi, nh\u00e2n vi\u00ean nhi\u1ec7t t\u00ecnh, c\u0103n villa r\u1ea5t \u0111\u1eb9p v\u00e0 s\u1ea1ch s\u1ebd, h\u1ed3 b\u01a1i r\u1ed9ng d\u1ecbch v\u1ee5 t\u1ed1t, c\u1ea3nh quan \u0111\u1eb9p, v\u1ecb tr\u00ed t\u1ed1t.",
+   "train": "T\u1ea5t c\u1ea3 m\u1ecdi th\u1ee9 \u0111\u1ec1u tuy\u1ec7t v\u1eddi, nh\u00e2n vi\u00ean nhi\u1ec7t t\u00ecnh, c\u0103n villa r\u1ea5t \u0111\u1eb9p v\u00e0 s\u1ea1ch s\u1ebd, h\u1ed3 b\u01a1i r\u1ed9ngd\u1ecbch v\u1ee5 t\u1ed1t, c\u1ea3nh quan \u0111\u1eb9p, v\u1ecb tr\u00ed t\u1ed1t.",
+   "jaccard": 0.928,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "breakfast from the hotel is very good too, above my expectations \ud83d\ude01",
+   "train": "and breakfast from the hotel is very good too, above my expectations \ud83d\ude01",
+   "jaccard": 0.937,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Beautiful resort and it's always starting with front desk to check in/out , anything to help with - Hani and Dang, Nga (the front desk) is KIND, HELPFUL , ALWAYS LISTEN TO YOUR PROBLEMS AND TRYING TO SORT IT OUT , Really GREAT People ON THE \u2026",
+   "train": "Beautiful resort and it's always starting with front desk to check in/out , anything to help with - Hani and Dang, Nga (the front desk) is KIND, HELPFUL , ALWAYS LISTEN TO YOUR PROBLEMS AND TRYING TO SORT IT OUT , Really GREAT People ON THE FRONT DESK.",
+   "jaccard": 1.0,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Will come back again.",
+   "train": "We will come back again.",
+   "jaccard": 0.842,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "We will definitely come back.",
+   "train": "I will definitely come back!",
+   "jaccard": 0.88,
+   "test_label": 2,
+   "train_label": 3
+  },
+  {
+   "test": "m\u00e0 nhi\u1ec1u topping \u0103n ho\u00e0i kh\u00f4ng h\u1ebft (nh\u1ea5t l\u00e0 c\u00e1 ng\u1eeb), n\u01b0\u1edbc d\u00f9ng trong, n\u1ebfm v\u1eeba \u0103n, s\u1ee9a ngon, t\u01b0\u01a1i, gi\u00f2n gi\u00f2n, kh\u00f4ng tanh nha, rau cho tho\u1ea3i m\u00e1i",
+   "train": "nhi\u1ec1u topping \u0103n ho\u00e0i kh\u00f4ng h\u1ebft (nh\u1ea5t l\u00e0 c\u00e1 ng\u1eeb), n\u01b0\u1edbc d\u00f9ng trong, n\u1ebfm v\u1eeba \u0103n, s\u1ee9a ngon, t\u01b0\u01a1i, gi\u00f2n gi\u00f2n, kh\u00f4ng tanh nha, rau cho tho\u1ea3i m\u00e1i",
+   "jaccard": 0.976,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "wonderful restaurant, with an abundance of meat and various types of seafood.",
+   "train": "and wonderful restaurant, with an abundance of meat and various types of seafood.",
+   "jaccard": 0.947,
+   "test_label": 3,
+   "train_label": 3
+  }
+ ],
+ "seconds": 26.0
+}

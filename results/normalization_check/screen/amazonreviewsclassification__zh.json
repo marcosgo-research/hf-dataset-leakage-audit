@@ -1,0 +1,26 @@
+{
+ "dataset": "amazonreviewsclassification__zh",
+ "hub_id": "mteb/AmazonReviewsClassification",
+ "mode": "streaming",
+ "n_test": 5000,
+ "n_test_audit": 5000,
+ "dominant_script": "HAN",
+ "dominant_script_share": 0.9882451428372109,
+ "scripts": {
+  "HAN": 0.9882,
+  "LATIN": 0.0117,
+  "KANA": 0.0,
+  "THAI": 0.0,
+  "CYRILLIC": 0.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 98,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 98,
+ "any_leak_frac_audit": 0.0254,
+ "seconds": 10.5
+}

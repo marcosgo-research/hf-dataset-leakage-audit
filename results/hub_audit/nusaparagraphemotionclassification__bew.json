@@ -1,0 +1,198 @@
+{
+ "dataset": "nusaparagraphemotionclassification__bew",
+ "hub_id": "mteb/NusaParagraphEmotionClassification",
+ "config": "bew",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 2698,
+ "n_test": 800,
+ "n_train_raw": 2698,
+ "n_test_raw": 800,
+ "n_empty_test": 0,
+ "n_labels": 7,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.00375,
+ "f_near_same": 0.0125,
+ "f_near_conflict": 0.0025,
+ "train_internal_dups": 5,
+ "exact_leak": 3,
+ "exact_leak_frac": 0.00375,
+ "exact_leak_same_label": 0,
+ "near_leak": 12,
+ "near_leak_frac": 0.015,
+ "near_leak_same_label": 10,
+ "any_leak_frac": 0.01875,
+ "test_internal_dups": 2,
+ "control_recall": 0.99,
+ "leaked_test_idx": [
+  1,
+  34,
+  131,
+  302,
+  341,
+  401,
+  475,
+  486,
+  515,
+  523,
+  579,
+  592,
+  627,
+  632,
+  687
+ ],
+ "leak_type": {
+  "1": "ec",
+  "34": "nc",
+  "131": "ns",
+  "302": "ns",
+  "341": "ns",
+  "401": "ns",
+  "475": "ns",
+  "486": "ns",
+  "515": "ec",
+  "523": "ec",
+  "579": "ns",
+  "592": "ns",
+  "627": "nc",
+  "632": "ns",
+  "687": "ns"
+ },
+ "pairs": {
+  "34": [
+   658,
+   0.866
+  ],
+  "131": [
+   1426,
+   0.875
+  ],
+  "302": [
+   1,
+   0.828
+  ],
+  "341": [
+   205,
+   0.932
+  ],
+  "401": [
+   883,
+   0.84
+  ],
+  "475": [
+   1334,
+   0.893
+  ],
+  "486": [
+   2180,
+   0.885
+  ],
+  "579": [
+   598,
+   0.841
+  ],
+  "592": [
+   2364,
+   0.846
+  ],
+  "627": [
+   2440,
+   0.808
+  ],
+  "632": [
+   1238,
+   0.843
+  ],
+  "687": [
+   827,
+   0.854
+  ]
+ },
+ "examples": [
+  {
+   "test": "Pas abis testpack kaget banget awalnye tapi yaude dijalanin dengan bersyukur karena hamil ntu, Alhamdulillaah kandungan sehat, dan anak kite yang udeh kite kandung selama 9bulan kurang lebih lamanya, lahir dengan sempurna dan sehat. Rasa bahagia, girang, seneng, terharu, bercampur aduk semuanye menj",
+   "train": "Bahagia bener rasanye saat tau anak kite yang udeh kite kandung selama 9bulan kurang lebih lamanya, lahir dengan sempurna dan sehat. Rasa bahagia, girang, seneng, terharu, bercampur aduk semuanye menjadi satu. Bener-bener bahagia banget rasanye saat kite nanti-nanti seorang anak, akhirnye ntu anak l",
+   "jaccard": 0.866,
+   "test_label": 5,
+   "train_label": 3
+  },
+  {
+   "test": "Di daerah deket rumah nenek aye dulunye kaga tau kenape lumayan ade beberapa orang stress yang hilang akal bekeliaran di jalanan deket rumah nenek aye. Ada yang perempuan, ada juga yang laki-laki orang stressnya. Ada yang masih pake baju, ada juga yang pade telanjang. Kadang ngerasa takut, dan serem",
+   "train": "Di daerah deket rumah neneknye ntu bocah dulunye kaga tau kenape lumayan ade beberapa orang stress yang hilang akal bekeliaran di jalanan deket rumah neneknye ntu bocah. Ada yang perempuan, ada juga yang laki-laki orang stressnya. Ada yang masih pake baju, ada juga yang pade telanjang. Kadang ngeras",
+   "jaccard": 0.875,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Fasha pun membuka pintu, dan terkejut. Di hadapannye, Cika berdiri dengan kokoh, mengacungkan tas kresek berisi tiga bungkus nasi goreng sembari berkata, \u201cSorry lama, tadi antre panjang, baru dapet, nih.\u201d Kagak mau kaget sendirian, Fasha langsung memanggil Cika. Mereka berdua sekarang berdiri dengan",
+   "train": "Radit pun membuka pintu, dan terkejut. Di hadapannye, Jono berdiri dengan kokoh, mengacungkan tas kresek berisi tiga bungkus nasi goreng sembari berkata, \u201cSorry lama, tadi antre panjang, baru dapet, nih.\u201d Kagak mau kaget sendirian, Radit langsung memanggil Lono. Mereka berdua sekarang berdiri dengan",
+   "jaccard": 0.828,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Waktu zaman aye kecil aye pernah ketemu ibu-ibu yang lagi mulung. Aye lagi berdiri di depan gang rumah, di pinggiran jalan. Dari jauh aye udeh liat ada ibu-ibu bawa karung yang di gendong ke punggung sambil die pegang sama tangannye, nah tangannye yang satu lagi die buat pegang besi panjang semacem ",
+   "train": "Waktu zaman aye bocah aye pernah ketemu bapak-bapak yang lagi mulung barang-barang bekas. Aye lagi berdiri di depan gang rumah, di pinggiran jalan. Dari jauh aye udeh liat ada ibu-ibu bawa karung yang di gendong ke punggung sambil die pegang sama tangannye, nah tangannye yang satu lagi die buat pega",
+   "jaccard": 0.932,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Elu pernah ngalamin hal yang nyedihin karena kudu pisah sama temen karena die udeh meninggal? Aye pernah. Kayaknye entu pas aye kuliah semester 6. Pas aye denger kabar temen deket aye selama sepuluh taon udeh meninggal, jelas aje aye nangis kejer pas entu. Tapi sebenernye, pas nangis aye agak bingun",
+   "train": "Elu pernah ngalamin hal yang nyedihin karena ade keluarga atau temen yang meninggal? Aye pernah. Kayaknye entu pas aye kuliah semester 6. Pas aye denger kabar temen deket aye selama sepuluh taon udeh meninggal, jelas aje aye nangis kejer pas entu. Tapi sebenernye, pas nangis aye agak bingung, kenape",
+   "jaccard": 0.84,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Elu punya kagak, suatu ketakutan sama sesuatu, padahal biasanye hal yang elu takutin entu kagak ngebahayain? Aye punya. Pas aye MABA, aye dan temen-temen seangkatannye aye diomelin dan disindir terkait kite kagak kagak ngerjain tugas dadakan. Nah anehnye, salah satu sindirannye entu terkait omongan ",
+   "train": "Elu punya kagak, suatu ketakutan sama sesuatu, padahal biasanye hal yang elu takutin entu kagak ngebahayain? Aye punya. Pas aye MABA, aye dan temen-temen seangkatannye aye diomelin dan disindir terkait kite kagak kagak ngerjain tugas dadakan. Nah anehnye, salah satu sindirannye entu terkait omongan ",
+   "jaccard": 0.893,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Pada saat kite di suatu tempat pusat perbelanjaan atau pasar, lagi antre buat bayar belanjaan di kasir, tapi ade orang yang kagak pake antri-antri tiba-tiba, tapi langsung main nyerobot aje ntu antrian. Harusnye kalo mau nyerobot izin dulu dan karena mendesak, kalo kaga terdesak ya jangan. Kalaupun ",
+   "train": "Saat di suatu tempat pusat belanja, lagi antre buat bayar belanjaan di kasir, tapi ade orang yang kagak pake antri-antri tiba-tiba, tapi langsung main nyerobot aje ntu antrian. Harusnye kalo mau nyerobot izin dulu dan karena mendesak, kalo kaga terdesak ya jangan. Kalaupun setelah meminta izin kagak",
+   "jaccard": 0.885,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Kalo ada bayi yang baru lahir pastinye bikin seneng bener kan? Entah entu bayinye elu ataupun sodaranye elu ataupun bayinye temen atau kerabatnye elu, tapi pasti nyenengin deh kalo ada bocah bayi baru lahir! Soalnye bayi entu gemesin bener! Pas senyam-senyum padahal lagi bobo, pas lagi cegukan, jari",
+   "train": "Kalo ada bayi yang baru lahir pastinye bikin seneng bener kan? Entah entu bayinye elu ataupun sodaranye elu ataupun bayinye temen atau kerabatnye elu, tapi pasti nyenengin deh kalo ada bocah bayi baru lahir! Soalnye bayi entu gemesin bener! Pas senyam-senyum padahal lagi bobo, pas lagi cegukan, jari",
+   "jaccard": 0.841,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Elu pernah kagak, dapet penghargaan dari menangin suatu lomba? Kalo aye sih pernah, pas TK, hehe. Menjelang lomba, tentu aje aye terus-terusan berusaha buat latihan. Terus pas udeh lomba dan aye dinyatain menang serta dapet penghargaan, tentunye aye seneng bener deh! Wajar aje sih ye, aye seneng pas",
+   "train": "Elu pernah kagak, dapet penghargaan dari menangin suatu lomba? Kalo aye sih pernah, pas TK, hehe. Menjelang lomba, tentu aje aye terus-terusan berusaha buat latihan. Terus pas udeh lomba dan aye dinyatain menang serta dapet penghargaan, tentunye aye seneng bener deh! Wajar aje sih ye, aye seneng pas",
+   "jaccard": 0.846,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Hidup sendiri menjadi pilihannye sebagian orang banyak yang pingin ngerasain hidup bebas dan sebagainye. Tapi di satu sisi atau lain hal banyak orang yang merasakan kesepian bila hidup sendiri, die merasa sedih banget idup sendirian, ape lagi kalo biasanye idupnye rame, misalnye kaka beradek seabrek",
+   "train": "Hidup sendiri menjadi pilihannye sebagian orang banyak yang pingin ngerasain hidup bebas dan sebagainye. Tapi di satu sisi atau lain hal banyak orang yang merasakan kesepian bila hidup sendiri, die merasa sedih banget idup sendirian, ape lagi kalo biasanye idupnye rame, misalnye kaka beradek seabrek",
+   "jaccard": 0.808,
+   "test_label": 2,
+   "train_label": 0
+  },
+  {
+   "test": "Kayaknye entu pas aye kuliah semester 6. Aye lagi libur kuliah karena entu kayaknye pas udeh menjelang lebaran deh. Nah siang entu, aye lagi siap-siap mau solat Zuhur. Terus pas mau solat, tiba-tiba aje ada yang nelpon aye. Ternyata yang nelepon entu salah satu emen aye pas SMP-SMA. Pas aye angkat, ",
+   "train": "Kayaknye entu pas aye kuliah semester 6. Aye lagi libur kuliah karena entu kayaknye pas udeh menjelang lebaran deh. Nah siang entu, aye lagi siap-siap mau solat Zuhur. Terus pas mau solat, tiba-tiba aje ada yang nelpon aye. Ternyata yang nelepon entu salah satu emen aye pas SMP-SMA. Pas aye angkat, ",
+   "jaccard": 0.843,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Elu pernah di-bully? Atau pernah tau kisah tentang korban bully? Aye pernah di-bully pas SD. Aye di-bully dengan cara disinisin, disindir, diintimidasi, dan dipojokkin. Nah, elu tau kagak, kalo ternyate akibat bullying yang dialamin aye ataupun orang laen, bisa bikin ngalamin serangan panik. Pengala",
+   "train": "Elu tau kagak bertape bahayanye dampak dari bully? Aye pernah di-bully pas SD. Aye di-bully dengan cara disinisin, disindir, diintimidasi, dan dipojokkin. Nah ternyate katanye, bullying yang dialamin aye ataupun orang laen, bisa bikin ngalamin serangan panik. Pengalaman buruknye aye ataupun orang la",
+   "jaccard": 0.854,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 10.8
+}

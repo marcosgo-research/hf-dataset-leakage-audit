@@ -1,0 +1,98 @@
+[
+ {
+  "dataset": "ag_news",
+  "model": "textattack/bert-base-uncased-ag-news",
+  "max_len": 128,
+  "label_map": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 3
+  },
+  "reported_acc": 0.95145,
+  "n_test": 7600,
+  "n_leaked": 619,
+  "n_clean_eval": 6981,
+  "clean_sampled": false,
+  "acc_full_est": 0.9514473684210527,
+  "acc_clean": 0.9515828677839852,
+  "acc_leaked": 0.9499192245557351,
+  "acc_clean_ci": [
+   0.9462945237325877,
+   0.9563744788114357
+  ],
+  "acc_leaked_ci": [
+   0.9297913023601128,
+   0.9644970688726373
+  ],
+  "inflation_pp": -0.013549936293244524,
+  "n_conflict": 61,
+  "conflict_pred_train_label": 22,
+  "conflict_pred_test_label": 36,
+  "seconds": 927.1
+ },
+ {
+  "dataset": "ag_news",
+  "model": "textattack/roberta-base-ag-news",
+  "max_len": 128,
+  "label_map": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 3
+  },
+  "reported_acc": 0.94697,
+  "n_test": 7600,
+  "n_leaked": 619,
+  "n_clean_eval": 6981,
+  "clean_sampled": false,
+  "acc_full_est": 0.9469736842105263,
+  "acc_clean": 0.9465692594184214,
+  "acc_leaked": 0.9515347334410339,
+  "acc_clean_ci": [
+   0.9410438197034736,
+   0.9516034809883558
+  ],
+  "acc_leaked_ci": [
+   0.9316559986271297,
+   0.9658434619098671
+  ],
+  "inflation_pp": 0.0404424792104896,
+  "n_conflict": 61,
+  "conflict_pred_train_label": 17,
+  "conflict_pred_test_label": 41,
+  "seconds": 907.5
+ },
+ {
+  "dataset": "ag_news",
+  "model": "mrm8488/bert-mini-finetuned-age_news-classification",
+  "max_len": 256,
+  "label_map": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 3
+  },
+  "reported_acc": 0.93395,
+  "n_test": 7600,
+  "n_leaked": 619,
+  "n_clean_eval": 6981,
+  "clean_sampled": false,
+  "acc_full_est": 0.9338157894736843,
+  "acc_clean": 0.9329608938547486,
+  "acc_leaked": 0.9434571890145396,
+  "acc_clean_ci": [
+   0.9268528616220615,
+   0.9385926768995279
+  ],
+  "acc_leaked_ci": [
+   0.9223777931955354,
+   0.9590662208202271
+  ],
+  "inflation_pp": 0.08548956189357027,
+  "n_conflict": 61,
+  "conflict_pred_train_label": 22,
+  "conflict_pred_test_label": 37,
+  "seconds": 71.0
+ }
+]

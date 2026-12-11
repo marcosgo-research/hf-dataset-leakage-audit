@@ -1,0 +1,33 @@
+{
+ "dataset": "indic_glue__inltkh.ta",
+ "hub_id": "ai4bharat/indic_glue",
+ "mode": "streaming",
+ "n_test": 669,
+ "n_test_audit": 669,
+ "dominant_script": "TAMIL",
+ "dominant_script_share": 0.991332444353267,
+ "scripts": {
+  "TAMIL": 0.9913,
+  "LATIN": 0.0087
+ },
+ "mark_share": 0.4063722302805982,
+ "mark_scripts": {
+  "TAMIL": 40623
+ },
+ "top_marks": {
+  "U+0BCD TAMIL SIGN VIRAMA": 16458,
+  "U+0BBF TAMIL VOWEL SIGN I": 7191,
+  "U+0BC1 TAMIL VOWEL SIGN U": 6810,
+  "U+0BBE TAMIL VOWEL SIGN AA": 4015,
+  "U+0BC8 TAMIL VOWEL SIGN AI": 2225,
+  "U+0BC7 TAMIL VOWEL SIGN EE": 969,
+  "U+0BC6 TAMIL VOWEL SIGN E": 950,
+  "U+0BCB TAMIL VOWEL SIGN OO": 713
+ },
+ "text_changed_share": 0.9970104633781763,
+ "n_exact_old": 7,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 7,
+ "any_leak_frac_audit": 0.02092675635276532,
+ "seconds": 9.5
+}

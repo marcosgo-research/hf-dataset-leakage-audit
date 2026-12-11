@@ -1,0 +1,30 @@
+{
+ "dataset": "ru-scibench-grnti-classification",
+ "hub_id": "ai-forever/ru-scibench-grnti-classification",
+ "mode": "streaming",
+ "n_test": 2772,
+ "n_test_audit": 2772,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 0.989267593993753,
+ "scripts": {
+  "CYRILLIC": 0.9893,
+  "LATIN": 0.0107,
+  "GREEK": 0.0,
+  "GENERIC": 0.0,
+  "HEBREW": 0.0
+ },
+ "mark_share": 1.4111159245843205e-06,
+ "mark_scripts": {
+  "GENERIC": 3
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 2,
+  "U+FE01 VARIATION SELECTOR-2": 1
+ },
+ "text_changed_share": 0.0010822510822510823,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0007215007215007215,
+ "seconds": 9.3
+}

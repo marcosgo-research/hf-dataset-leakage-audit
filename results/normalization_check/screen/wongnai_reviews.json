@@ -1,0 +1,36 @@
+{
+ "dataset": "wongnai_reviews",
+ "hub_id": "Wongnai/wongnai_reviews",
+ "mode": "streaming",
+ "n_test": 6203,
+ "n_test_audit": 6203,
+ "dominant_script": "THAI",
+ "dominant_script_share": 0.9573247416030045,
+ "scripts": {
+  "THAI": 0.9573,
+  "LATIN": 0.0426,
+  "KANA": 0.0001,
+  "HAN": 0.0,
+  "IDEOGRAPHIC": 0.0
+ },
+ "mark_share": 0.216937049101628,
+ "mark_scripts": {
+  "THAI": 715789
+ },
+ "top_marks": {
+  "U+0E48 THAI CHARACTER MAI EK": 169246,
+  "U+0E49 THAI CHARACTER MAI THO": 151359,
+  "U+0E35 THAI CHARACTER SARA II": 91142,
+  "U+0E31 THAI CHARACTER MAI HAN-AKAT": 81438,
+  "U+0E34 THAI CHARACTER SARA I": 56162,
+  "U+0E47 THAI CHARACTER MAITAIKHU": 35257,
+  "U+0E37 THAI CHARACTER SARA UEE": 30461,
+  "U+0E39 THAI CHARACTER SARA UU": 29462
+ },
+ "text_changed_share": 0.9943575689182653,
+ "n_exact_old": 15,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 15,
+ "any_leak_frac_audit": 0.0024181847493148475,
+ "seconds": 10.7
+}

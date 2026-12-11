@@ -1,0 +1,196 @@
+{
+ "dataset": "amazonreviewsclassification__es",
+ "hub_id": "mteb/AmazonReviewsClassification",
+ "config": "es",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 200000,
+ "n_test": 5000,
+ "n_train_raw": 200000,
+ "n_test_raw": 5000,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.0024,
+ "f_exact_conflict": 0.0006,
+ "f_near_same": 0.0012,
+ "f_near_conflict": 0.0008,
+ "train_internal_dups": 415,
+ "exact_leak": 15,
+ "exact_leak_frac": 0.003,
+ "exact_leak_same_label": 12,
+ "near_leak": 10,
+ "near_leak_frac": 0.002,
+ "near_leak_same_label": 6,
+ "any_leak_frac": 0.005,
+ "test_internal_dups": 0,
+ "control_recall": 0.91,
+ "leaked_test_idx": [
+  172,
+  899,
+  944,
+  1211,
+  1336,
+  1365,
+  1495,
+  1574,
+  2058,
+  2419,
+  2978,
+  3312,
+  3321,
+  3363,
+  3438,
+  3645,
+  3796,
+  3872,
+  3897,
+  4076,
+  4145,
+  4223,
+  4271,
+  4439,
+  4864
+ ],
+ "leak_type": {
+  "172": "es",
+  "899": "ns",
+  "944": "es",
+  "1211": "ec",
+  "1336": "ns",
+  "1365": "ns",
+  "1495": "es",
+  "1574": "nc",
+  "2058": "ns",
+  "2419": "es",
+  "2978": "es",
+  "3312": "es",
+  "3321": "nc",
+  "3363": "ec",
+  "3438": "nc",
+  "3645": "nc",
+  "3796": "ec",
+  "3872": "es",
+  "3897": "es",
+  "4076": "es",
+  "4145": "es",
+  "4223": "es",
+  "4271": "es",
+  "4439": "ns",
+  "4864": "ns"
+ },
+ "pairs": {
+  "899": [
+   5128,
+   0.829
+  ],
+  "1336": [
+   54920,
+   0.808
+  ],
+  "1365": [
+   48575,
+   0.875
+  ],
+  "1574": [
+   136740,
+   0.94
+  ],
+  "2058": [
+   112091,
+   0.805
+  ],
+  "3321": [
+   95366,
+   0.929
+  ],
+  "3438": [
+   106820,
+   1.0
+  ],
+  "3645": [
+   172894,
+   0.897
+  ],
+  "4439": [
+   189106,
+   0.806
+  ],
+  "4864": [
+   164925,
+   0.908
+  ]
+ },
+ "examples": [
+  {
+   "test": "No me ha llegado el art\u00edculo\n\nNo me ha llegado el pedido",
+   "train": "no me ha llegado el art\u00edculo\n\nno me ha llegado el art\u00edculo",
+   "jaccard": 0.829,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "No es lo que buscaba\n\nNo es lo que buscaba.",
+   "train": "NO EL LO QUE BUSCABA\n\nNO ES LO QUE BUSCABA",
+   "jaccard": 0.808,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Muy peque\u00f1a\n\nEs demasiado peque\u00f1a",
+   "train": "Peque\u00f1a\n\nEs demasiado peque\u00f1a.",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Lo malo de todo el env\u00edo\n\nEl producto est\u00e1 bien por el precio que vale, pero la entrega del mismo deja mucho que desear, tengo env\u00edo prime y tard\u00f3 2 d\u00edas en llegar a mi domicilio.",
+   "train": "Lo malo de todo el env\u00edo\n\nEl producto est\u00e1 bien por el precio que vale, pero la entrega del mismo deja mucho que desear, tengo env\u00edo prime y tard\u00f3 5 d\u00edas en llegar a mi domicilio.",
+   "jaccard": 0.94,
+   "test_label": 1,
+   "train_label": 3
+  },
+  {
+   "test": "Recomendable\n\nRelaci\u00f3n calidad precio bien.",
+   "train": "Relaci\u00f3n calidad precio recomendable\n\nRelaci\u00f3n calidad precio recomendable",
+   "jaccard": 0.805,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Buen producto.\n\nBuena relaci\u00f3n calidad precio, ok.",
+   "train": "Buen producto\n\nBuena relaci\u00f3n calidad precio",
+   "jaccard": 0.929,
+   "test_label": 3,
+   "train_label": 2
+  },
+  {
+   "test": "Bueno...\n\nPrecio , calidad bueno...",
+   "train": "Precio calidad bueno\n\nPrecio calidad bueno",
+   "jaccard": 1.0,
+   "test_label": 3,
+   "train_label": 2
+  },
+  {
+   "test": "Calidad buena.\n\nBuena calidad. Recomendable",
+   "train": "Buena calidad\n\nBuena calidad, recomendable",
+   "jaccard": 0.897,
+   "test_label": 3,
+   "train_label": 4
+  },
+  {
+   "test": "Todo correcto\n\nTodo correcto y perfecto gracias",
+   "train": "PERFECTO !\n\nTodo correcto ,gracias !",
+   "jaccard": 0.806,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Curiosidades y risas\n\nUn libro chul\u00edsimo, mezclando historia y chistes gr\u00e1ficos. Para todos los que conozcan el canal de youtube les va a gustar, porque ya conocen el estilo que manejan Pascu y Rodri, los autores. Por ponerle s\u00f3lo un pero, demasiado corto.",
+   "train": "Curiosidades y risas\n\nUn libro chul\u00edsimo, mezclando cuentos y chistes gr\u00e1ficos. Para todos los que conozcan el canal de youtube les va a gustar, porque ya conocen el estilo que manejan Pascu y Rodri, los autores. Por ponerle s\u00f3lo un pero, demasiado corto.",
+   "jaccard": 0.908,
+   "test_label": 4,
+   "train_label": 4
+  }
+ ],
+ "seconds": 188.6
+}

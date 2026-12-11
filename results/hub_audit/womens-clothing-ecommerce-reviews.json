@@ -1,0 +1,38 @@
+{
+ "dataset": "womens-clothing-ecommerce-reviews",
+ "hub_id": "saattrupdan/womens-clothing-ecommerce-reviews",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 20641,
+ "n_test": 1000,
+ "n_train_raw": 20641,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.002,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 6,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.002,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.002,
+ "test_internal_dups": 0,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  341,
+  532
+ ],
+ "leak_type": {
+  "341": "es",
+  "532": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 26.2
+}

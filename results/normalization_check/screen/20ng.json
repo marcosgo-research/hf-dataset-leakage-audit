@@ -1,0 +1,22 @@
+{
+ "dataset": "20ng",
+ "hub_id": "waashk/20ng",
+ "mode": "streaming",
+ "n_test": 18846,
+ "n_test_audit": 18846,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999999517178476,
+ "scripts": {
+  "LATIN": 1.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 18807,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 18807,
+ "any_leak_frac_audit": 0.9979305953517988,
+ "seconds": 28.7
+}

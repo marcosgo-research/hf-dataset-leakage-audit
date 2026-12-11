@@ -1,0 +1,22 @@
+{
+ "dataset": "swissjudgementclassification__de",
+ "hub_id": "mteb/SwissJudgementClassification",
+ "mode": "streaming",
+ "n_test": 2048,
+ "n_test_audit": 2048,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999990168315973,
+ "scripts": {
+  "LATIN": 1.0,
+  "GREEK": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 2,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.0009765625,
+ "seconds": 13.1
+}

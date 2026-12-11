@@ -1,0 +1,40 @@
+{
+ "dataset": "indiclangclassification",
+ "hub_id": "mteb/IndicLangClassification",
+ "mode": "streaming",
+ "n_test": 30418,
+ "n_test_audit": 30418,
+ "dominant_script": "DEVANAGARI",
+ "dominant_script_share": 0.44189194467364185,
+ "scripts": {
+  "DEVANAGARI": 0.4419,
+  "BENGALI": 0.1305,
+  "KANNADA": 0.0689,
+  "MALAYALAM": 0.0683,
+  "TAMIL": 0.0664,
+  "GUJARATI": 0.0643
+ },
+ "mark_share": 0.38676636705984235,
+ "mark_scripts": {
+  "DEVANAGARI": 456225,
+  "BENGALI": 131268,
+  "MALAYALAM": 76443,
+  "TAMIL": 74842
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 115680,
+  "U+094D DEVANAGARI SIGN VIRAMA": 85204,
+  "U+093F DEVANAGARI VOWEL SIGN I": 54896,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 51604,
+  "U+09BE BENGALI VOWEL SIGN AA": 33978,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 32858,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 31572,
+  "U+0BCD TAMIL SIGN VIRAMA": 30630
+ },
+ "text_changed_share": 0.9996383720165691,
+ "n_exact_old": 62,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 62,
+ "any_leak_frac_audit": 0.002531395884016043,
+ "seconds": 12.3
+}

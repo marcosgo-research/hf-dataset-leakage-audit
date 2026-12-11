@@ -1,0 +1,33 @@
+{
+ "dataset": "mtopdomainclassification__th",
+ "hub_id": "mteb/MTOPDomainClassification",
+ "mode": "streaming",
+ "n_test": 2765,
+ "n_test_audit": 2765,
+ "dominant_script": "THAI",
+ "dominant_script_share": 0.9626326245931437,
+ "scripts": {
+  "THAI": 0.9626,
+  "LATIN": 0.0374
+ },
+ "mark_share": 0.21482336793716844,
+ "mark_scripts": {
+  "THAI": 19721
+ },
+ "top_marks": {
+  "U+0E31 THAI CHARACTER MAI HAN-AKAT": 3743,
+  "U+0E48 THAI CHARACTER MAI EK": 3587,
+  "U+0E49 THAI CHARACTER MAI THO": 3272,
+  "U+0E35 THAI CHARACTER SARA II": 2686,
+  "U+0E34 THAI CHARACTER SARA I": 1414,
+  "U+0E37 THAI CHARACTER SARA UEE": 1189,
+  "U+0E4C THAI CHARACTER THANTHAKHAT": 1051,
+  "U+0E38 THAI CHARACTER SARA U": 934
+ },
+ "text_changed_share": 0.9916817359855334,
+ "n_exact_old": 86,
+ "exact_changed_share": 0.9767441860465116,
+ "exact_leak_audit": 86,
+ "any_leak_frac_audit": 0.03725135623869801,
+ "seconds": 17.9
+}

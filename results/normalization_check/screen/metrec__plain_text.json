@@ -1,0 +1,32 @@
+{
+ "dataset": "metrec__plain_text",
+ "hub_id": "Zaid/metrec",
+ "mode": "streaming",
+ "n_test": 8316,
+ "n_test_audit": 8316,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "ARABIC": 1.0
+ },
+ "mark_share": 0.2749227238666167,
+ "mark_scripts": {
+  "ARABIC": 117403
+ },
+ "top_marks": {
+  "U+064E ARABIC FATHA": 52199,
+  "U+0650 ARABIC KASRA": 24156,
+  "U+064F ARABIC DAMMA": 19045,
+  "U+0651 ARABIC SHADDA": 8516,
+  "U+0652 ARABIC SUKUN": 6628,
+  "U+064D ARABIC KASRATAN": 2533,
+  "U+064B ARABIC FATHATAN": 2477,
+  "U+064C ARABIC DAMMATAN": 1849
+ },
+ "text_changed_share": 0.8946608946608947,
+ "n_exact_old": 25,
+ "exact_changed_share": 0.84,
+ "exact_leak_audit": 25,
+ "any_leak_frac_audit": 0.004088504088504088,
+ "seconds": 11.3
+}

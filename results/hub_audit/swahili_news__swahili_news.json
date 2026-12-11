@@ -1,0 +1,703 @@
+{
+ "dataset": "swahili_news__swahili_news",
+ "hub_id": "community-datasets/swahili_news",
+ "config": "swahili_news",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 22207,
+ "n_test": 7338,
+ "n_train_raw": 22207,
+ "n_test_raw": 7338,
+ "n_empty_test": 0,
+ "n_labels": 6,
+ "f_exact_same": 0.006405014990460616,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.008857999454892341,
+ "f_near_conflict": 0.0017715998909784683,
+ "train_internal_dups": 21,
+ "exact_leak": 47,
+ "exact_leak_frac": 0.006405014990460616,
+ "exact_leak_same_label": 47,
+ "near_leak": 78,
+ "near_leak_frac": 0.01062959934587081,
+ "near_leak_same_label": 65,
+ "any_leak_frac": 0.017034614336331425,
+ "test_internal_dups": 2,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  11,
+  13,
+  17,
+  48,
+  79,
+  117,
+  274,
+  289,
+  293,
+  347,
+  576,
+  925,
+  956,
+  1146,
+  1288,
+  1340,
+  1427,
+  1461,
+  1496,
+  1576,
+  1677,
+  1692,
+  1754,
+  1858,
+  1983,
+  1993,
+  1995,
+  2021,
+  2075,
+  2265,
+  2321,
+  2357,
+  2382,
+  2412,
+  2573,
+  2625,
+  2695,
+  2759,
+  2773,
+  2810,
+  2842,
+  2873,
+  2943,
+  2944,
+  2987,
+  2992,
+  3171,
+  3220,
+  3288,
+  3328,
+  3360,
+  3399,
+  3487,
+  3500,
+  3510,
+  3596,
+  3605,
+  3615,
+  3622,
+  3700,
+  3850,
+  3954,
+  3977,
+  3984,
+  4094,
+  4101,
+  4174,
+  4223,
+  4288,
+  4309,
+  4320,
+  4392,
+  4437,
+  4554,
+  4571,
+  4645,
+  4654,
+  4820,
+  4847,
+  5100,
+  5123,
+  5144,
+  5203,
+  5639,
+  5672,
+  5706,
+  5720,
+  5723,
+  5738,
+  5806,
+  5857,
+  5863,
+  5910,
+  5930,
+  5992,
+  6001,
+  6002,
+  6043,
+  6046,
+  6104,
+  6124,
+  6141,
+  6232,
+  6312,
+  6375,
+  6431,
+  6455,
+  6492,
+  6544,
+  6561,
+  6578,
+  6583,
+  6674,
+  6691,
+  6824,
+  6883,
+  6888,
+  6919,
+  6952,
+  6960,
+  7001,
+  7058,
+  7079,
+  7154,
+  7233
+ ],
+ "leak_type": {
+  "11": "es",
+  "13": "ns",
+  "17": "ns",
+  "48": "ns",
+  "79": "es",
+  "117": "es",
+  "274": "es",
+  "289": "ns",
+  "293": "ns",
+  "347": "nc",
+  "576": "es",
+  "925": "ns",
+  "956": "nc",
+  "1146": "ns",
+  "1288": "ns",
+  "1340": "ns",
+  "1427": "es",
+  "1461": "es",
+  "1496": "ns",
+  "1576": "es",
+  "1677": "es",
+  "1692": "es",
+  "1754": "ns",
+  "1858": "ns",
+  "1983": "ns",
+  "1993": "es",
+  "1995": "ns",
+  "2021": "ns",
+  "2075": "es",
+  "2265": "es",
+  "2321": "es",
+  "2357": "es",
+  "2382": "es",
+  "2412": "ns",
+  "2573": "ns",
+  "2625": "es",
+  "2695": "ns",
+  "2759": "ns",
+  "2773": "ns",
+  "2810": "ns",
+  "2842": "ns",
+  "2873": "ns",
+  "2943": "es",
+  "2944": "ns",
+  "2987": "es",
+  "2992": "es",
+  "3171": "ns",
+  "3220": "ns",
+  "3288": "nc",
+  "3328": "ns",
+  "3360": "ns",
+  "3399": "nc",
+  "3487": "es",
+  "3500": "es",
+  "3510": "es",
+  "3596": "es",
+  "3605": "es",
+  "3615": "ns",
+  "3622": "es",
+  "3700": "ns",
+  "3850": "ns",
+  "3954": "ns",
+  "3977": "ns",
+  "3984": "ns",
+  "4094": "es",
+  "4101": "es",
+  "4174": "ns",
+  "4223": "ns",
+  "4288": "es",
+  "4309": "es",
+  "4320": "es",
+  "4392": "ns",
+  "4437": "nc",
+  "4554": "ns",
+  "4571": "ns",
+  "4645": "nc",
+  "4654": "es",
+  "4820": "ns",
+  "4847": "ns",
+  "5100": "es",
+  "5123": "ns",
+  "5144": "ns",
+  "5203": "nc",
+  "5639": "ns",
+  "5672": "ns",
+  "5706": "ns",
+  "5720": "es",
+  "5723": "es",
+  "5738": "nc",
+  "5806": "es",
+  "5857": "ns",
+  "5863": "es",
+  "5910": "ns",
+  "5930": "es",
+  "5992": "ns",
+  "6001": "ns",
+  "6002": "es",
+  "6043": "nc",
+  "6046": "ns",
+  "6104": "ns",
+  "6124": "ns",
+  "6141": "ns",
+  "6232": "es",
+  "6312": "es",
+  "6375": "es",
+  "6431": "nc",
+  "6455": "ns",
+  "6492": "ns",
+  "6544": "es",
+  "6561": "nc",
+  "6578": "ns",
+  "6583": "es",
+  "6674": "ns",
+  "6691": "ns",
+  "6824": "ns",
+  "6883": "ns",
+  "6888": "nc",
+  "6919": "ns",
+  "6952": "ns",
+  "6960": "es",
+  "7001": "ns",
+  "7058": "es",
+  "7079": "ns",
+  "7154": "es",
+  "7233": "nc"
+ },
+ "pairs": {
+  "13": [
+   3683,
+   0.962
+  ],
+  "17": [
+   3761,
+   0.99
+  ],
+  "48": [
+   19468,
+   0.987
+  ],
+  "289": [
+   14688,
+   0.932
+  ],
+  "293": [
+   15273,
+   0.986
+  ],
+  "347": [
+   4848,
+   0.813
+  ],
+  "925": [
+   16201,
+   0.994
+  ],
+  "956": [
+   1026,
+   0.987
+  ],
+  "1146": [
+   152,
+   0.805
+  ],
+  "1288": [
+   19192,
+   0.993
+  ],
+  "1340": [
+   14901,
+   0.958
+  ],
+  "1496": [
+   20660,
+   0.981
+  ],
+  "1754": [
+   2004,
+   0.982
+  ],
+  "1858": [
+   21824,
+   0.961
+  ],
+  "1983": [
+   10765,
+   0.954
+  ],
+  "1995": [
+   6722,
+   0.991
+  ],
+  "2021": [
+   7948,
+   0.963
+  ],
+  "2412": [
+   16294,
+   0.843
+  ],
+  "2573": [
+   2767,
+   0.997
+  ],
+  "2695": [
+   856,
+   0.946
+  ],
+  "2759": [
+   246,
+   0.99
+  ],
+  "2773": [
+   10045,
+   0.989
+  ],
+  "2810": [
+   9383,
+   0.993
+  ],
+  "2842": [
+   393,
+   0.977
+  ],
+  "2873": [
+   12685,
+   0.991
+  ],
+  "2944": [
+   11703,
+   0.88
+  ],
+  "3171": [
+   5589,
+   0.988
+  ],
+  "3220": [
+   18231,
+   0.907
+  ],
+  "3288": [
+   8486,
+   0.83
+  ],
+  "3328": [
+   19134,
+   0.955
+  ],
+  "3360": [
+   21772,
+   0.956
+  ],
+  "3399": [
+   18269,
+   0.949
+  ],
+  "3615": [
+   5817,
+   0.977
+  ],
+  "3700": [
+   9611,
+   0.964
+  ],
+  "3850": [
+   8136,
+   0.817
+  ],
+  "3954": [
+   7896,
+   0.958
+  ],
+  "3977": [
+   13998,
+   0.94
+  ],
+  "3984": [
+   14599,
+   0.921
+  ],
+  "4174": [
+   7648,
+   0.939
+  ],
+  "4223": [
+   3471,
+   0.975
+  ],
+  "4392": [
+   20654,
+   0.994
+  ],
+  "4437": [
+   10490,
+   0.971
+  ],
+  "4554": [
+   18328,
+   0.992
+  ],
+  "4571": [
+   678,
+   0.819
+  ],
+  "4645": [
+   6764,
+   0.908
+  ],
+  "4820": [
+   12481,
+   0.898
+  ],
+  "4847": [
+   5126,
+   0.858
+  ],
+  "5123": [
+   19857,
+   0.976
+  ],
+  "5144": [
+   13012,
+   0.881
+  ],
+  "5203": [
+   12997,
+   0.982
+  ],
+  "5639": [
+   9970,
+   0.844
+  ],
+  "5672": [
+   7045,
+   0.885
+  ],
+  "5706": [
+   17554,
+   0.979
+  ],
+  "5738": [
+   7543,
+   0.967
+  ],
+  "5857": [
+   12306,
+   0.884
+  ],
+  "5910": [
+   9636,
+   0.98
+  ],
+  "5992": [
+   20739,
+   0.997
+  ],
+  "6001": [
+   12455,
+   0.993
+  ],
+  "6043": [
+   21183,
+   0.992
+  ],
+  "6046": [
+   1818,
+   0.885
+  ],
+  "6104": [
+   19235,
+   0.835
+  ],
+  "6124": [
+   15673,
+   0.962
+  ],
+  "6141": [
+   18185,
+   0.964
+  ],
+  "6431": [
+   1549,
+   0.974
+  ],
+  "6455": [
+   10601,
+   0.944
+  ],
+  "6492": [
+   18092,
+   0.821
+  ],
+  "6561": [
+   12710,
+   0.907
+  ],
+  "6578": [
+   10362,
+   0.976
+  ],
+  "6674": [
+   13540,
+   0.903
+  ],
+  "6691": [
+   12883,
+   0.944
+  ],
+  "6824": [
+   7505,
+   0.827
+  ],
+  "6883": [
+   5630,
+   0.995
+  ],
+  "6888": [
+   11757,
+   0.9
+  ],
+  "6919": [
+   3531,
+   0.912
+  ],
+  "6952": [
+   19042,
+   0.985
+  ],
+  "7001": [
+   13540,
+   0.819
+  ],
+  "7079": [
+   9678,
+   0.989
+  ],
+  "7233": [
+   4194,
+   0.984
+  ]
+ },
+ "examples": [
+  {
+   "test": " ZAIDI ya mabasi 2,840 yanayokwenda mikoa mbalimbali nchini yamefungwa mfumo maalumu wa ufuatiliaji wa mwenendo wake (VTS). Mfumo huo umeanza kutumika rasmi leo.Mfumo huo ulioanza Januari mwaka juzi kwa majaribio kwenye baadhi ya njia, ni maalumu kubaini madereva wanaoendesha zaidi ya kasi ya mwendo",
+   "train": " ZAIDI ya mabasi 2,840 yanayokwenda mikoa mbalimbali nchini yamefungwa mfumo maalumu wa ufuatiliaji wa mwenendo wake (VTS) na umeanza kutumika rasmi jana.Mfumo huo ulioanza Januari mwaka juzi kwa majaribio kwa baadhi ya njia, ni maalumu kubaini madereva wanaoendesha zaidi ya kasi ya mwendo wa 80 kwa",
+   "jaccard": 0.962,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": " CALIFORNIA, MAREKANI RAPA Shad Moss, maarufu kwa jina la Bow Wow, ametumia ukurasa wake wa Twitter na kudai kwamba, amekuwa mmoja kati ya wasanii ambao wanatengwa na kuchukiwa. Staa huyo ambaye alianza kuwa na jina kubwa tangu akiwa na umri mdogo, amesisitiza kwamba, maisha yake kwa sasa yamekuwa n",
+   "train": "CALFORNIA, MAREKANI RAPA Shad Moss, maarufu kwa jina la Bow Wow, ametumia ukurasa wake wa Twitter na kudai kwamba, amekuwa mmoja kati ya wasanii ambao wanatengwa na kuchukiwa. Staa huyo ambaye alianza kuwa na jina kubwa tangu akiwa na umri mdogo, amesisitiza kwamba, maisha yake kwa sasa yamekuwa na ",
+   "jaccard": 0.99,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": " MKATABA wa ujenzi wa daraja kuvuka ziwa Victoria ambalo linafahamika kama daraja la Kigongo \u2013 Busisi umesainiwa Dar es Salaam jana na kushuhudiwa na Waziri wa Ujenzi, Uchukuzi na Mawasiliano, Isack Kamwelwe. Daraja hilo ambalo litajengwa na kampuni ya China Civil Engineering Construction Corporatio",
+   "train": " MKATABA wa ujenzi wa daraja kuvuka ziwa Victoria ambalo linafahamika kama daraja la Kigongo \u2013 Busisi umesainiwa Dar es Salaam jana na kushuhudiwa na Waziri wa Ujenzi, Uchukuzi na Mawasiliano, Isack Kamwelwe.Daraja hilo ambalo litajengwa na kampuni ya China Civil Engineering Construction Corporation",
+   "jaccard": 0.987,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": " KATIKA kipindi cha miaka minne ya uongozi wa Rais John Magufuli, serikali imeongeza kasi ya kusambaza umeme vijijini, ambapo vijiji 8,102 vimekwishafi kiwa na nishati hiyo.Hayo yamebainishwa jijini hapa na Kamishna wa Umeme na Nishati Jadidifu, Leonard Masanja alipozungumza na gazeti hili kuhusu ma",
+   "train": " KATIKA kipindi cha miaka minne ya uongozi wa Rais John Magufuli, serikali imeongeza kasi ya kusambaza umeme vijijini, ambapo vijiji 8,102 vimekwishafi kiwa na nishati hiyo, ikiwa ni sawa na asilimia 301.Hayo yamebainishwa jijini hapa na Kamishna wa Umeme na Nishati Jadidifu, Leonard Masanja alipozu",
+   "jaccard": 0.932,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "\n\n \n\t\u00a0\n \n\t\u00a0\n \nNa Christian Bwaya,\n \n\t\u201cNINA mke asiyeniamini kabisa,\u201d aliniambia bwana mmoja hivi majuzi. \u201cHana imani kabisa na mimi.\u00a0 Juzi kati hapa nimemkuta anachunguza simu yangu. Tuligombana sana.\u201d Nilimwuliza kwa nini anafikiri mke wake hamwamini. \u201cBasi tu ndivyo alivyo. Hata ufanyaje hana iman",
+   "train": "Na MWANDISHI WETU \u201cNINA mke asiyeniamini kabisa,\u201d aliniambia bwana mmoja hivi majuzi. \u201cHana imani kabisa na mimi.\u00a0 Juzi kati hapa nimemkuta anachunguza simu yangu. Tuligombana sana.\u201d Nilimwuliza kwa nini anafikiri mke wake hamwamini. \u201cBasi tu ndivyo alivyo. Hata ufanyaje hana imani.\u201d\u00a0 Sote, kama ali",
+   "jaccard": 0.986,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Mwandishi\nWetu  Waziri MKuu Kassim Majaliwa, amewakaribisha wawekezaji kutoka nchini Rwanda kuja kuwekeza katika sekta mbalimbali na Serikali itawapa ushirikiano wa kutosha. Ameyasema hayo leo Juni 11,\nalipokutana na kufanya mazungumzo na Spika wa Bunge la Rwanda, Donatille\nMukabalisa, ofisini kwake",
+   "train": " WAZIRI Mkuu, Kassim Majaliwa amewakaribisha wawekezaji kutoka nchini Rwanda waje wawekeze katika sekta mbali mbali na kwamba serikali itawapa ushirikiano wa kutosha.Aliyasema hayo jana alipokutana na kufanya mazungumzo na Spika wa Bunge la Rwanda, Donatille Mukabalisa, ofisini kwake bungeni jijini ",
+   "jaccard": 0.813,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": " WAKAZI wa Kijiji cha Haneti, wilaya ya Chamwino mkoani Dodoma, wamesema hawatakuwa tayari kufanya kazi na viongozi wazembe na wanaokiuka maadili ya utumishi wa umma.Kauli hiyo waliitoa mbele ya Kamati ya Maadili kwa Viongozi wa Umma kutoka Ofisi ya Rais baada ya kufika kijijini hapo na kutoa elimu ",
+   "train": " WAKAZI wa Kijiji cha Haneti, wilaya ya Chamwino mkoani Dodoma, wamesema hawatakuwa tayari kufanya kazi na viongozi wazembe na wanaokiuka maadili ya utumishi wa umma.Kauli hiyo waliitoa mbele ya Kamati ya Maadili kwa Viongozi wa Umma kutoka Ofisi ya Rais baada ya kufika kijijini hapo na kutoa elimu ",
+   "jaccard": 0.994,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": " SERIKALI imekaribisha wawekezaji wakubwa wa ndani na nje ya nchi kuwekeza katika uzalishaji sukari, kwani taifa linahitaji tani 260,000, zikiwamo tani 155, 000 za sukari ya viwandani, jambo linalochangia matumizi makubwa ya fedha za kigeni katika uagizaji wake.Naibu Waziri wa Kilimo, Omary Mgumba a",
+   "train": " SERIKALI imekaribisha wawekezaji wakubwa wa ndani na nje ya nchi kuwekeza katika uzalishaji sukari, kwani taifa linahitaji tani 260,000, zikiwemo tani 155, 000 za sukari ya viwandani, jambo linalochangia matumizi makubwa ya fedha za kigeni katika uagizaji wake.Naibu Waziri wa Kilimo, Omary Mgumba a",
+   "jaccard": 0.987,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "\n\tWASHINGTON, MAREKANI\n \n\n \n\tBUNGE la Marekani linatarajia kupiga kura makubaliano yanayounga mkono bajeti itakayobakisha sehemu kubwa ya programu za misaada kwa Afrika na kutoa dola bilioni moja kukabiliana na tishio la njaa.\n \n\tMakubaliano hayo yalitangazwa jumatatu wiki hii baada ya wabunge kukat",
+   "train": "\n\tWASHINGTON, MAREKANI\n \n\n \n\t\u00a0\n \n\tBUNGE la Marekani linatarajia kupiga kura makubaliano yanayounga mkono bajeti itakayobakisha sehemu kubwa ya programu za misaada kwa Afrika na kutoa dola bilioni moja kukabiliana na tishio la njaa.\n \n\tMakubaliano hayo yalitangazwa jumatatu wiki hii baada ya wabunge ",
+   "jaccard": 0.805,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "William Troost-Ekong alifunga goli la dakika za mwisho na kuisaidia Nigeria kutinga nusu fainali ya kombe la mataifa ya Afrika dhidi ya Afrika Kusini. Samuel Chukwueze alifunga goli la kwanza la Nigeria baada ya kupata krosi nzuri kutoka kwka Alexi Iwobi kabla ya kufunga baada ya jaribio la pili. Ha",
+   "train": "['William Troost-Ekong alifunga goli la dakika za mwisho na kuisaidia Nigeria kutinga nusu fainali ya kombe la mataifa ya Afrika dhidi ya Afrika Kusini.', 'Samuel Chukwueze alifunga goli la kwanza la Nigeria baada ya kupata krosi nzuri kutoka kwka Alexi Iwobi kabla ya kufunga baada ya jaribio la pil",
+   "jaccard": 0.993,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": " KITENGO cha Damu Salama katika Mkoa wa Dodoma kinahitaji chupa 1,600 kwa mwezi, lakini kwa sasa kumekuwa na uhaba wa damu kwa kuwa wanakusanya lita 600 tu katika muda huo.Takwimu hizo ilitolewa na Dk Leay Kitundya wakati wa Maadhimisho ya Jumuiya ya Waislamu wa Ahmadiya Kanda ya Dodoma wakati wakif",
+   "train": " KITENGO cha Damu Salama katika Mkoa wa Dodoma kinahitaji chupa 1,600 kwa mwezi, lakini kwa sasa kumekuwa na uhaba wa damu wanakusanya lita 600 tu kwa mwezi.Takwimu hizo ilitolewa na Dk Leay Kitundya wakati wa Maadhimisho ya Jumuiya ya Waislamu wa Ahmadiya Kanda ya Dodoma wakati wakifanya Maadhimish",
+   "jaccard": 0.958,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": " HALMASHAURI ya Jiji la Dodoma iko katika mkakati kupata vyumba 52 vya madarasa kabla ya Februari 2, mwaka huu ili wanafunzi 2,610 waliofaulu na kukosa nafasi za kujiunga kidato cha kwanza wapate nafasi hiyo kusoma haraka.Akisoma ripoti mbele ya Mkuu wa Mkoa wa Dodoma, Dk Binilith Mahenge kabla ya k",
+   "train": " HALMASHAURI ya Jiji la Dodoma iko katika mkakati kupata vyumba 52 vya madarasa kabla ya Februari 2, mwaka huu ili wanafunzi 2,610 waliofaulu na kukosa nafasi za kujiunga kidato cha kwanza wapate nafasi hiyo kusoma haraka.Akisoma ripoti mbele ya Mkuu wa Mkoa wa Dodoma, Dk Binilith Mahenge kabla ya k",
+   "jaccard": 0.981,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": " MKUU wa Jeshi la Polisi nchini (IGP), Simon Sirro, amewataka askari wa jeshi hilo kuacha kupokea rushwa na kutonyanyasa raia.IGP amesema hayo wakati akizungumza na waandishi wa habari na viongozi wa jeshi hilo Mkoa wa Morogoro.Amesema hayo kwenye ziara ya ghafla ya ukaguzi wa ujenzi wa nyumba za as",
+   "train": " MKUU wa Jeshi la Polisi nchini (IGP), Simon Sirro, amewataka askari wa jeshi hilo kuacha kupokea rushwa na kutonyanyasa raia. IGP alisema hayo wakati akizungumza na waandishi wa habari na viongozi wa jeshi hilo Mkoa wa Morogoro.Alisema hayo kwenye ziara ya ghafla ya ukaguzi wa ujenzi wa nyumba za a",
+   "jaccard": 0.982,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Kocha wa United, Ole Gunnar Solskjaer amewaambia wakuu wa klabu hiyo kumsajili kiungo wa kati wa Newcastle Muingereza Sean Longstaff, 21, kwa mshahara wa pauni milioni 21 kwa wiki. (Star) Barcelona wako tayari kulipa euro milioni 100 ya kumwezesha mshambuliaji wa Inter Milan Muargentina Lautaro Mart",
+   "train": "['Kiungo wa kati wa Ufaransa Paul Pogba, 26, amekuwa akifanya mazoezi mjini New York licha ya wachezaji wenzake  kurejea kambini kwa mazoezi ya kabla ya msimu mpya kuanza. (Sun)', 'Barcelona wako tayari kulipa euro milioni 100 ya kumwezesha mshambuliaji wa Inter Milan Muargentina Lautaro Martinez, 2",
+   "jaccard": 0.961,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": " MTAZAMO wa kurahisisha upatikanaji riziki na kipato kikubwa kwa muda mfupi, umewatumbukiza vijana wa kike wa Tanzania kwenye biashara ya ukahaba katika miji mikubwa ya India, gazeti hili limebaini.Taarifa za uhakika na ushuhuda mbalimbali, zinaonesha biashara hiyo kufanyika zaidi katika miji ya Del",
+   "train": " MTAZAMO wa kurahisisha upatikanaji riziki na kipato kikubwa kwa muda mfupi, umewatumbukiza vijana wa kike wa Kitanzania kwenye biashara ya ukahaba katika miji mikubwa ya India, gazeti hili limebaini.Taarifa za uhakika na ushuhuda mbalimbali, zinaonesha biashara hiyo kufanyika zaidi katika miji ya D",
+   "jaccard": 0.954,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 98.8
+}

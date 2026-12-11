@@ -1,0 +1,24 @@
+{
+ "dataset": "jailbreak-detection-dataset",
+ "hub_id": "vllm-sr/jailbreak-detection-dataset",
+ "mode": "streaming",
+ "n_test": 827,
+ "n_test_audit": 827,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999316430524484,
+ "scripts": {
+  "LATIN": 0.9999,
+  "HAN": 0.0,
+  "GREEK": 0.0,
+  "KANA": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 6,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 6,
+ "any_leak_frac_audit": 0.02176541717049577,
+ "seconds": 12.7
+}

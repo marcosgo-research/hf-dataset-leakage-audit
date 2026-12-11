@@ -1,0 +1,33 @@
+{
+ "dataset": "indic_glue__inltkh.gu",
+ "hub_id": "ai4bharat/indic_glue",
+ "mode": "streaming",
+ "n_test": 659,
+ "n_test_audit": 659,
+ "dominant_script": "GUJARATI",
+ "dominant_script_share": 0.9197420105717472,
+ "scripts": {
+  "GUJARATI": 0.9197,
+  "LATIN": 0.0803
+ },
+ "mark_share": 0.3644929928277766,
+ "mark_scripts": {
+  "GUJARATI": 12146
+ },
+ "top_marks": {
+  "U+0ABE GUJARATI VOWEL SIGN AA": 2830,
+  "U+0AC7 GUJARATI VOWEL SIGN E": 1846,
+  "U+0AC0 GUJARATI VOWEL SIGN II": 1704,
+  "U+0ACD GUJARATI SIGN VIRAMA": 1585,
+  "U+0ACB GUJARATI VOWEL SIGN O": 1449,
+  "U+0A82 GUJARATI SIGN ANUSVARA": 1004,
+  "U+0ABF GUJARATI VOWEL SIGN I": 837,
+  "U+0AC1 GUJARATI VOWEL SIGN U": 563
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 2,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.004552352048558422,
+ "seconds": 9.2
+}

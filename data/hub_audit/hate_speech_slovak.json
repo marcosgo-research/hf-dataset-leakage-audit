@@ -1,0 +1,343 @@
+{
+ "dataset": "hate_speech_slovak",
+ "hub_id": "TUKE-KEMT/hate_speech_slovak",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 11870,
+ "n_test": 1319,
+ "n_train_raw": 11870,
+ "n_test_raw": 1319,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.028051554207733132,
+ "f_exact_conflict": 0.0075815011372251705,
+ "f_near_same": 0.009855951478392721,
+ "f_near_conflict": 0.0037907505686125853,
+ "train_internal_dups": 223,
+ "exact_leak": 47,
+ "exact_leak_frac": 0.0356330553449583,
+ "exact_leak_same_label": 37,
+ "near_leak": 18,
+ "near_leak_frac": 0.013646702047005308,
+ "near_leak_same_label": 13,
+ "any_leak_frac": 0.04927975739196361,
+ "test_internal_dups": 4,
+ "control_recall": 0.9,
+ "leaked_test_idx": [
+  90,
+  103,
+  109,
+  117,
+  160,
+  166,
+  183,
+  192,
+  203,
+  217,
+  241,
+  268,
+  270,
+  277,
+  290,
+  295,
+  297,
+  319,
+  337,
+  342,
+  393,
+  398,
+  433,
+  435,
+  444,
+  494,
+  507,
+  525,
+  572,
+  573,
+  591,
+  593,
+  635,
+  652,
+  688,
+  693,
+  726,
+  728,
+  763,
+  785,
+  792,
+  798,
+  833,
+  839,
+  880,
+  883,
+  908,
+  949,
+  961,
+  966,
+  1029,
+  1039,
+  1042,
+  1056,
+  1132,
+  1137,
+  1138,
+  1152,
+  1217,
+  1236,
+  1249,
+  1255,
+  1264,
+  1270,
+  1309
+ ],
+ "leak_type": {
+  "90": "es",
+  "103": "ec",
+  "109": "es",
+  "117": "es",
+  "160": "es",
+  "166": "es",
+  "183": "nc",
+  "192": "es",
+  "203": "es",
+  "217": "es",
+  "241": "ns",
+  "268": "ns",
+  "270": "ns",
+  "277": "es",
+  "290": "ec",
+  "295": "es",
+  "297": "ec",
+  "319": "ec",
+  "337": "es",
+  "342": "es",
+  "393": "es",
+  "398": "nc",
+  "433": "es",
+  "435": "nc",
+  "444": "ec",
+  "494": "es",
+  "507": "es",
+  "525": "nc",
+  "572": "ns",
+  "573": "es",
+  "591": "es",
+  "593": "es",
+  "635": "ns",
+  "652": "es",
+  "688": "ns",
+  "693": "ns",
+  "726": "ns",
+  "728": "es",
+  "763": "ns",
+  "785": "es",
+  "792": "es",
+  "798": "es",
+  "833": "es",
+  "839": "ec",
+  "880": "ec",
+  "883": "ns",
+  "908": "es",
+  "949": "es",
+  "961": "es",
+  "966": "es",
+  "1029": "es",
+  "1039": "ec",
+  "1042": "es",
+  "1056": "es",
+  "1132": "es",
+  "1137": "es",
+  "1138": "es",
+  "1152": "ns",
+  "1217": "ec",
+  "1236": "ns",
+  "1249": "ec",
+  "1255": "es",
+  "1264": "nc",
+  "1270": "es",
+  "1309": "ns"
+ },
+ "pairs": {
+  "183": [
+   7809,
+   0.942
+  ],
+  "241": [
+   2835,
+   0.986
+  ],
+  "268": [
+   642,
+   0.93
+  ],
+  "270": [
+   10818,
+   0.941
+  ],
+  "398": [
+   11425,
+   0.947
+  ],
+  "435": [
+   7560,
+   0.959
+  ],
+  "525": [
+   10818,
+   0.933
+  ],
+  "572": [
+   6373,
+   0.83
+  ],
+  "635": [
+   7936,
+   0.947
+  ],
+  "688": [
+   7291,
+   0.938
+  ],
+  "693": [
+   10799,
+   0.946
+  ],
+  "726": [
+   8560,
+   0.947
+  ],
+  "763": [
+   7994,
+   0.954
+  ],
+  "883": [
+   9885,
+   0.941
+  ],
+  "1152": [
+   11298,
+   0.946
+  ],
+  "1236": [
+   4126,
+   0.926
+  ],
+  "1264": [
+   1572,
+   0.93
+  ],
+  "1309": [
+   4033,
+   0.923
+  ]
+ },
+ "examples": [
+  {
+   "test": "user41042 inotaje ficiaka ficka: \"skusen\u00e1 vl\u00e1da\" = vl\u00e1da ktor\u00e1 vie kradn\u00fa\u0165, \"chyti\u0165 sa roboty\" = kradn\u00fa\u0165 od prvej chv\u00edle, \"krajina \u0161lapala\" = kradlo sa v\u0161ade, \"mali sme v\u00fdsledk\"y = nakradli sme si, \"\u010do chceme robi\u0165\" = kde budeme kradn\u00fa\u0165, \"z\u00e1chrana mili\u00e1rd \" = rozkradnutie mili\u00e1rd (nie milionov), \"n\u00e1",
+   "train": "user40634 inotaje ficiaka ficka: \"skusen\u00e1 vl\u00e1da\" = vl\u00e1da ktor\u00e1 vie kradn\u00fa\u0165, \"chyti\u0165 sa roboty\" = kradn\u00fa\u0165 od prvej chv\u00edle, \"krajina \u0161lapala\" = kradlo sa v\u0161ade, \"mali sme v\u00fdsledk\"y = nakradli sme si, \"\u010do chceme robi\u0165\" = kde budeme kradn\u00fa\u0165, \"z\u00e1chrana mili\u00e1rd \" = rozkradnutie mili\u00e1rd (nie milionov), \"n\u00e1",
+   "jaccard": 0.942,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "user3985 priatelia s\u00fa d\u00f4le\u017eitou s\u00fa\u010das\u0165ou \u017eivota. ak m\u00e1te niekoho, kto s vami komunikuje na mnoh\u00fdch \u00farovniach, kto rozumie va\u0161im nevysloven\u00fdm my\u0161lienkam, kto je \u010fal\u0161\u00ed, ke\u010f nikto in\u00fd nie je, potom ste po\u017eehnan\u00ed. a prajem v\u00e1m, aby ste ka\u017ed\u00fa chv\u00ed\u013eu v\u00e1\u0161ho d\u0148a boli po\u017eehnan\u00ed \u0161\u0165ast\u00edm a dobr\u00fdm zdrav\u00edm.    v",
+   "train": "user46905 priatelia s\u00fa d\u00f4le\u017eitou s\u00fa\u010das\u0165ou \u017eivota. ak m\u00e1te niekoho, kto s vami komunikuje na mnoh\u00fdch \u00farovniach, kto rozumie va\u0161im nevysloven\u00fdm my\u0161lienkam, kto je \u010fal\u0161\u00ed, ke\u010f nikto in\u00fd nie je, potom ste po\u017eehnan\u00ed. a prajem v\u00e1m, aby ste ka\u017ed\u00fa chv\u00ed\u013eu v\u00e1\u0161ho d\u0148a boli po\u017eehnan\u00ed \u0161\u0165ast\u00edm a dobr\u00fdm zdrav\u00edm.    ",
+   "jaccard": 0.986,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user18737 ahoj, prep\u00e1\u010d, \u017ee zasahujem do tvojho s\u00fakromia.  m\u00e1\u0161 zauj\u00edmav\u00fd profil.  chcem by\u0165 tvoj priate\u013e.  bolo by neslu\u0161n\u00e9 posla\u0165 v\u00e1m \u017eiados\u0165 o priate\u013estvo bez v\u00e1\u0161ho s\u00fahlasu.  r\u00e1d by som \u0165a lep\u0161ie spoznal.  ak ti to nevad\u00ed, m\u00f4\u017ee\u0161 mi posla\u0165 \u017eiados\u0165 o priate\u013estvo, aby sme sa lep\u0161ie spoznali?  v\u010faka",
+   "train": "user4753 ahoj, prep\u00e1\u010d, \u017ee zasahujem do tvojho s\u00fakromia. m\u00e1\u0161 zauj\u00edmav\u00fd profil. chcem by\u0165 tvoj priate\u013e . bolo by neslu\u0161n\u00e9 posla\u0165 v\u00e1m \u017eiados\u0165 o priate\u013estvo bez v\u00e1\u0161ho s\u00fahlasu. r\u00e1d by som \u0165a lep\u0161ie spoznal. ak ti to nevad\u00ed, m\u00f4\u017ee\u0161 mi posla\u0165 \u017eiados\u0165 o priate\u013estvo, aby sme sa lep\u0161ie spoznali? v\u010faka",
+   "jaccard": 0.93,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user41940 ahoj, prep\u00e1\u010d, \u017ee odpoved\u00e1m na tvoj koment\u00e1r, i\u0161iel som okolo a zaujal ma tvoj profil. neviem, \u010di sa o tebe dozviem viac sk\u00fa\u0161al som si \u0165a prida\u0165 ve\u013eakr\u00e1t, ale ne\u00faspe\u0161ne, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie porozpr\u00e1va\u0165 \u010fakujem ve\u013emi pekne.",
+   "train": "user44810 ahoj, prep\u00e1\u010d, \u017ee odpoved\u00e1m na tvoj koment\u00e1r, i\u0161iel som okolo a zaujal ma tvoj profil. neviem, \u010di sa o tebe dozviem viac sk\u00fa\u0161al som si \u0165a prida\u0165 ve\u013eakr\u00e1t, ale ne\u00faspe\u0161ne, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie porozpr\u00e1va\u0165 \u010fakujem ve\u013emi pekne.",
+   "jaccard": 0.941,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user40284 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "train": "user43133 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "jaccard": 0.947,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "user42263 ahoj      pracujem vo finan\u010dnom sektore.      h\u013ead\u00e1te p\u00f4\u017ei\u010dku na:     \u2713 aktualizujte svoje aktivity;      \u2713 implement\u00e1cia projektu;      \u2713 na k\u00fapu bytu;      \u2713 za\u010da\u0165 svoj vlastn\u00fd podnik;      \u2713 alebo potrebujete p\u00f4\u017ei\u010dku z in\u00e9ho d\u00f4vodu.      pon\u00fakame p\u00f4\u017ei\u010dky od 5 000 \u20ac do 50 000 000 \u20ac s ro\u010d",
+   "train": "user41671 ahoj      pracujem vo finan\u010dnom sektore.      h\u013ead\u00e1te p\u00f4\u017ei\u010dku na:     \u2713 aktualizujte svoje aktivity;      \u2713 implement\u00e1cia projektu;      \u2713 na k\u00fapu bytu;      \u2713 za\u010da\u0165 svoj vlastn\u00fd podnik;      \u2713 alebo potrebujete p\u00f4\u017ei\u010dku z in\u00e9ho d\u00f4vodu.      pon\u00fakame p\u00f4\u017ei\u010dky od 5 000 \u20ac do 50 000 000 \u20ac s ro\u010d",
+   "jaccard": 0.959,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "user19290 ahoj, prep\u00e1\u010d, \u017ee odpoved\u00e1m na tvoj koment\u00e1r, i\u0161iel som okolo a zaujal ma tvoj profil. neviem, \u010di sa o tebe dozviem viac sk\u00fa\u0161al som si \u0165a prida\u0165 ve\u013eakr\u00e1t, ale ne\u00faspe\u0161ne, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie porozpr\u00e1va\u0165 \u010fakujem ve\u013emi pekne.",
+   "train": "user44810 ahoj, prep\u00e1\u010d, \u017ee odpoved\u00e1m na tvoj koment\u00e1r, i\u0161iel som okolo a zaujal ma tvoj profil. neviem, \u010di sa o tebe dozviem viac sk\u00fa\u0161al som si \u0165a prida\u0165 ve\u013eakr\u00e1t, ale ne\u00faspe\u0161ne, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie porozpr\u00e1va\u0165 \u010fakujem ve\u013emi pekne.",
+   "jaccard": 0.933,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "user36939  ahoj, ako sa m\u00e1\u0161? ned\u00e1\u0161 si nejak\u00fd z\u00e1vod? najlep\u0161ie dostihov\u00fd, tvoj mozog a ko\u0148ov mozog",
+   "train": "user35407  ahoj ako sa m\u00e1\u0161? ned\u00e1\u0161 si nejak\u00fd z\u00e1vod? najlep\u0161ie dostihov\u00fd, tvoj mozog a ko\u0148ov mozog",
+   "jaccard": 0.83,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "user16110 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "train": "user13731 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "jaccard": 0.947,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "pavol richter prep\u00e1\u010dte, \u017ee ru\u0161\u00edm va\u0161e s\u00fakromie som david mckay ceo of the royal bank of canada, m\u00e1m pre v\u00e1s n\u00e1vrh, ktor\u00fd s\u00favis\u00ed s va\u0161\u00edm priezviskom, sna\u017eil som sa v\u00e1m posla\u0165 \u017eiados\u0165 o priate\u013estvo, ale nebolo to povolen\u00e9, budem r\u00e1d, ak m\u00f4\u017eete mi posla\u0165 \u017eiados\u0165 o priate\u013estvo pre viac podrobnost\u00ed, je t",
+   "train": "user46322 prep\u00e1\u010dte, \u017ee ru\u0161\u00edm va\u0161e s\u00fakromie som david mckay ceo of the royal bank of canada, m\u00e1m pre v\u00e1s n\u00e1vrh, ktor\u00fd s\u00favis\u00ed s va\u0161\u00edm priezviskom, sna\u017eil som sa v\u00e1m posla\u0165 \u017eiados\u0165 o priate\u013estvo, ale nebolo to povolen\u00e9, budem r\u00e1d, ak m\u00f4\u017eete mi posla\u0165 \u017eiados\u0165 o priate\u013estvo pre viac podrobnost\u00ed, je to ve",
+   "jaccard": 0.938,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user3268 d\u00fafam, \u017ee v\u00e1s nijako nerozpty\u013eujem. prezeral som si tvoje pr\u00edspevky v tvojom profile. dal by som ti \u017eiados\u0165 o priate\u013estvo, ale nechcem by\u0165 ne\u00factiv\u00fd, preto\u017ee posla\u0165 ti \u017eiados\u0165 o priate\u013estvo bez tvojho vedomia by mohlo by\u0165 neslu\u0161n\u00e9. r\u00e1d sa o v\u00e1s dozviem viac, ak mi nevad\u00ed posla\u0165 \u017eiados\u0165 o pri",
+   "train": "user3971 d\u00fafam, \u017ee v\u00e1s nijako nerozpty\u013eujem. prezeral som si tvoje pr\u00edspevky v tvojom profile. dal by som ti \u017eiados\u0165 o priate\u013estvo, ale nechcem by\u0165 ne\u00factiv\u00fd, preto\u017ee posla\u0165 ti \u017eiados\u0165 o priate\u013estvo bez tvojho vedomia by mohlo by\u0165 neslu\u0161n\u00e9. r\u00e1d sa o v\u00e1s dozviem viac, ak mi nevad\u00ed posla\u0165 \u017eiados\u0165 o pri",
+   "jaccard": 0.946,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user32732 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "train": "user34718 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "jaccard": 0.947,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user19255 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "train": "user21755 ahoj, prep\u00e1\u010d, \u017ee interagujem s tvoj\u00edm koment\u00e1rom, ve\u013emi ma zaujal tvoj profil a osobnos\u0165, ka\u017ed\u00fd pr\u00edspevok, ktor\u00fd zdie\u013ea\u0161 na svojom profile, je tak\u00fd z\u00e1bavn\u00fd a \u00fa\u017easn\u00fd.. neviem, \u010di sa o tebe dozviem viac, sna\u017eil som sa prida\u0165 ve\u013eakr\u00e1t si neuspel, m\u00f4\u017ee\u0161 si ma prida\u0165? aby sme sa mohli lep\u0161ie po",
+   "jaccard": 0.954,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user22717 ako sa ti tam dar\u00ed? prezeral som si svoj facebook, ke\u010f som na\u0161iel tvoj rozko\u0161n\u00fd profil. p\u00e1\u010di sa mi pr\u00edspevok, ktor\u00fd ste zdie\u013eali na svojej \u010dasovej osi, preto som v\u00e1m poslal \u017eiados\u0165, ale neuspela. chcem by\u0165 len priate\u013emi, ak v\u00e1m to nevad\u00ed, po\u0161lite mi \u017eiados\u0165 o priate\u013estvo. \u010fakujem.",
+   "train": "user25592 ako sa ti tam dar\u00ed? prezeral som si svoj facebook, ke\u010f som na\u0161iel tvoj rozko\u0161n\u00fd profil. p\u00e1\u010di sa mi pr\u00edspevok, ktor\u00fd ste zdie\u013eali na svojej \u010dasovej osi, preto som v\u00e1m poslal \u017eiados\u0165, ale neuspela. chcem by\u0165 len priate\u013emi, ak v\u00e1m to nevad\u00ed, po\u0161lite mi \u017eiados\u0165 o priate\u013estvo. \u010fakujem.",
+   "jaccard": 0.941,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "user40450 d\u00fafam, \u017ee v\u00e1s nijako nerozpty\u013eujem. prezeral som si tvoje pr\u00edspevky v tvojom profile. dal by som ti \u017eiados\u0165 o priate\u013estvo, ale nechcem by\u0165 ne\u00factiv\u00fd, preto\u017ee posla\u0165 ti \u017eiados\u0165 o priate\u013estvo bez tvojho vedomia by mohlo by\u0165 neslu\u0161n\u00e9. r\u00e1d sa o v\u00e1s dozviem viac, ak mi nevad\u00ed posla\u0165 \u017eiados\u0165 o pr",
+   "train": "user44260 d\u00fafam, \u017ee v\u00e1s nijako nerozpty\u013eujem. prezeral som si tvoje pr\u00edspevky v tvojom profile. dal by som ti \u017eiados\u0165 o priate\u013estvo, ale nechcem by\u0165 ne\u00factiv\u00fd, preto\u017ee posla\u0165 ti \u017eiados\u0165 o priate\u013estvo bez tvojho vedomia by mohlo by\u0165 neslu\u0161n\u00e9. r\u00e1d sa o v\u00e1s dozviem viac, ak mi nevad\u00ed posla\u0165 \u017eiados\u0165 o pr",
+   "jaccard": 0.946,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 9.2
+}

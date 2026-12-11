@@ -1,0 +1,553 @@
+{
+ "dataset": "prism-hinglish-hate-speech",
+ "hub_id": "pankajbiswas6/prism-hinglish-hate-speech",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 17704,
+ "n_test": 8852,
+ "n_train_raw": 17704,
+ "n_test_raw": 8852,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.002146407591504745,
+ "f_exact_conflict": 0.0014685946678716674,
+ "f_near_same": 0.004857659286037054,
+ "f_near_conflict": 0.0016945323090826931,
+ "train_internal_dups": 52,
+ "exact_leak": 32,
+ "exact_leak_frac": 0.0036150022593764122,
+ "exact_leak_same_label": 19,
+ "near_leak": 58,
+ "near_leak_frac": 0.006552191595119747,
+ "near_leak_same_label": 43,
+ "any_leak_frac": 0.01016719385449616,
+ "test_internal_dups": 10,
+ "control_recall": 0.875,
+ "leaked_test_idx": [
+  8,
+  14,
+  67,
+  68,
+  138,
+  437,
+  494,
+  536,
+  870,
+  951,
+  977,
+  1057,
+  1111,
+  1218,
+  1338,
+  1420,
+  1541,
+  1610,
+  1774,
+  1787,
+  1832,
+  1852,
+  1893,
+  1905,
+  2336,
+  2409,
+  2626,
+  2714,
+  2740,
+  2859,
+  2866,
+  3045,
+  3174,
+  3182,
+  3382,
+  3471,
+  3518,
+  3649,
+  3660,
+  3724,
+  3726,
+  3766,
+  3788,
+  3840,
+  4020,
+  4029,
+  4080,
+  4247,
+  4286,
+  4345,
+  4353,
+  4355,
+  4371,
+  4428,
+  4433,
+  4505,
+  4664,
+  4979,
+  5088,
+  5157,
+  5316,
+  5474,
+  5501,
+  5693,
+  5724,
+  6143,
+  6280,
+  6541,
+  6548,
+  6590,
+  6739,
+  7022,
+  7031,
+  7316,
+  7366,
+  7446,
+  7504,
+  7537,
+  8138,
+  8162,
+  8164,
+  8173,
+  8282,
+  8351,
+  8357,
+  8490,
+  8496,
+  8638,
+  8642,
+  8779
+ ],
+ "leak_type": {
+  "8": "ns",
+  "14": "es",
+  "67": "ns",
+  "68": "ns",
+  "138": "es",
+  "437": "es",
+  "494": "nc",
+  "536": "ec",
+  "870": "nc",
+  "951": "ns",
+  "977": "nc",
+  "1057": "ns",
+  "1111": "es",
+  "1218": "ns",
+  "1338": "nc",
+  "1420": "ns",
+  "1541": "ec",
+  "1610": "ns",
+  "1774": "es",
+  "1787": "ec",
+  "1832": "ns",
+  "1852": "nc",
+  "1893": "ec",
+  "1905": "es",
+  "2336": "ec",
+  "2409": "ns",
+  "2626": "es",
+  "2714": "ns",
+  "2740": "ns",
+  "2859": "ns",
+  "2866": "ns",
+  "3045": "nc",
+  "3174": "es",
+  "3182": "ns",
+  "3382": "nc",
+  "3471": "ns",
+  "3518": "ec",
+  "3649": "ns",
+  "3660": "ns",
+  "3724": "es",
+  "3726": "nc",
+  "3766": "ns",
+  "3788": "ns",
+  "3840": "ns",
+  "4020": "ec",
+  "4029": "ns",
+  "4080": "es",
+  "4247": "ns",
+  "4286": "es",
+  "4345": "ns",
+  "4353": "ns",
+  "4355": "es",
+  "4371": "ns",
+  "4428": "ns",
+  "4433": "ec",
+  "4505": "ns",
+  "4664": "ns",
+  "4979": "ns",
+  "5088": "nc",
+  "5157": "es",
+  "5316": "nc",
+  "5474": "es",
+  "5501": "nc",
+  "5693": "es",
+  "5724": "ec",
+  "6143": "nc",
+  "6280": "es",
+  "6541": "nc",
+  "6548": "ec",
+  "6590": "ns",
+  "6739": "ns",
+  "7022": "es",
+  "7031": "ec",
+  "7316": "ns",
+  "7366": "nc",
+  "7446": "ns",
+  "7504": "ns",
+  "7537": "ns",
+  "8138": "ns",
+  "8162": "ns",
+  "8164": "ns",
+  "8173": "ns",
+  "8282": "ns",
+  "8351": "ns",
+  "8357": "ec",
+  "8490": "nc",
+  "8496": "es",
+  "8638": "es",
+  "8642": "ns",
+  "8779": "ec"
+ },
+ "pairs": {
+  "8": [
+   8238,
+   0.822
+  ],
+  "67": [
+   3323,
+   0.846
+  ],
+  "68": [
+   15081,
+   0.911
+  ],
+  "494": [
+   16223,
+   0.883
+  ],
+  "870": [
+   10114,
+   0.837
+  ],
+  "951": [
+   6647,
+   0.854
+  ],
+  "977": [
+   15560,
+   0.837
+  ],
+  "1057": [
+   11055,
+   0.951
+  ],
+  "1218": [
+   508,
+   0.895
+  ],
+  "1338": [
+   3878,
+   0.841
+  ],
+  "1420": [
+   8446,
+   0.92
+  ],
+  "1610": [
+   8238,
+   0.828
+  ],
+  "1832": [
+   3845,
+   0.867
+  ],
+  "1852": [
+   10554,
+   0.854
+  ],
+  "2409": [
+   4520,
+   0.919
+  ],
+  "2714": [
+   11783,
+   0.817
+  ],
+  "2740": [
+   10228,
+   0.88
+  ],
+  "2859": [
+   4412,
+   0.846
+  ],
+  "2866": [
+   5257,
+   0.928
+  ],
+  "3045": [
+   5760,
+   0.829
+  ],
+  "3182": [
+   9783,
+   0.888
+  ],
+  "3382": [
+   10343,
+   0.818
+  ],
+  "3471": [
+   8238,
+   0.828
+  ],
+  "3649": [
+   3753,
+   0.891
+  ],
+  "3660": [
+   5367,
+   0.892
+  ],
+  "3726": [
+   1291,
+   0.833
+  ],
+  "3766": [
+   13502,
+   0.93
+  ],
+  "3788": [
+   11290,
+   0.833
+  ],
+  "3840": [
+   6349,
+   0.84
+  ],
+  "4029": [
+   8110,
+   0.915
+  ],
+  "4247": [
+   2818,
+   0.802
+  ],
+  "4345": [
+   4809,
+   0.925
+  ],
+  "4353": [
+   16436,
+   0.94
+  ],
+  "4371": [
+   12462,
+   0.871
+  ],
+  "4428": [
+   7557,
+   0.921
+  ],
+  "4505": [
+   4520,
+   0.917
+  ],
+  "4664": [
+   8860,
+   0.821
+  ],
+  "4979": [
+   11107,
+   0.901
+  ],
+  "5088": [
+   17093,
+   0.967
+  ],
+  "5316": [
+   4264,
+   0.812
+  ],
+  "5501": [
+   10094,
+   0.8
+  ],
+  "6143": [
+   12094,
+   0.924
+  ],
+  "6541": [
+   3246,
+   0.842
+  ],
+  "6590": [
+   7647,
+   0.958
+  ],
+  "6739": [
+   6869,
+   0.894
+  ],
+  "7316": [
+   4025,
+   0.846
+  ],
+  "7366": [
+   6692,
+   0.833
+  ],
+  "7446": [
+   16294,
+   0.836
+  ],
+  "7504": [
+   14999,
+   0.868
+  ],
+  "7537": [
+   12505,
+   0.883
+  ],
+  "8138": [
+   11783,
+   0.811
+  ],
+  "8162": [
+   17237,
+   0.833
+  ],
+  "8164": [
+   10844,
+   0.87
+  ],
+  "8173": [
+   10400,
+   0.922
+  ],
+  "8282": [
+   13853,
+   0.871
+  ],
+  "8351": [
+   519,
+   0.937
+  ],
+  "8490": [
+   11055,
+   0.827
+  ],
+  "8642": [
+   5535,
+   0.929
+  ]
+ },
+ "examples": [
+  {
+   "test": "please do not vandalize pages as you did with this edit to french kiss if you continue to do so you will be blocked from editing",
+   "train": "please do not vandalize pages as you did with this edit to mush if you continue to do so you will be blocked from editing",
+   "jaccard": 0.822,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "\u0907\u0930\u092b\u093e\u0928 \u0916\u093e\u0928 \u0914\u0930 \u090b\u0937\u093f \u0915\u092a\u0942\u0930 \u0915\u0947 \u0928\u093f\u0927\u0928 \u0915\u0947 \u092c\u093e\u0926 \u091c\u092c \u0928\u0938\u0940\u0930\u0941\u0926\u094d\u0926\u0940\u0928 \u0936\u093e\u0939 \u0915\u0940 \u0924\u092c\u0940\u092f\u0924 \u092c\u093f\u0917\u0921\u093c\u0928\u0947 \u0915\u0940 \u0916\u092c\u0930\u0947\u0902 \u0906\u0908\u0902 \u0924\u094b \u0932\u094b\u0917",
+   "train": "\u0907\u0930\u092b\u093e\u0928 \u0916\u093e\u0928 \u0914\u0930 \u090b\u0937\u093f \u0915\u092a\u0942\u0930 \u0915\u0947 \u0928\u093f\u0927\u0928 \u0915\u0947 \u092c\u093e\u0926 \u091c\u092c \u0928\u0938\u0940\u0930\u0941\u0926\u094d\u0926\u0940\u0928 \u0936\u093e\u0939 \u0915\u0940 \u0924\u092c\u0940\u092f\u0924 \u092c\u093f\u0917\u0921\u093c\u0928\u0947 \u0915\u0940 \u0916\u092c\u0930\u0947\u0902 \u0906\u0908\u0902 \u0924\u094b \u0932\u094b\u0917 \u091a\u093f\u0902\u0924\u093e \u092e\u0947\u0902 \u092a\u0921\u093c \u0917\u090f \u0925\u0947",
+   "jaccard": 0.846,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "@sardanarohit hamaare yaha culture terrorism ho raha hai hame kya karna chahiye kya zee news koi sport karega.",
+   "train": "@chavhanke @sardanarohit hamaare yaha culture terrorism ho raha hai hame kya karna chahiye kya zee news koi sport karega.",
+   "jaccard": 0.911,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "\u092e\u093e\u0928\u0938\u093f\u0915 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0938\u092e\u0938\u094d\u092f\u093e\u0913\u0902 \u0915\u094b \u092a\u0939\u091a\u093e\u0928\u0947\u0902 \u0906\u0938\u092a\u0921\u093c\u094b\u0938 \u0915\u0947 \u0932\u094b\u0917\u094b\u0902 \u0935 \u092a\u094d\u0930\u093f\u092f\u091c\u0928\u094b\u0902 \u0915\u0947 \u092a\u094d\u0930\u0924\u093f \u0938\u0902\u0935\u0947\u0926\u0928\u0936\u0940\u0932 \u0930\u0939\u0947\u0902 \u0935 \u0909\u0928\u0915\u0940 \u092e\u093e\u0928\u0938\u093f\u0915 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0938\u092e\u0938\u094d\u092f\u093e\u0913\u0902 \u0915\u0947 \u0938\u0902\u0915\u0947\u0924\u094b\u0902 \u0915\u094b \u092a\u0939\u091a\u093e\u0928\u0947\u0902 \u091c\u0948\u0938\u0947 \u0915\u093f \u0928\u0940\u0902\u0926 \u0915\u0947 \u092a\u0948\u091f\u0930\u094d\u0928 \u092e\u0947\u0902 \u092c\u0926\u0932\u093e\u0935 \u0928\u0940\u0902\u0926 \u0914\u0930 \u0927\u094d\u092f\u093e\u0928 \u0915\u0947\u0902\u0926\u094d\u0930\u093f\u0924 \u0915\u0930\u0928\u0947 \u092e\u0947\u0902 \u0915\u0920\u093f\u0928\u093e\u0908",
+   "train": "\u092e\u093e\u0928\u0938\u093f\u0915 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0938\u092e\u0938\u094d\u092f\u093e\u0913\u0902 \u0915\u094b \u092a\u0939\u091a\u093e\u0928\u0947\u0902 \u0906\u0938\u092a\u0921\u093c\u094b\u0938 \u0915\u0947 \u0932\u094b\u0917\u094b\u0902 \u0935 \u092a\u094d\u0930\u093f\u092f\u091c\u0928\u094b\u0902 \u0915\u0947 \u092a\u094d\u0930\u0924\u093f \u0938\u0902\u0935\u0947\u0926\u0928\u0936\u0940\u0932 \u0930\u0939\u0947\u0902 \u0914\u0930 \u0909\u0928\u0915\u0940 \u092e\u093e\u0928\u0938\u093f\u0915 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0938\u092e\u0938\u094d\u092f\u093e\u0913\u0902 \u0915\u0947 \u0938\u0902\u0915\u0947\u0924\u094b\u0902 \u0915\u094b \u092a\u0939\u091a\u093e\u0928\u0947\u0902 \u091c\u0948\u0938\u0947 \u0928\u0940\u0902\u0926 \u0915\u0947 \u092a\u0948\u091f\u0930\u094d\u0928 \u092e\u0947\u0902 \u092c\u0926\u0932\u093e\u0935 \u0928\u0940\u0902\u0926 \u0914\u0930 \u0927\u094d\u092f\u093e\u0928 \u0915\u0947\u0902\u0926\u094d\u0930\u093f\u0924 \u0915\u0930\u0928\u0947 \u092e\u0947\u0902 \u0915\u0920\u093f\u0928\u093e\u0908",
+   "jaccard": 0.883,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "\u0938\u092e\u0932\u0948\u0902\u0917\u093f\u0915\u093f\u0938 \u0927\u0930\u0924\u0940 \u092a\u0930 \u092c\u093f\u0928\u093e \u0915\u093f\u0938\u0940 \u0938\u0902\u0926\u0947\u0939 \u0915\u0947 \u0938\u092c\u0938\u0947 \u092c\u0947\u0935\u0915\u0942\u092b \u0939\u0948\u0902",
+   "train": "\u0938\u092e\u0932\u0948\u0902\u0917\u093f\u0915\u093f\u0938 \u0927\u0930\u0924\u0940 \u092a\u0930 \u092c\u093f\u0928\u093e \u0915\u093f\u0938\u0940 \u0938\u0902\u0926\u0947\u0939 \u0915\u0947 \u0938\u092c\u0938\u0947 \u092c\u0947\u0935\u0915\u092b \u0939\u0948\u0902",
+   "jaccard": 0.837,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "itna stand un sab bahno ke liye lo jo acid pidit h. rape pidit h. unka dard samjho @bani_j @biggboss @lopa99",
+   "train": "itna stand un sab bahno ke liye lo jo acid pidit h. rape pidit h. unka dard samjho @bani_j @biggboss @teambanij",
+   "jaccard": 0.854,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "\u0939\u093f\u091c\u095c\u0947 \u0915\u092d\u0940 \u0928\u0939\u0940\u0902 \u092c\u0926\u0932\u0928\u0947 \u0935\u093e\u0932\u0947 \u0907\u0938\u0932\u093f\u090f \u0939\u092e\u0947\u0902 \u0909\u0928\u0938\u0947 \u091b\u0941\u091f\u0915\u093e\u0930\u093e \u092a\u093e\u0928\u093e \u091a\u093e\u0939\u093f\u090f",
+   "train": "\u0926\u0932\u093f\u0924 \u0915\u092d\u0940 \u0928\u0939\u0940\u0902 \u092c\u0926\u0932\u0928\u0947 \u0935\u093e\u0932\u0947 \u0907\u0938\u0932\u093f\u090f \u0939\u092e\u0947\u0902 \u0909\u0928\u0938\u0947 \u091b\u0941\u091f\u0915\u093e\u0930\u093e \u092a\u093e\u0928\u093e \u091a\u093e\u0939\u093f\u090f",
+   "jaccard": 0.837,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "this is getting out of hand now i have had arguments today already just because i merely expressed my opinion just because you think this should exist does not mean i do of course i do not and i do not see why anyone would this is so silly and is starting to exhaust me now",
+   "train": "this is getting out of hand now i have had arguments today already just because i merely expressed my opinion just because you think gyps should exist does not mean i do of course i do not and i do not see why anyone would this is so silly and is starting to exhaust me now",
+   "jaccard": 0.951,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "oh and here is something else for you so the opinion of one writer from is counts as opinion but the opinion of some kid who wrote a piece for a texas tech newspaper is suddenly a fact how exactly does that make any sense oh that is right it doesn t",
+   "train": "oh and here is something else for you so the opinion of one writer from is counts as but the of some kid who wrote a piece for a texas tech newspaper is suddenly a how exactly does that make any sense oh that is right it doesn",
+   "jaccard": 0.895,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "\u0915\u093f\u0938\u0940 \u092d\u0940 \u092e\u0941\u0938\u0932\u092e\u093e\u0928 \u0915\u0947 \u092a\u094d\u0930\u092d\u093e\u0930\u0940 \u0939\u094b\u0928\u0947 \u0938\u0947 \u0939\u092e\u093e\u0930\u0947 \u0926\u0947\u0936 \u0915\u094b \u0916\u091f\u094d\u093e \u0939\u0948",
+   "train": "\u0915\u093f\u0938\u0940 \u092d\u0940 \u092e\u0941\u0938\u0932\u092e\u093e\u0928 \u0915\u0947 \u092a\u094d\u0930\u092d\u093e\u0930 \u0939\u094b\u0928\u0947 \u0938\u0947 \u0939\u092e\u093e\u0930 \u0926\u0947\u0936 \u0915\u094b \u0916\u0924\u0930\u093e \u0939\u0948",
+   "jaccard": 0.841,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "\u0928\u0940\u0932\u093e\u0902\u091c\u094b\u0928\u093e \u0928\u092b\u0940\u0938\u093e \u092e\u0941\u0938\u0932\u092e\u093e\u0928\u094b\u0902 \u0915\u094b \u092d\u093e\u0930\u0924 \u0915\u093e \u0938\u0902\u0935\u093f\u0927\u093e\u0928 \u092d\u0940 \u091a\u093e\u0939\u093f\u090f \u092a\u0930 \u0905\u092a\u0928\u0940 \u0907\u091a\u094d\u091b\u093e \u0915\u0947 \u0905\u0928\u0941\u0938\u093e\u0930 \u092b\u093f\u0930 \u0936\u0930\u0940\u092f\u0924 \u092d\u0940 \u091a\u093e\u0939\u093f\u090f\u0964 \u090f\u0915 \u0926\u0947\u0936 \u092e\u0947\u0902 \u090f\u0915 \u0915\u093e\u0928\u0942\u0928 \u0939\u094b\u0928\u093e \u091a\u093e\u0939\u093f\u090f\u0964 \u0907\u0938\u0932\u093f\u090f \u0938\u092e\u093e\u0928 \u0928\u093e\u0917\u0930\u093f\u0915 \u0938\u0902\u0939\u093f\u0924\u093e \u0915\u094b \u0938\u0930\u0915\u093e\u0930 \u0915\u094b \u0932\u093e\u0917\u0942 \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f\u0964 \u091c\u093f\u0938\u0947 \u0936\u0930\u0940\u092f\u0924 \u0915\u093e\u0928\u0942\u0928 \u091a\u093e\u0939\u093f\u090f \u0924\u094b \u0936\u0930\u0940\u092f\u0924 \u0915\u0947 \u092e\u0941\u0924\u093e\u092c\u093f\u0915 \u0938\u091c\u093e \u092d\u0940 \u0926\u0940 \u091c\u093e\u090f \u0938\u0902\u0935\u093f\u0927\u093e\u0928 \u0915\u0947 \u092e\u0941\u0924\u093e\u092c\u093f\u0915 \u0928\u0939\u0940\u0902\u0964 \u092f\u0947 \u0915\u0947\u0935\u0932 \u0915\u093e\u0902\u0917\u094d\u0930\u0947\u0938 \u0924\u092e\u093e\u0926\u0930\u091a\u094b\u0926 \u0938\u0940\u092a\u0940\u090f\u092e \u0938",
+   "train": "\u0928\u0940\u0932\u093e\u0902\u091c\u094b\u0928\u093e \u0928\u092b\u0940\u0938\u093e \u092e\u0941\u0938\u0932\u092e\u093e\u0928\u094b\u0902 \u0915\u094b \u092d\u093e\u0930\u0924 \u0915\u093e \u0938\u0902\u0935\u093f\u0927\u093e\u0928 \u092d\u0940 \u091a\u093e\u0939\u093f\u090f \u092a\u0930 \u0905\u092a\u0928\u0940 \u0907\u091a\u094d\u091b\u093e \u0915\u0947 \u0905\u0928\u0941\u0938\u093e\u0930 \u092b\u093f\u0930 \u0936\u0930\u0940\u092f\u0924 \u092d\u0940 \u091a\u093e\u0939\u093f\u090f\u0964 \u090f\u0915 \u0926\u0947\u0936 \u092e\u0947\u0902 \u090f\u0915 \u0915\u093e\u0928\u0942\u0928 \u0939\u094b\u0928\u093e \u091a\u093e\u0939\u093f\u090f\u0964 \u0907\u0938\u0932\u093f\u090f \u0938\u092e\u093e\u0928 \u0928\u093e\u0917\u0930\u093f\u0915 \u0938\u0902\u0939\u093f\u0924\u093e \u0915\u094b \u0938\u0930\u0915\u093e\u0930 \u0915\u094b \u0932\u093e\u0917\u0942 \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f\u0964 \u091c\u093f\u0938\u0947 \u0936\u0930\u0940\u092f\u0924 \u0915\u093e\u0928\u0942\u0928 \u091a\u093e\u0939\u093f\u090f \u0924\u094b \u0936\u0930\u0940\u092f\u0924 \u0915\u0947 \u092e\u0941\u0924\u093e\u092c\u093f\u0915 \u0938\u091c\u093e \u092d\u0940 \u0926\u0940 \u091c\u093e\u090f \u0938\u0902\u0935\u093f\u0927\u093e\u0928 \u0915\u0947 \u092e\u0941\u0924\u093e\u092c\u093f\u0915 \u0928\u0939\u0940\u0902\u0964 \u092f\u0947 \u0915\u0947\u0935\u0932 \u0915\u093e\u0902\u0917\u094d\u0930\u0947\u0938 \u091f\u0940\u090f\u092e\u0938\u0940 \u0938\u0940\u092a\u0940\u090f\u092e \u0938\u0940\u092a",
+   "jaccard": 0.92,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "please do not vandalize pages as you did with this edit to penis film if you continue to do so you will be blocked from editing",
+   "train": "please do not vandalize pages as you did with this edit to mush if you continue to do so you will be blocked from editing",
+   "jaccard": 0.828,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "their disdainful attitude makes me think they are black women",
+   "train": "their disdainful attitude makes me think they are black men",
+   "jaccard": 0.867,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "with regard to your last posting at my talk page i am tired i do not care at all none cares of these underground genres electronic and fans do not need and do not use wikipedia as primary source new fans simply ignore or really cannot understand differences and proper analogies between genres so the",
+   "train": "tugboat i am tired i do not care at all none cares of these underground genres old electronic music and new age fans do not need and do not use wikipedia as primary source new fans simply ignore or really cannot understand differences and proper analogies between genres so the is no point to fill th",
+   "jaccard": 0.854,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "the article kevin sundecks has been speedily deleted from wikipedia this what a slut done because the article seemed to be about a person group of people band club company or web content but it did not indicate how or why the subject is notable that is why an article about that subject should be inc",
+   "train": "the article brethren of loafs has been speedily deleted from wikipedia this what a slut done because the article seemed to be about a person group of people band club company or web content but it did not indicate how or why the subject is notable that is why an article about that subject should be ",
+   "jaccard": 0.919,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 18.0
+}

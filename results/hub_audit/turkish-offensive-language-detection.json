@@ -1,0 +1,355 @@
+{
+ "dataset": "turkish-offensive-language-detection",
+ "hub_id": "Toygar/turkish-offensive-language-detection",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 42398,
+ "n_test": 8851,
+ "n_train_raw": 42398,
+ "n_test_raw": 8851,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.002259631680036154,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0032764659360524236,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 45,
+ "exact_leak": 20,
+ "exact_leak_frac": 0.002259631680036154,
+ "exact_leak_same_label": 20,
+ "near_leak": 29,
+ "near_leak_frac": 0.0032764659360524236,
+ "near_leak_same_label": 29,
+ "any_leak_frac": 0.005536097616088578,
+ "test_internal_dups": 3,
+ "control_recall": 0.895,
+ "leaked_test_idx": [
+  774,
+  1050,
+  1068,
+  1124,
+  1418,
+  1754,
+  2012,
+  2203,
+  2451,
+  2516,
+  2605,
+  2983,
+  3315,
+  3482,
+  3727,
+  3817,
+  4317,
+  4550,
+  4684,
+  4768,
+  5393,
+  5427,
+  5465,
+  5697,
+  5842,
+  5917,
+  6041,
+  6551,
+  6610,
+  6931,
+  7035,
+  7089,
+  7091,
+  7205,
+  7268,
+  7330,
+  7374,
+  7378,
+  7756,
+  7849,
+  7960,
+  7971,
+  7987,
+  8058,
+  8168,
+  8214,
+  8619,
+  8701,
+  8712
+ ],
+ "leak_type": {
+  "774": "ns",
+  "1050": "es",
+  "1068": "ns",
+  "1124": "ns",
+  "1418": "es",
+  "1754": "ns",
+  "2012": "ns",
+  "2203": "es",
+  "2451": "ns",
+  "2516": "es",
+  "2605": "es",
+  "2983": "es",
+  "3315": "ns",
+  "3482": "es",
+  "3727": "ns",
+  "3817": "es",
+  "4317": "ns",
+  "4550": "ns",
+  "4684": "ns",
+  "4768": "es",
+  "5393": "es",
+  "5427": "es",
+  "5465": "es",
+  "5697": "es",
+  "5842": "es",
+  "5917": "es",
+  "6041": "ns",
+  "6551": "es",
+  "6610": "ns",
+  "6931": "ns",
+  "7035": "ns",
+  "7089": "ns",
+  "7091": "ns",
+  "7205": "ns",
+  "7268": "ns",
+  "7330": "ns",
+  "7374": "es",
+  "7378": "ns",
+  "7756": "ns",
+  "7849": "es",
+  "7960": "es",
+  "7971": "ns",
+  "7987": "ns",
+  "8058": "ns",
+  "8168": "ns",
+  "8214": "es",
+  "8619": "ns",
+  "8701": "ns",
+  "8712": "ns"
+ },
+ "pairs": {
+  "774": [
+   6203,
+   0.949
+  ],
+  "1068": [
+   11032,
+   0.949
+  ],
+  "1124": [
+   8141,
+   1.0
+  ],
+  "1754": [
+   26435,
+   0.862
+  ],
+  "2012": [
+   3497,
+   0.84
+  ],
+  "2451": [
+   32196,
+   0.955
+  ],
+  "3315": [
+   27639,
+   0.865
+  ],
+  "3727": [
+   28273,
+   0.943
+  ],
+  "4317": [
+   25171,
+   0.981
+  ],
+  "4550": [
+   28273,
+   0.965
+  ],
+  "4684": [
+   23744,
+   0.925
+  ],
+  "6041": [
+   36108,
+   0.875
+  ],
+  "6610": [
+   41715,
+   0.876
+  ],
+  "6931": [
+   34941,
+   0.947
+  ],
+  "7035": [
+   35739,
+   0.851
+  ],
+  "7089": [
+   35646,
+   0.904
+  ],
+  "7091": [
+   32559,
+   0.809
+  ],
+  "7205": [
+   42185,
+   0.906
+  ],
+  "7268": [
+   38819,
+   0.895
+  ],
+  "7330": [
+   35855,
+   0.864
+  ],
+  "7378": [
+   34669,
+   0.823
+  ],
+  "7756": [
+   36548,
+   0.922
+  ],
+  "7971": [
+   38127,
+   0.872
+  ],
+  "7987": [
+   40814,
+   0.924
+  ],
+  "8058": [
+   42271,
+   0.959
+  ],
+  "8168": [
+   41039,
+   0.914
+  ],
+  "8619": [
+   36661,
+   0.811
+  ],
+  "8701": [
+   37847,
+   0.812
+  ],
+  "8712": [
+   36558,
+   0.843
+  ]
+ },
+ "examples": [
+  {
+   "test": "Benim Tatl\u0131 Yalan\u0131m   Nejat \ud83d\udc97 Suna    #BenimTatl\u0131Yalan\u0131m #FurkanPalal\u0131 #Asl\u0131Bekiro\u011flu #NejSun 284",
+   "train": "Benim Tatl\u0131 Yalan\u0131m   Nejat \ud83d\udc97 Suna    #BenimTatl\u0131Yalan\u0131m #FurkanPalal\u0131 #Asl\u0131Bekiro\u011flu #NejSun 227",
+   "jaccard": 0.949,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "16 bin kad\u0131n ile yap\u0131lan istatistige g\u00f6rek\u0131v\u0131rc\u0131k sacl\u0131 kad\u0131nlar\u0131n daha  zeki oldugu ortaya c\u0131km\u0131\u015ft\u0131r",
+   "train": "@USER 16 bin kad\u0131n ile yap\u0131lan istatistige g\u00f6rek\u0131v\u0131rc\u0131k sacl\u0131 kad\u0131nlar\u0131n daha zeki oldugu ortaya c\u0131km\u0131\u015ft\u0131r,",
+   "jaccard": 0.949,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "@USER    Sn Fakibaba DPB bekleyen talebinizin durumunu merak edip takip ediyormusunuz aylard\u0131r atanmak i\u00e7in bekliyoruz #GTHB5B\u0130N #ziraatM\u00fch5bin @USER @USER",
+   "train": "@USER @USER Sn Fakibaba DPB bekleyen talebinizin durumunu merak edip takip ediyormusunuz aylard\u0131r atanmak i\u00e7in bekliyoruz #GTHB5B\u0130N #ziraatM\u00fch5bin @USER @USER",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "#BuMamaBenden Benek ve arkada\u015flar\u0131n\u0131 mutlu etmek i\u00e7in gelsin! Sokak hayvanlar\u0131n\u0131n mama kaplar\u0131n\u0131 doldurmak i\u00e7in sen de #BuMamaBenden de! @USER",
+   "train": "#BuMamaBenden K\u0131rp\u0131k ve arkada\u015flar\u0131n\u0131 mutlu etmek i\u00e7in gelsin! Sokak hayvanlar\u0131n\u0131n mama kaplar\u0131n\u0131 doldurmak i\u00e7in sen de #BuMamaBenden de! @USER",
+   "jaccard": 0.862,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "@USER Duyulmasini istediginiz bir \u015feyi herkese tek tek anlatmak yerinetek bir kisiye anlat\u0131n ve Lutfen kimseye s\u00f6yleme diyin",
+   "train": "@USER Duyulmasini istediginiz bir seyi herkese tek tek anlatmak yerinetek bir kisiye anlatin ve Lutfen kimseye s\u00f6yleme diyin",
+   "jaccard": 0.84,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Bir \u015fey yap bar\u0131\u015f olsun, \u0130nsanlar kin ve nefretten uzakla\u015fs\u0131n, Bombalar patlamas\u0131ncocuklar \u00f6lmesinMustafa Kutlu",
+   "train": "@USER Bir \u015fey yap bar\u0131\u015f olsun, \u0130nsanlar kin ve nefretten uzakla\u015fs\u0131n, Bombalar patlamas\u0131ncocuklar \u00f6lmesinMustafa Kutlu",
+   "jaccard": 0.955,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Am\u0131na kodumun yerinde bir tek sizin kalbiniz k\u0131r\u0131l\u0131yor ve hepiniz \u00e7ok iyi insanlars\u0131n\u0131z.",
+   "train": "A*\u0131na kodu\u011fumun yerinde bir tek sizin kalbiniz k\u0131r\u0131l\u0131yor ve hepiniz \u00e7ok iyi insanlars\u0131n\u0131z.",
+   "jaccard": 0.865,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Benim Tatl\u0131 Yalan\u0131m   Furkan Palal\u0131 & Asl\u0131 Bekiro\u011flu   Nejat \ud83d\udc8f Suna   #FurkanPalal\u0131 #FurkanPalal\u0131 #Asl\u0131Bekiro\u011flu #NejSun #BenimTatl\u0131Yalan\u0131m 57",
+   "train": "Benim Tatl\u0131 Yalan\u0131m   Furkan Palal\u0131 & Asl\u0131 Bekiro\u011flu   Nejat \ud83d\udc99 Suna   #FurkanPalal\u0131 #Asl\u0131Bekiro\u011flu #NejSun #BenimTatl\u0131Yalan\u0131m",
+   "jaccard": 0.943,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Kimseyi mumla aramay\u0131n, g\u00f6r\u00fclmesi gereken \u0131\u015f\u0131\u011f\u0131yla parlarr",
+   "train": "\u201cKimseyi mumla aramay\u0131n, g\u00f6r\u00fclmesi gereken \u0131\u015f\u0131\u011f\u0131yla parlar.\u201d",
+   "jaccard": 0.981,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Benim Tatl\u0131 Yalan\u0131m   Furkan Palal\u0131 & Asl\u0131 Bekiro\u011flu   Nejat \ud83d\udc8f Suna   #FurkanPalal\u0131 #asl\u0131bekiro\u011flu #NejSun #BenimTatl\u0131Yalan\u0131m 205",
+   "train": "Benim Tatl\u0131 Yalan\u0131m   Furkan Palal\u0131 & Asl\u0131 Bekiro\u011flu   Nejat \ud83d\udc99 Suna   #FurkanPalal\u0131 #Asl\u0131Bekiro\u011flu #NejSun #BenimTatl\u0131Yalan\u0131m",
+   "jaccard": 0.965,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "@USER @USER Allah rahmet eylesin mekan\u0131 cennet olsun in\u015fallah",
+   "train": "@USER Allah rahmet eylesin. Mekan\u0131 cennet olsun in\u015fallah",
+   "jaccard": 0.925,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "kodugumun yunanlari",
+   "train": "kodugumun yunanlar\u0131",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "@survivorturkiye Survivor'da Batuhan gibi gen\u00e7 olmakta zor gelen giden posta koyuyor yok tencereyi y\u0131ka yok ergen yok sayg\u0131s\u0131z hay aq sizin ya.",
+   "train": "@1hemdm Survivor'da Batuhan gibi gen\u00e7 olmakta zor gelen giden posta koyuyor yok tencereyi y\u0131ka yok ergen yok sayg\u0131s\u0131z hay aq sizin ya.",
+   "jaccard": 0.876,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "@gizliservis06 Anas\u0131na babas\u0131na bakmaktan aciz amk\u2019um pi\u00e7leri, Yan\u0131na ald\u0131klar\u0131 kendi gibi cinsi cibiliyeti belirsiz k\u00f6pekler y\u00fcz\u00fcnden Millet sokaklara \u00e7\u0131kamaz hale geldi.! Bu nas\u0131l adalet bu nas\u0131l y\u00f6netim nas\u0131l bir ceza sistemi? Ki hi\u00e7 bir cayd\u0131r\u0131c\u0131l\u0131\u011f\u0131 yok.Yaz\u0131k g\u00fcnah bu Millete, YETER YAHU!",
+   "train": "Anas\u0131na babas\u0131na bakmaktan aciz amk\u2019um pi\u00e7leri, Yan\u0131na ald\u0131klar\u0131 kendi gibi cinsi cibiliyeti belirsiz k\u00f6pekler y\u00fcz\u00fcnden Millet sokaklara \u00e7\u0131kamaz hale geldi.! Bu nas\u0131l adalet bu nas\u0131l y\u00f6netim nas\u0131l bir ceza sistemi? Ki hi\u00e7 bir cayd\u0131r\u0131c\u0131l\u0131\u011f\u0131 yok.Yaz\u0131k g\u00fcnah bu Millete, YETER YAHU!",
+   "jaccard": 0.947,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "ORROSPU \u00c7OCUKLU\u011eU PARAYLA DE\u011e\u0130L, D\u0130NLE OLUYOR. ALTLARINA YATARSAN CENNETL\u0130K, YATMAZSAN CEHENNEML\u0130K. HAYVANLAR...  https://t.co/il3H2Xebnd",
+   "train": "ORROSPU \u00c7OCUKLU\u011eU PARAYLA DE\u011e\u0130L, D\u0130NLE OLUYOR. ALTLARINA YATARSAN CENNETL\u0130K, YATMAZSAN CEHENNEML\u0130K. HAYVANLAR  https://t.co/Gpsp8pgrbL",
+   "jaccard": 0.851,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 26.9
+}

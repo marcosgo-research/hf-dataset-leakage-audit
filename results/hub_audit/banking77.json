@@ -1,0 +1,731 @@
+{
+ "dataset": "banking77",
+ "hub_id": "PolyAI/banking77",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 10003,
+ "n_test": 3080,
+ "n_train_raw": 10003,
+ "n_test_raw": 3080,
+ "n_empty_test": 0,
+ "n_labels": 77,
+ "f_exact_same": 0.008116883116883116,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.027597402597402596,
+ "f_near_conflict": 0.0016233766233766235,
+ "train_internal_dups": 31,
+ "exact_leak": 25,
+ "exact_leak_frac": 0.008116883116883116,
+ "exact_leak_same_label": 25,
+ "near_leak": 90,
+ "near_leak_frac": 0.02922077922077922,
+ "near_leak_same_label": 85,
+ "any_leak_frac": 0.037337662337662336,
+ "test_internal_dups": 4,
+ "control_recall": 0.83,
+ "leaked_test_idx": [
+  30,
+  103,
+  124,
+  218,
+  223,
+  250,
+  252,
+  271,
+  330,
+  332,
+  374,
+  407,
+  418,
+  507,
+  509,
+  554,
+  656,
+  661,
+  677,
+  712,
+  727,
+  738,
+  742,
+  747,
+  751,
+  754,
+  809,
+  810,
+  890,
+  930,
+  972,
+  976,
+  977,
+  1026,
+  1151,
+  1157,
+  1158,
+  1164,
+  1167,
+  1171,
+  1182,
+  1191,
+  1207,
+  1210,
+  1211,
+  1216,
+  1229,
+  1242,
+  1295,
+  1322,
+  1369,
+  1398,
+  1432,
+  1474,
+  1556,
+  1672,
+  1706,
+  1725,
+  1733,
+  1754,
+  1809,
+  1839,
+  1872,
+  1876,
+  1879,
+  1887,
+  1993,
+  2063,
+  2081,
+  2083,
+  2111,
+  2149,
+  2211,
+  2259,
+  2294,
+  2298,
+  2307,
+  2362,
+  2385,
+  2440,
+  2442,
+  2463,
+  2473,
+  2483,
+  2501,
+  2518,
+  2572,
+  2574,
+  2601,
+  2625,
+  2632,
+  2635,
+  2644,
+  2651,
+  2655,
+  2673,
+  2711,
+  2755,
+  2767,
+  2801,
+  2840,
+  2866,
+  2889,
+  2912,
+  2958,
+  2964,
+  2969,
+  2970,
+  2977,
+  2985,
+  3000,
+  3019,
+  3033,
+  3070,
+  3074
+ ],
+ "leak_type": {
+  "30": "ns",
+  "103": "ns",
+  "124": "ns",
+  "218": "ns",
+  "223": "ns",
+  "250": "ns",
+  "252": "ns",
+  "271": "nc",
+  "330": "ns",
+  "332": "es",
+  "374": "ns",
+  "407": "ns",
+  "418": "ns",
+  "507": "ns",
+  "509": "ns",
+  "554": "es",
+  "656": "ns",
+  "661": "ns",
+  "677": "es",
+  "712": "ns",
+  "727": "es",
+  "738": "ns",
+  "742": "es",
+  "747": "es",
+  "751": "es",
+  "754": "es",
+  "809": "ns",
+  "810": "ns",
+  "890": "ns",
+  "930": "ns",
+  "972": "ns",
+  "976": "es",
+  "977": "es",
+  "1026": "ns",
+  "1151": "ns",
+  "1157": "ns",
+  "1158": "es",
+  "1164": "ns",
+  "1167": "ns",
+  "1171": "ns",
+  "1182": "ns",
+  "1191": "ns",
+  "1207": "ns",
+  "1210": "ns",
+  "1211": "ns",
+  "1216": "ns",
+  "1229": "ns",
+  "1242": "ns",
+  "1295": "ns",
+  "1322": "ns",
+  "1369": "ns",
+  "1398": "ns",
+  "1432": "es",
+  "1474": "es",
+  "1556": "ns",
+  "1672": "nc",
+  "1706": "ns",
+  "1725": "ns",
+  "1733": "ns",
+  "1754": "ns",
+  "1809": "ns",
+  "1839": "ns",
+  "1872": "ns",
+  "1876": "ns",
+  "1879": "ns",
+  "1887": "ns",
+  "1993": "ns",
+  "2063": "nc",
+  "2081": "es",
+  "2083": "ns",
+  "2111": "ns",
+  "2149": "es",
+  "2211": "es",
+  "2259": "ns",
+  "2294": "ns",
+  "2298": "es",
+  "2307": "ns",
+  "2362": "es",
+  "2385": "ns",
+  "2440": "es",
+  "2442": "ns",
+  "2463": "ns",
+  "2473": "ns",
+  "2483": "nc",
+  "2501": "ns",
+  "2518": "ns",
+  "2572": "ns",
+  "2574": "ns",
+  "2601": "ns",
+  "2625": "ns",
+  "2632": "ns",
+  "2635": "ns",
+  "2644": "es",
+  "2651": "es",
+  "2655": "es",
+  "2673": "es",
+  "2711": "nc",
+  "2755": "ns",
+  "2767": "ns",
+  "2801": "ns",
+  "2840": "ns",
+  "2866": "ns",
+  "2889": "ns",
+  "2912": "ns",
+  "2958": "ns",
+  "2964": "ns",
+  "2969": "es",
+  "2970": "ns",
+  "2977": "ns",
+  "2985": "ns",
+  "3000": "ns",
+  "3019": "ns",
+  "3033": "ns",
+  "3070": "es",
+  "3074": "ns"
+ },
+ "pairs": {
+  "30": [
+   62,
+   0.818
+  ],
+  "103": [
+   369,
+   0.842
+  ],
+  "124": [
+   443,
+   0.829
+  ],
+  "218": [
+   793,
+   0.934
+  ],
+  "223": [
+   769,
+   0.862
+  ],
+  "250": [
+   998,
+   0.818
+  ],
+  "252": [
+   965,
+   0.81
+  ],
+  "271": [
+   1465,
+   0.84
+  ],
+  "330": [
+   1197,
+   0.816
+  ],
+  "374": [
+   1268,
+   0.952
+  ],
+  "407": [
+   1432,
+   0.897
+  ],
+  "418": [
+   1359,
+   0.875
+  ],
+  "507": [
+   1592,
+   0.848
+  ],
+  "509": [
+   1562,
+   0.84
+  ],
+  "656": [
+   1995,
+   0.879
+  ],
+  "661": [
+   1958,
+   0.864
+  ],
+  "712": [
+   2130,
+   0.812
+  ],
+  "738": [
+   2280,
+   0.957
+  ],
+  "809": [
+   2527,
+   0.833
+  ],
+  "810": [
+   2584,
+   0.833
+  ],
+  "890": [
+   2981,
+   0.8
+  ],
+  "930": [
+   3014,
+   0.844
+  ],
+  "972": [
+   3141,
+   0.893
+  ],
+  "1026": [
+   3247,
+   0.8
+  ],
+  "1151": [
+   3697,
+   0.852
+  ],
+  "1157": [
+   3755,
+   0.867
+  ],
+  "1164": [
+   3830,
+   0.824
+  ],
+  "1167": [
+   3854,
+   0.816
+  ],
+  "1171": [
+   3833,
+   0.854
+  ],
+  "1182": [
+   3890,
+   0.8
+  ],
+  "1191": [
+   3877,
+   0.846
+  ],
+  "1207": [
+   3972,
+   0.848
+  ],
+  "1210": [
+   3916,
+   0.812
+  ],
+  "1211": [
+   3976,
+   0.8
+  ],
+  "1216": [
+   3900,
+   0.861
+  ],
+  "1229": [
+   3900,
+   0.833
+  ],
+  "1242": [
+   4027,
+   0.8
+  ],
+  "1295": [
+   4212,
+   0.846
+  ],
+  "1322": [
+   4264,
+   0.8
+  ],
+  "1369": [
+   4451,
+   0.833
+  ],
+  "1398": [
+   4376,
+   0.821
+  ],
+  "1556": [
+   4819,
+   0.882
+  ],
+  "1672": [
+   1501,
+   0.944
+  ],
+  "1706": [
+   5424,
+   0.901
+  ],
+  "1725": [
+   5559,
+   0.949
+  ],
+  "1733": [
+   5603,
+   0.903
+  ],
+  "1754": [
+   5642,
+   0.906
+  ],
+  "1809": [
+   5984,
+   0.857
+  ],
+  "1839": [
+   5922,
+   0.917
+  ],
+  "1872": [
+   6079,
+   0.889
+  ],
+  "1876": [
+   6135,
+   0.889
+  ],
+  "1879": [
+   5995,
+   0.939
+  ],
+  "1887": [
+   6178,
+   0.846
+  ],
+  "1993": [
+   6351,
+   0.929
+  ],
+  "2063": [
+   8666,
+   0.8
+  ],
+  "2083": [
+   6842,
+   0.862
+  ],
+  "2111": [
+   6861,
+   0.806
+  ],
+  "2259": [
+   7373,
+   0.852
+  ],
+  "2294": [
+   7444,
+   0.8
+  ],
+  "2307": [
+   7538,
+   0.815
+  ],
+  "2385": [
+   7702,
+   0.814
+  ],
+  "2442": [
+   7965,
+   0.846
+  ],
+  "2463": [
+   7960,
+   0.818
+  ],
+  "2473": [
+   8044,
+   0.892
+  ],
+  "2483": [
+   3996,
+   0.8
+  ],
+  "2501": [
+   8127,
+   0.84
+  ],
+  "2518": [
+   8131,
+   0.826
+  ],
+  "2572": [
+   8266,
+   0.809
+  ],
+  "2574": [
+   8329,
+   0.805
+  ],
+  "2601": [
+   8383,
+   0.895
+  ],
+  "2625": [
+   8432,
+   0.868
+  ],
+  "2632": [
+   8415,
+   0.838
+  ],
+  "2635": [
+   8382,
+   0.814
+  ],
+  "2711": [
+   6050,
+   0.842
+  ],
+  "2755": [
+   8943,
+   0.853
+  ],
+  "2767": [
+   9025,
+   0.892
+  ],
+  "2801": [
+   9164,
+   0.836
+  ],
+  "2840": [
+   9224,
+   0.848
+  ],
+  "2866": [
+   9209,
+   0.818
+  ],
+  "2889": [
+   9512,
+   0.8
+  ],
+  "2912": [
+   9409,
+   0.886
+  ],
+  "2958": [
+   9527,
+   0.875
+  ],
+  "2964": [
+   9657,
+   0.968
+  ],
+  "2970": [
+   9719,
+   0.846
+  ],
+  "2977": [
+   9768,
+   0.852
+  ],
+  "2985": [
+   9661,
+   0.857
+  ],
+  "3000": [
+   9847,
+   0.882
+  ],
+  "3019": [
+   9799,
+   0.816
+  ],
+  "3033": [
+   9849,
+   0.831
+  ],
+  "3074": [
+   9986,
+   0.848
+  ]
+ },
+ "examples": [
+  {
+   "test": "My card hasn't arrived yet.",
+   "train": "My card hasn't arrived.",
+   "jaccard": 0.818,
+   "test_label": 11,
+   "train_label": 11
+  },
+  {
+   "test": "What do you base your exchange rates on?",
+   "train": "On what do you base your exchange rates?",
+   "jaccard": 0.842,
+   "test_label": 32,
+   "train_label": 32
+  },
+  {
+   "test": "The exchange rate on my purchase is wrong.",
+   "train": "This exchange rate on my purchase is wrong.",
+   "jaccard": 0.829,
+   "test_label": 17,
+   "train_label": 17
+  },
+  {
+   "test": "Hi,I tried to get some money out but the machine was not working .The transaction still seems in progress! Can you please check what's going on.I don't want to be charged for money that I did not received.",
+   "train": "I tried to get some money but the machine was not working .The transaction still seems in progress! Can you please check what's going on.I don't want to be charged for money that I did not received.",
+   "jaccard": 0.934,
+   "test_label": 46,
+   "train_label": 46
+  },
+  {
+   "test": "Is my cash withdrawal pending?",
+   "train": "Why is my cash withdrawal pending?",
+   "jaccard": 0.862,
+   "test_label": 46,
+   "train_label": 46
+  },
+  {
+   "test": "Where can I exchange my money for EUR?",
+   "train": "Can I exchange my money for EUR?",
+   "jaccard": 0.818,
+   "test_label": 36,
+   "train_label": 36
+  },
+  {
+   "test": "Can I exchange to EUR?",
+   "train": "How can I exchange to EUR?",
+   "jaccard": 0.81,
+   "test_label": 36,
+   "train_label": 36
+  },
+  {
+   "test": "Can I exchange currencies?",
+   "train": "how can i exchange currencies",
+   "jaccard": 0.84,
+   "test_label": 36,
+   "train_label": 33
+  },
+  {
+   "test": "Where can I find the \"auto-top\" feature?",
+   "train": "Where can I find the auto-top up feature?",
+   "jaccard": 0.816,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "I think my card is broken",
+   "train": "I think my card is broke?",
+   "jaccard": 0.952,
+   "test_label": 14,
+   "train_label": 14
+  },
+  {
+   "test": "Can I exchange currencies with this app?",
+   "train": "How can I exchange currencies with this app?",
+   "jaccard": 0.897,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "Can I change to another currency?",
+   "train": "How can I change to another currency?",
+   "jaccard": 0.875,
+   "test_label": 33,
+   "train_label": 33
+  },
+  {
+   "test": "How old do you have to be to be able to open an account?",
+   "train": "How old do you have to be to open an account?",
+   "jaccard": 0.848,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "What are the age requirements for opening an account?",
+   "train": "What are age requirements for opening an account?",
+   "jaccard": 0.84,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "why hasn't my top up gone through yet",
+   "train": "Why hasn't my top up gone through?",
+   "jaccard": 0.879,
+   "test_label": 47,
+   "train_label": 47
+  }
+ ],
+ "seconds": 8.9
+}

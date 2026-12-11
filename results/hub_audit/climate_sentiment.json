@@ -1,0 +1,153 @@
+{
+ "dataset": "climate_sentiment",
+ "hub_id": "climatebert/climate_sentiment",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1000,
+ "n_test": 320,
+ "n_train_raw": 1000,
+ "n_test_raw": 320,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.028125,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 9,
+ "near_leak_frac": 0.028125,
+ "near_leak_same_label": 9,
+ "any_leak_frac": 0.028125,
+ "test_internal_dups": 0,
+ "control_recall": 0.975,
+ "leaked_test_idx": [
+  6,
+  36,
+  66,
+  120,
+  174,
+  213,
+  289,
+  298,
+  319
+ ],
+ "leak_type": {
+  "6": "ns",
+  "36": "ns",
+  "66": "ns",
+  "120": "ns",
+  "174": "ns",
+  "213": "ns",
+  "289": "ns",
+  "298": "ns",
+  "319": "ns"
+ },
+ "pairs": {
+  "6": [
+   17,
+   0.935
+  ],
+  "36": [
+   129,
+   0.98
+  ],
+  "66": [
+   45,
+   0.986
+  ],
+  "120": [
+   8,
+   0.979
+  ],
+  "174": [
+   121,
+   0.916
+  ],
+  "213": [
+   32,
+   0.949
+  ],
+  "289": [
+   45,
+   0.933
+  ],
+  "298": [
+   288,
+   0.917
+  ],
+  "319": [
+   242,
+   0.945
+  ]
+ },
+ "examples": [
+  {
+   "test": "The Group and its customers are exposed to climate related events, including climate change. These events include severe storms, drought, fires, cyclones, hurricanes, floods and rising sea levels. The Group and its customers may also be exposed to other events such as geological events (including vo",
+   "train": "The Group and its customers are exposed to climate related events, including climate change. These events include severe storms, drought, fires, cyclones, hurricanes, floods and rising sea levels. The Group and its customers may also be exposed to other events such as geological events (including vo",
+   "jaccard": 0.935,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "(and the company may not be able to offset such impact, including, for example, through higher freight rates). Climate change legislation and regulation could also affect CN\u2019s customers; make it difficult for CN\u2019s customers to produce products in a cost-competitive manner due to increased energy cos",
+   "train": "Company may not be able to offset such impact, including, for example, through higher freight rates. Climate change legislation and regulation could also affect CN's customers; make it difficult for CN's customers to produce products in a cost-competitive manner due to increased energy costs; and in",
+   "jaccard": 0.98,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Over the past several years, changing weather patterns and climatic conditions, including as a result of global warming, have added to the unpredictability, frequency and severity of natural disasters and created additional uncertainty as to future trends and exposures. In particular, the consequenc",
+   "train": "Over the past several years, changing weather patterns and climatic conditions, including as a result of global warming, have added to the unpredictability, frequency and severity of natural disasters and created additional uncertainty as to future trends and exposures. In particular, the consequenc",
+   "jaccard": 0.986,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "We anticipate that the potential effects of climate change may impact the decisions and analysis the employees in our Real Estate businesses make with respect to the properties they evaluate or manage on behalf of clients since climate change considerations may impact the relative desirability of lo",
+   "train": "We anticipate that the potential effects of climate change may impact the decisions and analysis the employees in our Real Estate businesses make with respect to the properties they evaluate or manage on behalf of clients since climate change considerations may impact the relative desirability of lo",
+   "jaccard": 0.979,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Development of the Alberta oil sands has received considerable attention in recent public commentary on the subjects of environmental impact, climate change and GHG emissions. Despite that much of the focus is on bitumen mining operations and not in-situ production, public concerns about oil sands g",
+   "train": "Public Perception of Alberta Oil Sands Development of the Alberta oil sands has received considerable attention in recent public commentary on the subjects of environmental impact, climate change and GHG emissions. Despite that much of the focus is on bitumen mining operations and not in situ produc",
+   "jaccard": 0.916,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Our success in business depends on our ability to meet a range of environmental and social challenges. We must operate safely and manage the effect our activities can have on neighbouring communities and society as a whole. If we fail to do this, we may incur liabilities or sanctions, lose business ",
+   "train": "Our success in business depends on our ability to meet a range of environmental and social challenges. We must show we can operate safely and manage the effect our activities can have on neighbouring communities and society as a whole. If we fail to do this, we may incur liabilities or sanctions, lo",
+   "jaccard": 0.949,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Over the past several years, changing weather patterns and climatic conditions, including as a result of global warming, have added to the unpredictability of natural disasters and created additional uncertainty as to future trends and exposures. In particular, the consequences of climate change are",
+   "train": "Over the past several years, changing weather patterns and climatic conditions, including as a result of global warming, have added to the unpredictability, frequency and severity of natural disasters and created additional uncertainty as to future trends and exposures. In particular, the consequenc",
+   "jaccard": 0.933,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Ecological factors and environmental regulations for access to raw material deposits also create a degree of uncertainty. In some regions of the world, for example in West Africa south of the Sahara, raw materials for cement production are so scarce that cement or clinker needs to be imported by sea",
+   "train": "Ecological factors and environmental regulations for access to raw material deposits also create a degree of uncertainty. In some regions of the world, for example in West Africa south of the Sahara, raw materials for cement production are so scarce that cement or clinker needs to be imported by sea",
+   "jaccard": 0.917,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Climate change is producing changes in weather and other environmental conditions, including temperature and precipitation levels, and thus may affect consumer demand for electricity. In addition, the potential physical effects of climate change, such as increased frequency and severity of storms, f",
+   "train": "Fluctuations in weather and other environmental conditions, including temperature and precipitation levels, may affect consumer demand for electricity. In addition, the potential physical effects of climate change, such as increased frequency and severity of storms, floods and other climatic events,",
+   "jaccard": 0.945,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 9.1
+}

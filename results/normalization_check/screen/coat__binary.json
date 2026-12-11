@@ -1,0 +1,39 @@
+{
+ "dataset": "coat__binary",
+ "hub_id": "RussianNLP/coat",
+ "mode": "streaming",
+ "n_test": 24628,
+ "n_test_audit": 24628,
+ "dominant_script": "CYRILLIC",
+ "dominant_script_share": 0.9753311533539953,
+ "scripts": {
+  "CYRILLIC": 0.9753,
+  "LATIN": 0.0246,
+  "GREEK": 0.0,
+  "HAN": 0.0,
+  "HEBREW": 0.0,
+  "ARABIC": 0.0
+ },
+ "mark_share": 7.917604132989358e-06,
+ "mark_scripts": {
+  "GENERIC": 46,
+  "HEBREW": 1,
+  "DEVANAGARI": 1
+ },
+ "top_marks": {
+  "U+0301 COMBINING ACUTE ACCENT": 40,
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 1,
+  "U+FE0F VARIATION SELECTOR-16": 1,
+  "U+0307 COMBINING DOT ABOVE": 1,
+  "U+032F COMBINING INVERTED BREVE BELOW": 1,
+  "U+0323 COMBINING DOT BELOW": 1,
+  "U+05B8 HEBREW POINT QAMATS": 1,
+  "U+0306 COMBINING BREVE": 1
+ },
+ "text_changed_share": 0.0013399382816306643,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.006821503979210655,
+ "seconds": 15.1
+}

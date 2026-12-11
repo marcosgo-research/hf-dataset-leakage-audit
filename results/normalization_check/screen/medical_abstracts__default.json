@@ -1,0 +1,21 @@
+{
+ "dataset": "medical_abstracts__default",
+ "hub_id": "TimSchopf/medical_abstracts",
+ "mode": "streaming",
+ "n_test": 2888,
+ "n_test_audit": 2888,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 1010,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1010,
+ "any_leak_frac_audit": 0.3497229916897507,
+ "seconds": 12.2
+}

@@ -1,0 +1,35 @@
+{
+ "dataset": "indic_glue__sna.bn",
+ "hub_id": "ai4bharat/indic_glue",
+ "mode": "streaming",
+ "n_test": 1411,
+ "n_test_audit": 1411,
+ "dominant_script": "BENGALI",
+ "dominant_script_share": 0.9926309841661838,
+ "scripts": {
+  "BENGALI": 0.9926,
+  "LATIN": 0.007,
+  "DEVANAGARI": 0.0004
+ },
+ "mark_share": 0.3827967221022966,
+ "mark_scripts": {
+  "BENGALI": 693307,
+  "DEVANAGARI": 233
+ },
+ "top_marks": {
+  "U+09BE BENGALI VOWEL SIGN AA": 170383,
+  "U+09C7 BENGALI VOWEL SIGN E": 167352,
+  "U+09CD BENGALI SIGN VIRAMA": 107711,
+  "U+09BF BENGALI VOWEL SIGN I": 102740,
+  "U+09BC BENGALI SIGN NUKTA": 49384,
+  "U+09C1 BENGALI VOWEL SIGN U": 34047,
+  "U+09CB BENGALI VOWEL SIGN O": 24475,
+  "U+09C0 BENGALI VOWEL SIGN II": 15297
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 42,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 42,
+ "any_leak_frac_audit": 0.03260099220411056,
+ "seconds": 19.3
+}

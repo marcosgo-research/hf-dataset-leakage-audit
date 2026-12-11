@@ -1,0 +1,21 @@
+{
+ "dataset": "ag_news",
+ "hub_id": "fancyzhx/ag_news",
+ "mode": "streaming",
+ "n_test": 7600,
+ "n_test_audit": 7600,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 15,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 15,
+ "any_leak_frac_audit": 0.08144736842105263,
+ "seconds": 11.0
+}

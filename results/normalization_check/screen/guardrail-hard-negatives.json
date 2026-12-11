@@ -1,0 +1,25 @@
+{
+ "dataset": "guardrail-hard-negatives",
+ "hub_id": "3nesdeniz/guardrail-hard-negatives",
+ "mode": "streaming",
+ "n_test": 246,
+ "n_test_audit": 246,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 8.926446084265651e-05,
+ "mark_scripts": {
+  "GENERIC": 3
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 3
+ },
+ "text_changed_share": 0.012195121951219513,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 9.3
+}

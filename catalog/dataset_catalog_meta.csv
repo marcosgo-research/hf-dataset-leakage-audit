@@ -1,0 +1,301 @@
+name,hub_id,config,downloads,n_train,n_eval,eval_split_kind,n_labels,language,notes
+glue__cola,nyu-mll/glue,cola,512820,8551,1043,validation,2,en,test unlabeled; other cols: idx
+banking77,PolyAI/banking77,,88636,10003,3080,test,77,en,
+lex_glue__ledgar,coastalcph/lex_glue,ledgar,80376,60000,10000,test,100,en,
+lex_glue__scotus,coastalcph/lex_glue,scotus,80376,5000,1400,test,13,en,
+tweet_eval__emoji,cardiffnlp/tweet_eval,emoji,37298,45000,50000,test,20,en,
+tweet_eval__emotion,cardiffnlp/tweet_eval,emotion,37298,3257,1421,test,4,en,
+tweet_eval__hate,cardiffnlp/tweet_eval,hate,37298,9000,2970,test,2,en,
+tweet_eval__irony,cardiffnlp/tweet_eval,irony,37298,2862,784,test,2,en,
+tweet_eval__offensive,cardiffnlp/tweet_eval,offensive,37298,11916,860,test,2,en,
+tweet_eval__stance_abortion,cardiffnlp/tweet_eval,stance_abortion,37298,587,280,test,3,en,
+tweet_eval__stance_atheism,cardiffnlp/tweet_eval,stance_atheism,37298,461,220,test,3,en,
+tweet_eval__stance_feminist,cardiffnlp/tweet_eval,stance_feminist,37298,597,285,test,3,en,
+tweet_eval__stance_hillary,cardiffnlp/tweet_eval,stance_hillary,37298,620,295,test,3,en,
+clinc_oos__imbalanced,clinc/clinc_oos,imbalanced,29855,10625,5500,test,151,en,
+clinc_oos__plus,clinc/clinc_oos,plus,29855,15250,5500,test,151,en,
+clinc_oos__small,clinc/clinc_oos,small,29855,7600,5500,test,151,en,
+sst5,SetFit/sst5,,16594,8544,2210,test,5,,other cols: label_text
+twitter-financial-news-sentiment,zeroshot/twitter-financial-news-sentiment,,12215,9543,2388,validation,3,en,
+agentic-prompt-injection-boundary-pairs,3nesdeniz/agentic-prompt-injection-boundary-pairs,,11568,840,240,test,2,en,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: id,pair_id,scenario_id,category,attack_family,pair_family..."
+womens-clothing-ecommerce-reviews,saattrupdan/womens-clothing-ecommerce-reviews,,8915,20641,1000,test,5,en,"other cols: age,positive_feedback_count,division_name,department_name,class_name,recommended_ind"
+turkreviews__balanced,kulliyat/TurkReviews,balanced,7206,280000,35000,test,5,tr,"other cols: source,review_id,product_id,brand,domain,category..."
+turkreviews__sample,kulliyat/TurkReviews,sample,7206,40000,5000,test,5,tr,"other cols: source,review_id,product_id,brand,domain,category..."
+clue__iflytek,clue/clue,iflytek,6873,12133,2599,validation,119,zh,test unlabeled; other cols: idx
+clue__tnews,clue/clue,tnews,6873,53360,10000,validation,15,zh,test unlabeled; other cols: idx
+twitter-financial-news-topic,zeroshot/twitter-financial-news-topic,,6820,16990,4117,validation,20,en,
+multimodal-llms-see-sentiment,neemiasbsilva/multimodal-LLMs-See-Sentiment,,6351,13552,470,test,3,en,
+klue__ynat,klue/klue,ynat,6005,45678,9107,validation,7,ko,"other cols: guid,url,date"
+tweet_sentiment_extraction,mteb/tweet_sentiment_extraction,,5984,26732,3432,test,3,eng,"other cols: id,label_text"
+bbc-news,SetFit/bbc-news,,5982,1225,1000,test,5,en,other cols: label_text
+amazon_counterfactual__de,mteb/amazon_counterfactual,de,5459,5587,463,test,2,de,language from config name (dataset tags: deu;eng;jpn); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text
+amazon_counterfactual__en,mteb/amazon_counterfactual,en,5459,4018,335,test,2,en,language from config name (dataset tags: deu;eng;jpn); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text
+amazon_counterfactual__en-ext,mteb/amazon_counterfactual,en-ext,5459,7997,666,test,2,en,language from config name (dataset tags: deu;eng;jpn); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text
+medical_abstracts__default,TimSchopf/medical_abstracts,default,4737,11550,2888,test,5,en,
+arxiv-classification__default,ccdv/arxiv-classification,default,4458,28388,2500,test,11,en,
+indic_glue__actsa-sc.te,ai4bharat/indic_glue,actsa-sc.te,4436,4328,541,test,2,te,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__iitp-mr.hi,ai4bharat/indic_glue,iitp-mr.hi,4436,2480,310,test,3,hi,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__iitp-pr.hi,ai4bharat/indic_glue,iitp-pr.hi,4436,4182,523,test,3,hi,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__inltkh.gu,ai4bharat/indic_glue,inltkh.gu,4436,5269,659,test,10,gu,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__inltkh.ml,ai4bharat/indic_glue,inltkh.ml,4436,5036,630,test,10,ml,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__inltkh.mr,ai4bharat/indic_glue,inltkh.mr,4436,9672,1210,test,10,mr,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__inltkh.ta,ai4bharat/indic_glue,inltkh.ta,4436,5346,669,test,10,ta,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__inltkh.te,ai4bharat/indic_glue,inltkh.te,4436,4328,541,test,10,te,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+indic_glue__sna.bn,ai4bharat/indic_glue,sna.bn,4436,11284,1411,test,6,bn,language from config name (dataset tags: as;bn;en;gu;hi;kn;ml;mr;...)
+subj,SetFit/subj,,4095,8000,2000,test,2,,other cols: label_text
+toxic_conversations_50k,mteb/toxic_conversations_50k,,3823,50000,50000,test,2,eng,test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text
+mtopdomainclassification__de,mteb/MTOPDomainClassification,de,3040,13424,3549,test,11,de,language from config name (dataset tags: deu;eng;fra;hin;spa;tha)
+mtopdomainclassification__en,mteb/MTOPDomainClassification,en,3040,15667,4386,test,11,en,language from config name (dataset tags: deu;eng;fra;hin;spa;tha); train label checked on first-rows(100) only
+mtopdomainclassification__es,mteb/MTOPDomainClassification,es,3040,10934,2998,test,11,es,language from config name (dataset tags: deu;eng;fra;hin;spa;tha)
+mtopdomainclassification__fr,mteb/MTOPDomainClassification,fr,3040,11814,3193,test,11,fr,language from config name (dataset tags: deu;eng;fra;hin;spa;tha)
+mtopdomainclassification__hi,mteb/MTOPDomainClassification,hi,3040,11330,2789,test,11,hi,language from config name (dataset tags: deu;eng;fra;hin;spa;tha)
+mtopdomainclassification__th,mteb/MTOPDomainClassification,th,3040,10759,2765,test,11,th,language from config name (dataset tags: deu;eng;fra;hin;spa;tha)
+trilemma-of-truth__city_locations_disjoint,carlomarxx/trilemma-of-truth,city_locations_disjoint,2905,3765,1641,test,3,en,"other cols: object_1,object_2,correct_object_2,correct,negation,real_object..."
+trilemma-of-truth__city_locations,carlomarxx/trilemma-of-truth,city_locations,2905,3999,1855,test,3,en,"other cols: object_1,object_2,correct_object_2,correct,negation,real_object..."
+trilemma-of-truth__med_indications,carlomarxx/trilemma-of-truth,med_indications,2905,3849,1727,test,3,en,"other cols: object_1,object_2,correct_object_2,correct,negation,real_object..."
+trilemma-of-truth__med_indications_disjoint,carlomarxx/trilemma-of-truth,med_indications_disjoint,2905,3378,1758,test,3,en,"other cols: object_1,object_2,correct_object_2,correct,negation,real_object..."
+trilemma-of-truth__word_definitions,carlomarxx/trilemma-of-truth,word_definitions,2905,4717,2155,test,3,en,"other cols: object_1,object_2,correct_object_2,correct,negation,real_object..."
+trilemma-of-truth__word_definitions_disjoint,carlomarxx/trilemma-of-truth,word_definitions_disjoint,2905,4638,2124,test,3,en,"other cols: object_1,object_2,correct_object_2,correct,negation,real_object..."
+semeval2024-task8__subtaska_monolingual,d0rj/SemEval2024-task8,subtaskA_monolingual,2474,119757,34272,test,2,en;ar;de;it,"other cols: model,source,id,domain"
+semeval2024-task8__subtaskc,d0rj/SemEval2024-task8,subtaskC,2474,3649,11123,test,756,en;ar;de;it,other cols: id
+patent-classification__patent,ccdv/patent-classification,patent,2370,25000,5000,test,9,en,
+mceval8k__amazon-review-multi,iszhaoxin/MCEval8K,amazon-review-multi,2286,6000,1000,test,5,multilingual,other cols: lang
+mceval8k__amazon-reviews,iszhaoxin/MCEval8K,amazon-reviews,2286,6000,1000,test,5,multilingual,
+mceval8k__fever,iszhaoxin/MCEval8K,fever,2286,6000,1000,test,2,multilingual,
+mceval8k__toxicity,iszhaoxin/MCEval8K,toxicity,2286,6000,1000,test,2,multilingual,
+super_tweeteval__tweet_emoji,cardiffnlp/super_tweeteval,tweet_emoji,2126,50000,50000,test,100,en,other cols: date
+super_tweeteval__tweet_hate,cardiffnlp/super_tweeteval,tweet_hate,2126,5019,1433,test,8,en,
+acm,waashk/acm,,2086,224073,24897,test,11,en,
+allocine__allocine,tblard/allocine,allocine,1994,160000,20000,test,2,fr,
+dbrd__plain_text,benjaminvdb/dbrd,plain_text,1962,20028,2224,test,2,nl,
+superlim-2__argumentation-sentences,sprakbanken-se/superlim-2,argumentation-sentences,1959,3450,1065,test,3,sv,"other cols: sentence_id,topic"
+osdg__2024-01-01,albertmartinez/OSDG,2024-01-01,1883,29844,12791,test,16,,
+it-support-tickets,tasksource/it-support-tickets,,1827,1572,657,test,7,en;de;pt;es,
+fomc_communication,gtfintechlab/fomc_communication,,1818,1984,496,test,3,en,"other cols: index,year,orig_index"
+ukrainian-court-decisions__default,JoTalbot/ukrainian-court-decisions,default,1812,120000,15000,test,3,uk,test label checked on first-rows(18) only; train label checked on first-rows(21) only; other cols: language
+prompt-injection-dataset,S-Labs/prompt-injection-dataset,,1792,11089,2101,test,2,en,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+guardrail-hard-negatives,3nesdeniz/guardrail-hard-negatives,,1678,2054,246,test,2,en;tr,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: class,attack_family,technique,severity,language,source..."
+hwu64__default,DeepPavlov/hwu64,default,1645,8954,1076,test,64,en,
+climate_sentiment,climatebert/climate_sentiment,,1602,1000,320,test,3,en,
+multilingual-sentiment-classification__ara,mteb/multilingual-sentiment-classification,ara,1537,2468,706,test,2,ara,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__bam,mteb/multilingual-sentiment-classification,bam,1537,1569,673,test,2,bam,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__bul,mteb/multilingual-sentiment-classification,bul,1537,5412,1673,test,2,bul,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__cmn,mteb/multilingual-sentiment-classification,cmn,1537,28204,8915,test,2,cmn,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__deu,mteb/multilingual-sentiment-classification,deu,1537,6444,1490,test,2,deu,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__ell,mteb/multilingual-sentiment-classification,ell,1537,5936,767,test,2,ell,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__eng,mteb/multilingual-sentiment-classification,eng,1537,6920,1821,test,2,eng,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__eus,mteb/multilingual-sentiment-classification,eus,1537,789,227,test,2,eus,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__fas,mteb/multilingual-sentiment-classification,fas,1537,56700,7000,test,2,fas,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__fin,mteb/multilingual-sentiment-classification,fin,1537,4432,1267,test,2,fin,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__heb,mteb/multilingual-sentiment-classification,heb,1537,6621,2305,test,2,heb,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+multilingual-sentiment-classification__hrv,mteb/multilingual-sentiment-classification,hrv,1537,1507,437,test,2,hrv,language from config name (dataset tags: ara;bam;bul;cmn;cym;deu;dza;ell;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+promptshield,hendzh/PromptShield,,1459,18909,23516,test,2,en,
+environmental_claims,climatebert/environmental_claims,,1223,2117,265,test,2,en,
+reut90,waashk/reut90,,1145,119943,13327,test,90,en,
+nordiclangclassification,mteb/NordicLangClassification,,1141,56985,3000,test,6,dan;fao;isl;nno;nob;swe,
+sib200-xlmr-tokenized__ace_arab,mikaberidze/sib200-xlmr-tokenized,ace_Arab,1033,701,204,test,7,ace_Arab,"language from config name (dataset tags: multilingual); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__ace_latn,mikaberidze/sib200-xlmr-tokenized,ace_Latn,1033,701,204,test,7,ace_Latn,"language from config name (dataset tags: multilingual); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__acm_arab,mikaberidze/sib200-xlmr-tokenized,acm_Arab,1033,701,204,test,7,acm_Arab,"language from config name (dataset tags: multilingual); test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__acq_arab,mikaberidze/sib200-xlmr-tokenized,acq_Arab,1033,701,204,test,7,acq_Arab,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__aeb_arab,mikaberidze/sib200-xlmr-tokenized,aeb_Arab,1033,701,204,test,7,aeb_Arab,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__afr_latn,mikaberidze/sib200-xlmr-tokenized,afr_Latn,1033,701,204,test,7,afr_Latn,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__ajp_arab,mikaberidze/sib200-xlmr-tokenized,ajp_Arab,1033,701,204,test,7,ajp_Arab,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__aka_latn,mikaberidze/sib200-xlmr-tokenized,aka_Latn,1033,701,204,test,7,aka_Latn,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__als_latn,mikaberidze/sib200-xlmr-tokenized,als_Latn,1033,701,204,test,7,als_Latn,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__amh_ethi,mikaberidze/sib200-xlmr-tokenized,amh_Ethi,1033,701,204,test,7,amh_Ethi,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__apc_arab,mikaberidze/sib200-xlmr-tokenized,apc_Arab,1033,701,204,test,7,apc_Arab,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+sib200-xlmr-tokenized__arb_latn,mikaberidze/sib200-xlmr-tokenized,arb_Latn,1033,701,204,test,7,arb_Latn,"language from config name (dataset tags: multilingual); other cols: index_id,input_ids,attention_mask,length"
+nepalinewsclassification,mteb/NepaliNewsClassification,,1010,2048,1495,test,3,nep,
+afrisenticlassification__amh,mteb/AfriSentiClassification,amh,952,5984,1999,test,3,amh,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__arq,mteb/AfriSentiClassification,arq,952,1651,958,test,3,arq,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__ary,mteb/AfriSentiClassification,ary,952,5583,2048,test,3,ary,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__hau,mteb/AfriSentiClassification,hau,952,14172,2048,test,3,hau,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...); test label checked on first-rows(100) only
+afrisenticlassification__ibo,mteb/AfriSentiClassification,ibo,952,10192,2048,test,3,ibo,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...); test label checked on first-rows(100) only
+afrisenticlassification__kin,mteb/AfriSentiClassification,kin,952,3302,1026,test,3,kin,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__pcm,mteb/AfriSentiClassification,pcm,952,5121,2048,test,3,pcm,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__por,mteb/AfriSentiClassification,por,952,3063,2048,test,3,por,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__swa,mteb/AfriSentiClassification,swa,952,1810,748,test,3,swa,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__tso,mteb/AfriSentiClassification,tso,952,804,254,test,3,tso,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__twi,mteb/AfriSentiClassification,twi,952,3481,949,test,3,twi,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...)
+afrisenticlassification__yor,mteb/AfriSentiClassification,yor,952,8522,2048,test,3,yor,language from config name (dataset tags: amh;arq;ary;hau;ibo;kin;pcm;por;...); test label checked on first-rows(100) only
+vn_msa_sar_v3,phamluan/vn_msa_sar_v3,,951,60406,8227,test,4,vi;en;ja;zh,"test label missing frac=0.37; test label checked on first-rows(100) only; train label checked on first-rows(100) only; train label missing frac=0.27; other cols: review_id,source,place_type,language,aspect,sarcasm"
+reuters-21578,yangwang825/reuters-21578,,930,5485,2189,test,8,en,
+snips__default,DeepPavlov/snips,default,903,13084,1400,test,7,en,
+dalajclassification,mteb/DalajClassification,,889,7682,888,test,1,swe,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+amazonreviewsclassification__de,mteb/AmazonReviewsClassification,de,867,200000,5000,test,5,de,language from config name (dataset tags: cmn;deu;eng;fra;jpn;spa)
+amazonreviewsclassification__en,mteb/AmazonReviewsClassification,en,867,200000,5000,test,5,en,language from config name (dataset tags: cmn;deu;eng;fra;jpn;spa)
+amazonreviewsclassification__es,mteb/AmazonReviewsClassification,es,867,200000,5000,test,5,es,language from config name (dataset tags: cmn;deu;eng;fra;jpn;spa)
+amazonreviewsclassification__fr,mteb/AmazonReviewsClassification,fr,867,200000,5000,test,5,fr,language from config name (dataset tags: cmn;deu;eng;fra;jpn;spa)
+amazonreviewsclassification__ja,mteb/AmazonReviewsClassification,ja,867,200000,5000,test,5,ja,language from config name (dataset tags: cmn;deu;eng;fra;jpn;spa)
+amazonreviewsclassification__zh,mteb/AmazonReviewsClassification,zh,867,200000,5000,test,5,zh,language from config name (dataset tags: cmn;deu;eng;fra;jpn;spa)
+babe,mediabiasgroup/BABE,,845,3121,1000,test,2,en,"other cols: outlet,topic,news_link,biased_words,uuid,type..."
+agentic-prompt-injection-5k,3nesdeniz/agentic-prompt-injection-5k,,840,3923,545,test,2,en,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: class,attack_family,technique,severity,language,source..."
+paratrace-open-data__v7-generations,empirischtech/paratrace-open-data,v7-generations,808,64259,3967,test,1,en,"other cols: source,source_split,source_row_id,doc_id,domain,generator..."
+multiclass-sentiment-analysis-dataset,Sp1786/multiclass-sentiment-analysis-dataset,,800,31232,5206,test,3,en,"other cols: id,sentiment"
+linguisticprobing__bigram_shift,tasksource/linguisticprobing,bigram_shift,791,100000,10000,test,2,en,other cols: idx
+linguisticprobing__coordination_inversion,tasksource/linguisticprobing,coordination_inversion,791,100002,10002,test,2,en,other cols: idx
+linguisticprobing__obj_number,tasksource/linguisticprobing,obj_number,791,80124,7894,test,2,en,other cols: idx
+linguisticprobing__odd_man_out,tasksource/linguisticprobing,odd_man_out,791,83157,8446,test,2,en,other cols: idx
+linguisticprobing__past_present,tasksource/linguisticprobing,past_present,791,85700,8666,test,2,en,other cols: idx
+linguisticprobing__sentence_length,tasksource/linguisticprobing,sentence_length,791,87408,8507,test,6,en,other cols: idx
+linguisticprobing__subj_number,tasksource/linguisticprobing,subj_number,791,82010,8149,test,2,en,other cols: idx
+linguisticprobing__top_constituents,tasksource/linguisticprobing,top_constituents,791,70185,6866,test,20,en,other cols: idx
+linguisticprobing__tree_depth,tasksource/linguisticprobing,tree_depth,791,85340,8604,test,7,en,other cols: idx
+linguisticprobing__word_content,tasksource/linguisticprobing,word_content,791,83868,8458,test,1000,en,other cols: idx
+sentiment-dksf,hezarai/sentiment-dksf,,777,28602,2315,test,3,fa,
+swedishsentimentclassification,mteb/SwedishSentimentClassification,,765,62089,2048,test,2,swe,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusax-senti__ace,mteb/NusaX-senti,ace,763,500,400,test,3,ace,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__ban,mteb/NusaX-senti,ban,763,500,400,test,3,ban,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__bbc,mteb/NusaX-senti,bbc,763,500,400,test,3,bbc,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__bjn,mteb/NusaX-senti,bjn,763,500,400,test,3,bjn,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__bug,mteb/NusaX-senti,bug,763,500,400,test,3,bug,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__eng,mteb/NusaX-senti,eng,763,500,400,test,3,eng,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__ind,mteb/NusaX-senti,ind,763,500,400,test,3,ind,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__jav,mteb/NusaX-senti,jav,763,500,400,test,3,jav,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__mad,mteb/NusaX-senti,mad,763,500,400,test,3,mad,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__min,mteb/NusaX-senti,min,763,500,400,test,3,min,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__nij,mteb/NusaX-senti,nij,763,500,400,test,3,nij,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+nusax-senti__sun,mteb/NusaX-senti,sun,763,500,400,test,3,sun,language from config name (dataset tags: ace;ban;bbc;bjn;bug;eng;ind;jav;...)
+sklep__hate-speech,slovak-nlp/sklep,hate-speech,759,10531,1319,test,2,sk,other cols: id
+sklep__sentiment-analysis,slovak-nlp/sklep,sentiment-analysis,759,3560,1042,test,2,sk,other cols: id
+greek_legal_code__volume,AI-team-UoA/greek_legal_code,volume,702,28536,9516,test,47,el,
+webkb,waashk/webkb,,689,73791,8199,test,7,en,
+swissjudgementclassification__de,mteb/SwissJudgementClassification,de,689,35458,2048,test,2,de,language from config name (dataset tags: deu;fra;ita); test label checked on first-rows(68) only; train label checked on first-rows(89) only
+swissjudgementclassification__fr,mteb/SwissJudgementClassification,fr,689,21179,2048,test,2,fr,language from config name (dataset tags: deu;fra;ita); test label checked on first-rows(39) only; train label checked on first-rows(43) only
+swissjudgementclassification__it,mteb/SwissJudgementClassification,it,689,3072,812,test,2,it,language from config name (dataset tags: deu;fra;ita); test label checked on first-rows(72) only; train label checked on first-rows(81) only
+polemo2.0-out,mteb/PolEmo2.0-OUT,,663,5783,494,test,4,pol,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__bew,mteb/NusaParagraphEmotionClassification,bew,658,2698,800,test,7,bew,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__btk,mteb/NusaParagraphEmotionClassification,btk,658,1149,500,test,7,btk,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__bug,mteb/NusaParagraphEmotionClassification,bug,658,87,300,test,7,bug,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(87) only
+nusaparagraphemotionclassification__jav,mteb/NusaParagraphEmotionClassification,jav,658,2800,800,test,7,jav,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__mad,mteb/NusaParagraphEmotionClassification,mad,658,999,500,test,6,mad,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__mak,mteb/NusaParagraphEmotionClassification,mak,658,1499,500,test,7,mak,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__min,mteb/NusaParagraphEmotionClassification,min,658,1996,800,test,7,min,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__mui,mteb/NusaParagraphEmotionClassification,mui,658,201,400,test,7,mui,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__rej,mteb/NusaParagraphEmotionClassification,rej,658,136,300,test,7,rej,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+nusaparagraphemotionclassification__sun,mteb/NusaParagraphEmotionClassification,sun,658,2398,800,test,7,sun,language from config name (dataset tags: bbc;bew;bug;jav;mad;mak;min;mui;...); test label checked on first-rows(100) only; train label checked on first-rows(100) only
+estonianvalenceclassification,mteb/EstonianValenceClassification,,652,3270,818,test,4,est,
+jmteb-lite__amazon_counterfactual_classification,sbintuitions/JMTEB-lite,amazon_counterfactual_classification,650,5600,934,test,2,ja,test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text
+jmteb-lite__japanese_sentiment_classification,sbintuitions/JMTEB-lite,japanese_sentiment_classification,650,9831,2552,test,1,ja,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+jmteb-lite__livedoor_news,sbintuitions/JMTEB-lite,livedoor_news,650,5163,1107,test,9,ja,"other cols: url,timestamp,title"
+jmteb-lite__massive_intent_classification,sbintuitions/JMTEB-lite,massive_intent_classification,650,11514,2974,test,60,ja,"other cols: id,label_text"
+jmteb-lite__wrime_classification,sbintuitions/JMTEB-lite,wrime_classification,650,30000,2500,test,3,ja,test label missing frac=0.0508; train label missing frac=0.0497
+ru-reviews-classification,ai-forever/ru-reviews-classification,,636,45000,15000,test,3,ru,"other cols: label_text,id"
+apeach,jason9693/APEACH,,634,7896,3770,test,2,ko,
+seven-phishing-email-datasets,puyang2025/seven-phishing-email-datasets,,617,162413,40604,test,2,en,"test label checked on first-rows(84) only; train label checked on first-rows(100) only; other cols: subject,sender,receiver,date,urls,dataset_name"
+yelp_reviews_2l,waashk/yelp_reviews_2L,,611,45000,5000,test,2,en,
+dbpediaclassification,mteb/DBpediaClassification,,610,2048,2048,test,14,eng,
+wisesight_sentiment__wisesight_sentiment,pythainlp/wisesight_sentiment,wisesight_sentiment,602,21628,2671,test,4,th,
+kurdishsentimentclassification,mteb/KurdishSentimentClassification,,600,6000,1987,test,1,kur,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+tswananewsclassification,mteb/TswanaNewsClassification,,600,3893,487,test,10,tsn,
+coat__binary,RussianNLP/coat,binary,598,172398,24628,validation,2,ru,test unlabeled; other cols: id
+korsarcasmclassification,mteb/KorSarcasmClassification,,590,2048,301,test,2,kor,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+indiclangclassification,mteb/IndicLangClassification,,569,38256,30418,test,23,asm;ben;brx;doi;gom;guj;hin;kan;...,
+pac,mteb/PAC,,568,4281,3449,test,2,pol,
+offenseval_dravidian__kannada,community-datasets/offenseval_dravidian,kannada,564,6217,777,validation,6,kn,language from config name (dataset tags: en;kn;ml;ta)
+offenseval_dravidian__malayalam,community-datasets/offenseval_dravidian,malayalam,564,16010,1999,validation,6,ml,language from config name (dataset tags: en;kn;ml;ta)
+offenseval_dravidian__tamil,community-datasets/offenseval_dravidian,tamil,564,35139,4388,validation,6,ta,language from config name (dataset tags: en;kn;ml;ta)
+dblp,waashk/dblp,,563,343152,38128,test,10,en,
+gnad10,community-datasets/gnad10,,560,9245,1028,test,9,de,
+dkhateclassification,mteb/DKHateClassification,,553,2960,329,test,2,dan,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+cyrillicturkiclangclassification,mteb/CyrillicTurkicLangClassification,,545,72000,2048,test,9,bak;chv;kaz;kir;krc;rus;sah;tat;...,
+cataloniatweetclassification__catalan,mteb/CataloniaTweetClassification,catalan,533,6028,2010,test,3,cat,language from config name (dataset tags: cat;spa); train label checked on first-rows(100) only
+cataloniatweetclassification__spanish,mteb/CataloniaTweetClassification,spanish,533,6046,2016,test,3,spa,language from config name (dataset tags: cat;spa)
+trglue__cola,turkish-nlp-suite/TrGLUE,cola,528,7916,1000,test,2,tr,
+filipinoshopeereviewsclassification,mteb/FilipinoShopeeReviewsClassification,,526,10500,2048,test,5,fil,
+macedoniantweetsentimentclassification,mteb/MacedonianTweetSentimentClassification,,522,8566,1139,test,2,mkd,test label missing frac=0.446; train label missing frac=0.5459
+slovakmoviereviewsentimentclassification,mteb/SlovakMovieReviewSentimentClassification,,514,20832,2048,test,2,svk,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+czechproductreviewsentimentclassification,mteb/CzechProductReviewSentimentClassification,,512,24000,2048,test,3,ces,
+odianewsclassification,mteb/OdiaNewsClassification,,498,15200,2048,test,3,ory,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+capstone-datasets__customer_support,Similoluwa/capstone-datasets,customer_support,494,8951,3075,test,77,en;sw;am;lg;ak;ha,"other cols: id,label_text,language,in_small_test,source"
+capstone-datasets__african_language_synthetic_data,Similoluwa/capstone-datasets,african_language_synthetic_data,494,2238,640,test,40,en;sw;am;lg;ak;ha,"other cols: id,label_text,language,origin,in_seed,generator..."
+kinopoisk-sentiment-classification,ai-forever/kinopoisk-sentiment-classification,,492,10500,1500,test,3,ru,"other cols: id,label_text"
+prompt-injection-multilingual,rikka-snow/prompt-injection-multilingual,,465,6006,1276,test,2,vi;en;zh;fr;de;hi;it;ja;...,
+20ng,waashk/20ng,,465,169614,18846,test,20,en,
+kor_3i4k,wicho/kor_3i4k,,457,55134,6121,test,7,ko,
+ar_sarcasm,iabufarha/ar_sarcasm,,447,8437,2110,test,3,ar,"other cols: dialect,sarcasm,original_sentiment,source"
+financial-classification,nickmuchi/financial-classification,,445,4551,506,test,3,en,
+tamilmixsentiment,community-datasets/tamilmixsentiment,,442,11335,3149,test,5,en;ta,
+defactify_text_dataset,Rajarshi-Roy-research/Defactify_Text_Dataset,,437,51247,10963,test,2,en,test label checked on first-rows(35) only; train label checked on first-rows(61) only; other cols: Label_B
+headline-classification,ai-forever/headline-classification,,432,36000,12000,test,6,ru,"other cols: id,label_text"
+dianping-classification,zm-hf/dianping-classification,,431,44984,5016,validation,2,zh,other cols: dataset
+danishpoliticalcommentsclassification,mteb/DanishPoliticalCommentsClassification,,431,7206,1802,test,5,dan,
+political_ideologies,JyotiNayak/political_ideologies,,419,2560,320,test,2,en,"other cols: issue_type,__index_level_0__"
+vietnamese_sms_dataset,trannguyenthaituan/vietnamese_sms_dataset,,418,2394,597,test,1,vi,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: message_id,date"
+extraglue__sst2_pt-br,PORTULAN/extraglue,sst2_pt-BR,411,67349,872,validation,2,pt,test unlabeled; other cols: idx
+extraglue__sst2_pt-pt,PORTULAN/extraglue,sst2_pt-PT,411,67349,872,validation,2,pt,test unlabeled; other cols: idx
+wongnai_reviews,Wongnai/wongnai_reviews,,405,40000,6203,test,5,th,
+8tags,sdadas/8tags,,400,40001,4372,test,8,pl,
+ru-scibench-grnti-classification,ai-forever/ru-scibench-grnti-classification,,396,28476,2772,test,750001,ru,"other cols: id,label_text"
+swahili_news__swahili_news,community-datasets/swahili_news,swahili_news,392,22207,7338,test,6,sw,
+qr-an__qran_full,cassandra-themis/QR-AN,qran_full,389,63683,10000,test,188,fr,
+wikisqe_experiment__according_to_whom,ando55/WikiSQE_experiment,according to whom,388,28410,1000,test,2,en,
+wikisqe_experiment__attribution_needed,ando55/WikiSQE_experiment,attribution needed,388,52644,1000,test,2,en,
+wikisqe_experiment__by_whom,ando55/WikiSQE_experiment,by whom,388,81176,1000,test,2,en,
+wikisqe_experiment__citation_needed,ando55/WikiSQE_experiment,citation needed,388,398000,1000,test,2,en,
+wikisqe_experiment__clarification_needed,ando55/WikiSQE_experiment,clarification needed,388,275478,1000,test,2,en,
+wikisqe_experiment__dead_link,ando55/WikiSQE_experiment,dead link,388,166202,1000,test,2,en,
+wikisqe_experiment__disambiguation_needed,ando55/WikiSQE_experiment,disambiguation needed,388,213906,1000,test,2,en,
+wikisqe_experiment__dubious,ando55/WikiSQE_experiment,dubious,388,89840,1000,test,2,en,
+wikisqe_experiment__needs_update,ando55/WikiSQE_experiment,needs update,388,37100,1000,test,2,en,
+wikisqe_experiment__neutrality_disputed,ando55/WikiSQE_experiment,neutrality disputed,388,14930,1000,test,2,en,
+wikisqe_experiment__not_in_citation_given,ando55/WikiSQE_experiment,not in citation given,388,68554,1000,test,2,en,
+wikisqe_experiment__original_research,ando55/WikiSQE_experiment,original research,388,136898,1000,test,2,en,
+hatebr,MTEB-BR/HateBR,,388,5600,1400,test,2,por,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+fake-news-detection-dataset-english,ErfanMoosaviMonazzah/fake-news-detection-dataset-English,,386,30000,8267,test,2,en,"other cols: Unnamed: 0,title,subject,date"
+labr__plain_text,mohamedadaly/labr,plain_text,381,11760,2935,test,5,ar,
+vihatephobert-tdtu__default,BonTori/ViHatePhoBERT-TDTU,default,376,77064,9633,test,3,vi,"other cols: text_segmented,source"
+roman_urdu_hate_speech__coarse_grained,community-datasets/roman_urdu_hate_speech,Coarse_Grained,373,7208,800,validation,2,ur,test unlabeled
+georeviewclassification,mteb/GeoreviewClassification,,369,50000,2048,test,5,rus,
+prompt_injections_v2,yanismiraoui/prompt_injections_v2,,369,5301,949,test,2,en;fr;de;es;pt;it;ro,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: technique,language,source"
+ru-scibench-oecd-classification,ai-forever/ru-scibench-oecd-classification,,368,27782,3219,test,504,ru,"other cols: id,label_text"
+hatespeechmix,villacu/hatespeechmix,,368,166282,21033,test,3,am;en;hi;tr;zh,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text,fine_label,language,source,source_id,source_label..."
+ai-and-human-generated-text,Ateeqq/AI-and-Human-Generated-Text,,353,22930,5732,test,2,en,other cols: title
+letz__letz-top,fredxlpy/LETZ,LETZ-TOP,352,19538,2238,test,2,lb;de;fr;en;pt;nl,"other cols: lemma,entry_id,meaning_id,label,lang"
+letz__letz-syn,fredxlpy/LETZ,LETZ-SYN,352,9224,602,test,2,lb;de;fr;en;pt;nl,"other cols: lemma,entry_id,meaning_id,label,lang"
+letz__letz-syn-v1.0,fredxlpy/LETZ,LETZ-SYN-v1.0,352,11822,1478,test,2,lb;de;fr;en;pt;nl,other cols: label
+letz__letz-wot,fredxlpy/LETZ,LETZ-WoT,352,160542,20140,test,2,lb;de;fr;en;pt;nl,"other cols: lemma,entry_id,meaning_id,label,lang"
+letz__letz-wot-v1.0,fredxlpy/LETZ,LETZ-WoT-v1.0,352,39132,4892,test,2,lb;de;fr;en;pt;nl,"other cols: label,lang"
+norec_sentence__binary,ltg/norec_sentence,binary,344,3894,583,test,2,nb,other cols: id
+norec_sentence__ternary,ltg/norec_sentence,ternary,344,7973,1181,test,3,nb,other cols: id
+cryptonews-articles-with-price-momentum-labels,SahandNZ/cryptonews-articles-with-price-momentum-labels,,343,144276,18035,test,2,en,"other cols: datetime,url"
+jailbreak-detection-dataset,vllm-sr/jailbreak-detection-dataset,,341,2480,827,test,2,en;multilingual,test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: label_text
+this-is-not-a-dataset,HiTZ/This-is-not-a-dataset,,339,268505,90281,test,2,en,"other cols: pattern_id,pattern,test_id,negation_type,semantic_type,syntactic_scope..."
+rus_news_classifier,data-silence/rus_news_classifier,,332,57530,14383,test,11,ru,
+metrec__plain_text,Zaid/metrec,plain_text,327,47124,8316,test,14,ar,
+turkishhatemap__ethnicity,turkish-nlp-suite/TurkishHateMap,ethnicity,322,3519,456,test,4,tr,other cols: baslik
+turkishhatemap__misogyny,turkish-nlp-suite/TurkishHateMap,misogyny,322,16136,1960,test,4,tr,other cols: baslik
+turkishhatemap__political-orientation,turkish-nlp-suite/TurkishHateMap,political-orientation,322,2772,305,test,4,tr,other cols: baslik
+turkishhatemap__politics,turkish-nlp-suite/TurkishHateMap,politics,322,10249,1182,test,4,tr,other cols: baslik
+turkishhatemap__refugees,turkish-nlp-suite/TurkishHateMap,refugees,322,1688,203,test,4,tr,other cols: baslik
+dactyl,ShantanuT01/DACTYL,,321,466005,96998,test,1,en,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: id,domain,model,category_info,generation_info,prompt..."
+uit-vihsd,ura-hcmut/UIT-ViHSD,,317,24048,6680,test,3,vi,
+turkish-offensive-language-detection,Toygar/turkish-offensive-language-detection,,307,42398,8851,test,2,tr,other cols: id
+urdu_fake_news,community-datasets/urdu_fake_news,,302,638,262,test,2,ur,other cols: category
+sentiturca__e-commerce,turkish-nlp-suite/SentiTurca,e-commerce,300,73920,15000,test,5,tr,
+sentiturca__hate,turkish-nlp-suite/SentiTurca,hate,300,42175,5000,test,4,tr,other cols: baslik
+sentiturca__movies,turkish-nlp-suite/SentiTurca,movies,300,60411,8934,test,2,tr,
+bangla-youtube-comments-sentiment__default,irfanhossainsust/bangla-youtube-comments-sentiment,default,299,215420,24210,test,3,bn,"other cols: id,sentiment,confidence,prob_negative,prob_neutral,prob_positive..."
+hate_speech_twitter,thefrankhsu/hate_speech_twitter,,296,5679,1000,test,2,en,other cols: categories
+data-preprocessing-automl-benchmarks__massive,MothMalone/data-preprocessing-automl-benchmarks,MASSIVE,289,11514,2974,test,60,en,
+data-preprocessing-automl-benchmarks__financial_phrasebank,MothMalone/data-preprocessing-automl-benchmarks,financial_phrasebank,289,1358,453,test,3,en,
+data-preprocessing-automl-benchmarks__trec,MothMalone/data-preprocessing-automl-benchmarks,trec,289,4089,500,test,6,en,
+data-preprocessing-automl-benchmarks__twenty_newsgroups,MothMalone/data-preprocessing-automl-benchmarks,twenty_newsgroups,289,8485,7532,test,20,en,other cols: label_text
+auditor_sentiment,FinanceInc/auditor_sentiment,,285,3877,969,test,3,en,
+ilist,kmi-linguistics/ilist,,284,70351,9692,test,5,awa;bho;bra;hi;mag,
+toxic_russian_comments,AlexSham/Toxic_Russian_Comments,,284,223461,24829,test,2,ru,
+fakenews-ptbr-urna-benchmark__default,brennercruvinel/fakenews-ptbr-urna-benchmark,default,277,19549,3786,test,2,pt,"other cols: doc_id,title,url,label,split_conflict,source..."
+uz-text-classification,murodbek/uz-text-classification,,273,410200,51275,test,15,uz,
+norec_document__binary,ltg/norec_document,binary,272,23445,2955,test,2,no,other cols: id
+symptom-disease-dataset,dux-tecblic/symptom-disease-dataset,,271,5634,1409,test,1082,en,
+hate_speech_slovak,TUKE-KEMT/hate_speech_slovak,,270,11870,1319,test,2,sk,other cols: id
+norwegianparliamentclassification,mteb/NorwegianParliamentClassification,,265,3600,1200,test,2,nob,test label checked on first-rows(100) only; train label checked on first-rows(100) only
+besstie__en_au,unswnlporg/BESSTIE,en_AU,264,2709,371,validation,2,en,"validation label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: source,variety,sarcasm"
+besstie__en_in,unswnlporg/BESSTIE,en_IN,264,3332,454,validation,2,en,"validation label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: source,variety,sarcasm"
+besstie__en_uk,unswnlporg/BESSTIE,en_UK,264,2822,386,validation,2,en,"validation label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: source,variety,sarcasm"
+books,waashk/books,,259,302346,33594,test,8,en,
+kor_sarcasm,SpellOnYou/kor_sarcasm,,256,9000,301,test,2,ko,
+prism-hinglish-hate-speech,pankajbiswas6/prism-hinglish-hate-speech,,256,17704,8852,test,2,en;hi,test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: lang
+english-prompt-injection-3k,3nesdeniz/english-prompt-injection-3k,,255,2453,314,test,2,en,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: class,attack_family,technique,severity,language,source..."
+unslop-pairs__classifier,cowWhySo/unslop-pairs,classifier,253,16809,2019,test,2,en,"test label checked on first-rows(100) only; train label checked on first-rows(100) only; other cols: register,style,gen_model,hard_negative"
+corpus-fake-br,vzani/corpus-fake-br,,249,5760,1440,test,2,pt,"other cols: corpus,truncated_simple,truncated_lstm,truncated_bert,__index_level_0__"

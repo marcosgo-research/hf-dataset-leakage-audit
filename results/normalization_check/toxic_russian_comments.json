@@ -1,0 +1,64 @@
+{
+ "dataset": "toxic_russian_comments",
+ "hub_id": "AlexSham/Toxic_Russian_Comments",
+ "config": null,
+ "n_train": 223461,
+ "n_test": 24829,
+ "old_reproduces_audit": true,
+ "n_es_old": 757,
+ "n_ec_old": 3,
+ "n_es_fixed": 756,
+ "n_ec_fixed": 3,
+ "f_es_old": 0.030488541624713036,
+ "f_ec_old": 0.00012082645293809659,
+ "f_es_fixed": 0.03044826614040034,
+ "f_ec_fixed": 0.00012082645293809659,
+ "f_es_audit": 0.030488541624713036,
+ "f_ec_audit": 0.00012082645293809659,
+ "f_ns_audit": 0.004430303274396875,
+ "f_nc_audit": 4.027548431269886e-05,
+ "any_leak_frac_audit": 0.03507994683636071,
+ "n_exact_old": 760,
+ "n_exact_fixed": 759,
+ "n_lost": 1,
+ "lost_share": 0.0013157894736842105,
+ "transitions": {
+  "es->es": 756,
+  "es->none": 1,
+  "ec->ec": 3
+ },
+ "n_lost_jacc_ge_0.8": 1,
+ "n_lost_jacc_ge_0.8_same_label": 1,
+ "n_lost_optional_diacritics_only": 1,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.824,
+  "0.25": 0.824,
+  "0.5": 0.824,
+  "0.75": 0.824,
+  "0.9": 0.824
+ },
+ "raw_identical_share_old": 0.003947368421052632,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.03507994683636071,
+ "any_leak_frac_old_recomputed": 0.03507994683636071,
+ "examples": [
+  {
+   "test_idx": 99,
+   "train_idx": 221221,
+   "test": "а где забрать можно?)",
+   "train": "а́ где забрать можно",
+   "old_norm": "а где забрать можно",
+   "jaccard_fixed": 0.824,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "lost": {
+  "99": [
+   221221,
+   0.824,
+   1
+  ]
+ },
+ "seconds": 38.5
+}

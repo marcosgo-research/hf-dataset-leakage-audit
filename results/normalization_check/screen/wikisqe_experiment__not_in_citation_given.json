@@ -1,0 +1,35 @@
+{
+ "dataset": "wikisqe_experiment__not_in_citation_given",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9993761696818465,
+ "scripts": {
+  "LATIN": 0.9994,
+  "DEVANAGARI": 0.0002,
+  "ARABIC": 0.0001,
+  "GREEK": 0.0001,
+  "HAN": 0.0001,
+  "GENERIC": 0.0
+ },
+ "mark_share": 0.0001213306402689258,
+ "mark_scripts": {
+  "DEVANAGARI": 17
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 5,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 3,
+  "U+093F DEVANAGARI VOWEL SIGN I": 3,
+  "U+094D DEVANAGARI SIGN VIRAMA": 3,
+  "U+0941 DEVANAGARI VOWEL SIGN U": 2,
+  "U+0949 DEVANAGARI VOWEL SIGN CANDRA O": 1
+ },
+ "text_changed_share": 0.003,
+ "n_exact_old": 23,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 23,
+ "any_leak_frac_audit": 0.073,
+ "seconds": 8.7
+}

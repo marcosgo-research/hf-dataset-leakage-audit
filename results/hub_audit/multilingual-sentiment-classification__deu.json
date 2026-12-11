@@ -1,0 +1,188 @@
+{
+ "dataset": "multilingual-sentiment-classification__deu",
+ "hub_id": "mteb/multilingual-sentiment-classification",
+ "config": "deu",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 6444,
+ "n_test": 1490,
+ "n_train_raw": 6444,
+ "n_test_raw": 1490,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.00738255033557047,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.006711409395973154,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 245,
+ "exact_leak": 11,
+ "exact_leak_frac": 0.00738255033557047,
+ "exact_leak_same_label": 11,
+ "near_leak": 10,
+ "near_leak_frac": 0.006711409395973154,
+ "near_leak_same_label": 10,
+ "any_leak_frac": 0.014093959731543624,
+ "test_internal_dups": 5,
+ "control_recall": 0.925,
+ "leaked_test_idx": [
+  26,
+  52,
+  124,
+  170,
+  258,
+  289,
+  298,
+  378,
+  411,
+  474,
+  498,
+  505,
+  542,
+  615,
+  629,
+  649,
+  653,
+  687,
+  698,
+  749,
+  825
+ ],
+ "leak_type": {
+  "26": "es",
+  "52": "ns",
+  "124": "es",
+  "170": "ns",
+  "258": "es",
+  "289": "ns",
+  "298": "ns",
+  "378": "es",
+  "411": "ns",
+  "474": "es",
+  "498": "es",
+  "505": "es",
+  "542": "es",
+  "615": "es",
+  "629": "ns",
+  "649": "es",
+  "653": "es",
+  "687": "ns",
+  "698": "ns",
+  "749": "ns",
+  "825": "ns"
+ },
+ "pairs": {
+  "52": [
+   5562,
+   0.975
+  ],
+  "170": [
+   5047,
+   0.899
+  ],
+  "289": [
+   6200,
+   0.945
+  ],
+  "298": [
+   5976,
+   0.882
+  ],
+  "411": [
+   6029,
+   0.954
+  ],
+  "629": [
+   5047,
+   0.921
+  ],
+  "687": [
+   2633,
+   0.831
+  ],
+  "698": [
+   4846,
+   0.909
+  ],
+  "749": [
+   2882,
+   0.85
+  ],
+  "825": [
+   804,
+   0.988
+  ]
+ },
+ "examples": [
+  {
+   "test": "\"SZ\": Bahn muss Schnellfahrtstrecke Hannover-Kassel vor\u00fcbergehend sperren \"\"\"SZ\"\": Bahn muss Schnellfahrtstrecke Hannover-Kassel vor\u00fcbergehend sperren Die Deutsche Bahn muss nach Informationen der \"\"S\u00fcddeutschen Zeitung\"\" die Schnellfahrtstrecke zwischen Hannover und Kassel f\u00fcr Bauarbeiten vor\u00fcberge",
+   "train": "\"SZ\": Bahn muss Schnellfahrtstrecke Hannover-Kassel vor\u00fcbergehend sperren \"\"\"SZ\"\": Bahn muss Schnellfahrtstrecke Hannover-Kassel vor\u00fcbergehend sperren Die Deutsche Bahn muss nach Informationen der \"\"S\u00fcddeutschen Zeitung\"\" die Schnellfahrtstrecke zwischen Hannover und Kassel f\u00fcr Bauarbeiten vor\u00fcberge",
+   "jaccard": 0.975,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Fahrgastverband \u00fcberrascht von Baustellen-Ank\u00fcndigung der Bahn > Wirtschaft Berlin (dpa) - Die Fahrg\u00e4ste der Bahn werden von der angek\u00fcndigten Streckensperrung zwischen Hannover und Kassel aus Sicht des Fahrgastverbands Pro Bahn kalt erwischt. Fernverkehrskunden auf der Nord-S\u00fcd-Strecke drohe eine u",
+   "train": "Fahrgastverband \u00fcberrascht von Baustellen-Ank\u00fcndigung der Bahn BERLIN (dpa-AFX) - Die Fahrg\u00e4ste der Bahn werden von der angek\u00fcndigten Streckensperrung zwischen Hannover und Kassel aus Sicht des Fahrgastverbands Pro Bahn kalt erwischt. Fernverkehrskunden auf der Nord-S\u00fcd-Strecke drohe eine um eine St",
+   "jaccard": 0.899,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "S\u00fcdostbayernbahn Jeder Bahn\u00fcbergangsunfall ist einer zu viel! Damit diese Unf\u00e4lle in Zukunft vermieden werden, kl\u00e4ren wir zusammen mit dem ADAC mit der bayernweiten Informationskampagne \u201eBahn hat Vorfahrt!\u201c \u00fcber die untersch\u00e4tzten Risiken an Bahn\u00fcberg\u00e4ngen auf. Aufkl\u00e4rung deshalb, weil Befragungen v",
+   "train": "S\u00fcdostbayernbahn soviel ich weiss, ist das in kempten,....seit vorsichtig leute ! Jeder Bahn\u00fcbergangsunfall ist einer zu viel! Damit diese Unf\u00e4lle in Zukunft vermieden werden, kl\u00e4ren wir zusammen mit dem ADAC mit der bayernweiten Informationskampagne \u201eBahn hat Vorfahrt!\u201c \u00fcber die untersch\u00e4tzten Risi",
+   "jaccard": 0.945,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Deutsche Bahn und GDL: Einigung im Bahn-Streik Bahn und Gewerkschaft haben sich geeinigt. Noch am Donnerstagabend soll der Streik enden. Berlin \u2013 Aufatmen f\u00fcr Millionen Bahnkunden. Die Streiks der Lokf\u00fchrer werden beendet. Das teilten die Deutsche Bahn und die Lokf\u00fchrer-Gewerkschaft GDL am Donne",
+   "train": "Deutsche Bahn und GDL: Einigung im Bahn-Streik Bahn und Gewerkschaft haben sich geeinigt. Noch am Donnerstagabend soll der Streik enden. Foto: dpa Aufatmen f\u00fcr Millionen Bahnkunden. Die Streik der Lokf\u00fchrer werden beendet. Das teilten die Deutsche Bahn und die Lokf\u00fchrer-Gewerkschaft GDL am Donn",
+   "jaccard": 0.882,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Deutsche Bahn ist, wenn geplante Reise von #D\u00fcsseldorf nach #Z\u00fcrich bereits vor #K\u00f6ln scheitert... :/ http://t.co/QOUEG6Ddle",
+   "train": "Deutsche Bahn ist, wenn geplante Reise von #D\u00fcsseldorf nach #Z\u00fcrich bereits vor #K\u00f6ln scheitert... :/ http://t.co/QOUEG\u2026",
+   "jaccard": 0.954,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Fahrgastverband \u00fcberrascht von Baustellen-Ank\u00fcndigung Berlin (dpa) - Die Fahrg\u00e4ste der Bahn werden von der angek\u00fcndigten Streckensperrung zwischen Hannover und Kassel aus Sicht des Fahrgastverbands Pro Bahn kalt erwischt. Fernverkehrskunden auf der Nord-S\u00fcd-Strecke drohe eine um eine Stunde l\u00e4ngere ",
+   "train": "Fahrgastverband \u00fcberrascht von Baustellen-Ank\u00fcndigung der Bahn BERLIN (dpa-AFX) - Die Fahrg\u00e4ste der Bahn werden von der angek\u00fcndigten Streckensperrung zwischen Hannover und Kassel aus Sicht des Fahrgastverbands Pro Bahn kalt erwischt. Fernverkehrskunden auf der Nord-S\u00fcd-Strecke drohe eine um eine St",
+   "jaccard": 0.921,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Gefahr f\u00fcr Sicherheit - L\u00fccken im Notrufsystem: Bei der Deutschen Bahn gibt es 250 Funkl\u00f6cher https://t.co/XKed40vGDA",
+   "train": "Gefahr f\u00fcr Sicherheit - L\u00fccken im Notrufsystem: Bei der Deutschen Bahn gibt es 250 Funkl\u00f6cher https://t.co/3GiNfda4pR",
+   "jaccard": 0.831,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Wie ich wirklich jeden Morgen haarscharf den Anschluss verpasse und dann 15 Min. auf die n\u00e4chste Bahn warten darf. I\u2026",
+   "train": "Wie ich wirklich jeden Morgen haarscharf den Anschluss verpasse und dann 15 Min. auf die n\u00e4chste Bahn warten darf. I \u2661 D\u00fcsseldorf!",
+   "jaccard": 0.909,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Bahn-Kunden m\u00fcssen mit gro\u00dfen Versp\u00e4tungen auf Strecke Hannover-Kassel rechnen: Viele Kunden der Deutschen Bah... https://t.co/CD4ahjGZKX",
+   "train": "Bahn-Kunden m\u00fcssen mit gro\u00dfen Versp\u00e4tungen auf Strecke Hannover-Kassel rechnen: Viele Kunden der Deutschen Bah... https://t.co/XioWWpR5Z5",
+   "jaccard": 0.85,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "So will Grube das Chaos am Bahnsteig bek\u00e4mpfen \"+ Berlin - \"\"Qualit\u00e4t kostet Geld, aber Nicht-Qualit\u00e4t kostet Kunden\"\", hat Bahnchef Grube erkannt. Im Zuge der Service-Offensive will er deshalb weitere \u00c4rgernisse f\u00fcr ihre Kunden abstellen. Die Ansage etwa, dass ein Zug mit umgekehrter Wagenreihung\"",
+   "train": "So will Grube das Chaos am Bahnsteig bek\u00e4mpfen \"Berlin - \"\"Qualit\u00e4t kostet Geld, aber Nicht-Qualit\u00e4t kostet Kunden\"\", hat Bahnchef Grube erkannt. Im Zuge der Service-Offensive will er deshalb weitere \u00c4rgernisse f\u00fcr ihre Kunden abstellen. Die Ansage etwa, dass ein Zug mit umgekehrter Wagenreihung ve\"",
+   "jaccard": 0.988,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 12.6
+}

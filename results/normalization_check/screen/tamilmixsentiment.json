@@ -1,0 +1,40 @@
+{
+ "dataset": "tamilmixsentiment",
+ "hub_id": "community-datasets/tamilmixsentiment",
+ "mode": "streaming",
+ "n_test": 3149,
+ "n_test_audit": 3149,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9970947685130873,
+ "scripts": {
+  "LATIN": 0.9971,
+  "KANNADA": 0.001,
+  "TAMIL": 0.0008,
+  "CYRILLIC": 0.0003,
+  "MALAYALAM": 0.0002,
+  "TELUGU": 0.0002
+ },
+ "mark_share": 0.0015890227850863733,
+ "mark_scripts": {
+  "KANNADA": 93,
+  "TAMIL": 84,
+  "TELUGU": 26,
+  "MALAYALAM": 18
+ },
+ "top_marks": {
+  "U+0BCD TAMIL SIGN VIRAMA": 31,
+  "U+0CCD KANNADA SIGN VIRAMA": 28,
+  "U+0BBF TAMIL VOWEL SIGN I": 15,
+  "U+0BBE TAMIL VOWEL SIGN AA": 15,
+  "U+0CBE KANNADA VOWEL SIGN AA": 15,
+  "U+0CC6 KANNADA VOWEL SIGN E": 13,
+  "U+0BC1 TAMIL VOWEL SIGN U": 12,
+  "U+0CBF KANNADA VOWEL SIGN I": 9
+ },
+ "text_changed_share": 0.00952683391552874,
+ "n_exact_old": 69,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 69,
+ "any_leak_frac_audit": 0.02540489044140997,
+ "seconds": 12.0
+}

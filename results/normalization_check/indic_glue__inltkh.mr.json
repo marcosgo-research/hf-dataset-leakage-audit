@@ -1,0 +1,86 @@
+{
+ "dataset": "indic_glue__inltkh.mr",
+ "hub_id": "ai4bharat/indic_glue",
+ "config": "inltkh.mr",
+ "n_train": 9672,
+ "n_test": 1210,
+ "old_reproduces_audit": true,
+ "n_es_old": 1,
+ "n_ec_old": 3,
+ "n_es_fixed": 0,
+ "n_ec_fixed": 3,
+ "f_es_old": 0.0008264462809917355,
+ "f_ec_old": 0.0024793388429752068,
+ "f_es_fixed": 0.0,
+ "f_ec_fixed": 0.0024793388429752068,
+ "f_es_audit": 0.0008264462809917355,
+ "f_ec_audit": 0.0024793388429752068,
+ "f_ns_audit": 0.00743801652892562,
+ "f_nc_audit": 0.0,
+ "any_leak_frac_audit": 0.010743801652892562,
+ "n_exact_old": 4,
+ "n_exact_fixed": 3,
+ "n_lost": 1,
+ "lost_share": 0.25,
+ "transitions": {
+  "ec->ec": 3,
+  "es->none": 1
+ },
+ "n_lost_jacc_ge_0.8": 0,
+ "n_lost_jacc_ge_0.8_same_label": 0,
+ "n_lost_optional_diacritics_only": 0,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.643,
+  "0.25": 0.643,
+  "0.5": 0.643,
+  "0.75": 0.643,
+  "0.9": 0.643
+ },
+ "raw_identical_share_old": 0.75,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.009917355371900827,
+ "any_leak_frac_old_recomputed": 0.010743801652892562,
+ "examples": [
+  {
+   "test_idx": 639,
+   "train_idx": 6114,
+   "test": "'जग्गा जासूस'चं ट्रेलर रिलीज",
+   "train": "'जग्गा जासूस'चा ट्रेलर रिलीज",
+   "old_norm": "जग ग ज स स च ट र लर र ल ज",
+   "jaccard_fixed": 0.643,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "lost": {
+  "639": [
+   6114,
+   0.643,
+   1
+  ]
+ },
+ "near_old_reproduces_audit": true,
+ "n_near_old_recomputed": 9,
+ "n_near_audit": 9,
+ "n_ns_fixed": 7,
+ "n_nc_fixed": 0,
+ "f_ns_fixed": 0.005785123966942148,
+ "f_nc_fixed": 0.0,
+ "any_leak_frac_fixed": 0.008264462809917356,
+ "fixed_types_of_lost": {
+  "none": 1
+ },
+ "leak_type_fixed": {
+  "226": "ns",
+  "232": "ns",
+  "397": "ns",
+  "439": "ec",
+  "659": "ns",
+  "858": "ns",
+  "1082": "ns",
+  "1092": "ns",
+  "1181": "ec",
+  "1202": "ec"
+ },
+ "seconds": 19.2
+}

@@ -1,0 +1,30 @@
+{
+ "dataset": "jmteb-lite__japanese_sentiment_classification",
+ "hub_id": "sbintuitions/JMTEB-lite",
+ "mode": "streaming",
+ "n_test": 2552,
+ "n_test_audit": 2552,
+ "dominant_script": "KANA",
+ "dominant_script_share": 0.7107333526220041,
+ "scripts": {
+  "KANA": 0.7107,
+  "HAN": 0.2469,
+  "LATIN": 0.0419,
+  "IDEOGRAPHIC": 0.0004,
+  "GREEK": 0.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 1.174812030075188e-05,
+ "mark_scripts": {
+  "GENERIC": 3
+ },
+ "top_marks": {
+  "U+309A COMBINING KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK": 3
+ },
+ "text_changed_share": 0.0011755485893416929,
+ "n_exact_old": 1389,
+ "exact_changed_share": 0.0014398848092152627,
+ "exact_leak_audit": 1389,
+ "any_leak_frac_audit": 0.5442789968652038,
+ "seconds": 14.1
+}

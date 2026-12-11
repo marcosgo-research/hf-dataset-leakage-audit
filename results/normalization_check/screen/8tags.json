@@ -1,0 +1,22 @@
+{
+ "dataset": "8tags",
+ "hub_id": "sdadas/8tags",
+ "mode": "streaming",
+ "n_test": 4372,
+ "n_test_audit": 4372,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9998883282034102,
+ "scripts": {
+  "LATIN": 0.9999,
+  "CYRILLIC": 0.0001
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 1,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1,
+ "any_leak_frac_audit": 0.004117108874656907,
+ "seconds": 8.3
+}

@@ -1,0 +1,166 @@
+{
+ "dataset": "cataloniatweetclassification__catalan",
+ "hub_id": "mteb/CataloniaTweetClassification",
+ "config": "catalan",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 6028,
+ "n_test": 2010,
+ "n_train_raw": 6028,
+ "n_test_raw": 2010,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.004477611940298508,
+ "f_near_conflict": 0.0004975124378109452,
+ "train_internal_dups": 1,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 10,
+ "near_leak_frac": 0.004975124378109453,
+ "near_leak_same_label": 9,
+ "any_leak_frac": 0.004975124378109453,
+ "test_internal_dups": 0,
+ "control_recall": 0.91,
+ "leaked_test_idx": [
+  141,
+  266,
+  726,
+  1123,
+  1579,
+  1581,
+  1658,
+  1882,
+  1889,
+  1937
+ ],
+ "leak_type": {
+  "141": "ns",
+  "266": "ns",
+  "726": "ns",
+  "1123": "nc",
+  "1579": "ns",
+  "1581": "ns",
+  "1658": "ns",
+  "1882": "ns",
+  "1889": "ns",
+  "1937": "ns"
+ },
+ "pairs": {
+  "141": [
+   1882,
+   0.821
+  ],
+  "266": [
+   2737,
+   0.809
+  ],
+  "726": [
+   3590,
+   0.866
+  ],
+  "1123": [
+   2931,
+   0.843
+  ],
+  "1579": [
+   2705,
+   0.996
+  ],
+  "1581": [
+   3015,
+   0.975
+  ],
+  "1658": [
+   1865,
+   0.866
+  ],
+  "1882": [
+   5740,
+   0.901
+  ],
+  "1889": [
+   3118,
+   0.987
+  ],
+  "1937": [
+   562,
+   0.829
+  ]
+ },
+ "examples": [
+  {
+   "test": "Bon dia!? \u270a\ud83e\udd21 Jokin, Adur i Oihan porten 810 dies a la pres\u00f3\ud83e\udd26\u200d\u2642\ufe0f Aratz, Jon, I\u00f1aki i Julen porten 241 dies a la pres\u00f3 Cuixart i S\u00e0nchez porten 474 dies a la pres\u00f3 \ud83d\ude21 Junqueras i Forn porten 457 dies a la pres\u00f3 #AltsasukoakASKE #LlibertatPresosPol\u00edtics #FreeTothom #Altsasu  (1/3)\ud83d\udc47",
+   "train": "Bon dia!? \u270a\ud83e\udd21 Jokin, Adur i Oihan porten 813 dies a la pres\u00f3\ud83e\udd26\u200d\u2642\ufe0f Aratz, Jon, I\u00f1aki i Julen porten 244 dies a la pres\u00f3 Cuixart i S\u00e0nchez porten 477 dies a la pres\u00f3 \ud83d\ude21 Junqueras i Forn porten 46o dies a la pres\u00f3 #AltsasukoakASKE #LlibertatPresosPol\u00edtics #FreeTothom #Altsasu  (1/3)\ud83d\udc47",
+   "jaccard": 0.821,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Pujol i Mas van preparar aquest engany durant anys. Puigdemont va intentar fer efectiva la divisi\u00f3 i no va poder. Ara estrat\u00e8gia \u00e9s provocar l\u2019enfrontament entre la gent... Prou ja! #QueNoEnsEnfrontin",
+   "train": "4.- Pujol i Mas van preparar aquest engany durant anys. Puigdemont va intentar fer efectiva la divisi\u00f3 i no va poder . Ara l\u2019estrategia \u00e9s provocar l\u2019enfrontament entre la gent... Prou ja! #QueNoEnsEnfrontin https://t.co/1PzezyZbzN",
+   "jaccard": 0.809,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "A partir de les 22h, an\u00e0lisi del judici del proc\u00e9s amb Joan Queralt (@JoanQueralt) i Marc Molins \ud83d\udcfa https://t.co/oLfkzl3O42 #M\u00e9s324 #JudiciTV3CatR\u00e0dio https://t.co/BjG31BKbn5",
+   "train": "A partir de les 22h, an\u00e0lisi del judici del proc\u00e9s amb Joan Queralt (@JoanQueralt) i Marc Molins \ud83d\udcfa https://t.co/oLfkzl3O42 #M\u00e9s324 #JudiciTV3CatR\u00e0dio https://t.co/DDmoMxoTJE",
+   "jaccard": 0.866,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Ra\u00fcl Romeva: \u201cRotundament no. Mai hem fet cap incitaci\u00f3 a la viol\u00e8ncia\u201d https://t.co/j62Vz8RNau #JudiciTV3CatR\u00e0dio https://t.co/yIb5EJ1zdx",
+   "train": "RT @324cat: Ra\u00fcl Romeva: \u201cRotundament no. Mai hem fet cap incitaci\u00f3 a la viol\u00e8ncia\u201d https://t.co/j62Vz8RNau #JudiciTV3CatR\u00e0dio https://t.co\u2026",
+   "jaccard": 0.843,
+   "test_label": 2,
+   "train_label": 1
+  },
+  {
+   "test": "5/9/18  Posar\u00e9 aquest twitt cada dia fins que alliberin a totes i tots els #presospolitics i pugui tornar en Carles Puigdemont @KRLS com a leg\u00edtim President de la Rep\u00fablica de Catalunya. Visca Catalunya i el seu poble lliure i sobir\u00e0! #llibertatpresospolitics",
+   "train": "25/9/18  Posar\u00e9 aquest twitt cada dia fins que alliberin a totes i tots els #presospolitics i pugui tornar en Carles Puigdemont @KRLS com a leg\u00edtim President de la Rep\u00fablica de Catalunya. Visca Catalunya i el seu poble lliure i sobir\u00e0! #llibertatpresospolitics",
+   "jaccard": 0.996,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "#QueNoEnsEnfrontin Puigdemont i Torra volen enfrontar-nos als catalans, per\u00f2 tots i totes, pensem el que pensem sobre la independ\u00e8ncia, patim igual les retallades que ells o Rajoy des de Moncloa ens han imposat #QueNoEnsEnfrontin",
+   "train": "Puigdemont i Torra volen enfrontar-nos als catalans, per\u00f2 tots i totes, pensem el que pensem sobre la independ\u00e8ncia, patim igual les retallades que ells o Rajoy des de Moncloa ens han imposat #QueNoEnsEnfrontin",
+   "jaccard": 0.975,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "A partir de les 22h, an\u00e0lisi del judici del proc\u00e9s amb Joan Queralt (@JoanQueralt) i Marc Molins \ud83d\udcfa https://t.co/oLfkzl3O42 #M\u00e9s324 #JudiciTV3CatR\u00e0dio https://t.co/lEiLmq6pgV",
+   "train": "A partir de les 22h, an\u00e0lisi del judici del proc\u00e9s amb Joan Queralt (@JoanQueralt) i Marc Molins \ud83d\udcfa https://t.co/oLfkzl3O42 #M\u00e9s324 #JudiciTV3CatR\u00e0dio https://t.co/u88vuhmjcz",
+   "jaccard": 0.866,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "2.- Com \u00e9s diu a l\u2019himne dels Segadors \u201cAra \u00e9s l\u2019hora\u201d. \u00c9s l\u2019hora de treballar per unir a la societat catalana en el que S\u00cd estem d\u2019acord el 90% , la lluita per les pensions, la sanitat, la educaci\u00f3...   #QueNoEnsEnfrontin https://t.co/6fBLt3kfi0",
+   "train": "Com \u00e9s diu a l\u2019himne dels Segadors \u201cAra \u00e9s l\u2019hora\u201d. \u00c9s l\u2019hora de treballar per unir a la societat catalana en el que S\u00cd estem d\u2019acord el 90% , la lluita per les pensions, la sanitat, la educaci\u00f3...   #QueNoEnsEnfrontin https://t.co/e5vu3yQCb5",
+   "jaccard": 0.901,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "18/9/18  Posar\u00e9 aquest twitt cada dia fins que alliberin a totes i tots els #presospolitics i pugui tornar en Carles Puigdemont @KRLS com a leg\u00edtim President de la Rep\u00fablica de Catalunya. Visca Catalunya i el seu poble lliure i sobir\u00e0! #llibertatpresospolitics",
+   "train": "9/9/18  Posar\u00e9 aquest twitt cada dia fins que alliberin a totes i tots els #presospolitics i pugui tornar en Carles Puigdemont @KRLS com a leg\u00edtim President de la Rep\u00fablica de Catalunya. Visca Catalunya i el seu poble lliure i sobir\u00e0! #llibertatpresospolitics",
+   "jaccard": 0.987,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Un pa\u00eds, un col.lectiu, un sindicat: @sindicatsame presenten el n\u00fam9 a la seva candidatura de les eleccions sindicals de #mossos 2019,a un afiliat af\u00e8rrim durant molts anys al #CSIF sindicat espanyolista. @INFOCATME @Seg_Cat @USPAC @sindical_mossos  @SPC_Mossos_PL @smemossos https://t.co/t4qv78Xi01",
+   "train": "De res. @sindicatsame presenten el n\u00fam9 a la seva candidatura de les eleccions sindicals de #mossos 2019,a un afiliat af\u00e8rrim durant molts anys al #CSIF sindicat espanyolista. @INFOCATME @Seg_Cat @USPAC @sindical_mossos  @SPC_Mossos_PL @smemossos https://t.co/t4qv78Xi01 https://t.co/E4m1fxFEXy",
+   "jaccard": 0.829,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 11.8
+}

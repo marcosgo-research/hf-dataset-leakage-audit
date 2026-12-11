@@ -1,0 +1,35 @@
+{
+ "dataset": "wikisqe_experiment__neutrality_disputed",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9983002745710309,
+ "scripts": {
+  "LATIN": 0.9983,
+  "CYRILLIC": 0.0014,
+  "HEBREW": 0.0001,
+  "HAN": 0.0001,
+  "KANA": 0.0001,
+  "GENERIC": 0.0
+ },
+ "mark_share": 5.292005292005292e-05,
+ "mark_scripts": {
+  "HEBREW": 7
+ },
+ "top_marks": {
+  "U+05BC HEBREW POINT DAGESH OR MAPIQ": 2,
+  "U+05B0 HEBREW POINT SHEVA": 1,
+  "U+05C1 HEBREW POINT SHIN DOT": 1,
+  "U+05B2 HEBREW POINT HATAF PATAH": 1,
+  "U+05B5 HEBREW POINT TSERE": 1,
+  "U+05B4 HEBREW POINT HIRIQ": 1
+ },
+ "text_changed_share": 0.002,
+ "n_exact_old": 28,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 28,
+ "any_leak_frac_audit": 0.078,
+ "seconds": 9.2
+}

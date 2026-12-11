@@ -1,0 +1,23 @@
+{
+ "dataset": "ai-and-human-generated-text",
+ "hub_id": "Ateeqq/AI-and-Human-Generated-Text",
+ "mode": "streaming",
+ "n_test": 5732,
+ "n_test_audit": 5732,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9997463007297629,
+ "scripts": {
+  "LATIN": 0.9997,
+  "GREEK": 0.0003,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 5,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 5,
+ "any_leak_frac_audit": 0.0008722958827634334,
+ "seconds": 14.1
+}

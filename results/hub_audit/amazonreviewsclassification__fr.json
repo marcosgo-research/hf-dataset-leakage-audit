@@ -1,0 +1,281 @@
+{
+ "dataset": "amazonreviewsclassification__fr",
+ "hub_id": "mteb/AmazonReviewsClassification",
+ "config": "fr",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 200000,
+ "n_test": 5000,
+ "n_train_raw": 200000,
+ "n_test_raw": 5000,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.0032,
+ "f_exact_conflict": 0.0006,
+ "f_near_same": 0.0022,
+ "f_near_conflict": 0.0012,
+ "train_internal_dups": 628,
+ "exact_leak": 19,
+ "exact_leak_frac": 0.0038,
+ "exact_leak_same_label": 16,
+ "near_leak": 17,
+ "near_leak_frac": 0.0034,
+ "near_leak_same_label": 11,
+ "any_leak_frac": 0.0072,
+ "test_internal_dups": 1,
+ "control_recall": 0.945,
+ "leaked_test_idx": [
+  542,
+  580,
+  825,
+  923,
+  1597,
+  1612,
+  2003,
+  2247,
+  2599,
+  2816,
+  2865,
+  3039,
+  3203,
+  3357,
+  3458,
+  3865,
+  3911,
+  4042,
+  4059,
+  4087,
+  4105,
+  4173,
+  4204,
+  4410,
+  4455,
+  4568,
+  4643,
+  4720,
+  4725,
+  4767,
+  4789,
+  4822,
+  4913,
+  4941,
+  4943,
+  4944
+ ],
+ "leak_type": {
+  "542": "ns",
+  "580": "ns",
+  "825": "ns",
+  "923": "es",
+  "1597": "nc",
+  "1612": "es",
+  "2003": "es",
+  "2247": "es",
+  "2599": "es",
+  "2816": "es",
+  "2865": "es",
+  "3039": "es",
+  "3203": "ns",
+  "3357": "ec",
+  "3458": "es",
+  "3865": "nc",
+  "3911": "es",
+  "4042": "nc",
+  "4059": "ns",
+  "4087": "ec",
+  "4105": "ns",
+  "4173": "es",
+  "4204": "es",
+  "4410": "ns",
+  "4455": "es",
+  "4568": "ns",
+  "4643": "ec",
+  "4720": "nc",
+  "4725": "ns",
+  "4767": "es",
+  "4789": "nc",
+  "4822": "es",
+  "4913": "ns",
+  "4941": "ns",
+  "4943": "nc",
+  "4944": "es"
+ },
+ "pairs": {
+  "542": [
+   6376,
+   0.89
+  ],
+  "580": [
+   24029,
+   0.897
+  ],
+  "825": [
+   19027,
+   0.862
+  ],
+  "1597": [
+   95131,
+   0.8
+  ],
+  "3203": [
+   138393,
+   0.853
+  ],
+  "3865": [
+   198445,
+   0.828
+  ],
+  "4042": [
+   88833,
+   0.966
+  ],
+  "4059": [
+   194701,
+   1.0
+  ],
+  "4105": [
+   178907,
+   0.867
+  ],
+  "4410": [
+   191402,
+   0.857
+  ],
+  "4568": [
+   163093,
+   0.861
+  ],
+  "4720": [
+   120051,
+   0.833
+  ],
+  "4725": [
+   185518,
+   0.906
+  ],
+  "4789": [
+   154721,
+   0.867
+  ],
+  "4913": [
+   195863,
+   0.942
+  ],
+  "4941": [
+   168859,
+   0.915
+  ],
+  "4943": [
+   134182,
+   0.867
+  ]
+ },
+ "examples": [
+  {
+   "test": "Article non re\u00e7u\n\nArticle non re\u00e7u dans la bo\u00eete aux lettre comme c'est \u00e9crit dans \"suivre le colis\"",
+   "train": "Article non re\u00e7u\n\nArticle non re\u00e7u dans la bo\u00eete au lettre comme c'est \u00e9crit dans \"suivre le colis\"",
+   "jaccard": 0.89,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "D\u00e9fectueux\n\nD\u00e9fectueux : le produit ne fonctionne pas",
+   "train": "D\u00e9fectueux\n\nLe produit ne fonctionne pas",
+   "jaccard": 0.897,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "!\n\nJe n\u2019ai jamais re\u00e7u l\u2019article !",
+   "train": "Jamais re\u00e7u\n\nJe n'ai jamais re\u00e7u l'article",
+   "jaccard": 0.862,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Qualit\u00e9\n\nQualit\u00e9 tr\u00e8s moyenne.",
+   "train": "?\n\nQualit\u00e9 tr\u00e8s moyenne",
+   "jaccard": 0.8,
+   "test_label": 1,
+   "train_label": 2
+  },
+  {
+   "test": "Tr\u00e8s bon produit\n\nConvient parfaitement !!",
+   "train": "Bon produit\n\nConvient parfaitement",
+   "jaccard": 0.853,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Ok\n\nCorrespond \u00e0 la description",
+   "train": "Top\n\nCorrespond \u00e0 la description",
+   "jaccard": 0.828,
+   "test_label": 3,
+   "train_label": 4
+  },
+  {
+   "test": "Tbien\n\nCorrespond \u00e0 la description",
+   "train": "Bien\n\nCorrespond \u00e0 la description",
+   "jaccard": 0.966,
+   "test_label": 4,
+   "train_label": 2
+  },
+  {
+   "test": "De tr\u00e8s bonne qualit\u00e9 !\n\nProduit de tr\u00e8s bonne qualit\u00e9 !",
+   "train": "Qualit\u00e9\n\nProduit de tr\u00e8s bonne qualit\u00e9",
+   "jaccard": 1.0,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Tr\u00e8s bien\n\nLivraison rapide, produit conforme",
+   "train": "Tr\u00e8s bien\n\nLivraison rapide, produit conforme. Merci.",
+   "jaccard": 0.867,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "tr\u00e9s bien\n\nproduit conforme a la description",
+   "train": "tres bien\n\nproduit conforme a la description.",
+   "jaccard": 0.857,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "tr\u00e8s bon produit\n\nsatisfaite de mon achat",
+   "train": "Bon produit\n\nSatisfaite de mon achat",
+   "jaccard": 0.861,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Pop\n\nProduit conforme \u00e0 la description.",
+   "train": "Produit conforme\n\nProduit conforme \u00e0 la description",
+   "jaccard": 0.833,
+   "test_label": 4,
+   "train_label": 3
+  },
+  {
+   "test": "gants\n\nCorrespond parfaitement \u00e0 mes attentes. Envoi tr\u00e8s correct dans les d\u00e9lais les plus brefs. Merci",
+   "train": "patch\n\nCorrespond parfaitement \u00e0 mes attentes. Envoi tr\u00e8s correct dans les d\u00e9lais les plus brefs. Merci",
+   "jaccard": 0.906,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Parfait\n\nParfait conforme au descriptif",
+   "train": "Parfait\n\nConforme au descriptif .",
+   "jaccard": 0.867,
+   "test_label": 4,
+   "train_label": 3
+  },
+  {
+   "test": "Pratique\n\nPackaging propre Accessoires fournis, rangement tr\u00e8s intuitif, tr\u00e8s facile d'utilisation. Tr\u00e8s pratique car utilisation sans fil possible avec une bonne autonomie Premi\u00e8re utilisation ce week-end, utilisation de seulement 1/4 de l'autonomie. Utilisation fluide et agr\u00e9able. Gain de temps ++",
+   "train": "Bon produit\n\nPackaging propre Accessoires fournis, rangement tr\u00e8s intuitif, tr\u00e8s facile d'utilisation. Tr\u00e8s pratique car utilisation sans fil possible avec une bonne autonomie Premi\u00e8re utilisation ce week-end, utilisation de seulement 1/4 de l'autonomie. Utilisation fluide et agr\u00e9able. Gain de temps",
+   "jaccard": 0.942,
+   "test_label": 4,
+   "train_label": 4
+  }
+ ],
+ "seconds": 191.5
+}

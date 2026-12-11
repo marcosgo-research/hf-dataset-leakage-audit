@@ -1,0 +1,26 @@
+{
+ "dataset": "clue__iflytek",
+ "hub_id": "clue/clue",
+ "mode": "streaming",
+ "n_test": 2599,
+ "n_test_audit": 2599,
+ "dominant_script": "HAN",
+ "dominant_script_share": 0.9409017312243119,
+ "scripts": {
+  "HAN": 0.9409,
+  "LATIN": 0.0583,
+  "KANA": 0.0005,
+  "ARABIC": 0.0002,
+  "CYRILLIC": 0.0,
+  "HANGUL": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 288,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 288,
+ "any_leak_frac_audit": 0.13928434013081956,
+ "seconds": 10.5
+}

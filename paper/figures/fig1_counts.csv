@@ -1,0 +1,15 @@
+quantity,value
+n,306
+n_mteb,90
+leak_any,240
+leak_ge_5pct,69
+leak_ge_10pct,49
+leak_ge_50pct,12
+mteb_leak_any,59
+mteb_ge_5pct,14
+mteb_ge_10pct,9
+mteb_ge_50pct,0
+es_any,195
+ec_any,95
+near_any,197
+leak_below_0.1pct_but_positive,18

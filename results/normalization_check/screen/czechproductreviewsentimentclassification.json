@@ -1,0 +1,22 @@
+{
+ "dataset": "czechproductreviewsentimentclassification",
+ "hub_id": "mteb/CzechProductReviewSentimentClassification",
+ "mode": "streaming",
+ "n_test": 2048,
+ "n_test_audit": 2048,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.999992066608753,
+ "scripts": {
+  "LATIN": 1.0,
+  "CARON": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 556,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 556,
+ "any_leak_frac_audit": 0.27294921875,
+ "seconds": 8.9
+}

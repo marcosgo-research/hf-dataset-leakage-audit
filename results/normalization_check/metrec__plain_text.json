@@ -1,0 +1,122 @@
+{
+ "dataset": "metrec__plain_text",
+ "hub_id": "Zaid/metrec",
+ "config": "plain_text",
+ "n_train": 47124,
+ "n_test": 8316,
+ "old_reproduces_audit": true,
+ "n_es_old": 25,
+ "n_ec_old": 0,
+ "n_es_fixed": 23,
+ "n_ec_fixed": 0,
+ "f_es_old": 0.0030062530062530063,
+ "f_ec_old": 0.0,
+ "f_es_fixed": 0.0027657527657527657,
+ "f_ec_fixed": 0.0,
+ "f_es_audit": 0.0030062530062530063,
+ "f_ec_audit": 0.0,
+ "f_ns_audit": 0.0010822510822510823,
+ "f_nc_audit": 0.0,
+ "any_leak_frac_audit": 0.004088504088504088,
+ "n_exact_old": 25,
+ "n_exact_fixed": 23,
+ "n_lost": 2,
+ "lost_share": 0.08,
+ "transitions": {
+  "es->es": 23,
+  "es->none": 2
+ },
+ "n_lost_jacc_ge_0.8": 2,
+ "n_lost_jacc_ge_0.8_same_label": 2,
+ "n_lost_optional_diacritics_only": 2,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.878,
+  "0.25": 0.878,
+  "0.5": 0.884,
+  "0.75": 0.884,
+  "0.9": 0.884
+ },
+ "raw_identical_share_old": 0.92,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.004088504088504088,
+ "any_leak_frac_old_recomputed": 0.004088504088504088,
+ "examples": [
+  {
+   "test_idx": 4165,
+   "train_idx": 30846,
+   "test": "إِنْ قَضَى اللهُ بَيْنَنَا بِاجْتِمَاعِ # لاَ ذَكَرْتُ الْفِرَاقَ مَا دُمْتُ حَيَّا",
+   "train": "إِنْ قَضَى اللهُ بَيْنَنَا بِاجْتِمَاعٍ # لاَ ذَكَرْتُ الْفِرَاقَ مَا دُمْتُ حَيَّا",
+   "old_norm": "إ ن ق ض ى الله ب ي ن ن ا ب اج ت م اع لا ذ ك ر ت ال ف ر اق م ا د م ت ح ي ا",
+   "jaccard_fixed": 0.878,
+   "test_label": 9,
+   "train_label": 9
+  },
+  {
+   "test_idx": 6623,
+   "train_idx": 32997,
+   "test": "غلب الصبر في هوى ناظريه # وضعيفان يغلبان قويَّا",
+   "train": "غلب الصبر في هوى ناظريه # وضعيفان يغلبان قويّا",
+   "old_norm": "غلب الصبر في هوى ناظريه وضعيفان يغلبان قوي ا",
+   "jaccard_fixed": 0.884,
+   "test_label": 9,
+   "train_label": 9
+  }
+ ],
+ "lost": {
+  "4165": [
+   30846,
+   0.878,
+   1
+  ],
+  "6623": [
+   32997,
+   0.884,
+   1
+  ]
+ },
+ "near_old_reproduces_audit": true,
+ "n_near_old_recomputed": 9,
+ "n_near_audit": 9,
+ "n_ns_fixed": 8,
+ "n_nc_fixed": 0,
+ "f_ns_fixed": 0.000962000962000962,
+ "f_nc_fixed": 0.0,
+ "any_leak_frac_fixed": 0.003727753727753728,
+ "fixed_types_of_lost": {
+  "ns": 2
+ },
+ "leak_type_fixed": {
+  "730": "es",
+  "859": "es",
+  "1377": "es",
+  "2200": "ns",
+  "2400": "es",
+  "2510": "es",
+  "2659": "es",
+  "2764": "es",
+  "2877": "es",
+  "3057": "es",
+  "3346": "es",
+  "4054": "ns",
+  "4165": "ns",
+  "4299": "ns",
+  "4394": "es",
+  "4594": "es",
+  "4639": "es",
+  "4783": "es",
+  "5105": "es",
+  "6237": "es",
+  "6407": "es",
+  "6434": "ns",
+  "6623": "ns",
+  "6629": "es",
+  "6892": "es",
+  "7239": "ns",
+  "7257": "ns",
+  "8033": "es",
+  "8161": "es",
+  "8219": "es",
+  "8275": "es"
+ },
+ "seconds": 52.2
+}

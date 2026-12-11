@@ -1,0 +1,349 @@
+{
+ "dataset": "defactify_text_dataset",
+ "hub_id": "Rajarshi-Roy-research/Defactify_Text_Dataset",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 51247,
+ "n_test": 10963,
+ "n_train_raw": 51247,
+ "n_test_raw": 10963,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.00018243181610872936,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.003101340873848399,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 86,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.00018243181610872936,
+ "exact_leak_same_label": 2,
+ "near_leak": 34,
+ "near_leak_frac": 0.003101340873848399,
+ "near_leak_same_label": 34,
+ "any_leak_frac": 0.0032837726899571287,
+ "test_internal_dups": 0,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  186,
+  458,
+  504,
+  636,
+  761,
+  913,
+  935,
+  1258,
+  1325,
+  9400,
+  9401,
+  9455,
+  9482,
+  9689,
+  9774,
+  9791,
+  9900,
+  9956,
+  9975,
+  10024,
+  10025,
+  10083,
+  10132,
+  10180,
+  10235,
+  10238,
+  10301,
+  10346,
+  10525,
+  10538,
+  10565,
+  10701,
+  10825,
+  10835,
+  10884,
+  10912
+ ],
+ "leak_type": {
+  "186": "ns",
+  "458": "ns",
+  "504": "ns",
+  "636": "ns",
+  "761": "ns",
+  "913": "ns",
+  "935": "ns",
+  "1258": "ns",
+  "1325": "ns",
+  "9400": "ns",
+  "9401": "ns",
+  "9455": "ns",
+  "9482": "ns",
+  "9689": "ns",
+  "9774": "ns",
+  "9791": "ns",
+  "9900": "ns",
+  "9956": "ns",
+  "9975": "ns",
+  "10024": "ns",
+  "10025": "ns",
+  "10083": "ns",
+  "10132": "ns",
+  "10180": "es",
+  "10235": "es",
+  "10238": "ns",
+  "10301": "ns",
+  "10346": "ns",
+  "10525": "ns",
+  "10538": "ns",
+  "10565": "ns",
+  "10701": "ns",
+  "10825": "ns",
+  "10835": "ns",
+  "10884": "ns",
+  "10912": "ns"
+ },
+ "pairs": {
+  "186": [
+   50708,
+   0.825
+  ],
+  "458": [
+   42763,
+   0.836
+  ],
+  "504": [
+   40929,
+   0.81
+  ],
+  "636": [
+   1155,
+   0.811
+  ],
+  "761": [
+   48832,
+   0.82
+  ],
+  "913": [
+   35959,
+   0.81
+  ],
+  "935": [
+   4235,
+   0.812
+  ],
+  "1258": [
+   45535,
+   0.803
+  ],
+  "1325": [
+   39403,
+   0.915
+  ],
+  "9400": [
+   14468,
+   0.847
+  ],
+  "9401": [
+   47438,
+   0.842
+  ],
+  "9455": [
+   34831,
+   0.8
+  ],
+  "9482": [
+   342,
+   0.944
+  ],
+  "9689": [
+   6145,
+   0.844
+  ],
+  "9774": [
+   22343,
+   0.888
+  ],
+  "9791": [
+   18052,
+   0.96
+  ],
+  "9900": [
+   12368,
+   0.836
+  ],
+  "9956": [
+   8791,
+   0.944
+  ],
+  "9975": [
+   17926,
+   0.911
+  ],
+  "10024": [
+   12893,
+   0.855
+  ],
+  "10025": [
+   2190,
+   0.96
+  ],
+  "10083": [
+   2862,
+   0.866
+  ],
+  "10132": [
+   43686,
+   0.849
+  ],
+  "10238": [
+   21160,
+   0.842
+  ],
+  "10301": [
+   29721,
+   0.917
+  ],
+  "10346": [
+   50168,
+   0.817
+  ],
+  "10525": [
+   47312,
+   0.875
+  ],
+  "10538": [
+   2862,
+   0.96
+  ],
+  "10565": [
+   9855,
+   0.861
+  ],
+  "10701": [
+   9477,
+   0.857
+  ],
+  "10825": [
+   50014,
+   0.96
+  ],
+  "10835": [
+   10247,
+   0.952
+  ],
+  "10884": [
+   32731,
+   0.96
+  ],
+  "10912": [
+   50168,
+   0.909
+  ]
+ },
+ "examples": [
+  {
+   "test": "Avoiding Taxes , Legally , Offshore Featured Posts View Slide Show21Photographs A Father , a Son , a Disease and a Camera A Father , a Son , a Disease and a Camera CreditCheney Orr A Father , a Son , a Disease , and a Camera View Slide Show12Photographs Roger Fenton : The First Great War Photographe",
+   "train": "The New York Times\nLens|Nov. 2, 2015 \u2014 Pictures of the Day\nSite Search Navigation\nSite Navigation\nSite Mobile Navigation\nLens: Photography, Video and Visual Journalism\nFollow Lens:\nView Slide Show7Photographs\nPictures of the Day: Greece and Elsewhere\nPictures of the Day: Greece and Elsewhere\nCreditA",
+   "jaccard": 0.825,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "new video loaded : Hillary Clinton on Charleston Shooting transcript Hillary Clinton on Charleston Shooting On Tuesday , Hillary Rodham Clinton , a candidate for the 2016 Democratic presidential nomination , called last week \u2019 s church shooting in Charleston , S.C. , \u201c an act of racist terrorism. \u201d ",
+   "train": "new video loaded:Skyscraper\ntranscript\nSkyscraper\nHow high can a Lego tower go?\nna\nSkyscraper\nHow high can a Lego tower go?\nNews Clips\nRecent Episodes\n\u2018My Goal Is to Return to Russia,\u2019 Dissident in Prisoner Swap Says\nFuneral Held in Qatar for Hamas Chief Haniyeh\nBiden and Harris Greet Americans Rele",
+   "jaccard": 0.836,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "George Floyd Protests Recent Episodes Minneapolis Removes Memorials From \u2018 George Floyd Square \u2019 Mourners Pay Respects to George Floyd One Year Later From Rodney King to George Floyd : Reliving the Scars of Police Violence Defense Concludes With \u2018 Burden of Proof \u2019 Argument in Chauvin Trial Prosecut",
+   "train": "new video loaded:Video Appears to Show a Tanker Truck Driving Into Minneapolis Protesters\nVideo Appears to Show a Tanker Truck Driving Into Minneapolis Protesters\nThe truck can be seen speeding toward protesters on a highway as demonstrations continued in Minneapolis for the sixth straight night.\nGe",
+   "jaccard": 0.81,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Read the Complaint A PDF version this document with embedded text is available at the link below : Download the original document ( pdf )",
+   "train": "Read the document\nA PDF version of this document with embedded text is available at the link below:\nDownload the original document (pdf)",
+   "jaccard": 0.811,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Follow onFacebookandTwitter . Overseas Press Club Photo Awards Featured Posts View Slide Show21Photographs A Father , a Son , a Disease and a Camera A Father , a Son , a Disease and a Camera CreditCheney Orr A Father , a Son , a Disease , and a Camera View Slide Show12Photographs Roger Fenton : The ",
+   "train": "The New York Times\nLens|The Week in Pictures: May 20\nSite Search Navigation\nSite Navigation\nSite Mobile Navigation\nLens: Photography, Video and Visual Journalism\nFollow Lens:\nView Slide Show19Photographs\nThe Week in Pictures: May 20\nThe Week in Pictures: May 20\nCreditAshley Gilbertson for The New Yo",
+   "jaccard": 0.82,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "2020 2021 2022 About the data In data for Colorado , The Times primarily relies on reports from the state , as well as health districts or county governments that often report ahead of the state . The Times will continue to the data for pibk other displays this page . The state zlsxlwt reports and k",
+   "train": "Covid-19Guidance\nJackson County, Colorado Covid Case and Risk Tracker\nThe New York TimesUpdatedMarch 23, 2023\nTracking Coronavirus in  Jackson County, Colo.: Latest Map and Case Count\nNew reported cases\nTest positivity rate\nHospitalized\nDeaths\nHospitals\nVaccinations\nSee more details\u00a0\u203a\n3% of vaccinat",
+   "jaccard": 0.81,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Extreme Weather Recent Episodes Inside a Suicide Prevention Center in Puerto Rico Flood in Vermont Destroys Homes Heavy Rain Triggers Deadly Landslides in Southern India Deadly Landslides Hit India Park Fire Grows to Nearly 370,000 Acres in California Heavy Rain in Tennessee Floods Parton \u2019 s Dollyw",
+   "train": "new video loaded:Hurricane Patricia Makes Landfall\ntranscript\nHurricane Patricia Makes Landfall\nThe Category 5 storm arrived in Mexico with high winds and crashing waves.\nna\nHurricane Patricia Makes Landfall\nThe Category 5 storm arrived in Mexico with high winds and crashing waves.\nExtreme Weather\nR",
+   "jaccard": 0.812,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Times is excluding vgscgwr anomalies averages possible . Confirmed cases and deaths , which are widely considered to be an undercount of the true toll , are counts of individuals whose coronavirus infections were a molecular laboratory test.Probable cases vkd and deathscount who meet criteria for ot",
+   "train": "Covid-19Guidance\nSac County, Iowa Covid Case and Risk Tracker\nThe New York TimesUpdatedMarch 23, 2023\nTracking Coronavirus in  Sac County, Iowa: Latest Map and Case Count\nNew reported cases\nTest positivity rate\nHospitalized\nDeaths\nHospitals\nVaccinations\nSee more details\u00a0\u203a\n3% of vaccinations statewid",
+   "jaccard": 0.803,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "new video loaded : Movie Review : \u2018 The Brothers Grimsby \u2019 transcript Movie Review : \u2018 The Brothers Grimsby \u2019 The Times critic Manohla Dargis reviews \u201c The Brothers Grimsby. \u201d NA Movie Review : \u2018 The Brothers Grimsby \u2019 The Times critic Manohla Dargis reviews \u201c The Brothers Grimsby. \u201d Movies Recent E",
+   "train": "new video loaded:Movie Review: \u2018By the Sea\u2019\nMovie Review: \u2018By the Sea\u2019\nThe Times critic Manohla Dargis reviews \u201cBy the Sea.\u201d\nMovies\nRecent Episodes\nAnatomy of a Scene | \u2018Midnight Special\u2019\nThis Week\u2019s Movies: March 18, 2016\nAnatomy of a Scene | \u2018Krisha\u2019\n\u2018Deadpool & Wolverine\u2019 | Anatomy of a Scene\n\u2018Tw",
+   "jaccard": 0.915,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Error : Error communicating with OpenAI : HTTPSConnectionPool ( host='api.openai.com ' , odjxgkbw port=443 ) : Max retries exceeded with url : /v1/chat/completions ( Caused by hwsjulhl NameResolutionError ( `` < urllib3.connection.HTTPSConnection object at 0x000002022EBABDD0 > : Failed to resolve 'a",
+   "train": "Error: Error communicating with OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002022EBCEDD0>: Failed to resolve 'api.openai.com' ([Errno 11001] getad",
+   "jaccard": 0.847,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Error : Error communicating with xbd : HTTPSConnectionPool ( host='api.openai.com ' , port=443 ) : Max retries exceeded with url : /v1/chat/completions ( Caused by NameResolutionError ( < urllib3.connection.HTTPSConnection object at 0x000002022EBEFC10 > : Failed to resolve 'api.openai.com ' [ Errno ",
+   "train": "Error: Error communicating with OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002022EBEFC50>: Failed to resolve 'api.openai.com' ([Errno 11001] getad",
+   "jaccard": 0.842,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Error : communicating with OpenAI : HTTPSConnectionPool ( host='api.openai.com ' raxfgmmg , port=443 txnv ) : Max retries exceeded with url : /v1/chat/completions ( Caused by NameResolutionError ( `` < urllib3.connection.HTTPSConnection object at 0x000002024FA80610 blolet > : nyiew Failed to resolve",
+   "train": "Error: Error communicating with OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002024FA80190>: Failed to resolve 'api.openai.com' ([Errno 11001] getad",
+   "jaccard": 0.8,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Error : communicating with OpenAI : HTTPSConnectionPool ( host='api.openai.com ' , port=443 ) : Max retries exceeded with url : /v1/chat/completions ( Caused by NameResolutionError ( `` < urllib3.connection.HTTPSConnection object at 0x000002024FAA46D0 > : Failed to resolve 'api.openai.com ' ( [ Errn",
+   "train": "Error: Error communicating with OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002024FA846D0>: Failed to resolve 'api.openai.com' ([Errno 11001] getad",
+   "jaccard": 0.944,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Error : Error communicating with OpenAI : HTTPSConnectionPool ( host='api.openai.com ' , port=443 ) : Max retries with url : /v1/chat/completions ( Caused by NameResolutionError ( `` < urllib3.connection.HTTPSConnection object at 0x000002022EBE7110 > : Failed to 'api.openai.com ' ( Errno 11001 ] get",
+   "train": "Error: Error communicating with OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002022EBD4110>: Failed to resolve 'api.openai.com' ([Errno 11001] getad",
+   "jaccard": 0.844,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Error : Error communicating with OpenAI : HTTPSConnectionPool ( host='api.openai.com ' , port=443 ) hfewwfgc : Max retries exceeded with url : /v1/chat/completions ( Caused by NameResolutionError ( `` < urllib3.connection.HTTPSConnection object at 0x000002024FAA6310 > : Failed to resolve 'api.openai",
+   "train": "Error: Error communicating with OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002024FAA6A10>: Failed to resolve 'api.openai.com' ([Errno 11001] getad",
+   "jaccard": 0.888,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 253.1
+}

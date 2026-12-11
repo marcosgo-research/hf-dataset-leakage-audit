@@ -1,0 +1,37 @@
+{
+ "dataset": "semeval2024-task8__subtaska_monolingual",
+ "hub_id": "d0rj/SemEval2024-task8",
+ "mode": "streaming",
+ "n_test": 34272,
+ "n_test_audit": 34272,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999765593885368,
+ "scripts": {
+  "LATIN": 1.0,
+  "HAN": 0.0,
+  "GENERIC": 0.0,
+  "HANGUL": 0.0,
+  "GREEK": 0.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 1.4845292530274859e-07,
+ "mark_scripts": {
+  "GENERIC": 10
+ },
+ "top_marks": {
+  "U+0304 COMBINING MACRON": 2,
+  "U+0336 COMBINING LONG STROKE OVERLAY": 1,
+  "U+0356 COMBINING RIGHT ARROWHEAD AND UP ARROWHEAD BELOW": 1,
+  "U+0339 COMBINING RIGHT HALF RING BELOW": 1,
+  "U+0355 COMBINING RIGHT ARROWHEAD BELOW": 1,
+  "U+034C COMBINING ALMOST EQUAL TO ABOVE": 1,
+  "U+0305 COMBINING OVERLINE": 1,
+  "U+030A COMBINING RING ABOVE": 1
+ },
+ "text_changed_share": 8.753501400560224e-05,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 38.8
+}

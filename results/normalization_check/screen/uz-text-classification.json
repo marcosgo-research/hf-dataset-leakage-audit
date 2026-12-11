@@ -1,0 +1,39 @@
+{
+ "dataset": "uz-text-classification",
+ "hub_id": "murodbek/uz-text-classification",
+ "mode": "streaming",
+ "n_test": 51275,
+ "n_test_audit": 51275,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9992790270909778,
+ "scripts": {
+  "LATIN": 0.9993,
+  "GENERIC": 0.0005,
+  "CYRILLIC": 0.0002,
+  "ARABIC": 0.0,
+  "KANA": 0.0,
+  "HAN": 0.0
+ },
+ "mark_share": 1.4670886665711132e-05,
+ "mark_scripts": {
+  "ARABIC": 1265,
+  "GENERIC": 53,
+  "HEBREW": 2
+ },
+ "top_marks": {
+  "U+064E ARABIC FATHA": 542,
+  "U+0650 ARABIC KASRA": 217,
+  "U+064F ARABIC DAMMA": 163,
+  "U+0652 ARABIC SUKUN": 161,
+  "U+0651 ARABIC SHADDA": 117,
+  "U+0307 COMBINING DOT ABOVE": 21,
+  "U+064B ARABIC FATHATAN": 21,
+  "U+20E3 COMBINING ENCLOSING KEYCAP": 16
+ },
+ "text_changed_share": 0.0006630911750365676,
+ "n_exact_old": 76,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 76,
+ "any_leak_frac_audit": 0.05031691857630424,
+ "seconds": 48.7
+}

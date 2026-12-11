@@ -1,0 +1,38 @@
+{
+ "dataset": "linguisticprobing__odd_man_out",
+ "hub_id": "tasksource/linguisticprobing",
+ "config": "odd_man_out",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 83157,
+ "n_test": 8446,
+ "n_train_raw": 83157,
+ "n_test_raw": 8446,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.00023679848448969926,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 50,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.00023679848448969926,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.00023679848448969926,
+ "test_internal_dups": 0,
+ "control_recall": 0.895,
+ "leaked_test_idx": [
+  141,
+  6951
+ ],
+ "leak_type": {
+  "141": "es",
+  "6951": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 46.2
+}

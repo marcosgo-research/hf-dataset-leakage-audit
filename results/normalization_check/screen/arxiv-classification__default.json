@@ -1,0 +1,40 @@
+{
+ "dataset": "arxiv-classification__default",
+ "hub_id": "ccdv/arxiv-classification",
+ "mode": "streaming",
+ "n_test": 2500,
+ "n_test_audit": 2500,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9909924644993054,
+ "scripts": {
+  "LATIN": 0.991,
+  "GREEK": 0.0074,
+  "CYRILLIC": 0.0015,
+  "GENERIC": 0.0,
+  "CARON": 0.0,
+  "HAN": 0.0
+ },
+ "mark_share": 0.0006624767056885979,
+ "mark_scripts": {
+  "GENERIC": 66412,
+  "HEBREW": 91,
+  "ARABIC": 21,
+  "ORIYA": 10
+ },
+ "top_marks": {
+  "U+0302 COMBINING CIRCUMFLEX ACCENT": 23209,
+  "U+0303 COMBINING TILDE": 19729,
+  "U+0304 COMBINING MACRON": 17481,
+  "U+0306 COMBINING BREVE": 1667,
+  "U+0307 COMBINING DOT ABOVE": 1502,
+  "U+0301 COMBINING ACUTE ACCENT": 779,
+  "U+030C COMBINING CARON": 609,
+  "U+20D7 COMBINING RIGHT ARROW ABOVE": 447
+ },
+ "text_changed_share": 0.534,
+ "n_exact_old": 159,
+ "exact_changed_share": 0.4779874213836478,
+ "exact_leak_audit": 159,
+ "any_leak_frac_audit": 0.064,
+ "seconds": 73.9
+}

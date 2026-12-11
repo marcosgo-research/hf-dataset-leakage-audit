@@ -1,0 +1,51 @@
+{
+ "dataset": "gnad10",
+ "hub_id": "community-datasets/gnad10",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 9245,
+ "n_test": 1028,
+ "n_train_raw": 9245,
+ "n_test_raw": 1028,
+ "n_empty_test": 0,
+ "n_labels": 9,
+ "f_exact_same": 0.0009727626459143969,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0009727626459143969,
+ "train_internal_dups": 3,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0009727626459143969,
+ "exact_leak_same_label": 1,
+ "near_leak": 1,
+ "near_leak_frac": 0.0009727626459143969,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0019455252918287938,
+ "test_internal_dups": 0,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  324,
+  728
+ ],
+ "leak_type": {
+  "324": "nc",
+  "728": "es"
+ },
+ "pairs": {
+  "324": [
+   2534,
+   0.952
+  ]
+ },
+ "examples": [
+  {
+   "test": "Die Rahmenbedingungen m\u00fcssen laut einer Boku-Studie fortlaufend angepasst werden. Wien \u2013 Klimawandel, demografische Ver\u00e4nderungen, zunehmende Spitzenverbr\u00e4uche im privaten Bereich und steigende Konflikte durch landwirtschaftliche Nutzungen k\u00f6nnten einer Boku-Studie zufolge in \u00d6sterreich in den komme",
+   "train": "Klimawandel, Privatverbrauch und landwirtschaftliche Nutzung k\u00f6nnten Probleme bringen ohne ge\u00e4nderte Rahmenbedingungen. Wien \u2013 Klimawandel, demografische Ver\u00e4nderungen, zunehmende Spitzenverbr\u00e4uche im privaten Bereich und steigende Konflikte durch landwirtschaftliche Nutzungen k\u00f6nnten einer BOKU-Stu",
+   "jaccard": 0.952,
+   "test_label": 1,
+   "train_label": 3
+  }
+ ],
+ "seconds": 40.6
+}

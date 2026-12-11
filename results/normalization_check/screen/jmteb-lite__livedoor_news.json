@@ -1,0 +1,26 @@
+{
+ "dataset": "jmteb-lite__livedoor_news",
+ "hub_id": "sbintuitions/JMTEB-lite",
+ "mode": "streaming",
+ "n_test": 1107,
+ "n_test_audit": 1107,
+ "dominant_script": "KANA",
+ "dominant_script_share": 0.6385938243754041,
+ "scripts": {
+  "KANA": 0.6386,
+  "HAN": 0.2817,
+  "LATIN": 0.0789,
+  "IDEOGRAPHIC": 0.0007,
+  "GREEK": 0.0,
+  "HANGUL": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 2,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.005420054200542005,
+ "seconds": 10.7
+}

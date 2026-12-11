@@ -1,0 +1,297 @@
+{
+ "dataset": "nusaparagraphemotionclassification__mak",
+ "hub_id": "mteb/NusaParagraphEmotionClassification",
+ "config": "mak",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1499,
+ "n_test": 500,
+ "n_train_raw": 1499,
+ "n_test_raw": 500,
+ "n_empty_test": 0,
+ "n_labels": 7,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.052,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 26,
+ "near_leak_frac": 0.052,
+ "near_leak_same_label": 26,
+ "any_leak_frac": 0.052,
+ "test_internal_dups": 0,
+ "control_recall": 0.995,
+ "leaked_test_idx": [
+  2,
+  7,
+  29,
+  75,
+  84,
+  120,
+  124,
+  142,
+  164,
+  200,
+  203,
+  223,
+  248,
+  254,
+  260,
+  277,
+  288,
+  337,
+  366,
+  397,
+  398,
+  439,
+  444,
+  448,
+  479,
+  491
+ ],
+ "leak_type": {
+  "2": "ns",
+  "7": "ns",
+  "29": "ns",
+  "75": "ns",
+  "84": "ns",
+  "120": "ns",
+  "124": "ns",
+  "142": "ns",
+  "164": "ns",
+  "200": "ns",
+  "203": "ns",
+  "223": "ns",
+  "248": "ns",
+  "254": "ns",
+  "260": "ns",
+  "277": "ns",
+  "288": "ns",
+  "337": "ns",
+  "366": "ns",
+  "397": "ns",
+  "398": "ns",
+  "439": "ns",
+  "444": "ns",
+  "448": "ns",
+  "479": "ns",
+  "491": "ns"
+ },
+ "pairs": {
+  "2": [
+   911,
+   0.908
+  ],
+  "7": [
+   360,
+   0.937
+  ],
+  "29": [
+   121,
+   0.923
+  ],
+  "75": [
+   422,
+   0.967
+  ],
+  "84": [
+   794,
+   0.929
+  ],
+  "120": [
+   603,
+   0.911
+  ],
+  "124": [
+   1109,
+   0.808
+  ],
+  "142": [
+   46,
+   0.858
+  ],
+  "164": [
+   1028,
+   0.877
+  ],
+  "200": [
+   299,
+   0.832
+  ],
+  "203": [
+   687,
+   0.919
+  ],
+  "223": [
+   271,
+   0.906
+  ],
+  "248": [
+   33,
+   0.81
+  ],
+  "254": [
+   281,
+   0.841
+  ],
+  "260": [
+   789,
+   0.817
+  ],
+  "277": [
+   1448,
+   0.97
+  ],
+  "288": [
+   172,
+   0.827
+  ],
+  "337": [
+   789,
+   0.844
+  ],
+  "366": [
+   975,
+   0.994
+  ],
+  "397": [
+   1369,
+   0.884
+  ],
+  "398": [
+   1377,
+   0.939
+  ],
+  "439": [
+   378,
+   0.914
+  ],
+  "444": [
+   1365,
+   0.933
+  ],
+  "448": [
+   1075,
+   0.922
+  ],
+  "479": [
+   1241,
+   0.904
+  ],
+  "491": [
+   1108,
+   0.905
+  ]
+ },
+ "examples": [
+  {
+   "test": "Punna anggappa maki mens anjo battang na pa'risi laing mi ri kasia'. Anjari tena mi annyamang ri kasia' banttanga punna battu mi mens ka. Sikamma nakke battu mens ku ri tanggala rua sanggeng na siminggu dallekang, anjomi biasa na sensitif ki kaleng ta ri apa-apayya ngaseng. Anjomi kulleki gampang la",
+   "train": "Punna anjari baine ki, pasti bulang-bulang na ki anggapa anjo ri kana mens. Punna anggappa maki mens anjo battang na pa'risi laing mi ri kasia'. Anjari tena mi annyamang ri kasia' banttanga punna battu mi mens ka. Sikamma nakke battu mens ku ri tanggala rua sanggeng na siminggu dallekang, anjomi bia",
+   "jaccard": 0.908,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Artis ga\u2019ga Marsyanda na pawwangi punna ri vonis ki ri dottoro punna garring Bipolar Disorder rua. Na pawwangi ri Lalang acara program na \"Just Alvin\" subangngia, Anjo vonis garring na ri taung 2009 na kulle na pare' Marsyanda ta'bangka. Dottoro akkana ri Marsyanda punna garring Bipolar Disolder rua",
+   "train": "Lalang acara program na \"Just Alvin\" subangngia, Artis Marsyanda na pawwangi garring na. Anjo Marsyanda na pawwangi punna ri vonis ki ri dottoro punna garring Bipolar Disorder rua. Anjo vonis garring na ri taung 2009 na kulle na pare' Marsyanda ta'bangka. Dottoro akkana ri Marsyanda punna garring Bi",
+   "jaccard": 0.937,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Dian Adi Saputra korban salah todong pistol niak siapa' oknum polisi battu ri balla na ri daerah Rajabasa indah nampa na tudui anjari bandar narkoba. Dian Adi Saputra se're warga ri todongi pistol ri oknum polisi sanggeng na viral video na ri sosial media wattu na na carita anjo kejadian pakammalla ",
+   "train": "Ri awak media, Dian Adi Saputra se're warga ri todongi pistol ri oknum polisi sanggeng na viral video na ri sosial media wattu na na carita anjo kejadian pakammalla ka ri balla na. Na kana Dian Saputra niak siapa' oknum polisi battu ri balla na ri daerah Rajabasa indah nampa na tudui anjari bandar n",
+   "jaccard": 0.923,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Pensiunan na pegawai negeri Sipil Pendidikan Pemuda Olahraga DIY, Wahyu Kirto Laksono umuru' 68 taung tena kulle na sembunyi tanja sannang na wattu na terimai anjo hadiah undian se're oto na merek Daihatsu Ayla warna kebo ri halaman Balai Kota Yogya, allo sanneng 22 Juli 2019. Anne bura'nea ammantan",
+   "train": "Hadiah undian se're oto na merek Daihatsu Ayla warna kebo ri halaman Balai Kota Yogya, allo sanneng 22 Juli 2019 ri tarimai siagang Pensiunan na pegawai negeri Sipil Pendidikan Pemuda Olahraga DIY, Wahyu Kirto Laksono umuru' 68 taung tena kulle na sembunyi tanja sannang na wattu na terimai anjo Anne",
+   "jaccard": 0.967,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Riolo niak mantan pacarku na sareanga acara ulang taung ri balla na agangku. Ta'bang ka, ka tena ku sangkai kapanna na pare' ki dekorasi na ri balla na agangku. Sanna sannang ku ka jai agangku amminawang poe sareanga acara ulang taung. Jai poe kado ku battu ri mantan pacarku na agangku. Riolo ku nga",
+   "train": "Wattuku kuliah ri semester tallu, niak mantan pacarku na sareanga acara ulang taung ri balla na agangku. Ta'bang ka, ka tena ku sangkai kapanna na pare' ki dekorasi na ri balla na agangku. Sanna sannang ku ka jai agangku amminawang poe sareanga acara ulang taung. Jai poe kado ku battu ri mantan paca",
+   "jaccard": 0.929,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Niak acara ulang taungku ri balla na agangku ta'bang ka, ka tena ku sangkai kapanna na pare' ki dekorasi na ri balla na agangku. Sanna sannang ku ka jai agangku amminawang poe sareanga acara ulang taung. Jai poe kado ku battu ri mantan pacarku na agangku. Riolo ku ngai dudu anjo Panda ya, anjari dek",
+   "train": "Riolo ku ngai dudu anjo Panda ya. Anjari acara ulang taungku ri balla na agangku ta'bang ka, ka tena ku sangkai kapanna na pare' ki dekorasi na ri balla na agangku. Sanna sannang ku ka jai agangku amminawang poe sareanga acara ulang taung. anjari dekor, hadiah na kanrejawa ulang taungku sanging Pand",
+   "jaccard": 0.911,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Anne wattua taua ngaseng nonton video ri Youtube tena mo ri kaset CD. Ka gampang mi tau nonton film ka hp a canggih mi kulle mi nonton jai na keroki ka niak ji kuota na. Riolo nakke na manggeku a\u2019balu kaset CD Bajakan ri pasara\u2019 ka. Ka taua nontongi film ri VCD/DVD ri Tv na ri balla ato kamae poe. A",
+   "train": "Riolo nakke na manggeku a\u2019balu kaset CD Bajakan ri pasara\u2019 ka. Ka taua nontongi film ri VCD/DVD ri Tv na ri balla ato kamae poe. Kulle ammali manggeku oto na balla ka jai untungna a\u2019balu kaset CD bajakan ka riolo. Anjo harga na kaset CD Bajakan ka poe lammoro ji, lima\u2019 sa\u2019bu ji se\u2019re harga na. Tapi ",
+   "jaccard": 0.808,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Ri media sosial ri pagegere' ki battu ri video lalang kapala' ri'ba ri tanggala 2 Juli taung lalua. Teai battu ri keadaan darurat. Anjo video na ising na Rua tau baine a'pare sigea bambang ri lalang kapala' ri'ba. Anjo niak ammak na baine muda sigea ki ka anjo baine mudaya na serobot ki antrian assu",
+   "train": "Se're video lalang kapala' ri'ba ri tanggala 2 Juli taung lalua niak rua baine sigea lalang na kapala' ri'ba ka. Teai battu ri keadaan darurat. Anjo video na ising na Rua tau baine a'pare sigea bambang ri lalang kapala' ri'ba. Anjo niak ammak na baine muda sigea ki ka anjo baine mudaya na serobot ki",
+   "jaccard": 0.858,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Anjo kejadianna ri allo Salasa tanggala 11 Januari 2022 lalua. Rio tena na sanggup na rem motoro' na ri turunan ri gunung ri daerah Maros, Sulawesi Selatan. Ka anjo wattua bonceng tallui siagang agang na anjari tena mi na kulle na tahang beban ri motoro' na. Untung na kulle ji salama' Rio siagang ru",
+   "train": "Niak video viral ri facebook carita na Rio wattu na malla ri motoro' na ka rem na blongi. Anjo kejadianna ri allo Salasa tanggala 11 Januari 2022 lalua. Rio tena na sanggup na rem motoro' na ri turunan ri gunung ri daerah Maros, Sulawesi Selatan. Ka anjo wattua bonceng tallui siagang agang na anjari",
+   "jaccard": 0.877,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Ri Indonesia malla ki tau na punna amminawangi ri proses hukum ka punna anjari saksi kecelakaan ki. Anjo mi jai kasus susai ri selesaikan. Anne mi panggaukang na anjari nilai budaya ri lalang tallasa hukum na ri Indonesia. Anjari punna niak tau accini tau ri jappa ya, na tabrak lari pajappa lain pah",
+   "train": "Jai masyarakat ri Indonesia kamma-kamma ya anne tena na erok anjari saksi kecelakaan. Ka malla ki punna amminawangi ri proses hukum ka. Anne mi panggaukang na anjari nilai budaya ri lalang tallasa hukum na ri Indonesia. Anjari punna niak tau accini tau ri jappa ya, na tabrak lari pajappa lain pahang",
+   "jaccard": 0.832,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Riolo wattuku umuru\u2019 20 taung a\u2019balu ka siagang manggeku ri pasara\u2019 tradisional awal na berhasil ka, jai untung na a\u2019balu kaset CD bajakan ka anjo. Ka taua nontongi film ri VCD/DVD ri Tv na ri balla ato kamae poe. Anjo harga na kaset CD Bajakan ka poe lammoro ji, lima\u2019 sa\u2019bu ji se\u2019re harga na. Kulle",
+   "train": "A\u2019balu ka siagang manggeku ri pasara\u2019 tradisional awal na berhasil ka, jai untung na a\u2019balu kaset CD bajakan ka anjo. Ka taua nontongi film ri VCD/DVD ri Tv na ri balla ato kamae poe. Kulle ammali manggeku oto na balla ka jai untungna a\u2019balu kaset CD bajakan ka riolo. Anjo harga na kaset CD Bajakan ",
+   "jaccard": 0.919,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Haruka JKT 48 ri tuduh ngallei anjo jam limanna Raffi Ahmad. Ka tena la'busu na ri tuduh anjari ngarrumi Haruka ri acara na Pesbukers antv. Le'ba anjo acara na Pesbukers, tau accini ki larroi. Ka na kana Haruka tena na kulle di pakamma anjo, ri prank ri kanai palukka jam limanna Raffi Ahmad sanggeng",
+   "train": "Haruka JKT 48 na tuduh ngallei anjo jam limanna Raffi Ahmad ri acara Pesbukers antv. Ka tena la'busu na ri tuduh anjari ngarrumi Haruka ri acara na Pesbukers antv. Le'ba anjo acara na Pesbukers, tau accini ki larroi. Ka na kana Haruka tena na kulle di pakamma anjo, ri prank ri kanai palukka jam lima",
+   "jaccard": 0.906,
+   "test_label": 5,
+   "train_label": 5
+  },
+  {
+   "test": "Battu maki siagang bijang ta jam 10.00 bari\u2019 basa ri sambu\u2019 ammakku na ri sareang poeng erang-erangku ri bijang ku. Ka inne alloa erokki a\u2019gau akad bunting ri balla ku. Pak Penghulu battu tommi ri balla pa\u2019nikkaki\u2019. Alhamdulillah se\u2019re kali ji ri kana anjo akad bunting ta a\u2019gora Sah ngaseng mi pengh",
+   "train": "Tanggala 3 Agustus 2020 erok maki akad bunting ri balla ku. Battu maki siagang bijang ta jam 10.00 bari\u2019 basa ri sambu\u2019 ammakku na ri sareang poeng erang-erangku ri bijang ku. Alhamdulillah se\u2019re kali ji ri kana anjo akad bunting ta a\u2019gora Sah ngaseng mi penghulu na saksi siagang bijang ta ngaseng. ",
+   "jaccard": 0.81,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Kuttu ka punna amminawang hadiah ri instagram kamma anjo, tapi na ku cini niak tau anggappa tiket dufan na ancol. Le\u2019ba na minjo ku minawang ngaseng mi injo giveaway na ancol ri instagram. Hadiah se\u2019re na ku gappa ammantang ri hotele\u2019 na ancol si allo, sannang na nyawa ku ka kulle ku erang ana\u2019 na b",
+   "train": "Anggappai agangku tiket dufan na ancol cuma-cuma ri giveaway na ancol. Le\u2019ba na minjo ku minawang ngaseng mi injo giveaway na ancol ri instagram. Hadiah se\u2019re na ku gappa ammantang ri hotele\u2019 na ancol si allo, sannang na nyawa ku ka kulle ku erang ana\u2019 na bura\u2019ne ku ammantang ri hotele\u2019 ka gratis po",
+   "jaccard": 0.841,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Mange ri sikola na ana\u2019 ku erok antara ki allo sanneng na na macet tongi jappa ya, anjomi lamba' tommi antama ana' ku ri sikolana. Masalah na larro ka ri sopir oto na ri dallekangku ka sallo dudui maju na hijau mi anjo lampu lalu lintas ka. Anjari larro ma poe, ku pencet tarrusu ki klakson na oto ku",
+   "train": "Macet ki anjo jappaya na erok ka antara ki ana\u2019 ku ri sikola na na nakke erok mange ri toko balu-baluku. Masalah na macet ka ka anjo sopir oto na ri dallekangku ka sallo dudui maju na hijau mi anjo lampu lalu lintas ka. Anjari larro ma poe, ku pencet tarrusu ki klakson na oto ku ri dallekang na anjo",
+   "jaccard": 0.817,
+   "test_label": 4,
+   "train_label": 4
+  }
+ ],
+ "seconds": 9.7
+}

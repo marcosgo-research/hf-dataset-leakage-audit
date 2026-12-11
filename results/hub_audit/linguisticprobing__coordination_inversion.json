@@ -1,0 +1,229 @@
+{
+ "dataset": "linguisticprobing__coordination_inversion",
+ "hub_id": "tasksource/linguisticprobing",
+ "config": "coordination_inversion",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 100002,
+ "n_test": 10002,
+ "n_train_raw": 100002,
+ "n_test_raw": 10002,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.003699260147970406,
+ "f_exact_conflict": 9.998000399920016e-05,
+ "f_near_same": 0.0005998800239952009,
+ "f_near_conflict": 0.00029994001199760045,
+ "train_internal_dups": 194,
+ "exact_leak": 38,
+ "exact_leak_frac": 0.003799240151969606,
+ "exact_leak_same_label": 37,
+ "near_leak": 9,
+ "near_leak_frac": 0.0008998200359928015,
+ "near_leak_same_label": 6,
+ "any_leak_frac": 0.0046990601879624075,
+ "test_internal_dups": 4,
+ "control_recall": 0.82,
+ "leaked_test_idx": [
+  205,
+  563,
+  674,
+  833,
+  1803,
+  1858,
+  2275,
+  2999,
+  3268,
+  3298,
+  3574,
+  3779,
+  3848,
+  3849,
+  4024,
+  4055,
+  4127,
+  4366,
+  4441,
+  4564,
+  5137,
+  5202,
+  5515,
+  5544,
+  5569,
+  5604,
+  6157,
+  6330,
+  6600,
+  6711,
+  6969,
+  6997,
+  7262,
+  7310,
+  7359,
+  7396,
+  7412,
+  7862,
+  8364,
+  8398,
+  8553,
+  8624,
+  8692,
+  8810,
+  8974,
+  9055,
+  9273
+ ],
+ "leak_type": {
+  "205": "es",
+  "563": "es",
+  "674": "es",
+  "833": "es",
+  "1803": "ec",
+  "1858": "es",
+  "2275": "es",
+  "2999": "ns",
+  "3268": "es",
+  "3298": "es",
+  "3574": "es",
+  "3779": "es",
+  "3848": "es",
+  "3849": "ns",
+  "4024": "es",
+  "4055": "ns",
+  "4127": "es",
+  "4366": "es",
+  "4441": "nc",
+  "4564": "es",
+  "5137": "es",
+  "5202": "es",
+  "5515": "nc",
+  "5544": "nc",
+  "5569": "es",
+  "5604": "es",
+  "6157": "es",
+  "6330": "es",
+  "6600": "es",
+  "6711": "es",
+  "6969": "ns",
+  "6997": "es",
+  "7262": "es",
+  "7310": "es",
+  "7359": "es",
+  "7396": "es",
+  "7412": "es",
+  "7862": "es",
+  "8364": "es",
+  "8398": "es",
+  "8553": "es",
+  "8624": "ns",
+  "8692": "es",
+  "8810": "ns",
+  "8974": "es",
+  "9055": "es",
+  "9273": "es"
+ },
+ "pairs": {
+  "2999": [
+   52688,
+   0.926
+  ],
+  "3849": [
+   37355,
+   0.875
+  ],
+  "4055": [
+   10146,
+   0.95
+  ],
+  "4441": [
+   95338,
+   0.861
+  ],
+  "5515": [
+   31043,
+   0.846
+  ],
+  "5544": [
+   99267,
+   0.84
+  ],
+  "6969": [
+   34591,
+   0.833
+  ],
+  "8624": [
+   72159,
+   0.81
+  ],
+  "8810": [
+   89203,
+   0.947
+  ]
+ },
+ "examples": [
+  {
+   "test": "We waited, but nothing happened.",
+   "train": "He waited, but nothing happened.",
+   "jaccard": 0.926,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "He knew it, and he was right.",
+   "train": "I knew it and he was right.",
+   "jaccard": 0.875,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "He laughed, and I nodded.",
+   "train": "She laughed, and I nodded.",
+   "jaccard": 0.95,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "In less than thirty seconds, it was done, and the seven soldiers released the prisoners, raised their axes.",
+   "train": "The seven soldiers released the prisoners, raised their axes, and in less than thirty seconds, it was done.",
+   "jaccard": 0.861,
+   "test_label": 0,
+   "train_label": 1
+  },
+  {
+   "test": "You don 't know me and I do.",
+   "train": "You don 't know me, and I don 't know you.",
+   "jaccard": 0.846,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "The guilt gradually lessened after the first week, but she knew it would never fully go away.",
+   "train": "She knew it would never fully go away, but the guilt gradually lessened after the first week.",
+   "jaccard": 0.84,
+   "test_label": 1,
+   "train_label": 0
+  },
+  {
+   "test": "We nodded and he left.",
+   "train": "I nodded, and he left.",
+   "jaccard": 0.833,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "she asked and he grinned.",
+   "train": "I asked, and he grinned.",
+   "jaccard": 0.81,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "He continues, and I nod.",
+   "train": "She continues and I nod.",
+   "jaccard": 0.947,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 54.0
+}

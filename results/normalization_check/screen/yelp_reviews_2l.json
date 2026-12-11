@@ -1,0 +1,21 @@
+{
+ "dataset": "yelp_reviews_2l",
+ "hub_id": "waashk/yelp_reviews_2L",
+ "mode": "streaming",
+ "n_test": 5000,
+ "n_test_audit": 5000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 5000,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 5000,
+ "any_leak_frac_audit": 1.0,
+ "seconds": 15.6
+}

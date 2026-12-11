@@ -1,0 +1,70 @@
+{
+ "dataset": "kor_sarcasm",
+ "hub_id": "SpellOnYou/kor_sarcasm",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 9000,
+ "n_test": 301,
+ "n_train_raw": 9000,
+ "n_test_raw": 301,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.013289036544850499,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.006644518272425249,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 66,
+ "exact_leak": 4,
+ "exact_leak_frac": 0.013289036544850499,
+ "exact_leak_same_label": 4,
+ "near_leak": 2,
+ "near_leak_frac": 0.006644518272425249,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.019933554817275746,
+ "test_internal_dups": 0,
+ "control_recall": 0.85,
+ "leaked_test_idx": [
+  0,
+  11,
+  85,
+  108,
+  138,
+  223
+ ],
+ "leak_type": {
+  "0": "es",
+  "11": "es",
+  "85": "es",
+  "108": "es",
+  "138": "ns",
+  "223": "ns"
+ },
+ "pairs": {
+  "138": [
+   7890,
+   0.87
+  ],
+  "223": [
+   4069,
+   0.818
+  ]
+ },
+ "examples": [
+  {
+   "test": "RT @user : SNS\ub97c \ud1b5\ud574 \ucd5c\ucd08 \uacf5\uac1c\ub418\ub294 < \uc0bc\uc131\uc11c\uc6b8\ubcd1\uc6d0 \ud574\ud53c\ub178\ubca0\uc774\uc158 \uc5d0\ud53c\uc18c\ub4dc 10 > \uc601\uc0c1\uc744 \uac10\uc0c1\ud558\uba74 \ucd1d 1000\uba85\uc5d0\uac8c \ub2e4\uc591\ud55c \uc120\ubb3c\uc774 ! ! \uc0c8\ub86d\uac8c \ud0dc\uc5b4\ub098\ub294 \uc0bc\uc131\uc11c\uc6b8\ubcd1\uc6d0\uacfc \ud568\uaed8\ud574\uc8fc\uc138\uc694 ! URL ... URL",
+   "train": "RT @user SNS \ud1b5\ud574 \ucd5c\ucd08 \uacf5\uac1c\ub418\ub294 < \uc0bc\uc131\uc11c\uc6b8\ubcd1\uc6d0 \ud574\ud53c\ub178\ubca0\uc774\uc158 \uc5d0\ud53c\uc18c\ub4dc 10 > \uc601\uc0c1\uc744 \uac10\uc0c1\ud558\uba74 \ucd1d 1000\uba85\uc5d0\uac8c \ub2e4\uc591\ud55c \uc120\ubb3c\uc774 ! ! \uc0c8\ub86d\uac8c \ud0dc\uc5b4\ub098\ub294 \uc0bc\uc131\uc11c\uc6b8\ubcd1\uc6d0\uacfc \ud568\uaed8\ud574\uc8fc\uc138\uc694 ! URL ...",
+   "jaccard": 0.87,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "2011-11- 09 \ub7f0\uce58\ud305\uc5d0 \ucd08\ub300\ud569\ub2c8\ub2e4 . \uc9c0\uae08 \uc2e0\uccad\ud558\uc138\uc694 . ( URL ) #lunchting",
+   "train": "2011-09- 09 \ub7f0\uce58\ud305\uc5d0 \ucd08\ub300\ud569\ub2c8\ub2e4 . \uc9c0\uae08 \uc2e0\uccad\ud558\uc138\uc694 . ( URL ) #lunchting",
+   "jaccard": 0.818,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 9.0
+}

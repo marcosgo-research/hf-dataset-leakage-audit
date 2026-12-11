@@ -1,0 +1,22 @@
+{
+ "dataset": "apeach",
+ "hub_id": "jason9693/APEACH",
+ "mode": "streaming",
+ "n_test": 3770,
+ "n_test_audit": 3770,
+ "dominant_script": "HANGUL",
+ "dominant_script_share": 0.9991470915822956,
+ "scripts": {
+  "HANGUL": 0.9991,
+  "LATIN": 0.0009
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 10.4
+}

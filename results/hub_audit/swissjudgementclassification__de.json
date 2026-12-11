@@ -1,0 +1,38 @@
+{
+ "dataset": "swissjudgementclassification__de",
+ "hub_id": "mteb/SwissJudgementClassification",
+ "config": "de",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 35458,
+ "n_test": 2048,
+ "n_train_raw": 35458,
+ "n_test_raw": 2048,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0009765625,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 3415,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0009765625,
+ "exact_leak_same_label": 2,
+ "near_leak": 0,
+ "near_leak_frac": 0.0,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0009765625,
+ "test_internal_dups": 59,
+ "control_recall": 1.0,
+ "leaked_test_idx": [
+  1321,
+  1895
+ ],
+ "leak_type": {
+  "1321": "es",
+  "1895": "es"
+ },
+ "pairs": {},
+ "examples": [],
+ "seconds": 120.4
+}

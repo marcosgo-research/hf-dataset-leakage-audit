@@ -1,0 +1,66 @@
+{
+ "dataset": "super_tweeteval__tweet_hate",
+ "hub_id": "cardiffnlp/super_tweeteval",
+ "config": "tweet_hate",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 5019,
+ "n_test": 1433,
+ "n_train_raw": 5019,
+ "n_test_raw": 1433,
+ "n_empty_test": 0,
+ "n_labels": 8,
+ "f_exact_same": 0.0013956734124214933,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0013956734124214933,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 7,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.0013956734124214933,
+ "exact_leak_same_label": 2,
+ "near_leak": 2,
+ "near_leak_frac": 0.0013956734124214933,
+ "near_leak_same_label": 2,
+ "any_leak_frac": 0.0027913468248429866,
+ "test_internal_dups": 0,
+ "control_recall": 0.905,
+ "leaked_test_idx": [
+  703,
+  732,
+  1001,
+  1111
+ ],
+ "leak_type": {
+  "703": "ns",
+  "732": "es",
+  "1001": "ns",
+  "1111": "es"
+ },
+ "pairs": {
+  "703": [
+   2138,
+   0.879
+  ],
+  "1001": [
+   1191,
+   0.875
+  ]
+ },
+ "examples": [
+  {
+   "test": "kill em all, put them hoes to rest. {URL}",
+   "train": "Kill em all put them hoes to REST \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+   "jaccard": 0.879,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "@user Faggots",
+   "train": "@user Faggot",
+   "jaccard": 0.875,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 9.3
+}

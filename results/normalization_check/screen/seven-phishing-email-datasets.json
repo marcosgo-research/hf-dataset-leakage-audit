@@ -1,0 +1,38 @@
+{
+ "dataset": "seven-phishing-email-datasets",
+ "hub_id": "puyang2025/seven-phishing-email-datasets",
+ "mode": "streaming",
+ "n_test": 40604,
+ "n_test_audit": 40604,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9987762408057357,
+ "scripts": {
+  "LATIN": 0.9988,
+  "HAN": 0.0006,
+  "CYRILLIC": 0.0005,
+  "HANGUL": 0.0001,
+  "KANA": 0.0,
+  "THAI": 0.0
+ },
+ "mark_share": 4.5928005179022565e-06,
+ "mark_scripts": {
+  "THAI": 240,
+  "GENERIC": 4
+ },
+ "top_marks": {
+  "U+0E48 THAI CHARACTER MAI EK": 49,
+  "U+0E49 THAI CHARACTER MAI THO": 47,
+  "U+0E31 THAI CHARACTER MAI HAN-AKAT": 31,
+  "U+0E35 THAI CHARACTER SARA II": 29,
+  "U+0E38 THAI CHARACTER SARA U": 19,
+  "U+0E34 THAI CHARACTER SARA I": 17,
+  "U+0E4C THAI CHARACTER THANTHAKHAT": 14,
+  "U+0E37 THAI CHARACTER SARA UEE": 11
+ },
+ "text_changed_share": 0.00017239680819623683,
+ "n_exact_old": 1556,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1556,
+ "any_leak_frac_audit": 0.24822677568712442,
+ "seconds": 39.9
+}

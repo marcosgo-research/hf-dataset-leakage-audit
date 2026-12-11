@@ -1,0 +1,57 @@
+{
+ "dataset": "jmteb-lite__wrime_classification",
+ "hub_id": "sbintuitions/JMTEB-lite",
+ "config": "wrime_classification",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 19347,
+ "n_test": 1782,
+ "n_train_raw": 30000,
+ "n_test_raw": 2500,
+ "n_empty_test": 0,
+ "n_labels": 3,
+ "f_exact_same": 0.002244668911335578,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0,
+ "f_near_conflict": 0.0005611672278338945,
+ "train_internal_dups": 125,
+ "exact_leak": 4,
+ "exact_leak_frac": 0.002244668911335578,
+ "exact_leak_same_label": 4,
+ "near_leak": 1,
+ "near_leak_frac": 0.0005611672278338945,
+ "near_leak_same_label": 0,
+ "any_leak_frac": 0.0028058361391694723,
+ "test_internal_dups": 1,
+ "control_recall": 0.86,
+ "leaked_test_idx": [
+  433,
+  468,
+  957,
+  1093,
+  1141
+ ],
+ "leak_type": {
+  "433": "es",
+  "468": "nc",
+  "957": "es",
+  "1093": "es",
+  "1141": "es"
+ },
+ "pairs": {
+  "468": [
+   7008,
+   1.0
+  ]
+ },
+ "examples": [
+  {
+   "test": "\u3042\u3042\u3042\u3042\u3042",
+   "train": "\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042\u3042",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 1
+  }
+ ],
+ "seconds": 20.2
+}

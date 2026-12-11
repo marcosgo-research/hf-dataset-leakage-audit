@@ -1,0 +1,25 @@
+{
+ "dataset": "fakenews-ptbr-urna-benchmark__default",
+ "hub_id": "brennercruvinel/fakenews-ptbr-urna-benchmark",
+ "mode": "streaming",
+ "n_test": 3786,
+ "n_test_audit": 3786,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 1.0136810448537643e-07,
+ "mark_scripts": {
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+0307 COMBINING DOT ABOVE": 1
+ },
+ "text_changed_share": 0.0002641310089804543,
+ "n_exact_old": 11,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 11,
+ "any_leak_frac_audit": 0.020602218700475437,
+ "seconds": 19.5
+}

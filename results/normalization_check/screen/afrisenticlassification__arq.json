@@ -1,0 +1,30 @@
+{
+ "dataset": "afrisenticlassification__arq",
+ "hub_id": "mteb/AfriSentiClassification",
+ "mode": "streaming",
+ "n_test": 958,
+ "n_test_audit": 958,
+ "dominant_script": "ARABIC",
+ "dominant_script_share": 0.8827150428047289,
+ "scripts": {
+  "ARABIC": 0.8827,
+  "LATIN": 0.1173
+ },
+ "mark_share": 0.00026290244297039314,
+ "mark_scripts": {
+  "ARABIC": 13
+ },
+ "top_marks": {
+  "U+0651 ARABIC SHADDA": 6,
+  "U+064F ARABIC DAMMA": 3,
+  "U+064B ARABIC FATHATAN": 2,
+  "U+064D ARABIC KASRATAN": 1,
+  "U+0650 ARABIC KASRA": 1
+ },
+ "text_changed_share": 0.008350730688935281,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0010438413361169101,
+ "seconds": 9.2
+}

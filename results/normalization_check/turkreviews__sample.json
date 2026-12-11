@@ -1,0 +1,64 @@
+{
+ "dataset": "turkreviews__sample",
+ "hub_id": "kulliyat/TurkReviews",
+ "config": "sample",
+ "n_train": 40000,
+ "n_test": 5000,
+ "old_reproduces_audit": true,
+ "n_es_old": 304,
+ "n_ec_old": 73,
+ "n_es_fixed": 303,
+ "n_ec_fixed": 73,
+ "f_es_old": 0.0608,
+ "f_ec_old": 0.0146,
+ "f_es_fixed": 0.0606,
+ "f_ec_fixed": 0.0146,
+ "f_es_audit": 0.0608,
+ "f_ec_audit": 0.0146,
+ "f_ns_audit": 0.0014,
+ "f_nc_audit": 0.0022,
+ "any_leak_frac_audit": 0.079,
+ "n_exact_old": 377,
+ "n_exact_fixed": 376,
+ "n_lost": 1,
+ "lost_share": 0.002652519893899204,
+ "transitions": {
+  "es->es": 303,
+  "ec->ec": 73,
+  "es->none": 1
+ },
+ "n_lost_jacc_ge_0.8": 1,
+ "n_lost_jacc_ge_0.8_same_label": 1,
+ "n_lost_optional_diacritics_only": 1,
+ "lost_jaccard_quantiles": {
+  "0.1": 0.929,
+  "0.25": 0.929,
+  "0.5": 0.929,
+  "0.75": 0.929,
+  "0.9": 0.929
+ },
+ "raw_identical_share_old": 0.9124668435013262,
+ "raw_identical_share_lost": 0.0,
+ "any_leak_frac_est": 0.079,
+ "any_leak_frac_old_recomputed": 0.079,
+ "examples": [
+  {
+   "test_idx": 3741,
+   "train_idx": 3691,
+   "test": "ÜRÜN DEFOLU GELDİ",
+   "train": "Ürün defolu geldi..",
+   "old_norm": "ürün defolu geldi",
+   "jaccard_fixed": 0.929,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "lost": {
+  "3741": [
+   3691,
+   0.929,
+   1
+  ]
+ },
+ "seconds": 23.1
+}

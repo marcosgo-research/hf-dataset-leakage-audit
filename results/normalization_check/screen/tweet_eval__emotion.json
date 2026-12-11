@@ -1,0 +1,29 @@
+{
+ "dataset": "tweet_eval__emotion",
+ "hub_id": "cardiffnlp/tweet_eval",
+ "mode": "streaming",
+ "n_test": 1421,
+ "n_test_audit": 1421,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9998279404471524,
+ "scripts": {
+  "LATIN": 0.9998,
+  "HANGUL": 0.0001,
+  "KANA": 0.0,
+  "HAN": 0.0,
+  "CYRILLIC": 0.0
+ },
+ "mark_share": 1.0069885001913279e-05,
+ "mark_scripts": {
+  "ARABIC": 1
+ },
+ "top_marks": {
+  "U+0650 ARABIC KASRA": 1
+ },
+ "text_changed_share": 0.0007037297677691766,
+ "n_exact_old": 1,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1,
+ "any_leak_frac_audit": 0.0007037297677691766,
+ "seconds": 8.8
+}

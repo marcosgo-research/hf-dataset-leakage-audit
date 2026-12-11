@@ -1,0 +1,86 @@
+{
+ "dataset": "emotion",
+ "n_leaked": 13,
+ "n_conflict": 11,
+ "n_train_removed": 13,
+ "n_train_pool": 16000,
+ "full": {
+  "acc_leaked": 0.42307692307692313,
+  "acc_clean": 0.9091595369904378,
+  "acc_full": 0.9059999999999999,
+  "conflict_pred_train_label": 7.5,
+  "conflict_pred_test_label": 3.5,
+  "per_seed": [
+   {
+    "cond": "FULL_s0",
+    "n_train": 16000,
+    "acc_leaked": 0.46153846153846156,
+    "acc_clean": 0.910417715148465,
+    "acc_full": 0.9075,
+    "conflict_pred_train_label": 7,
+    "conflict_pred_test_label": 4,
+    "secs": 1546.2
+   },
+   {
+    "cond": "FULL_s1",
+    "n_train": 16000,
+    "acc_leaked": 0.38461538461538464,
+    "acc_clean": 0.9079013588324106,
+    "acc_full": 0.9045,
+    "conflict_pred_train_label": 8,
+    "conflict_pred_test_label": 3,
+    "secs": 763.8
+   }
+  ]
+ },
+ "dedup": {
+  "acc_leaked": 0.5384615384615384,
+  "acc_clean": 0.9146955208857575,
+  "acc_full": 0.91225,
+  "conflict_pred_train_label": 6.0,
+  "conflict_pred_test_label": 5.0,
+  "per_seed": [
+   {
+    "cond": "DEDUP_s0",
+    "n_train": 15987,
+    "acc_leaked": 0.5384615384615384,
+    "acc_clean": 0.9129340714645193,
+    "acc_full": 0.9105,
+    "conflict_pred_train_label": 6,
+    "conflict_pred_test_label": 5,
+    "secs": 869.9
+   },
+   {
+    "cond": "DEDUP_s1",
+    "n_train": 15987,
+    "acc_leaked": 0.5384615384615384,
+    "acc_clean": 0.9164569703069955,
+    "acc_full": 0.914,
+    "conflict_pred_train_label": 6,
+    "conflict_pred_test_label": 5,
+    "secs": 626.4
+   }
+  ]
+ },
+ "random": [
+  {
+   "cond": "RANDOM0",
+   "n_train": 15987,
+   "acc_leaked": 0.5384615384615384,
+   "acc_clean": 0.9119275289380976,
+   "acc_full": 0.9095,
+   "conflict_pred_train_label": 6,
+   "conflict_pred_test_label": 5,
+   "secs": 709.1
+  }
+ ],
+ "effect_leaked_pp": -11.538461538461531,
+ "effect_leaked_ci_pp": [
+  -30.76923076923077,
+  7.6923076923076925
+ ],
+ "random_effect_leaked_pp": -11.538461538461531,
+ "effect_clean_pp": -0.5535983895319618,
+ "random_effect_clean_pp": -0.27679919476597536,
+ "inflation_full_vs_clean_pp": -0.31595369904379167
+}

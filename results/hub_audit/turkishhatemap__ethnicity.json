@@ -1,0 +1,49 @@
+{
+ "dataset": "turkishhatemap__ethnicity",
+ "hub_id": "turkish-nlp-suite/TurkishHateMap",
+ "config": "ethnicity",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 3519,
+ "n_test": 456,
+ "n_train_raw": 3519,
+ "n_test_raw": 456,
+ "n_empty_test": 0,
+ "n_labels": 4,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0021929824561403508,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.0021929824561403508,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.0021929824561403508,
+ "test_internal_dups": 0,
+ "control_recall": 0.95,
+ "leaked_test_idx": [
+  28
+ ],
+ "leak_type": {
+  "28": "ns"
+ },
+ "pairs": {
+  "28": [
+   2622,
+   1.0
+  ]
+ },
+ "examples": [
+  {
+   "test": "sen arap de\u011filsin sen arap de\u011filsin sen arap de\u011filsin sen arap de\u011filsin sen arap de\u011filsin",
+   "train": "sen arap de\u011filsin sen arap de\u011filsin sen arap de\u011filsin",
+   "jaccard": 1.0,
+   "test_label": 2,
+   "train_label": 2
+  }
+ ],
+ "seconds": 8.3
+}

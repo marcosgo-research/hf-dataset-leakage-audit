@@ -1,0 +1,35 @@
+{
+ "dataset": "wikisqe_experiment__according_to_whom",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "mode": "streaming",
+ "n_test": 1000,
+ "n_test_audit": 1000,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9995243219638484,
+ "scripts": {
+  "LATIN": 0.9995,
+  "GREEK": 0.0001,
+  "ARABIC": 0.0001,
+  "CYRILLIC": 0.0001,
+  "TELUGU": 0.0,
+  "THAI": 0.0
+ },
+ "mark_share": 4.595060310166571e-05,
+ "mark_scripts": {
+  "TELUGU": 5,
+  "DEVANAGARI": 1
+ },
+ "top_marks": {
+  "U+0C3F TELUGU VOWEL SIGN I": 2,
+  "U+0C41 TELUGU VOWEL SIGN U": 1,
+  "U+0C3E TELUGU VOWEL SIGN AA": 1,
+  "U+0C4D TELUGU SIGN VIRAMA": 1,
+  "U+0941 DEVANAGARI VOWEL SIGN U": 1
+ },
+ "text_changed_share": 0.002,
+ "n_exact_old": 29,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 29,
+ "any_leak_frac_audit": 0.085,
+ "seconds": 9.6
+}

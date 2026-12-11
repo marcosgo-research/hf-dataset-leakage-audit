@@ -1,0 +1,21 @@
+{
+ "dataset": "it-support-tickets",
+ "hub_id": "tasksource/it-support-tickets",
+ "mode": "streaming",
+ "n_test": 657,
+ "n_test_audit": 657,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "LATIN": 1.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 134,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 134,
+ "any_leak_frac_audit": 0.3774733637747336,
+ "seconds": 10.1
+}

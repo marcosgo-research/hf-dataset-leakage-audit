@@ -1,0 +1,787 @@
+{
+ "dataset": "wikisqe_experiment__dubious",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "dubious",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 89840,
+ "n_test": 1000,
+ "n_train_raw": 89840,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.023,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.1,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1491,
+ "exact_leak": 23,
+ "exact_leak_frac": 0.023,
+ "exact_leak_same_label": 23,
+ "near_leak": 100,
+ "near_leak_frac": 0.1,
+ "near_leak_same_label": 100,
+ "any_leak_frac": 0.123,
+ "test_internal_dups": 1,
+ "control_recall": 0.92,
+ "leaked_test_idx": [
+  1,
+  5,
+  10,
+  18,
+  34,
+  55,
+  58,
+  60,
+  70,
+  73,
+  97,
+  118,
+  119,
+  131,
+  140,
+  153,
+  156,
+  167,
+  169,
+  182,
+  192,
+  195,
+  199,
+  206,
+  208,
+  211,
+  215,
+  218,
+  222,
+  226,
+  227,
+  234,
+  237,
+  243,
+  246,
+  256,
+  261,
+  268,
+  273,
+  275,
+  280,
+  284,
+  298,
+  300,
+  314,
+  328,
+  332,
+  347,
+  353,
+  354,
+  366,
+  369,
+  373,
+  377,
+  388,
+  395,
+  404,
+  415,
+  438,
+  440,
+  448,
+  452,
+  468,
+  469,
+  470,
+  472,
+  473,
+  476,
+  516,
+  530,
+  548,
+  558,
+  564,
+  567,
+  573,
+  575,
+  583,
+  598,
+  601,
+  603,
+  608,
+  629,
+  636,
+  644,
+  659,
+  666,
+  678,
+  680,
+  690,
+  691,
+  692,
+  721,
+  727,
+  732,
+  741,
+  745,
+  749,
+  758,
+  783,
+  788,
+  793,
+  804,
+  823,
+  850,
+  851,
+  852,
+  885,
+  891,
+  902,
+  903,
+  908,
+  919,
+  935,
+  937,
+  939,
+  942,
+  945,
+  948,
+  949,
+  954,
+  956,
+  974,
+  981
+ ],
+ "leak_type": {
+  "1": "es",
+  "5": "ns",
+  "10": "es",
+  "18": "ns",
+  "34": "ns",
+  "55": "ns",
+  "58": "ns",
+  "60": "ns",
+  "70": "ns",
+  "73": "es",
+  "97": "ns",
+  "118": "es",
+  "119": "ns",
+  "131": "ns",
+  "140": "ns",
+  "153": "es",
+  "156": "ns",
+  "167": "ns",
+  "169": "ns",
+  "182": "ns",
+  "192": "ns",
+  "195": "ns",
+  "199": "ns",
+  "206": "ns",
+  "208": "ns",
+  "211": "ns",
+  "215": "ns",
+  "218": "ns",
+  "222": "es",
+  "226": "ns",
+  "227": "ns",
+  "234": "ns",
+  "237": "ns",
+  "243": "ns",
+  "246": "ns",
+  "256": "ns",
+  "261": "es",
+  "268": "ns",
+  "273": "ns",
+  "275": "es",
+  "280": "ns",
+  "284": "ns",
+  "298": "ns",
+  "300": "ns",
+  "314": "es",
+  "328": "ns",
+  "332": "ns",
+  "347": "ns",
+  "353": "ns",
+  "354": "ns",
+  "366": "es",
+  "369": "ns",
+  "373": "ns",
+  "377": "ns",
+  "388": "ns",
+  "395": "ns",
+  "404": "ns",
+  "415": "ns",
+  "438": "ns",
+  "440": "ns",
+  "448": "ns",
+  "452": "es",
+  "468": "ns",
+  "469": "ns",
+  "470": "ns",
+  "472": "ns",
+  "473": "ns",
+  "476": "ns",
+  "516": "ns",
+  "530": "ns",
+  "548": "es",
+  "558": "ns",
+  "564": "ns",
+  "567": "ns",
+  "573": "ns",
+  "575": "es",
+  "583": "ns",
+  "598": "ns",
+  "601": "ns",
+  "603": "ns",
+  "608": "ns",
+  "629": "ns",
+  "636": "es",
+  "644": "ns",
+  "659": "ns",
+  "666": "ns",
+  "678": "ns",
+  "680": "ns",
+  "690": "ns",
+  "691": "ns",
+  "692": "ns",
+  "721": "es",
+  "727": "es",
+  "732": "ns",
+  "741": "ns",
+  "745": "ns",
+  "749": "ns",
+  "758": "ns",
+  "783": "ns",
+  "788": "ns",
+  "793": "es",
+  "804": "ns",
+  "823": "ns",
+  "850": "ns",
+  "851": "ns",
+  "852": "ns",
+  "885": "ns",
+  "891": "ns",
+  "902": "ns",
+  "903": "ns",
+  "908": "ns",
+  "919": "es",
+  "935": "ns",
+  "937": "ns",
+  "939": "es",
+  "942": "ns",
+  "945": "ns",
+  "948": "ns",
+  "949": "ns",
+  "954": "es",
+  "956": "es",
+  "974": "es",
+  "981": "es"
+ },
+ "pairs": {
+  "5": [
+   81983,
+   0.962
+  ],
+  "18": [
+   14801,
+   0.946
+  ],
+  "34": [
+   75238,
+   0.94
+  ],
+  "55": [
+   87115,
+   0.942
+  ],
+  "58": [
+   86359,
+   0.91
+  ],
+  "60": [
+   33599,
+   0.938
+  ],
+  "70": [
+   21394,
+   0.859
+  ],
+  "97": [
+   38955,
+   0.964
+  ],
+  "119": [
+   70835,
+   0.912
+  ],
+  "131": [
+   48710,
+   0.942
+  ],
+  "140": [
+   58614,
+   0.898
+  ],
+  "156": [
+   85919,
+   0.836
+  ],
+  "167": [
+   1896,
+   0.952
+  ],
+  "169": [
+   61692,
+   0.912
+  ],
+  "182": [
+   63993,
+   0.914
+  ],
+  "192": [
+   84854,
+   0.854
+  ],
+  "195": [
+   73975,
+   0.927
+  ],
+  "199": [
+   21210,
+   0.894
+  ],
+  "206": [
+   47427,
+   0.937
+  ],
+  "208": [
+   51218,
+   0.959
+  ],
+  "211": [
+   1952,
+   0.817
+  ],
+  "215": [
+   74981,
+   0.806
+  ],
+  "218": [
+   79241,
+   0.891
+  ],
+  "226": [
+   36267,
+   0.954
+  ],
+  "227": [
+   64270,
+   0.926
+  ],
+  "234": [
+   13033,
+   0.968
+  ],
+  "237": [
+   18545,
+   0.82
+  ],
+  "243": [
+   59608,
+   0.932
+  ],
+  "246": [
+   21448,
+   0.914
+  ],
+  "256": [
+   67065,
+   0.874
+  ],
+  "268": [
+   41186,
+   0.964
+  ],
+  "273": [
+   50709,
+   0.912
+  ],
+  "280": [
+   43249,
+   0.975
+  ],
+  "284": [
+   56445,
+   0.96
+  ],
+  "298": [
+   68396,
+   0.996
+  ],
+  "300": [
+   5009,
+   0.859
+  ],
+  "328": [
+   17059,
+   0.926
+  ],
+  "332": [
+   4774,
+   0.967
+  ],
+  "347": [
+   38641,
+   0.919
+  ],
+  "353": [
+   5541,
+   0.911
+  ],
+  "354": [
+   32839,
+   0.942
+  ],
+  "369": [
+   68450,
+   0.935
+  ],
+  "373": [
+   83034,
+   0.833
+  ],
+  "377": [
+   48971,
+   0.943
+  ],
+  "388": [
+   18971,
+   0.971
+  ],
+  "395": [
+   86051,
+   0.898
+  ],
+  "404": [
+   2076,
+   0.995
+  ],
+  "415": [
+   80268,
+   0.844
+  ],
+  "438": [
+   17992,
+   0.955
+  ],
+  "440": [
+   31223,
+   0.864
+  ],
+  "448": [
+   87637,
+   0.95
+  ],
+  "468": [
+   58758,
+   0.894
+  ],
+  "469": [
+   5621,
+   0.925
+  ],
+  "470": [
+   10083,
+   0.945
+  ],
+  "472": [
+   43736,
+   0.822
+  ],
+  "473": [
+   75129,
+   0.881
+  ],
+  "476": [
+   41085,
+   0.91
+  ],
+  "516": [
+   28119,
+   0.857
+  ],
+  "530": [
+   14361,
+   0.873
+  ],
+  "558": [
+   11856,
+   0.962
+  ],
+  "564": [
+   36047,
+   0.824
+  ],
+  "567": [
+   3666,
+   0.824
+  ],
+  "573": [
+   51590,
+   0.884
+  ],
+  "583": [
+   63623,
+   0.938
+  ],
+  "598": [
+   16308,
+   0.932
+  ],
+  "601": [
+   47977,
+   0.885
+  ],
+  "603": [
+   27961,
+   0.942
+  ],
+  "608": [
+   88633,
+   0.889
+  ],
+  "629": [
+   54288,
+   0.97
+  ],
+  "644": [
+   88747,
+   0.941
+  ],
+  "659": [
+   37066,
+   0.973
+  ],
+  "666": [
+   25381,
+   0.926
+  ],
+  "678": [
+   56257,
+   0.925
+  ],
+  "680": [
+   60685,
+   0.938
+  ],
+  "690": [
+   65891,
+   0.955
+  ],
+  "691": [
+   47306,
+   0.918
+  ],
+  "692": [
+   64928,
+   0.925
+  ],
+  "732": [
+   81810,
+   0.972
+  ],
+  "741": [
+   46871,
+   0.909
+  ],
+  "745": [
+   59830,
+   0.945
+  ],
+  "749": [
+   17191,
+   0.898
+  ],
+  "758": [
+   84143,
+   0.937
+  ],
+  "783": [
+   68396,
+   0.996
+  ],
+  "788": [
+   40820,
+   0.879
+  ],
+  "804": [
+   51493,
+   0.81
+  ],
+  "823": [
+   13015,
+   0.891
+  ],
+  "850": [
+   27319,
+   0.877
+  ],
+  "851": [
+   10882,
+   0.868
+  ],
+  "852": [
+   81475,
+   0.932
+  ],
+  "885": [
+   2497,
+   0.888
+  ],
+  "891": [
+   15442,
+   0.978
+  ],
+  "902": [
+   18176,
+   0.884
+  ],
+  "903": [
+   59228,
+   0.867
+  ],
+  "908": [
+   49545,
+   0.988
+  ],
+  "935": [
+   5481,
+   0.859
+  ],
+  "937": [
+   11462,
+   0.879
+  ],
+  "942": [
+   60683,
+   0.914
+  ],
+  "945": [
+   14924,
+   0.875
+  ],
+  "948": [
+   74792,
+   0.961
+  ],
+  "949": [
+   60173,
+   0.902
+  ]
+ },
+ "examples": [
+  {
+   "test": "In the past, the price difference between the two models has favored \"scale up\" computing for those applications that fit its paradigm, but recent advances in virtualization technology have blurred that advantage, since deploying a new virtual system over a hypervisor (where possible) is almost alwa",
+   "train": "In the past, the price difference between the two models has favored \"scale out\" computing for those applications that fit its paradigm, but recent advances in virtualization technology have blurred that advantage, since deploying a new virtual system over a hypervisor (where possible) is almost alw",
+   "jaccard": 0.962,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "It was used extensively in the Soviet Union, where it was known as \"\u00c9clair\" (on russian \u2014 \u044d\u043a\u043b\u0435\u0440), from the late 1930s to the 1950s; its historical use was enforced as a realization of Socialist Realism.",
+   "train": "It was used extensively in the Soviet Union, where it was known as \"\u00c9clair\" (in Russian \u2014 \u044d\u043a\u043b\u0435\u0440), from the late 1930s to the 1950s; its historical use was enforced as a realization of Socialist Realism.",
+   "jaccard": 0.946,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The persecution of those believed to perform malevolent sorcery against their neighbours continued right into the twentieth century, for instance, in 1997 two Russian farmers killed a woman and injured five other members of her family after believing that they had used folk magic against them.",
+   "train": "The persecution of those believed to perform malevolent sorcery against their neighbours continued right into the 20th century, for instance, in 1997 two Russian farmers killed a woman and injured five other members of her family after believing that they had used folk magic against them.",
+   "jaccard": 0.94,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The Bronze Age in the Andes region of South America is thought to have begun at about 1300 BCE when Chavin artisans discovered how to alloy copper with tin.",
+   "train": "The Bronze Age in the Andes region of South America is thought to have begun at about 1300 BC when Chavin artisans discovered how to alloy copper with tin.",
+   "jaccard": 0.942,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The \"partly-genetic\" and \"primarily-environmental\" interpretations offer contrasting points of view on this evidence.",
+   "train": "The \"primarily-genetic\" and \"primarily-environmental\" interpretations offer contrasting points of view on this evidence.",
+   "jaccard": 0.91,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Then, by unique factorization, (WTF? where is no unique of factorization) p would have to divide either 1 + l i + m j or to form another Hurwitz quaternion.",
+   "train": "Then, by unique factorization, p (WTF? where is no unique of factorization) would have to divide either 1 + l i + m j or to form another Hurwitz quaternion.",
+   "jaccard": 0.938,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "November 0, 1999; 19 years ago (1999-11-00) (available at another location since 1995)Current status",
+   "train": "November 0, 1999; 19 years ago (1999-11-00)\u2039See TfD\u203a (available at another location since 1995)Current status",
+   "jaccard": 0.859,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Hannibal, son of Hamilcar Barca,a commonly known as Hanibaal (in Punic: Annobal, meaning \"Ba'al has given me grace\"; 247\u2013183 or 182 BC)b was a Carthaginian military commander and tactician who is popularly credited as one of the most talented commanders in history.",
+   "train": "Hannibal, son of Hamilcar Barca,a commonly known as Hannibal (in Punic: Annobal, meaning \"Ba'al has given me grace\"; 247\u2013183 or 182 BC)b was a Carthaginian military commander and tactician who is popularly credited as one of the most talented commanders in history.",
+   "jaccard": 0.964,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Video projectors utilize extremely small picture generation mechanisms, allowing for precision optics that far exceed the plastic fresnel lens' optical performance.",
+   "train": "Video projectors use extremely small picture generation mechanisms, allowing for precision optics that far exceed the plastic fresnel lens' optical performance.",
+   "jaccard": 0.912,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Stromboli (Sicilian: Str\u00f2mbuli, Greek: \u03a3\u03c4\u03c1\u03bf\u03b3\u03b3\u03cd\u03bb\u03b7 Strongul\u0113) is a small island in the Tyrrhenian Sea, off the north coast of Sicily, containing one of the three active volcanoes in Italy.",
+   "train": "Stromboli (Sicilian: Str\u00f2mbuli, Greek: \u03a3\u03c4\u03c1\u03bf\u03bd\u03b3\u03cd\u03bb\u03b7 Strongul\u0113) is a small island in the Tyrrhenian Sea, off the north coast of Sicily, containing one of the three active volcanoes in Italy.",
+   "jaccard": 0.942,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Koyraboro Senni (or Eastern Songhay, or Koroboro Senni, or Koyra Senni) is a variety of Songhai in Mali, spoken by about 400,000 people (as of 1999; number increasing) along Niger River from Gourma-Rharous, east of Timbuktu, through Bourem, Gao, and Ansongo to the Mali\u2013Niger border.",
+   "train": "Koyraboro Senni (or Eastern Songhay, or Koroboro Senni, or Koyra Senni) is a variety of Songhai in Mali, spoken by about 100,000 people (as of 2007; number increasing) along Niger River from Gourma-Rharous, east of Timbuktu, through Bourem, Gao, and Ansongo to the Mali\u2013Niger border.",
+   "jaccard": 0.898,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Censuses taken between 300\u2013400 CE showed over 50,000,000 people living in the combined eastern and western Roman empire.",
+   "train": "Censuses taken between 300\u2013400 CE showed over 50 million people living in the combined eastern and western Roman empire.",
+   "jaccard": 0.836,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Shortly after dawn on February 15, 2013, a superbolide meteor descended at over 55,000 kilometers per hour (34,000 mph) over the Ural Mountains, exploding at an altitude of 25\u201330 kilometers (16\u201319 mi)\u2039See TfD\u203a in a momentary flash as bright as the sun and generating a shock wave that injured over a ",
+   "train": "Shortly after dawn on February 15, 2013, a superbolide meteor descended at over 55,000 kilometers per hour (34,000 mph) over the Ural Mountains, exploding at an altitude of 25\u201330 kilometers (16\u201319 mi) in a momentary flash as bright as the sun and generating a shock wave that injured over a thousand ",
+   "jaccard": 0.952,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "A recent report demonstrates using close-packed fractal resonators to make the first wideband metamaterial invisibility cloak, at microwave frequencies.",
+   "train": "A recent report demonstrates using close-packed fractal resonators to make the first wideband metamaterial invisibility cloak, at microwaves.",
+   "jaccard": 0.912,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In the United States, bottled water often costs up to $3 per bottle, while a similar volume of tap water costs about $0.001In 1999, according to a NRDC study, U.S. consumers paid between 240 and 10,000 times more per unit volume for bottled water than for tap water.",
+   "train": "In the United States, bottled water often costs up to $3 per bottle, while a similar volume of tap water costs about $0.3 to $0.2 In 1999, according to a NRDC study, U.S. consumers paid between 240 and 10,000 times more per unit volume for bottled water than for tap water.",
+   "jaccard": 0.914,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 63.6
+}

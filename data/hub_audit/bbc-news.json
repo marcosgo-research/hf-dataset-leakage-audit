@@ -1,0 +1,393 @@
+{
+ "dataset": "bbc-news",
+ "hub_id": "SetFit/bbc-news",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 1225,
+ "n_test": 1000,
+ "n_train_raw": 1225,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 5,
+ "f_exact_same": 0.045,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.027,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 32,
+ "exact_leak": 45,
+ "exact_leak_frac": 0.045,
+ "exact_leak_same_label": 45,
+ "near_leak": 27,
+ "near_leak_frac": 0.027,
+ "near_leak_same_label": 27,
+ "any_leak_frac": 0.072,
+ "test_internal_dups": 26,
+ "control_recall": 0.98,
+ "leaked_test_idx": [
+  13,
+  32,
+  37,
+  43,
+  47,
+  57,
+  85,
+  103,
+  112,
+  128,
+  131,
+  152,
+  159,
+  161,
+  173,
+  247,
+  296,
+  301,
+  322,
+  352,
+  383,
+  391,
+  396,
+  398,
+  414,
+  419,
+  427,
+  435,
+  453,
+  459,
+  465,
+  471,
+  510,
+  519,
+  528,
+  541,
+  553,
+  556,
+  559,
+  591,
+  598,
+  605,
+  619,
+  623,
+  627,
+  662,
+  673,
+  679,
+  682,
+  690,
+  707,
+  727,
+  761,
+  787,
+  792,
+  793,
+  818,
+  856,
+  863,
+  871,
+  887,
+  893,
+  897,
+  903,
+  912,
+  921,
+  935,
+  950,
+  956,
+  979,
+  982,
+  988
+ ],
+ "leak_type": {
+  "13": "es",
+  "32": "ns",
+  "37": "ns",
+  "43": "es",
+  "47": "es",
+  "57": "ns",
+  "85": "es",
+  "103": "es",
+  "112": "es",
+  "128": "es",
+  "131": "es",
+  "152": "ns",
+  "159": "ns",
+  "161": "ns",
+  "173": "es",
+  "247": "es",
+  "296": "es",
+  "301": "es",
+  "322": "es",
+  "352": "ns",
+  "383": "ns",
+  "391": "es",
+  "396": "es",
+  "398": "es",
+  "414": "es",
+  "419": "es",
+  "427": "ns",
+  "435": "es",
+  "453": "ns",
+  "459": "ns",
+  "465": "es",
+  "471": "es",
+  "510": "es",
+  "519": "es",
+  "528": "ns",
+  "541": "es",
+  "553": "ns",
+  "556": "es",
+  "559": "ns",
+  "591": "es",
+  "598": "ns",
+  "605": "es",
+  "619": "es",
+  "623": "es",
+  "627": "ns",
+  "662": "es",
+  "673": "ns",
+  "679": "ns",
+  "682": "es",
+  "690": "es",
+  "707": "es",
+  "727": "es",
+  "761": "es",
+  "787": "ns",
+  "792": "ns",
+  "793": "es",
+  "818": "es",
+  "856": "es",
+  "863": "ns",
+  "871": "ns",
+  "887": "ns",
+  "893": "ns",
+  "897": "es",
+  "903": "es",
+  "912": "es",
+  "921": "es",
+  "935": "ns",
+  "950": "es",
+  "956": "ns",
+  "979": "es",
+  "982": "ns",
+  "988": "es"
+ },
+ "pairs": {
+  "32": [
+   821,
+   0.998
+  ],
+  "37": [
+   563,
+   0.999
+  ],
+  "57": [
+   276,
+   0.944
+  ],
+  "152": [
+   1092,
+   0.995
+  ],
+  "159": [
+   11,
+   0.974
+  ],
+  "161": [
+   941,
+   0.993
+  ],
+  "352": [
+   505,
+   0.997
+  ],
+  "383": [
+   894,
+   0.99
+  ],
+  "427": [
+   648,
+   0.867
+  ],
+  "453": [
+   455,
+   0.995
+  ],
+  "459": [
+   1024,
+   1.0
+  ],
+  "528": [
+   1018,
+   0.94
+  ],
+  "553": [
+   677,
+   0.994
+  ],
+  "559": [
+   343,
+   0.994
+  ],
+  "598": [
+   389,
+   0.987
+  ],
+  "627": [
+   592,
+   0.99
+  ],
+  "673": [
+   1139,
+   0.99
+  ],
+  "679": [
+   412,
+   0.996
+  ],
+  "787": [
+   145,
+   0.991
+  ],
+  "792": [
+   944,
+   0.985
+  ],
+  "863": [
+   282,
+   0.992
+  ],
+  "871": [
+   549,
+   0.972
+  ],
+  "887": [
+   727,
+   0.984
+  ],
+  "893": [
+   899,
+   0.997
+  ],
+  "935": [
+   606,
+   0.995
+  ],
+  "956": [
+   130,
+   0.979
+  ],
+  "982": [
+   577,
+   0.996
+  ]
+ },
+ "examples": [
+  {
+   "test": "sun offers processing by the hour sun microsystems has launched a pay-as-you-go service which will allow customers requiring huge computing power to rent it by the hour.  sun grid costs users $1 (53p) for an hour s worth of processing and storage power on systems maintained by sun. so-called grid co",
+   "train": "sun offers processing by the hour sun microsystems has launched a pay-as-you-go service which will allow customers requiring huge computing power to rent it by the hour.  sun grid costs users $1 (53p) for an hour s worth of processing and storage power on systems maintained by sun. so-called grid co",
+   "jaccard": 0.998,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "consumer concern over rfid tags consumers are very concerned about the use of radio frequency id (rfid) tags in shops  a survey says.  more than half of 2 000 people surveyed said they had privacy worries about the tags  which can be used to monitor stock on shelves or in warehouses. some consumer g",
+   "train": "concern over rfid tags consumers are very concerned about the use of radio frequency id (rfid) tags in shops  a survey says.  more than half of 2 000 people surveyed said they had privacy worries about the tags  which can be used to monitor stock on shelves or in warehouses. some consumer groups hav",
+   "jaccard": 0.999,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "housewives lift channel 4 ratings the debut of us television hit desperate housewives has helped lift channel 4 s january audience share by 12% compared to last year.  other successes such as celebrity big brother and the simpsons have enabled the broadcaster to surpass bbc two for the first month s",
+   "train": "housewives lift channel 4 ratings the debut of us television hit desperate housewives has helped lift channel 4 s january audience share by 12% compared to last year.  other successes such as celebrity big brother and the simpsons have enabled the broadcaster to surpass bbc2 for the first month sinc",
+   "jaccard": 0.944,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "uk heading wrong way  says howard tony blair has had the chance to tackle the problems facing britain and has failed  michael howard has said.   britain is heading in the wrong direction   the conservative leader said in his new year message. mr blair s government was a  bossy  interfering governmen",
+   "train": "uk heading wrong way - howard tony blair has had the chance to tackle the problems facing britain and has failed  michael howard has said.   britain is heading in the wrong direction   the conservative leader said in his new year message. mr blair s government was a  bossy  interfering government th",
+   "jaccard": 0.995,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "domain system scam fear a system to make it easier to create website addresses using alphabets like cyrillic could open a back door for scammers  a trade body has warned.  the internationalised domain names system has been a work in progress for years and has recently been approved by the internet e",
+   "train": "domain system opens door to scams a system to make it easier to create website addresses using alphabets like cyrillic could open a back door for scammers  a trade body has warned.  the internationalised domain names system has been a work in progress for years and has recently been approved by the ",
+   "jaccard": 0.974,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "ukip candidate suspended in probe eurosceptic party ukip have suspended a candidate for allegedly suggesting the criminally insane should be killed.  john houston  54  was due to stand in the east kilbride seat in lanarkshire at the next election. but he was suspended after his reported views  inclu",
+   "train": "ukip candidate suspended eurosceptic party ukip have suspended a candidate for allegedly suggesting the criminally insane should be killed.  john houston  54  was due to stand in the east kilbride seat in lanarkshire at the next election. but he was suspended after his reported views  including the ",
+   "jaccard": 0.993,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "jack cunningham to stand down veteran labour mp and former cabinet minister jack cunningham has said he will stand down at the next election.  one of the few blair-era ministers to serve under jim callaghan  he was given the agriculture portfolio when labour regained power in 1997. mr cunningham wen",
+   "train": "labour s cunningham to stand down veteran labour mp and former cabinet minister jack cunningham has said he will stand down at the next election.  one of the few blair-era ministers to serve under jim callaghan  he was given the agriculture portfolio when labour regained power in 1997. mr cunningham",
+   "jaccard": 0.997,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "day-lewis set for berlin honour actor daniel day-lewis is to be presented with an award for his career in film at the berlin film festival.  the 47-year-old  whose credits include his oscar-winning performance in my left foot  will be presented with the berlinale camera award on 15 february. the hon",
+   "train": "day-lewis set for berlin honour actor daniel day-lewis is to be presented with an award for his career in film at the berlin film festival.  the 47-year-old  whose credits include his oscar-winning performance in my left foot  will be presented with the berlinale camera award on 15 february. the hon",
+   "jaccard": 0.99,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "tories unveil quango blitz plans plans to abolish 162 quangos have been unveiled by the conservatives as part of their effort to show how government red tape can be cut.  six government units would also be scrapped under proposals which the tories say would save more than \u00a34.3bn. among the targets a",
+   "train": "tories unveil quango blitz plans plans to abolish 162 quangos have been unveiled by the conservatives as part of their effort to show how government red tape can be cut.  six government units would also be scrapped under proposals which the tories say would save more than \u00a34.3bn. among the targets a",
+   "jaccard": 0.867,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "wales win in rome wales secured their first away win in the rbs six nations for nearly four years with a six-try victory in rome.  tries from jonathan thomas  tom shanklin and martyn williams gave the visitors a 19-5 half-time advantage. luciano orquera did reply with one for italy but second-half e",
+   "train": "italy 8-38 wales wales secured their first away win in the rbs six nations for nearly four years with a six-try victory in rome.  tries from jonathan thomas  tom shanklin and martyn williams gave the visitors a 19-5 half-time advantage. luciano orquera did reply with one for italy but second-half ef",
+   "jaccard": 0.995,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "ds aims to touch gamers the mobile gaming industry is set to explode in 2005 with a number of high-profile devices offering a range of gaming and other features such as movie and music playback. market leader nintendo  however  is releasing a handheld console that it says will revolutionise the way ",
+   "train": "nintendo ds aims to touch gamers the mobile gaming industry is set to explode in 2005 with a number of high-profile devices offering a range of gaming and other features such as movie and music playback. market leader nintendo  however  is releasing a handheld console that it says will revolutionise",
+   "jaccard": 1.0,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "intel unveils laser breakthrough intel has said it has found a way to put a silicon-based laser on a chip  raising hopes of much faster networks.  scientists at intel have overcome a fundamental problem that before now has prevented silicon being used to generate and amplify laser light. the breakth",
+   "train": "intel unveils laser breakthrough intel has unveiled research that could mean data is soon being moved around chips at the speed of light.  scientists at intel have overcome a fundamental problem that before now has prevented silicon being used to generate and amplify laser light. the breakthrough sh",
+   "jaccard": 0.94,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "parry puts gerrard  above money  listen to the full interview on sport on five and the bbc sport website from 1900 gmt.  but parry  speaking exclusively to bbc sport  also admits gerrard  who has been constantly linked with chelsea  will have the final say on his future. he told bbc five live:  stev",
+   "train": "parry firm over gerrard listen to the full interview on sport on five and the bbc sport website from 1900 gmt.  but parry  speaking exclusively to bbc sport  also admits gerrard  who has been constantly linked with chelsea  will have the final say on his future. he told bbc five live:  steven is abo",
+   "jaccard": 0.994,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "jones files conte lawsuit marion jones has filed a lawsuit for defamation against balco boss victor conte following his allegations that he gave her performance-enhancing drugs.  the sydney olympic gold medallist says conte damaged her reputation and she is seeking $25m (\u00a313m) in the suit. conte  wh",
+   "train": "jones files lawsuit against conte marion jones has filed a lawsuit for defamation against balco boss victor conte following his allegations that he gave her performance-enhancing drugs.  the sydney olympic gold medallist says conte damaged her reputation and she is seeking $25m (\u00a313m) in the suit. c",
+   "jaccard": 0.994,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "berlin hails european cinema organisers say this year s berlin film festival  which opens on thursday with period epic man to man  will celebrate a revitalised european cinema.  of the 21 films in competition for the golden and silver bear awards  more than half are from europe with france particula",
+   "train": "berlin celebrates european cinema organisers say this year s berlin film festival  which opens on thursday with period epic man to man  will celebrate a revitalised european cinema.  of the 21 films in competition for the golden and silver bear awards  more than half are from europe with france part",
+   "jaccard": 0.987,
+   "test_label": 3,
+   "train_label": 3
+  }
+ ],
+ "seconds": 14.2
+}

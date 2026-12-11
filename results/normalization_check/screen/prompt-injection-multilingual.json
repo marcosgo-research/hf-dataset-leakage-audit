@@ -1,0 +1,38 @@
+{
+ "dataset": "prompt-injection-multilingual",
+ "hub_id": "rikka-snow/prompt-injection-multilingual",
+ "mode": "streaming",
+ "n_test": 1276,
+ "n_test_audit": 1276,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.8234906361976878,
+ "scripts": {
+  "LATIN": 0.8235,
+  "DEVANAGARI": 0.0592,
+  "THAI": 0.0528,
+  "HAN": 0.034,
+  "KANA": 0.0304,
+  "IDEOGRAPHIC": 0.0
+ },
+ "mark_share": 0.04916730205867009,
+ "mark_scripts": {
+  "DEVANAGARI": 4390,
+  "THAI": 1736
+ },
+ "top_marks": {
+  "U+0947 DEVANAGARI VOWEL SIGN E": 837,
+  "U+093E DEVANAGARI VOWEL SIGN AA": 815,
+  "U+094D DEVANAGARI SIGN VIRAMA": 677,
+  "U+0902 DEVANAGARI SIGN ANUSVARA": 465,
+  "U+093F DEVANAGARI VOWEL SIGN I": 429,
+  "U+0E48 THAI CHARACTER MAI EK": 346,
+  "U+094B DEVANAGARI VOWEL SIGN O": 291,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 266
+ },
+ "text_changed_share": 0.17476489028213166,
+ "n_exact_old": 2,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.007836990595611285,
+ "seconds": 9.3
+}

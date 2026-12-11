@@ -1,0 +1,144 @@
+{
+ "dataset": "nusaparagraphemotionclassification__mad",
+ "hub_id": "mteb/NusaParagraphEmotionClassification",
+ "config": "mad",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 999,
+ "n_test": 500,
+ "n_train_raw": 999,
+ "n_test_raw": 500,
+ "n_empty_test": 0,
+ "n_labels": 7,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.004,
+ "f_near_same": 0.016,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 0,
+ "exact_leak": 2,
+ "exact_leak_frac": 0.004,
+ "exact_leak_same_label": 0,
+ "near_leak": 8,
+ "near_leak_frac": 0.016,
+ "near_leak_same_label": 8,
+ "any_leak_frac": 0.02,
+ "test_internal_dups": 1,
+ "control_recall": 0.975,
+ "leaked_test_idx": [
+  10,
+  97,
+  116,
+  134,
+  214,
+  217,
+  238,
+  302,
+  476,
+  484
+ ],
+ "leak_type": {
+  "10": "ns",
+  "97": "ns",
+  "116": "ec",
+  "134": "ec",
+  "214": "ns",
+  "217": "ns",
+  "238": "ns",
+  "302": "ns",
+  "476": "ns",
+  "484": "ns"
+ },
+ "pairs": {
+  "10": [
+   740,
+   0.871
+  ],
+  "97": [
+   702,
+   0.807
+  ],
+  "214": [
+   857,
+   0.855
+  ],
+  "217": [
+   963,
+   0.87
+  ],
+  "238": [
+   344,
+   0.894
+  ],
+  "302": [
+   513,
+   0.952
+  ],
+  "476": [
+   745,
+   0.858
+  ],
+  "484": [
+   771,
+   0.853
+  ]
+ },
+ "examples": [
+  {
+   "test": "Toman ta' etarema bakto ngoddhi adaftar neng Universitas Negeri Surabaya (Unesa) rassana rentek ban seddhi sara. Todussa tada' pada, jha' sabellunna ngarep bisa akuliah edissa. Tape ta' saghampang ngen-angen, ettesanna malarat sara. Soal-soal se kodhu elakone maghimengngan baktona pakghun korang mon",
+   "train": "Bakto ngoddhi adaftar neng Universitas se la bannya' ekennal oreng enga' Universitas Negeri Surabaya (Unesa) rassana rentek ban seddhi sara. Todussa tada' pada, jha' sabellunna ngarep bisa akuliah edissa. Tape ta' saghampang ngen-angen, ettesanna malarat sara. Soal-soal se kodhu elakone maghimengnga",
+   "jaccard": 0.871,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Dhaddhi Panitia Pemilihan Kecamatan reya rassana senneng ban andi' kobassa kaangghuy malancar peleyan. Tape ta' ghampang se dhaddhiya bada pan-barampan ondhaghan se kodhu elebadhi. Keng mon la bisa ngesse'e soal ujiyan se bannya'en 75 soal ban bisa olle nilai 78 rassana senneng sara. Ghun kare noro'",
+   "train": "Senneng mon bisa Dhaddhi Panitia Pemilihan Kecamatan reya rassana senneng. Ngesse'e soal ujiyan se bannya'en 75 soal ban bisa olle nilai 78 rassana senneng sara. Ghun kare noro' ujian se bhakal dateng iya areya ujiyan lesan samacem tes wawancara. mon pas bisa lolos pole tamba bhunga bisa andi' kalak",
+   "jaccard": 0.807,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Amar Syamil, tang ana' sareyang se rembi' para' pasaan. Dapa' ka katerbi'enna kandunganna tang bini, engko' ta' nyaman ngakan, neser ajhellingaghi sake'en. Entar ka bidan dari ghulagghu pakghun mokka' settong ta' ghellem atamba. Bakto la sorop are, polana aeng tamone la para' tada'a aherra eroju' ka",
+   "train": "Ebakto bine la molae ke'-sake'an polana dapa' ka katerbi'enna kandunganna. Engko' ta' nyaman ngakan, neser ajhellingaghi sake'en. Entar ka bidan dari ghulagghu pakghun mokka' settong ta' ghellem atamba. Bakto la sorop are, polana aeng tamone la para' tada'a aherra eroju' ka roma sake' andi'en dokter",
+   "jaccard": 0.855,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Dhaddhi tokang toles se ekennal bannya' oreng ban bisa nyombhang pekkeran reya tang arepbhan. Se paleng ekaterro reya tang tolesan kalowar kalaban bacaan Kompas. Engko' terro sara dhaddhiya tokang toles se tolesanna bisa terbi' e koran Kompas otaba Jawapos. Tape rassna berra' polana tang pangataowan",
+   "train": "Se paleng ekaterro reya tang tolesan kalowar kalaban bacaan Kompas.  Engko' terro sara dhaddhiya tokang toles se tolesanna bisa terbi' e koran Kompas otaba Jawapos. Tape rassna berra' polana tang pangataowan ghi' jhau dari oca' penter. engko' ghun andi' pangaterro tape saengan se penter reya bannya'",
+   "jaccard": 0.87,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Engko' ta' bisa mabhunga kake kastana tada' pada. Ba'en menta tase' mon engko' kobassa pagghun ebaghi. Tape engko' coma reng lake' se ta' andi' apa, se bada ghun cinta se raja. Ba'en aherra nyenggha polana engko' ta' bisa noro'e apa se ekaterro reng towana. Iya engko' ehlas, polana engko' tao kabada",
+   "train": "Saporaaghi engko' ta' bisa mabhunga kake. Ba'en menta tase' mon engko' kobassa pagghun ebaghi. Tape engko' coma reng lake' se ta' andi' apa, se bada ghun cinta se raja. Ba'en aherra nyenggha polana engko' ta' bisa noro'e apa se ekaterro reng towana. Iya engko' ehlas, polana engko' tao kabada'anna en",
+   "jaccard": 0.894,
+   "test_label": 2,
+   "train_label": 2
+  },
+  {
+   "test": "Mon mare akabin reya kake bhakal tao rassana odi' se saongghunna. odi' se bhakal ngeba kita ka kadhibasaan ban lebbi tengate kaangghuy atengka pola. Jha' sampe' mon la andi' bini atengka pagghun enga' ghi' lanceng, areya se bhakal masossa odi'. Andi' bini reya pang-ghampang malarat, taghantong da're",
+   "train": "Akabin reya kake bhakal tao rassana odi' se saongghunna. odi' se bhakal ngeba kita ka kadhibasaan ban lebbi tengate kaangghuy atengka pola. Jha' sampe' mon la andi' bini atengka pagghun enga' ghi' lanceng, areya se bhakal masossa odi'. Andi' bini reya pang-ghampang malarat, taghantong da'remma kita ",
+   "jaccard": 0.952,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Pangalaman se amanfaat lebbi argha etembhang pangalaman neng-sennengngan. Saongghunna mon acaca pangalaman dhala bhingung sedimma se ekacaca'a sakeng bannya'en pangalaman se elebadhi. Tape mon epekker bada settong pangalaman se paleng ekaenga' iya areya bakto engko' bisa along-polong ban oreng-oreng",
+   "train": "Saongghunna mon acaca pangalaman dhala bhingung sedimma se ekacaca'a sakeng bannya'en pangalaman se elebadhi. Tape mon epekker bada settong pangalaman se paleng ekaenga' iya areya bakto engko' bisa along-polong ban oreng-oreng raja polana noro' Organisasi ban bisa semma' kalaban oreng penter. Pangal",
+   "jaccard": 0.858,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "Tang ana' sake' tipes bakto epareksa e laboratorium koca'en dokter sake' tipes, me' bisa karo jha' ghi' kana' la ekenneng tipes. Engko' seddhi sara ban adhu'a' ta' bu-ambu ka Allah ma'le dhuli eparenge baras. Aherra edalem du'a' ghella' engko' anadar mon tang ana' baras emelleyaghina in-mainan. Bakt",
+   "train": "Bakto tang ana' sake' engko' seddhi sara ban adhu'a' ta' bu-ambu ka Allah ma'le dhuli eparenge baras. Aherra edalem du'a' ghella' engko' anadar mon tang ana' baras emelleyaghina in-mainan. Bakto mole dari romasake' aherra engko' mangkat melle in-mainan pasa dhuli mole. Teppa' bakto tang ana' jhagha ",
+   "jaccard": 0.853,
+   "test_label": 5,
+   "train_label": 5
+  }
+ ],
+ "seconds": 8.5
+}

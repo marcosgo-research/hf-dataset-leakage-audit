@@ -1,0 +1,22 @@
+{
+ "dataset": "hate_speech_slovak",
+ "hub_id": "TUKE-KEMT/hate_speech_slovak",
+ "mode": "streaming",
+ "n_test": 1319,
+ "n_test_audit": 1319,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999894806601938,
+ "scripts": {
+  "LATIN": 1.0,
+  "CARON": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 47,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 47,
+ "any_leak_frac_audit": 0.04927975739196361,
+ "seconds": 10.1
+}

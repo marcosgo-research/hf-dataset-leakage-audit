@@ -1,0 +1,25 @@
+{
+ "dataset": "books",
+ "hub_id": "waashk/books",
+ "mode": "streaming",
+ "n_test": 33594,
+ "n_test_audit": 33594,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9999917833111927,
+ "scripts": {
+  "LATIN": 1.0,
+  "ARABIC": 0.0,
+  "CYRILLIC": 0.0,
+  "GREEK": 0.0,
+  "HANGUL": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 33594,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 33594,
+ "any_leak_frac_audit": 1.0,
+ "seconds": 40.3
+}

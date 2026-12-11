@@ -1,0 +1,22 @@
+{
+ "dataset": "clue__tnews",
+ "hub_id": "clue/clue",
+ "mode": "streaming",
+ "n_test": 10000,
+ "n_test_audit": 10000,
+ "dominant_script": "HAN",
+ "dominant_script_share": 0.9742797718333642,
+ "scripts": {
+  "HAN": 0.9743,
+  "LATIN": 0.0257
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 1111,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 1111,
+ "any_leak_frac_audit": 0.1125,
+ "seconds": 10.1
+}

@@ -1,0 +1,37 @@
+{
+ "dataset": "offenseval_dravidian__kannada",
+ "hub_id": "community-datasets/offenseval_dravidian",
+ "mode": "streaming",
+ "n_test": 777,
+ "n_test_audit": 777,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.7943023854470568,
+ "scripts": {
+  "LATIN": 0.7943,
+  "KANNADA": 0.205,
+  "MALAYALAM": 0.0004,
+  "TELUGU": 0.0002
+ },
+ "mark_share": 0.1245144325584175,
+ "mark_scripts": {
+  "KANNADA": 4154,
+  "MALAYALAM": 8,
+  "TELUGU": 5
+ },
+ "top_marks": {
+  "U+0CCD KANNADA SIGN VIRAMA": 1198,
+  "U+0CBF KANNADA VOWEL SIGN I": 755,
+  "U+0CBE KANNADA VOWEL SIGN AA": 476,
+  "U+0CC1 KANNADA VOWEL SIGN U": 463,
+  "U+0CC6 KANNADA VOWEL SIGN E": 406,
+  "U+0C82 KANNADA SIGN ANUSVARA": 246,
+  "U+0CC7 KANNADA VOWEL SIGN EE": 147,
+  "U+0CCB KANNADA VOWEL SIGN OO": 136
+ },
+ "text_changed_share": 0.25611325611325614,
+ "n_exact_old": 65,
+ "exact_changed_share": 0.2923076923076923,
+ "exact_leak_audit": 65,
+ "any_leak_frac_audit": 0.09009009009009009,
+ "seconds": 8.1
+}

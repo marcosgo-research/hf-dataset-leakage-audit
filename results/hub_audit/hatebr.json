@@ -1,0 +1,77 @@
+{
+ "dataset": "hatebr",
+ "hub_id": "MTEB-BR/HateBR",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 5600,
+ "n_test": 1400,
+ "n_train_raw": 5600,
+ "n_test_raw": 1400,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0007142857142857143,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.002142857142857143,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 1,
+ "exact_leak": 1,
+ "exact_leak_frac": 0.0007142857142857143,
+ "exact_leak_same_label": 1,
+ "near_leak": 3,
+ "near_leak_frac": 0.002142857142857143,
+ "near_leak_same_label": 3,
+ "any_leak_frac": 0.002857142857142857,
+ "test_internal_dups": 0,
+ "control_recall": 0.89,
+ "leaked_test_idx": [
+  332,
+  554,
+  942,
+  1181
+ ],
+ "leak_type": {
+  "332": "ns",
+  "554": "es",
+  "942": "ns",
+  "1181": "ns"
+ },
+ "pairs": {
+  "332": [
+   5539,
+   0.826
+  ],
+  "942": [
+   203,
+   0.808
+  ],
+  "1181": [
+   4944,
+   0.875
+  ]
+ },
+ "examples": [
+  {
+   "test": "\ud83d\udc4f\ud83d\udc4f\ud83d\udc4f\ud83d\udc4ftr\u00eas mulheres maravilhosas. \ud83d\ude4c\ud83d\ude4c\ud83d\ude4c\ud83d\ude4c\ud83d\ude4c",
+   "train": "As mulheres maravilhosas. \u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\ud83d\udc4f\ud83d\udc4f\ud83d\udc4f",
+   "jaccard": 0.826,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Ei Bolsonaro vai tomar no c...",
+   "train": "Eu Bolsonaro, vai tomar no cu",
+   "jaccard": 0.808,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Essa globo lixo n\u00e3o cansa de passar vergonha!!",
+   "train": "globo lixo n\u00e3o cansa de passar vergonha",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 9.5
+}

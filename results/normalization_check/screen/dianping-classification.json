@@ -1,0 +1,25 @@
+{
+ "dataset": "dianping-classification",
+ "hub_id": "zm-hf/dianping-classification",
+ "mode": "streaming",
+ "n_test": 5016,
+ "n_test_audit": 5016,
+ "dominant_script": "HAN",
+ "dominant_script_share": 0.9705319802666423,
+ "scripts": {
+  "HAN": 0.9705,
+  "LATIN": 0.029,
+  "KANA": 0.0004,
+  "CARON": 0.0,
+  "GENERIC": 0.0
+ },
+ "mark_share": 0.0,
+ "mark_scripts": {},
+ "top_marks": {},
+ "text_changed_share": 0.0,
+ "n_exact_old": 0,
+ "exact_changed_share": null,
+ "exact_leak_audit": 0,
+ "any_leak_frac_audit": 0.0,
+ "seconds": 12.4
+}

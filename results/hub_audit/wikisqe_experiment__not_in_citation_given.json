@@ -1,0 +1,487 @@
+{
+ "dataset": "wikisqe_experiment__not_in_citation_given",
+ "hub_id": "ando55/WikiSQE_experiment",
+ "config": "not in citation given",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 68554,
+ "n_test": 1000,
+ "n_train_raw": 68554,
+ "n_test_raw": 1000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.022,
+ "f_exact_conflict": 0.001,
+ "f_near_same": 0.05,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 853,
+ "exact_leak": 23,
+ "exact_leak_frac": 0.023,
+ "exact_leak_same_label": 22,
+ "near_leak": 50,
+ "near_leak_frac": 0.05,
+ "near_leak_same_label": 50,
+ "any_leak_frac": 0.073,
+ "test_internal_dups": 0,
+ "control_recall": 0.91,
+ "leaked_test_idx": [
+  16,
+  50,
+  54,
+  72,
+  73,
+  85,
+  91,
+  112,
+  129,
+  141,
+  152,
+  155,
+  165,
+  186,
+  192,
+  214,
+  216,
+  221,
+  234,
+  244,
+  252,
+  260,
+  271,
+  290,
+  293,
+  301,
+  304,
+  316,
+  317,
+  320,
+  336,
+  342,
+  343,
+  359,
+  360,
+  361,
+  398,
+  404,
+  415,
+  459,
+  481,
+  490,
+  498,
+  509,
+  530,
+  543,
+  609,
+  617,
+  644,
+  656,
+  667,
+  684,
+  700,
+  701,
+  702,
+  716,
+  728,
+  759,
+  789,
+  808,
+  815,
+  816,
+  824,
+  837,
+  847,
+  873,
+  885,
+  894,
+  897,
+  907,
+  934,
+  942,
+  991
+ ],
+ "leak_type": {
+  "16": "ns",
+  "50": "ns",
+  "54": "ns",
+  "72": "ns",
+  "73": "ns",
+  "85": "es",
+  "91": "ns",
+  "112": "ns",
+  "129": "ns",
+  "141": "ns",
+  "152": "ns",
+  "155": "es",
+  "165": "ns",
+  "186": "ns",
+  "192": "ns",
+  "214": "es",
+  "216": "es",
+  "221": "es",
+  "234": "es",
+  "244": "ns",
+  "252": "ns",
+  "260": "es",
+  "271": "es",
+  "290": "ns",
+  "293": "ns",
+  "301": "ns",
+  "304": "ns",
+  "316": "es",
+  "317": "ns",
+  "320": "ns",
+  "336": "ns",
+  "342": "es",
+  "343": "ns",
+  "359": "ns",
+  "360": "es",
+  "361": "es",
+  "398": "ns",
+  "404": "ns",
+  "415": "ec",
+  "459": "ns",
+  "481": "ns",
+  "490": "es",
+  "498": "ns",
+  "509": "ns",
+  "530": "ns",
+  "543": "es",
+  "609": "ns",
+  "617": "ns",
+  "644": "ns",
+  "656": "es",
+  "667": "ns",
+  "684": "ns",
+  "700": "es",
+  "701": "es",
+  "702": "ns",
+  "716": "es",
+  "728": "ns",
+  "759": "ns",
+  "789": "ns",
+  "808": "es",
+  "815": "ns",
+  "816": "ns",
+  "824": "es",
+  "837": "ns",
+  "847": "es",
+  "873": "ns",
+  "885": "ns",
+  "894": "ns",
+  "897": "ns",
+  "907": "ns",
+  "934": "ns",
+  "942": "es",
+  "991": "ns"
+ },
+ "pairs": {
+  "16": [
+   44792,
+   0.977
+  ],
+  "50": [
+   48334,
+   0.963
+  ],
+  "54": [
+   6505,
+   0.954
+  ],
+  "72": [
+   11906,
+   0.918
+  ],
+  "73": [
+   16174,
+   0.901
+  ],
+  "91": [
+   57053,
+   0.978
+  ],
+  "112": [
+   63701,
+   0.921
+  ],
+  "129": [
+   5395,
+   0.901
+  ],
+  "141": [
+   15924,
+   0.891
+  ],
+  "152": [
+   106,
+   0.875
+  ],
+  "165": [
+   516,
+   0.894
+  ],
+  "186": [
+   35853,
+   0.966
+  ],
+  "192": [
+   24747,
+   0.924
+  ],
+  "244": [
+   54665,
+   0.878
+  ],
+  "252": [
+   41088,
+   0.881
+  ],
+  "290": [
+   31478,
+   0.883
+  ],
+  "293": [
+   22316,
+   0.84
+  ],
+  "301": [
+   38377,
+   0.946
+  ],
+  "304": [
+   39900,
+   0.851
+  ],
+  "317": [
+   28536,
+   0.935
+  ],
+  "320": [
+   3600,
+   0.965
+  ],
+  "336": [
+   4641,
+   0.961
+  ],
+  "343": [
+   26976,
+   0.904
+  ],
+  "359": [
+   41880,
+   0.828
+  ],
+  "398": [
+   58351,
+   0.979
+  ],
+  "404": [
+   54135,
+   0.826
+  ],
+  "459": [
+   65246,
+   0.857
+  ],
+  "481": [
+   8334,
+   0.939
+  ],
+  "498": [
+   52155,
+   0.939
+  ],
+  "509": [
+   60322,
+   0.918
+  ],
+  "530": [
+   44781,
+   0.851
+  ],
+  "609": [
+   57241,
+   0.957
+  ],
+  "617": [
+   3148,
+   0.905
+  ],
+  "644": [
+   170,
+   0.882
+  ],
+  "667": [
+   64507,
+   0.932
+  ],
+  "684": [
+   4124,
+   0.927
+  ],
+  "702": [
+   30738,
+   0.833
+  ],
+  "728": [
+   32576,
+   0.833
+  ],
+  "759": [
+   1725,
+   0.906
+  ],
+  "789": [
+   58351,
+   0.985
+  ],
+  "815": [
+   4735,
+   0.898
+  ],
+  "816": [
+   28615,
+   0.868
+  ],
+  "837": [
+   24601,
+   0.99
+  ],
+  "873": [
+   11938,
+   0.934
+  ],
+  "885": [
+   28974,
+   0.891
+  ],
+  "894": [
+   58291,
+   0.929
+  ],
+  "897": [
+   52552,
+   0.906
+  ],
+  "907": [
+   11805,
+   0.828
+  ],
+  "934": [
+   25604,
+   0.835
+  ],
+  "991": [
+   27084,
+   0.969
+  ]
+ },
+ "examples": [
+  {
+   "test": "The Los Angeles Times' Betsy Sharkey gave the film a lighter review, saying that \" strengths do not serve him, and the movie, as well...also Worthington is there to give a strong performance aswell.\" A.O. Scott of the New York Times said the film has \"a brute integrity lacking in some of the other s",
+   "train": "The Los Angeles Times' Betsy Sharkey gave the film a lighter review, saying that \" strengths do not serve him, and the movie, as well...also Worthington is there to give a strong performance aswell.\" A.O. Scott of the New York Times said the film has \"a brute integrity lacking in some of the other s",
+   "jaccard": 0.977,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "However, neither the theoretical values of all legal positions, nor the balanced rules used by the professional gomoku players have been solved yet, so the topic of gomoku artificial intelligence is still a challenge for computer scientists, such as the problem on how to improve the gomoku algorithm",
+   "train": "However, neither the theoretical values of all legal positions, nor the balanced rules used by the professional gomoku players have been solved yet, so the topic of gomoku artificial intelligence is still a great challenge for computer scientists, such as the problem on how to improve the gomoku alg",
+   "jaccard": 0.963,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Fury has played in several well known bands, such as Rogue Male, Lords of the New Church, Kill City Dragons, Vain, The Dogs D'Amour and Sham 69 amongst others.",
+   "train": "Danny has played in several well known bands, such as Rogue Male, Lords of the New Church, Kill City Dragons, Vain, The Dogs D\u2019amour and Sham 69 amongst others.",
+   "jaccard": 0.954,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Other significant historical antecedents of series elements include Hadrian's Wall (which becomes Martin's Wall), the Mongol hordes (the Dothraki), Icelandic sagas of the Viking Age (the Ironborn), Ancient Egypt and the Barbary Coast (Slaver's Bay), Byzantine Greek fire (\"wildfire\"), Damascus steel ",
+   "train": "Other significant historical antecedents of series elements include Hadrian's Wall (which becomes Martin's Wall), the Mongol hordes (the Dothraki), Icelandic sagas of the Viking Age (the Ironborn), Ancient Egypt and the Barbary Coast (Slaver's Bay), Byzantine Greek fire (\"wildfire\"), Damascus steel ",
+   "jaccard": 0.918,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Special districts, also known as special district governments or special-purpose districts in the United States are independent, special-purpose governmental units that exist separately from, and with substantial administrative and fiscal independence from, general purpose local governments such as ",
+   "train": "Special districts, also known as special service districts, special district governments, limited purpose entities, or special-purpose districts in the United States are independent, special-purpose governmental units that exist separately from, and with substantial administrative and fiscal indepen",
+   "jaccard": 0.901,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Seoul Metropolitan Subway75px225pxLine 2OverviewNative name\uc218\ub3c4\uad8c \uc804\ucca0Sudogwon JeoncheolOwnerGovernment of South Korea, Seoul Metropolitan Government, Incheon Metropolitan City, Bucheon City, Uijeongbu City, Yongin City and private companiesLocaleSeoul Capital AreaTransit typeRapid transit, Commuter rail",
+   "train": "Seoul Metropolitan Subway75px225pxLine 2OverviewNative name\uc218\ub3c4\uad8c \uc804\ucca0Sudogwon JeoncheolOwnerGovernment of South Korea, Seoul Metropolitan Government, Incheon Metropolitan City, Bucheon City, Uijeongbu City, Yongin City and private companiesLocaleSeoul Capital AreaTransit typeRapid transit, Commuter rail",
+   "jaccard": 0.978,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In the 2016 film La La Land, as Ryan Gosling's character tries to persuade Emma Stone that jazz is not \"relaxing\", saying, \"Sidney Bechet shot somebody because they told him he'd played a wrong note, that's hardly relaxing.\"",
+   "train": "Bechet is mentioned in the 2016 film La La Land, as Ryan Gosling's character tries to persuade Emma Stone that jazz is not 'relaxing', saying, \"Sidney Bechet shot somebody because they told him he'd played a wrong note, that's hardly relaxing.\"",
+   "jaccard": 0.921,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Born and raised in Southern California, Sanberg went to Anaheim's Servite High School and earned his B.A., Magna Cum Laude, in Government from Harvard University.",
+   "train": "Born and raised in Southern California, Sanberg went to the Anaheim Servite High School and earned his B.A., Magna Cum Laude, in Government from Harvard University.",
+   "jaccard": 0.901,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "After significant setbacks for the group during the latter stages of the coalition forces' presence in Iraq, by late 2012 it was thought to have renewed its strength and to have more than doubled the number of its members to about 2,500, and since its formation in April 2013, ISIL grew rapidly in st",
+   "train": "After significant setbacks for the group during the latter stages of the coalition forces' presence in Iraq, by late 2012 it was thought to have renewed its strength and more than doubled the number of its members to about 2,500, and since its formation in April 2013, ISIS has grown rapidly in stren",
+   "jaccard": 0.891,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "McCoy married Mary McCoy in 1985 and the couple have three children: Casey, Molly, and Reilly.",
+   "train": "McCoy married Mary McCoy in 1985 and the couple has three children: Casey, Molly, and Reilly.",
+   "jaccard": 0.875,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "He once commended Awareness Center founder and director Vicki Polin for creating her list of offenders, but later resigned from the Center's advisory board, saying \"I wasn't satisfied with the threshold of verification. There are people who've been victimized and others who've been subject to false ",
+   "train": "He once commended the Awareness Center's founder and director for creating her list of offenders, but later resigned from the Center's advisory board, saying \"I wasn't satisfied with the threshold of verification. There are people who've been victimized and others who've been subject to false report",
+   "jaccard": 0.894,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "A payload of 30 to 120 kg could be carried on parabolic with apogees between 440 km (270 mi) (Dragon 2B) and 4560 km (340 mi)(Dragon III) The Dragon was built in several versions including the Dragon-2B, and Dragon-3, Dragons have been launched from And\u00f8ya, Norway; Biscarrosse, France; Dumont d'Urvi",
+   "train": "A payload of 30 to 120 kg could be carried on parabolic with apogees between 440 km (270 mi) (Dragon 2B) and 4560 km (340 mi)(Dragon III) The Dragon was built in several versions including the Dragon-2B, and Dragon-3, Dragons have been launched from And\u00f8ya, Norway; Biscarrosse, France; Dumont d'Urvi",
+   "jaccard": 0.966,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "The Black Edition has a new 12 MP sensor that can capture 4K UHD digital video at 15 fps, 2.7K video at 30 fps, 1440p at 48 fps, 1080p at 60 fps, 960p at 100 fps, 720p at 120 fps and WVGA at 240 fps.",
+   "train": "The Black Edition has a new 12 MP sensor that can capture 4K UHD digital video at 15 fps, 2.7K video at 30 fps, 1440p at 48 fps, 1080p at 60fps, 960p at 100fps, 720p at 120 fps and WVGA at 240 fps.",
+   "jaccard": 0.924,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "In 1960, Kane won The Observer Mace, speaking with Mary O'Neill and representing Cardiff University.",
+   "train": "In 1960, he won The Observer Mace, speaking with Mary O'Neill and representing Cardiff University.",
+   "jaccard": 0.878,
+   "test_label": 1,
+   "train_label": 1
+  },
+  {
+   "test": "Between 2007 and 2008 in order to dispense with the increasingly unreliable SNCB Class 11 locomotives on the Amsterdam-Brussels services, NS Hispeed introduced twelve Bombardier Traxx F140 MS electric locomotives hired from Angel Trains, numbered in the range E186 111 to E186 122.",
+   "train": "Between 2007 and 2008 in order to dispense with the increasingly unreliable SNCB Class 11 locomotives on the Amsterdam-Brussels services, NS Hispeed introduced twelve Bombardier Traxx F140 MS electric locomotives hired from Angel Trains, numbered in the range E186 111 to E186 122, augmented from 201",
+   "jaccard": 0.881,
+   "test_label": 1,
+   "train_label": 1
+  }
+ ],
+ "seconds": 47.7
+}

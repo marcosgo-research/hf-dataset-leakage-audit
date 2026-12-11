@@ -1,0 +1,49 @@
+{
+ "dataset": "subj",
+ "hub_id": "SetFit/subj",
+ "config": null,
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 8000,
+ "n_test": 2000,
+ "n_train_raw": 8000,
+ "n_test_raw": 2000,
+ "n_empty_test": 0,
+ "n_labels": 2,
+ "f_exact_same": 0.0,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0005,
+ "f_near_conflict": 0.0,
+ "train_internal_dups": 2,
+ "exact_leak": 0,
+ "exact_leak_frac": 0.0,
+ "exact_leak_same_label": 0,
+ "near_leak": 1,
+ "near_leak_frac": 0.0005,
+ "near_leak_same_label": 1,
+ "any_leak_frac": 0.0005,
+ "test_internal_dups": 0,
+ "control_recall": 0.87,
+ "leaked_test_idx": [
+  493
+ ],
+ "leak_type": {
+  "493": "ns"
+ },
+ "pairs": {
+  "493": [
+   7125,
+   0.829
+  ]
+ },
+ "examples": [
+  {
+   "test": "in this debut short , meeper valiantly tries to warn the patrons of the ale-e-inn , an intergalactic watering hole with its own constellation of stars , of impending danger only to find himself face to face with the toughest creatures in the universe .",
+   "train": "in this debut short , meeper valiantly tries to warn the patrons of the ale-e-inn ( an intergalactic watering hole with its own constellation of stars ) of impending danger , only to find himself face-to-face with the most fearsome creatures in the galaxy .",
+   "jaccard": 0.829,
+   "test_label": 0,
+   "train_label": 0
+  }
+ ],
+ "seconds": 8.8
+}

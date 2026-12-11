@@ -1,0 +1,269 @@
+{
+ "dataset": "osdg__2024-01-01",
+ "hub_id": "albertmartinez/OSDG",
+ "config": "2024-01-01",
+ "train_split": "train",
+ "test_split": "test",
+ "n_train": 29844,
+ "n_test": 12791,
+ "n_train_raw": 29844,
+ "n_test_raw": 12791,
+ "n_empty_test": 0,
+ "n_labels": 16,
+ "f_exact_same": 0.00031271988116644513,
+ "f_exact_conflict": 0.0,
+ "f_near_same": 0.0014854194355406144,
+ "f_near_conflict": 7.817997029161128e-05,
+ "train_internal_dups": 2,
+ "exact_leak": 4,
+ "exact_leak_frac": 0.00031271988116644513,
+ "exact_leak_same_label": 4,
+ "near_leak": 20,
+ "near_leak_frac": 0.0015635994058322258,
+ "near_leak_same_label": 19,
+ "any_leak_frac": 0.001876319286998671,
+ "test_internal_dups": 0,
+ "control_recall": 0.97,
+ "leaked_test_idx": [
+  600,
+  924,
+  1018,
+  1095,
+  1273,
+  1852,
+  1946,
+  1966,
+  1984,
+  3054,
+  5147,
+  5444,
+  5638,
+  6153,
+  6734,
+  7283,
+  8311,
+  8324,
+  9182,
+  9207,
+  9331,
+  9561,
+  11019,
+  11805
+ ],
+ "leak_type": {
+  "600": "ns",
+  "924": "es",
+  "1018": "es",
+  "1095": "ns",
+  "1273": "ns",
+  "1852": "ns",
+  "1946": "ns",
+  "1966": "nc",
+  "1984": "ns",
+  "3054": "ns",
+  "5147": "ns",
+  "5444": "ns",
+  "5638": "ns",
+  "6153": "ns",
+  "6734": "ns",
+  "7283": "ns",
+  "8311": "ns",
+  "8324": "ns",
+  "9182": "es",
+  "9207": "es",
+  "9331": "ns",
+  "9561": "ns",
+  "11019": "ns",
+  "11805": "ns"
+ },
+ "pairs": {
+  "600": [
+   1901,
+   0.984
+  ],
+  "1095": [
+   4371,
+   0.873
+  ],
+  "1273": [
+   22466,
+   0.956
+  ],
+  "1852": [
+   6335,
+   0.877
+  ],
+  "1946": [
+   16360,
+   0.954
+  ],
+  "1966": [
+   16718,
+   0.991
+  ],
+  "1984": [
+   21054,
+   0.829
+  ],
+  "3054": [
+   10628,
+   0.918
+  ],
+  "5147": [
+   10927,
+   0.965
+  ],
+  "5444": [
+   2904,
+   0.838
+  ],
+  "5638": [
+   3021,
+   0.962
+  ],
+  "6153": [
+   675,
+   0.958
+  ],
+  "6734": [
+   24983,
+   0.941
+  ],
+  "7283": [
+   9229,
+   0.83
+  ],
+  "8311": [
+   20091,
+   0.962
+  ],
+  "8324": [
+   17141,
+   0.885
+  ],
+  "9331": [
+   13566,
+   0.813
+  ],
+  "9561": [
+   26057,
+   0.984
+  ],
+  "11019": [
+   15986,
+   0.993
+  ],
+  "11805": [
+   13347,
+   0.924
+  ]
+ },
+ "examples": [
+  {
+   "test": "Arms control treaties are necessary to reduce the large stockpiles of the nuclear weapons that constitute one of the biggest dangers to the world. However, an impactful treaty hinges on effective inspection exercises to verify the participants' compliance to the treaty terms. Such procedures would r",
+   "train": "Arms control treaties are necessary to reduce the large stockpiles of the nuclear weapons that constitute one of the biggest dangers to the world. However, an impactful treaty hinges on effective inspection exercises to verify the participants' compliance to the treaty terms. Such procedures would r",
+   "jaccard": 0.984,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "Despite the importance of M&E, however, the Global Environment Facility (GEF), for example, has noted that though billions of dollars have been spent on biodiversity mainstreaming outcomes, there is very little robust, credible evidence on the efficacy of these actions (Huntley and Redford, 2014). O",
+   "train": "Despite the importance of M&E, however, the Global Environment Facility (GEF), for example, has noted that though billions of dollars have been spent on biodiversity mainstreaming outcomes, there is very little robust, credible evidence on the efficacy of these actions (Huntley and Redford, 2014). O",
+   "jaccard": 0.873,
+   "test_label": 14,
+   "train_label": 14
+  },
+  {
+   "test": "The \u2018Transfers to SECTOR\u2019 numbers reported here include estimations for management and enforcement expenditures, where missing. World\u2019s total values of production for catch and aquacullure were sourced from the FAO Yearbook, Fishery and Aquaculture Statistics, 2015. Both numbers have been corrected ",
+   "train": "The \u2018Transfers to SECTOR\u2019 numbers reported here include estimations for management and enforcement expenditures, where missing. World\u2019s total values of production for catch and aquaculture were sourced from the FAO Yearbook, Fishery and Aquaculture Statistics, 2015. Both numbers have been corrected ",
+   "jaccard": 0.956,
+   "test_label": 13,
+   "train_label": 13
+  },
+  {
+   "test": "This chapter illustrates some of the initiatives that ITU participated in and launched that are of relevance to this category. The most debated issues were public-private partnerships as models for implementing broadband networks, the application of lessons from Moore's law in order to promote broad",
+   "train": "This chapter illustrates some of the initiatives that ITU participated in and launched of relevance to this category. The most debated issues were: public private partnership (PPP) as model for implementing broadband networks, the application of lessons from Moore's law in order to promote broadband",
+   "jaccard": 0.877,
+   "test_label": 8,
+   "train_label": 8
+  },
+  {
+   "test": "Editors' introduction to The Cambridge Companion to Public Law. The Cambridge Companion to Public Law examines key themes, debates and issues in contemporary public law. The book identifies and draws out five key themes: the notions of government and the state, the place of the state and public law ",
+   "train": "Book synopsis:     The Cambridge Companion to Public Law examines key themes, debates and issues in contemporary public law. The book identifies and draws out five key themes: the notions of government and the state, the place of the state and public law in the world at large, relationships between ",
+   "jaccard": 0.954,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "The OECD is also at the forefront of efforts to understand and to help governments respond to new developments and concerns, such as corporate governance, the information economy and the challenges of an ageing population. The Organisation provides a setting where governments can compare policy expe",
+   "train": "The OECD is also at the forefront of efforts to understand and to help governments respond to new developments and concerns, such as corporate governance, the information economy and the challenges of an ageing population. The Organisation provides a setting where governments can compare policy expe",
+   "jaccard": 0.991,
+   "test_label": 3,
+   "train_label": 5
+  },
+  {
+   "test": "The country teams led the country analyses, interacted with the local policy committees and wrote their respective country reports. At the end of that month the regional team provided the methodology and held an intensive training workshop in Accra for the local teams. A visit to each country follow",
+   "train": "The country teams led the country analyses, interacted with the local policy committees and wrote their respective country reports. A visit to each country followed in August. In the following months the regional and country teams carried out the analyses and presented the preliminary results of the",
+   "jaccard": 0.829,
+   "test_label": 0,
+   "train_label": 0
+  },
+  {
+   "test": "Why has the EU\u2019s promotion of Rule of Law (RoL) triggered different and largely surface-thin reforms across countries subject to a similar frame of enlargement in the Western Balkans (WB)? We hypothesize that the domestic (non)enforcement of EU promoted rules depends on the mobilization of political",
+   "train": "ABSTRACTWhy has the European Union\u2019s (EU\u2019s) promotion of rule of law (RoL) triggered different and largely surface-thin reforms across countries subject to a similar frame of enlargement in the Western Balkans (WB)? We hypothesize that the domestic (non-)enforcement of EU-promoted rules depends on t",
+   "jaccard": 0.918,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "The Mensalao trial was Brazil\u2019s most important political corruption trial ever and an emblematic ex post accountability success. More than 28 individuals were convicted in relation to a legislative vote-buying scheme, many by the very officials they helped appoint. We relay the trajectory of the sca",
+   "train": "The Mensalao trial was Brazil's most important political corruption trial ever and an emblematic ex post accountability success. More than 28 individuals were convicted in relation to a legislative vote-buying scheme, many by the very officials they helped appoint. We relay the trajectory of the sca",
+   "jaccard": 0.965,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "The prohibition of torture is one of the most emblematic norms of the modern human rights movement, and its prevalence in national constitution has increased steeply in the past three decades. Yet little is known about whether constitutional torture prohibitions actually reduce torture. In this pape",
+   "train": "AbstractThe prohibition of torture is one of the most emblematic norms of the modern human rights movement, and its prevalence in national constitutions has increased steeply in the past 3 decades. Yet little is known about whether constitutional torture prohibitions actually reduce torture. In this",
+   "jaccard": 0.838,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "In this endeavour, it has also worked towards building healthy families and improving women\u2019s healthcare. The council is responsible for providing recommendations to the President on the effects of pending legislation and executive branch policy proposals, for suggesting changes to federal programme",
+   "train": "In this endeavour, it has also worked towards building healthy families and improving women\u2019s health care. The Council is responsible for providing recommendations to the President on the effects of pending legislation and executive branch policy proposals, for suggesting changes to federal programs",
+   "jaccard": 0.962,
+   "test_label": 4,
+   "train_label": 4
+  },
+  {
+   "test": "Does new media promote accountability in nondemocratic countries, where offline media is often suppressed? We show that blog posts, which exposed corruption in Russian state-controlled companies, had a negative causal impact on their market returns. For identification, we exploit the precise timing ",
+   "train": "Do new media promote accountability in non-democratic countries, where offline media are often suppressed? We show that blog posts, which exposed corruption in Russian state-controlled companies, had a negative causal impact on their market returns. For identification, we exploit the precise timing ",
+   "jaccard": 0.958,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "Assemblage thinking and actor-network theory (ANT) have been at the forefront of a paradigm shift that sees space and agency as the result of associating humans and non-humans to form precarious wholes. This shift offers ways of rethinking the relations between power, politics and space from a more ",
+   "train": "Assemblage thinking and actor-network theory (ANT) have been at the forefront of a paradigm shift that sees space and agency as the result of associating humans and non-humans to form precarious wholes. This shift offers ways of rethinking the relations between power, politics and space from a more ",
+   "jaccard": 0.941,
+   "test_label": 15,
+   "train_label": 15
+  },
+  {
+   "test": "The commentaries are designed to be of value as free-standing reports, but are also prepared so that they can become the first phase of a full review, should a country so wish. The OECD study, Skills beyond School, is addressing the range of policy questions arising, including funding and governance",
+   "train": "These simpler exercises are largely descriptive but also including an assessment of strengths and challenges in the country system. The commentaries are designed to be of value as free-standing reports, but are also prepared so that they can become the first phase of a full review, should a country ",
+   "jaccard": 0.83,
+   "test_label": 3,
+   "train_label": 3
+  },
+  {
+   "test": "This article reflects on the recent Chilean experience of accountability actions, particularly the attempted prosecution of perpetrators of past human rights violations. While acknowledging the undoubtedly substantial impulse provided by the dramatic October 1998 UK arrest of former dictator Augusto",
+   "train": "This article reflects on the Chilean experience of recent accountability actions, namely the attempted prosecution of perpetrators of past human rights violations. While acknowledging the undoubtedly substantial impulse provided by the dramatic October 1998 UK arrest of former dictator Augusto Pinoc",
+   "jaccard": 0.962,
+   "test_label": 15,
+   "train_label": 15
+  }
+ ],
+ "seconds": 61.2
+}

@@ -1,0 +1,32 @@
+{
+ "dataset": "nepalinewsclassification",
+ "hub_id": "mteb/NepaliNewsClassification",
+ "mode": "streaming",
+ "n_test": 1495,
+ "n_test_audit": 1495,
+ "dominant_script": "DEVANAGARI",
+ "dominant_script_share": 1.0,
+ "scripts": {
+  "DEVANAGARI": 1.0
+ },
+ "mark_share": 0.3711402406770696,
+ "mark_scripts": {
+  "DEVANAGARI": 89810
+ },
+ "top_marks": {
+  "U+093E DEVANAGARI VOWEL SIGN AA": 23125,
+  "U+094D DEVANAGARI SIGN VIRAMA": 18623,
+  "U+093F DEVANAGARI VOWEL SIGN I": 12585,
+  "U+0947 DEVANAGARI VOWEL SIGN E": 10203,
+  "U+094B DEVANAGARI VOWEL SIGN O": 9110,
+  "U+0940 DEVANAGARI VOWEL SIGN II": 5359,
+  "U+0941 DEVANAGARI VOWEL SIGN U": 4693,
+  "U+0948 DEVANAGARI VOWEL SIGN AI": 1941
+ },
+ "text_changed_share": 1.0,
+ "n_exact_old": 4,
+ "exact_changed_share": 1.0,
+ "exact_leak_audit": 4,
+ "any_leak_frac_audit": 0.0046822742474916385,
+ "seconds": 11.6
+}

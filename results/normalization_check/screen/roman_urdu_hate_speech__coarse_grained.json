@@ -1,0 +1,26 @@
+{
+ "dataset": "roman_urdu_hate_speech__coarse_grained",
+ "hub_id": "community-datasets/roman_urdu_hate_speech",
+ "mode": "streaming",
+ "n_test": 800,
+ "n_test_audit": 800,
+ "dominant_script": "LATIN",
+ "dominant_script_share": 0.9997158283603297,
+ "scripts": {
+  "LATIN": 0.9997,
+  "ARABIC": 0.0003
+ },
+ "mark_share": 1.8872553645233735e-05,
+ "mark_scripts": {
+  "GENERIC": 1
+ },
+ "top_marks": {
+  "U+FE0F VARIATION SELECTOR-16": 1
+ },
+ "text_changed_share": 0.00125,
+ "n_exact_old": 2,
+ "exact_changed_share": 0.0,
+ "exact_leak_audit": 2,
+ "any_leak_frac_audit": 0.0025,
+ "seconds": 8.5
+}
