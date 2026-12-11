@@ -11,7 +11,7 @@
 
 \title{Leak Rate Is Not Inflation: A Full-Corpus Audit of Train/Test Leakage in 306 Hugging Face Text-Classification Datasets}
 \author{Marcos El\'ias G\'omez Osorio\\
-\small \texttt{marcoseliasgom@gmail.com}}
+\small \texttt{marcoseliasgom@gmail.com} \quad ORCID: \url{https://orcid.org/0009-0004-7032-290X}}
 \date{December 2026}
 
 \begin{document}
@@ -201,7 +201,7 @@ The normalization merges texts that differ only in combining marks; Section~\ref
 Of the 306 Hub datasets we audited, most leak a little and about one in six leaks more than 10\%. Whether a leak changes a reported score depends on the learner and on label agreement, and Equation~\eqref{eq:rule} explains most of the score change from the audit and one clean-part accuracy for the two classifiers that train on many examples. Part of that change is a difference in difficulty rather than memorization, and retraining without the copies measures the memorization part directly. What remains open is how $m$ behaves for large fine-tuned models, where our evidence is limited to the 13 published models and the two BERT-mini training runs.
 
 \section*{Code and data}
-The audit, probe and figure scripts, the dataset catalog and the per-dataset result files are available from the author and will be released with a public version of this paper. Appendix~\ref{app:repro} lists them.
+The audit, probe and figure scripts, the dataset catalog and the per-dataset result files are available at \url{https://github.com/marcosgo-research/hf-dataset-leakage-audit} and archived on Zenodo, \url{https://doi.org/10.5281/zenodo.25078669}. Appendix~\ref{app:repro} lists them.
 
 \section*{Acknowledgments}
 Experiments in this work were run and tracked with OpenResearch~\citep{openresearch}.
